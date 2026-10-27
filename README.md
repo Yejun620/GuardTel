@@ -39,3 +39,16 @@ runs/            Generated artifacts, checkpoints and logs (ignored)
 
 Final demo: December 7, 2026. The first milestone is a small end-to-end PrvTel
 reproduction; setup validation alone does not establish private query fidelity.
+
+## First dataset pilot
+
+The official NF-UNSW-NB15-v2 release and a uniform 20,000-row sample are available
+on the school server. See [dataset provenance and training instructions](docs/datasets/NF_UNSW_NB15_V2.md).
+
+```bash
+cd ~/CSE310
+bash scripts/train_nf_unsw_pilot.sh
+```
+
+This is an explicitly **non-private** reduced-size pilot. A two-epoch plumbing
+smoke test passed; private preprocessing and paper-fidelity evaluation remain open.

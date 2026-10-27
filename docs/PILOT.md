@@ -28,3 +28,11 @@ and measured error. No improvement or DP guarantee is claimed from setup alone.
 The initial gate is Answer/Abstain, compared with answer-all, support-only and
 variance-only at matched coverage where applicable. Private-summary routing and
 multiple independent generators are optional extensions, not pilot prerequisites.
+
+## Data and smoke status (October 27, 2026)
+
+The official NF-UNSW-NB15-v2 archive is acquired and checksummed. A uniform 20,000-row,
+8-field candidate input is ready. A 2,048-row, two-epoch non-private pilot completed
+preprocessing, GPU training, checkpoint reload, generation and diagnostic queries.
+See [dataset and run instructions](datasets/NF_UNSW_NB15_V2.md). The private-stage
+and held-out evaluation milestones above remain open; this is not full paper reproduction.
