@@ -47,7 +47,7 @@ team members reproduce the download rather than committing the CSV to Git.
 
 ```bash
 cd ~/CSE310
-bash scripts/train_nf_unsw_pilot.sh
+tmux new-session -d -s cse310-prvtel -c "$HOME/CSE310" "bash scripts/run_prvtel_tmux.sh"
 ```
 
 This uses all 20,000 sampled rows, 20 epochs, batch 128, hidden size 128 and latent
@@ -56,12 +56,9 @@ memory. The cap excludes the CUDA context; it is not a hardware reservation.
 The launcher selects `cse310` automatically. Set another `--out` for later runs so
 previous results are not overwritten, e.g.:
 
-```bash
-bash scripts/train_nf_unsw_pilot.sh --out runs/nf_unsw_nb15_v2/pilot_seed43
-```
-
-The example above changes only the output path; change the configuration seed as
-well before interpreting a run as an independent training seed.
+Additional experiments need a separate output path and tmux session. Changing the
+output name alone does not change the training seed; record configuration changes
+before interpreting independent runs.
 
 ## What this runs
 

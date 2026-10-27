@@ -47,7 +47,7 @@ on the school server. See [dataset provenance and training instructions](docs/da
 
 ```bash
 cd ~/CSE310
-bash scripts/train_nf_unsw_pilot.sh
+tmux new-session -d -s cse310-prvtel -c "$HOME/CSE310" "bash scripts/run_prvtel_tmux.sh"
 ```
 
 This is an explicitly **non-private** reduced-size pilot. A two-epoch plumbing

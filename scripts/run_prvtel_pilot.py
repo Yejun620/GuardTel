@@ -28,6 +28,7 @@ import pandas as pd
 from threadpoolctl import threadpool_limits
 import torch
 from torch.utils.data import DataLoader, TensorDataset
+from prvtel_progress import RunProgress, ProgressLoader
 
 import port2vec
 from prvtel.data.preprocessing import preprocess_large_data
@@ -87,9 +88,10 @@ def main():
     if free < 1536 * 2**20:
         raise RuntimeError('Less than 1.5 GiB GPU memory is free; rerun when the shared GPU has room.')
     args.out.mkdir(parents=True)
-    logging.basicConfig(level=logging.INFO,
+    logging.basicConfig(level=logging.INFO, force=True,
                         handlers=[logging.StreamHandler(), logging.FileHandler(args.out / 'train.log')],
                         format='%(asctime)s %(levelname)s %(message)s')
+    progress = RunProgress(args.out, cfg['training']['epochs'])
     seed = int(cfg['seed'])
     if os.environ.get('PYTHONHASHSEED') != str(seed):
         logging.warning('For repeatable Word2Vec initialization, set PYTHONHASHSEED=%s before starting Python.', seed)
@@ -149,6 +151,8 @@ def main():
     generator = torch.Generator().manual_seed(seed)
     loader = DataLoader(TensorDataset(torch.from_numpy(values)), batch_size=cfg['training']['batch_size'],
                         shuffle=True, drop_last=True, generator=generator, num_workers=0)
+    loader = ProgressLoader(loader, progress)
+    progress.phase('training')
     with threadpool_limits(limits=1):
         vae_train_loop(vae=model, dataloader=loader, n_epochs=epochs, logging_freq=1,
                        patience=epochs+1, delta=0.0, filepath=str(checkpoint))
@@ -156,6 +160,7 @@ def main():
         raise RuntimeError('Training did not produce a checkpoint.')
     model.load_state_dict(torch.load(checkpoint, map_location='cuda', weights_only=True))
     model.eval()
+    progress.phase('generation')
     n_generated = cfg['generation']['rows']
     with dask.config.set(scheduler='synchronous'), threadpool_limits(limits=1):
         generated = _generate_chunk(model, transforms, chunk_size=n_generated,
@@ -199,8 +204,14 @@ def main():
                             'Eight selected fields, reduced model and training size'],
     }
     (args.out / 'summary.json').write_text(json.dumps(summary, indent=2) + '\n')
+    progress.complete()
     print(json.dumps({k: summary[k] for k in ('privacy', 'training_rows', 'encoded_features', 'epochs',
                                               'generated_rows', 'gpu_peak_allocated_mib', 'elapsed_seconds', 'checks')}, indent=2))
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except BaseException as error:
+        if RunProgress.active is not None:
+            RunProgress.active.fail(error)
+        raise
