@@ -1,0 +1,52 @@
+{
+  "python": "3.12.15",
+  "python_executable": "/home/yjlee/miniforge3/envs/cse310/bin/python",
+  "torch": "2.5.1+cu121",
+  "torch_cuda_runtime": "12.1",
+  "cuda_available": true,
+  "checked_device": "cuda",
+  "gpu": "NVIDIA TITAN RTX",
+  "compute_capability": [
+    7,
+    5
+  ],
+  "checked_imports": [
+    "torch",
+    "numpy",
+    "scipy",
+    "pandas",
+    "sklearn",
+    "dask.dataframe",
+    "distributed",
+    "dask_ml",
+    "dask_pytorch_ddp",
+    "rdt",
+    "opacus",
+    "visdom",
+    "gensim",
+    "annoy",
+    "DataSynthesizer.DataDescriber",
+    "DataSynthesizer.DataGenerator",
+    "prvtel.data.preprocessing",
+    "prvtel.ml.training",
+    "prvtel.ml.distributed",
+    "prvtel.ml.inference"
+  ],
+  "upstream_vae_forward": "passed",
+  "upstream_decoder_forward": "passed",
+  "gpu_peak_allocated_mib": 9.154296875,
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.12.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.5.2",
+    "dask": "2024.12.1",
+    "distributed": "2024.12.1",
+    "dask-ml": "2024.4.4",
+    "opacus": "1.5.2",
+    "gensim": "4.3.2",
+    "annoy": "1.17.3",
+    "DataSynthesizer": "0.1.13"
+  },
+  "scope": "Environment smoke check only; no dataset training, PrivBayes execution or DP guarantee validation."
+}

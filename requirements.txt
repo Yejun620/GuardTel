@@ -1,0 +1,26 @@
+# PrvTel runtime, based on external/PrvTel/prvtel.yml at the pinned commit.
+# Install torch using scripts/setup_environment.sh first (Linux CUDA 12.1 wheel).
+torch==2.5.1
+numpy==1.26.4
+scipy==1.12.0
+pandas==2.2.3
+scikit-learn==1.5.2
+gensim==4.3.2
+annoy==1.17.3
+dask[dataframe]==2024.12.1
+distributed==2024.12.1
+dask-expr==1.1.21
+dask-ml==2024.4.4
+dask-pytorch-ddp==0.2.2
+pyarrow==18.1.0
+numba==0.60.0
+rdt==1.13.2
+opacus==1.5.2
+visdom==0.2.4
+psutil==6.1.0
+tqdm==4.67.1
+matplotlib==3.10.0
+seaborn==0.13.2
+DataSynthesizer==0.1.13
+setuptools==75.6.0
+wheel==0.45.1

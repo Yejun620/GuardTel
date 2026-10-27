@@ -1,0 +1,4 @@
+# Older upstream packages (including visdom) use pkg_resources during builds.
+# Constrain isolated builds as well as the runtime setuptools version.
+setuptools==75.6.0
+wheel==0.45.1
