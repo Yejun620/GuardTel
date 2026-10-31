@@ -1,0 +1,93 @@
+{
+  "mode": "saved_output_evaluation",
+  "privacy_guarantee_claimed": false,
+  "reference_rows": 20000,
+  "columns": [
+    "L4_SRC_PORT",
+    "L4_DST_PORT",
+    "PROTOCOL",
+    "IN_BYTES",
+    "OUT_BYTES",
+    "IN_PKTS",
+    "OUT_PKTS",
+    "FLOW_DURATION_MILLISECONDS"
+  ],
+  "truth_file": "development_truth.json",
+  "truth_sha256": "92f81d5feca4c2c6205b881d3e262192497b3ed1e4503dc8f2aff8184b3aa670",
+  "workload_sha256": "ecbdda787af252bdbbfc2ceba530e50cdf3b2e1c7a20153597f6a7295568288f",
+  "runs": [
+    {
+      "id": "native_nonprivate_seed42",
+      "group": "nonprivate_200epochs",
+      "seed": 42,
+      "epochs": 200,
+      "rows": 20000,
+      "file": "native_nonprivate_seed42.csv",
+      "sha256": "63cc14a7506cafe687b4616461add0a241b7bc81117f10a75513add65410a727",
+      "expected_primary_score": 0.33592715339563867,
+      "training_source_sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+      "source_summary_sha256": "c73eeee5f011b05b39ed171b0c467159212b2accf5cd3f7fea463ef909ccb5d4"
+    },
+    {
+      "id": "native_nonprivate_seed43",
+      "group": "nonprivate_200epochs",
+      "seed": 43,
+      "epochs": 200,
+      "rows": 20000,
+      "file": "native_nonprivate_seed43.csv",
+      "sha256": "f6fa3813673a6d0c6e10bf54c1f0a699368a8493542221715f63fab5048a7529",
+      "expected_primary_score": 0.35383570958800725,
+      "training_source_sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+      "source_summary_sha256": "0cb1adb385d830d881622418b977c8b5a7acc08b75c70026b82139c8c5d6714a"
+    },
+    {
+      "id": "native_nonprivate_seed44",
+      "group": "nonprivate_200epochs",
+      "seed": 44,
+      "epochs": 200,
+      "rows": 20000,
+      "file": "native_nonprivate_seed44.csv",
+      "sha256": "e87e71dde695f1a2ff7784ad19b28b70d19331ddf77c4d6b2fff262cc6721d06",
+      "expected_primary_score": 0.296632374670845,
+      "training_source_sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+      "source_summary_sha256": "d74c4ce0c50d5315ea37dc3cdec37cb3ae4db8268bdcf10ac7ca2beb2e699fa4"
+    },
+    {
+      "id": "stage5_main_seed42_e100",
+      "group": "noise_variant_v2_100epochs",
+      "seed": 42,
+      "epochs": 100,
+      "rows": 20000,
+      "file": "stage5_main_seed42_e100.csv",
+      "sha256": "364be55b3ef937716ed3aae29020b36f433c44ce591e6f90b4e479b2489625f4",
+      "expected_primary_score": 0.3479874709865816,
+      "training_source_sha256": "06c1fff61e9c099392b39c730af857820558bd4d0e37da620dee20ecb11c6c1a",
+      "source_summary_sha256": "39928547a5a944dd60be8d838d0f32a60080bf5e41ec4b56cb2c3dfe81ba5931"
+    },
+    {
+      "id": "stage6_repeat43_seed43_e100",
+      "group": "noise_variant_v2_100epochs",
+      "seed": 43,
+      "epochs": 100,
+      "rows": 20000,
+      "file": "stage6_repeat43_seed43_e100.csv",
+      "sha256": "115507a77db1a552cb8c077481b0d7247016d4824aeb30ae0a26a5d09d08e7c4",
+      "expected_primary_score": 0.37047992109100164,
+      "training_source_sha256": "06c1fff61e9c099392b39c730af857820558bd4d0e37da620dee20ecb11c6c1a",
+      "source_summary_sha256": "2e1de16e2efc06d2f8491482b4c939fa88069d1964b6b8bf68d83159afb44af6"
+    },
+    {
+      "id": "stage6_repeat44_seed44_e100",
+      "group": "noise_variant_v2_100epochs",
+      "seed": 44,
+      "epochs": 100,
+      "rows": 20000,
+      "file": "stage6_repeat44_seed44_e100.csv",
+      "sha256": "f87d1c553b0406d4bf6d973f6240149d549296060da422d1d591b95dcc8f9ba4",
+      "expected_primary_score": 0.32315140706797396,
+      "training_source_sha256": "06c1fff61e9c099392b39c730af857820558bd4d0e37da620dee20ecb11c6c1a",
+      "source_summary_sha256": "aad3d2351233195090f32ed3562f4e25881601b8cada3888defaac91331a833f"
+    }
+  ],
+  "scope": "Six saved synthetic model outputs for offline developmental experiments. No fresh VAE inference, new training or final-query evaluation. Groups differ in model/input/epochs and do not isolate a DP effect."
+}

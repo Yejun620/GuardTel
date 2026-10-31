@@ -7,10 +7,13 @@
 
 ## First checkout: no GPU or pip packages required
 
+The current sharing branch is `yejun/prvtel-pilot`; use it until the handoff PR has been merged into `main`.
+
 ```bash
-git clone --recurse-submodules https://github.com/Yejun620/GuardTel.git
+git clone --recurse-submodules --branch yejun/prvtel-pilot https://github.com/Yejun620/GuardTel.git
 cd GuardTel
 python3 scripts/team_demo.py
+python3 scripts/evaluate_saved_outputs.py
 python3 -m unittest discover -s tests -p test_team_demo.py -v
 ```
 
@@ -24,7 +27,7 @@ for the shared interface and the first task for each teammate.
 Use your own GitHub account credentials to clone:
 
 ```bash
-git clone --recurse-submodules https://github.com/Yejun620/GuardTel.git
+git clone --recurse-submodules --branch yejun/prvtel-pilot https://github.com/Yejun620/GuardTel.git
 cd GuardTel
 bash scripts/setup_environment.sh
 source ~/miniforge3/etc/profile.d/conda.sh
@@ -59,13 +62,14 @@ is not part of the repository.
 ## Team workflow
 
 ```bash
-git switch main
+git fetch origin
+git switch yejun/prvtel-pilot
 git pull --ff-only
 git submodule update --init --recursive
-git switch -c yejun/prvtel-pilot
+git switch -c bilol/query-workload
 ```
 
-Open a pull request to integrate a feature. Bilol and Sunghyun can use
+After this handoff is merged, use `main` as the base for future branches. Open a pull request to integrate a feature. Bilol and Sunghyun can use
 `bilol/query-workload` and `sunghyun/serving` for their first branches.
 
 - Yejun: PrvTel reproduction, privacy ledger, gate, integration.

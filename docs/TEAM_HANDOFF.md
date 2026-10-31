@@ -2,16 +2,29 @@
 
 ## First five minutes
 
+Before the handoff PR is merged, clone the sharing branch below. This provides the current code even while `main` still points to the initial workspace.
+
 ```bash
-git clone --recurse-submodules https://github.com/Yejun620/GuardTel.git
+git clone --recurse-submodules --branch yejun/prvtel-pilot https://github.com/Yejun620/GuardTel.git
 cd GuardTel
 python3 scripts/team_demo.py
+python3 scripts/evaluate_saved_outputs.py
 python3 -m unittest discover -s tests -p test_team_demo.py -v
 ```
 
 Python 3.10+ is the only requirement for this example. On Windows, `py -3` can replace `python3`. The full Linux/Python3.12/conda/GPU environment is optional for this first handoff. The script works from any current directory and does not import PyTorch or read `data/` or `runs/`.
 
 `examples/nonprivate_demo/` contains 512 uniformly selected rows from a completed non-private generator's synthetic output, with a source/hash manifest. The fixture was selected exclusively from `synthetic.csv`; the raw archive was not used to build it. Non-private generated records are not a DP-safe release. The 512-row integration sample is not a performance benchmark.
+
+## Saved-output experiments available now
+
+`examples/development_evaluation/` contains six full 20,000-row synthetic outputs: native non-private 200-epoch seeds42/43/44 and the internal v2 noise-variant 100-epoch seeds42/43/44. Run `python3 scripts/evaluate_saved_outputs.py` to reproduce the five-query development scores. No raw records, neural weights, fresh inference or final-query answers are required.
+
+The bundle includes exact answers for those five **already-inspected development queries**. They are offline evaluator inputs, not serving or gate inputs. Keep the entire offline evaluation bundle outside the serving container/allowed artifact list. These artifacts do not establish DP; the experimental groups differ in settings and are not a controlled DP-effect comparison.
+
+Use this bundle to develop metrics, validate query semantics and investigate existing model outputs. The current five truths are too small for training/calibrating a credible reliability gate or establishing generalization. New query truths require the separate raw-data oracle. Resampling a saved CSV is not fresh VAE generation.
+
+Existing clones can get this handoff with `git fetch origin`, `git switch yejun/prvtel-pilot`, then `git pull --ff-only`. Create your own feature branch from this shared revision; after it is merged, use `main` as the base for subsequent work.
 
 ## Shared starting interfaces
 
@@ -52,7 +65,7 @@ Use personal feature branches and PRs into `main`. Do not ask all teammates to r
 ## What is complete, and what remains
 
 - Complete: school-server runtime, pinned upstream integration, data acquisition, train/save/reload/generate pipeline, repeated developmental experiments, source/artifact checks, detached queue and monitoring on the existing server.
-- Shared now: reproducible code/configs/tests, a generated-only integration fixture, the minimal replay/query interface, compact results and the audit/protocol documents.
+- Shared now: reproducible code/configs/tests, the generated-only integration fixture, six saved model outputs with an offline evaluator, the minimal replay/query interface, compact results and the audit/protocol documents.
 - Open: reviewed native-DP input and its accounting, full learned-generator serving adapter, Answer/Abstain gate, baselines and held-out final-query evaluation.
 
 The native queue currently waits at ε=2 preprocessing input. It does not fix the audit automatically. Its ε=2 repeats and optional scaling/ablation/ε=5/10 jobs have not completed. Full archive/model data, signed dataset URLs, SSH credentials and training folders are not repository payloads.

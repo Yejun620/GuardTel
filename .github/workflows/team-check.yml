@@ -17,3 +17,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_team_demo.py -v
       - name: Run clone-ready example
         run: python3 -B -S scripts/team_demo.py
+      - name: Reproduce frozen development results
+        run: python3 -B -S -m unittest discover -s tests -p test_saved_evaluation.py -v

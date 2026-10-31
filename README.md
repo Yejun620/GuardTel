@@ -2,12 +2,15 @@
 
 CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a lightweight **Answer / Abstain** gate can reduce serious query errors from a retained PrvTel telemetry generator when serving cannot read raw records.
 
-## Clone and run your first example
+## Clone and run your first experiments
+
+Until this handoff is merged into `main`, use the sharing branch `yejun/prvtel-pilot` shown below. The default `main` checkout does not yet contain these examples.
 
 ```bash
-git clone --recurse-submodules https://github.com/Yejun620/GuardTel.git
+git clone --recurse-submodules --branch yejun/prvtel-pilot https://github.com/Yejun620/GuardTel.git
 cd GuardTel
 python3 scripts/team_demo.py
+python3 scripts/evaluate_saved_outputs.py
 ```
 
 The first example needs **Python 3.10+ only**. It runs on CPU, with no pip packages, CUDA, conda, dataset download or training. It prints estimates for the eight already-inspected development queries using a bundled 512-row sample of generated data.
@@ -18,9 +21,16 @@ Run the same dependency-free checks as CI:
 
 ```bash
 python3 -m unittest discover -s tests -p test_team_demo.py -v
+python3 -m unittest discover -s tests -p test_saved_evaluation.py -v
 ```
 
 On Windows, use `py -3` in place of `python3` if that is your Python launcher. If you cloned without submodules, run `git submodule update --init --recursive` before using the full PrvTel runtime.
+
+## Reproduce the saved experiment results
+
+`python3 scripts/evaluate_saved_outputs.py` evaluates all six bundled 20,000-row synthetic outputs against five inspected development-query answers. It reproduces the per-seed errors and group means below using only Python 3.10+; no GPU, pip packages or dataset download is needed. Integrity checks cover the CSVs, workload and truth file.
+
+The outputs are frozen results from the existing models, not fresh decoder samples. Subsampling/replaying these CSVs does not measure fresh VAE sampling variability. The development truths are **offline evaluator inputs** and must not be included in serving/gating. This small workload is a starting regression benchmark, not gate calibration or final performance validation.
 
 ## Current evidence — October 31, 2026
 
