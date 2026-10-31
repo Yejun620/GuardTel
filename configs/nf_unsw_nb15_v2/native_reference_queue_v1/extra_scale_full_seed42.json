@@ -1,0 +1,54 @@
+{
+  "name": "extra_scale_full_seed42",
+  "input": "data/processed/nf_unsw_nb15_v2/pilot_selected.csv",
+  "seed": 42,
+  "privacy": "none",
+  "embedding_columns": [
+    "L4_SRC_PORT",
+    "L4_DST_PORT",
+    "PROTOCOL"
+  ],
+  "embedding_size": 10,
+  "transforms": {
+    "default": [
+      {
+        "method": "standard"
+      }
+    ],
+    "custom": [
+      {
+        "method": "GMM_log",
+        "columns": [
+          "IN_BYTES",
+          "OUT_BYTES",
+          "IN_PKTS",
+          "OUT_PKTS",
+          "FLOW_DURATION_MILLISECONDS"
+        ]
+      }
+    ]
+  },
+  "model": {
+    "type": "vae_corr",
+    "model_kwargs": {
+      "hidden_dim": 512,
+      "latent_dim": 32,
+      "use_beta": true,
+      "regularizer_type": "kl",
+      "lr": 0.0005
+    }
+  },
+  "training": {
+    "epochs": 200,
+    "batch_size": 128,
+    "gpu_memory_gib": 1.0
+  },
+  "generation": {
+    "rows": 20000,
+    "batch_size": 512
+  },
+  "scope": "Native PrvTel core reference on eight NF-UNSW fields. Paper default epochs/lr with example NetFlow width; single GPU/batch128 adaptation, not exact paper reproduction.",
+  "reference_mode": "nonprivate_reference",
+  "engine_sha256": "978895eef17e5136580025eb6f05b413bf184484c030328f298c4f650e973d92",
+  "input_sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30"
+}

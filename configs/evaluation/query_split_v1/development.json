@@ -1,0 +1,127 @@
+{
+  "scope": "Previously inspected archive diagnostics; may be used for tuning.",
+  "primary_score_queries": [
+    "tcp",
+    "udp",
+    "udp_destination_53",
+    "udp_in_bytes_under_1024",
+    "sum_in_bytes"
+  ],
+  "queries": [
+    {
+      "id": "all_flows",
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": []
+    },
+    {
+      "id": "tcp",
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "id": "udp",
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ]
+    },
+    {
+      "id": "destination_port_443",
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 443
+        }
+      ]
+    },
+    {
+      "id": "udp_destination_53",
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 53
+        }
+      ]
+    },
+    {
+      "id": "tcp_destination_443",
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 443
+        }
+      ]
+    },
+    {
+      "id": "udp_in_bytes_under_1024",
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1024
+        }
+      ]
+    },
+    {
+      "id": "sum_in_bytes",
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": []
+    }
+  ]
+}

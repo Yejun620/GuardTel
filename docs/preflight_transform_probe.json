@@ -1,0 +1,133 @@
+{
+  "passed": true,
+  "checks": {
+    "finite_encoded": true,
+    "finite_inverse": true,
+    "IN_BYTES": true,
+    "OUT_BYTES": true,
+    "IN_PKTS": true,
+    "OUT_PKTS": true,
+    "FLOW_DURATION_MILLISECONDS": true,
+    "L4_SRC_PORT_0": true,
+    "L4_SRC_PORT_1": true,
+    "L4_SRC_PORT_2": true,
+    "L4_SRC_PORT_3": true,
+    "L4_SRC_PORT_4": true,
+    "L4_SRC_PORT_5": true,
+    "L4_SRC_PORT_6": true,
+    "L4_SRC_PORT_7": true,
+    "L4_SRC_PORT_8": true,
+    "L4_SRC_PORT_9": true,
+    "L4_DST_PORT_0": true,
+    "L4_DST_PORT_1": true,
+    "L4_DST_PORT_2": true,
+    "L4_DST_PORT_3": true,
+    "L4_DST_PORT_4": true,
+    "L4_DST_PORT_5": true,
+    "L4_DST_PORT_6": true,
+    "L4_DST_PORT_7": true,
+    "L4_DST_PORT_8": true,
+    "L4_DST_PORT_9": true,
+    "PROTOCOL_0": true,
+    "PROTOCOL_1": true,
+    "PROTOCOL_2": true,
+    "PROTOCOL_3": true,
+    "PROTOCOL_4": true,
+    "PROTOCOL_5": true,
+    "PROTOCOL_6": true,
+    "PROTOCOL_7": true,
+    "PROTOCOL_8": true,
+    "PROTOCOL_9": true
+  },
+  "max_absolute_errors": {
+    "IN_BYTES": 0.3402315389830619,
+    "OUT_BYTES": 1.048503001453355,
+    "IN_PKTS": 0.000181568770017293,
+    "OUT_PKTS": 0.0005838543165737065,
+    "FLOW_DURATION_MILLISECONDS": 3.6795929512009025,
+    "L4_SRC_PORT_0": 0.0,
+    "L4_SRC_PORT_1": 0.0,
+    "L4_SRC_PORT_2": 0.0,
+    "L4_SRC_PORT_3": 0.0,
+    "L4_SRC_PORT_4": 2.9802322387695312e-08,
+    "L4_SRC_PORT_5": 7.450580596923828e-09,
+    "L4_SRC_PORT_6": 0.0,
+    "L4_SRC_PORT_7": 1.4901161193847656e-08,
+    "L4_SRC_PORT_8": 0.0,
+    "L4_SRC_PORT_9": 1.862645149230957e-09,
+    "L4_DST_PORT_0": 7.450580596923828e-09,
+    "L4_DST_PORT_1": 1.4901161193847656e-08,
+    "L4_DST_PORT_2": 0.0,
+    "L4_DST_PORT_3": 1.4901161193847656e-08,
+    "L4_DST_PORT_4": 0.0,
+    "L4_DST_PORT_5": 0.0,
+    "L4_DST_PORT_6": 7.450580596923828e-09,
+    "L4_DST_PORT_7": 0.0,
+    "L4_DST_PORT_8": 0.0,
+    "L4_DST_PORT_9": 0.0,
+    "PROTOCOL_0": 0.0,
+    "PROTOCOL_1": 0.0,
+    "PROTOCOL_2": 0.0,
+    "PROTOCOL_3": 0.0,
+    "PROTOCOL_4": 0.0,
+    "PROTOCOL_5": 0.0,
+    "PROTOCOL_6": 0.0,
+    "PROTOCOL_7": 5.960464477539063e-08,
+    "PROTOCOL_8": 0.0,
+    "PROTOCOL_9": 0.0
+  },
+  "num_continuous": 35,
+  "num_categories": [],
+  "config": {
+    "name": "nf_unsw_nb15_v2_nonprivate_pilot",
+    "input": "data/processed/nf_unsw_nb15_v2/pilot_selected.csv",
+    "seed": 42,
+    "privacy": "none",
+    "embedding_columns": [
+      "L4_SRC_PORT",
+      "L4_DST_PORT",
+      "PROTOCOL"
+    ],
+    "embedding_size": 10,
+    "transforms": {
+      "default": [
+        {
+          "method": "standard"
+        }
+      ],
+      "custom": [
+        {
+          "method": "log_minmax",
+          "columns": [
+            "IN_BYTES",
+            "OUT_BYTES",
+            "IN_PKTS",
+            "OUT_PKTS",
+            "FLOW_DURATION_MILLISECONDS"
+          ]
+        }
+      ]
+    },
+    "model": {
+      "type": "vae_corr",
+      "model_kwargs": {
+        "hidden_dim": 128,
+        "latent_dim": 16,
+        "use_beta": true,
+        "regularizer_type": "kl",
+        "lr": 0.001
+      }
+    },
+    "training": {
+      "epochs": 100,
+      "batch_size": 128,
+      "gpu_memory_gib": 1.0
+    },
+    "generation": {
+      "rows": 20000,
+      "batch_size": 512
+    },
+    "scope": "Non-private configuration variant: log_minmax replaces lossy GMM_log; upstream source/model/loss unchanged. Not an exact paper reproduction."
+  },
+  "note": "Explicit preprocessing configuration variant; does not fix the original GMM implementation or prove model fidelity."
+}

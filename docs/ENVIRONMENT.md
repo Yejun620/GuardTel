@@ -33,11 +33,18 @@ The environment check imports runtime modules and runs a tiny upstream covarianc
 and decoder forward pass. It does not train a model, download data, test statistical
 fidelity, validate differential privacy or reproduce the paper's results.
 
-An actual dataset pilot remains the next milestone. One upstream issue already found:
-`scripts/privbayes/DataSynthesizer/` lacks the `lib/` package imported by its own files.
-The installed DataSynthesizer package supplies a complete reference implementation, but
-the bundled script's package resolution must be explicitly checked before using it.
-Do not silently replace the authors' modified privacy code or claim private reproduction.
+Non-private dataset pilots have now completed. The bundled PrivBayes missing-`lib/`
+issue was resolved on October 30 through an explicit project-local adapter: PrvTel's
+bundled modules (including its 100-bin customization) plus only the missing `lib`
+from pinned DataSynthesizer 0.1.13. Versions, source hashes and loaded paths are checked.
+The submodule and installed packages remain unchanged. `check_environment.py` now
+checks this same resolved runtime; it does not execute the noise stage.
+
+Five CPU regression tests and a 256-row NF-UNSW native noise/generation check passed.
+See [dependency repair, commands and validation scope](PRIVBAYES_COMPATIBILITY.md).
+A successful compatibility check is not a DP guarantee. Internal noise-variant
+smoke/main runs have subsequently completed; reviewed native-DP preprocessing
+and a certified privacy claim remain open. See the current [handoff](TEAM_HANDOFF.md).
 
 ## School-server check (2026-10-27)
 
@@ -52,3 +59,10 @@ Do not silently replace the authors' modified privacy code or claim private repr
 See `environment-validation.json` and `environment-packages.txt` for the recorded
 check and full installed package snapshot. The snapshot is diagnostic; the bootstrap
 and pinned direct dependencies define installation. No dataset training was started.
+
+## Clone-ready CPU integration path
+
+`python3 scripts/team_demo.py` requires only standard-library Python 3.10+.
+It replays the bundled non-private synthetic fixture and does not import this
+neural runtime. CI checks this path without PyTorch, conda, raw data or CUDA.
+The full learned-generator adapter remains a separate integration milestone.

@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-30",
+  "review_state": "completed",
+  "native_default_dp_claim_approved": false,
+  "findings": [
+    "fixed seed 0",
+    "observed domains and extrema",
+    "data-derived metadata",
+    "nominal budget allocations sum to 2*epsilon",
+    "adjacency-sensitive calibration and observed support",
+    "raw-derived experiment artifacts"
+  ],
+  "experiment_gate": {
+    "allow_internal_variant": true,
+    "allow_certified_dp_release": false,
+    "frozen_files": {
+      "scripts/public_schema_privbayes.py": "07d43d26a14823e968ee2bfcbd84bbcdf61e35efa3845d14a4b749816fec48cb",
+      "scripts/privacy_boundary.py": "3f3f62f32c44fca36ca12c8356734773e7f8f5db599e9925c1763c577d77b06a",
+      "scripts/run_prvtel_pilot.py": "978895eef17e5136580025eb6f05b413bf184484c030328f298c4f650e973d92",
+      "scripts/run_prvtel_privacy_smoke.py": "e3aec31532999c8ea54f136837863c8f8f5c87dabf64e51cafc0d2f7dcedd17e",
+      "configs/nf_unsw_nb15_v2/public_schema_privbayes_smoke_v1.json": "8d5fe6364a1b2ed368818affe16a21b1edb70d2ad22aea2b54185c14aee7024a",
+      "configs/prvtel_privbayes_compat.json": "bb35670733c7823aa98401de2de91ae1e183d4ab0fe3d980797c73f03f37f4f1"
+    }
+  },
+  "variant": {
+    "mechanism": "public_schema_privbayes_replace_one_v1",
+    "adjacency": "fixed_size_replace_one_record",
+    "rows": 2048,
+    "epsilon_total_analytical": 2.0,
+    "delta_analytical": 0,
+    "epsilon_split": {
+      "marginals": 0.5,
+      "network": 0.5,
+      "conditionals": 1.0
+    },
+    "independently_certified": false
+  },
+  "tests": {
+    "passed": 10,
+    "command": "OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python -B -m unittest discover -s tests -v"
+  },
+  "references": [
+    "https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf",
+    "https://github.com/DataResponsibly/DataSynthesizer/blob/master/DataSynthesizer/DataDescriber.py"
+  ]
+}

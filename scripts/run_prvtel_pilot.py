@@ -78,8 +78,15 @@ def main():
     cfg['limit_rows'] = args.limit_rows
     if cfg['training']['epochs'] <= 0 or cfg['generation']['rows'] < 2:
         raise ValueError('Epochs must be positive and generation requires at least two rows.')
-    if cfg.get('privacy') != 'none':
-        raise RuntimeError('This launcher is explicitly non-private. Use a separately audited private pipeline for DP claims.')
+    privacy_mode = cfg.get('privacy')
+    privacy_manifest = None
+    blocked_raw_access = []
+    if privacy_mode == 'audited_postprocessing':
+        from privacy_boundary import check_postprocessing_input, install_boundary
+        privacy_path, privacy_manifest = check_postprocessing_input(cfg, ROOT / cfg['input'])
+        blocked_raw_access = install_boundary(privacy_path, args.out)
+    elif privacy_mode != 'none':
+        raise RuntimeError('Use the non-private pilot or the explicitly reviewed postprocessing variant.')
     if args.out.exists():
         raise RuntimeError('Output directory already exists; choose a new --out to preserve prior runs.')
     if not torch.cuda.is_available():
@@ -143,7 +150,7 @@ def main():
         pickle.dump({'transforms': transforms, 'encoded_columns': list(encoded_frame.columns),
                      'embedding_columns': embedding_cols, 'source_columns': list(frame.columns),
                      'num_continuous': num_conts, 'num_categories': num_cats,
-                     'privacy': 'none'}, handle)
+                     'privacy': privacy_mode}, handle)
     model = init_model(copy.deepcopy(cfg['model']), values.shape[1], num_conts, num_cats, device='cuda')
     save_model_init_params(cfg['model'], values.shape[1], num_conts, num_cats,
                            str(args.out / 'model_init_params.pkl'))
@@ -185,7 +192,10 @@ def main():
     summary = {
         'dataset': 'NF-UNSW-NB15-v2', 'upstream_commit': pin, 'source_sha256': sha256(source),
         'training_reference_sha256': sha256(args.out / 'reference_input.csv'),
-        'seed': seed, 'privacy': 'none', 'privacy_guarantee_claimed': False,
+        'seed': seed, 'privacy': privacy_mode, 'privacy_guarantee_claimed': False,
+        'postprocessing_manifest_sha256': sha256(privacy_path) if privacy_manifest else None,
+        'blocked_raw_access_attempts': blocked_raw_access,
+        'diagnostics_reference': 'privatized input only' if privacy_manifest else 'training archive',
         'python_hash_seed': os.environ.get('PYTHONHASHSEED'), 'command': sys.argv,
         'training_rows': len(frame), 'training_columns': list(frame.columns),
         'encoded_features': values.shape[1], 'num_continuous': num_conts, 'categorical_sizes': num_cats,
@@ -197,7 +207,7 @@ def main():
         'checks': {'finite_training_input': True, 'checkpoint_reload': True, 'finite_decoded_output': True,
                    'generated_schema_matches_reference': list(result.columns) == list(frame.columns)},
         'query_diagnostics': diagnostics,
-        'scope': 'Single-GPU wrapper around native PrvTel modules; reduced-field non-private smoke/pilot only. Diagnostics use the training archive, not held-out GuardTel evaluation.',
+        'scope': ('Internal public-schema PrivBayes variant followed by native PrvTel VAE; no certified DP claim; diagnostics here compare to privatized input.' if privacy_manifest else 'Single-GPU wrapper around native PrvTel modules; reduced-field non-private smoke/pilot only. Diagnostics use the training archive, not held-out GuardTel evaluation.'),
         'wrapper_changes': ['Single-process DataLoader instead of upstream Dask/DDP entry point',
                             'Seeded one-worker Word2Vec with fixed field order',
                             'Preserve float embeddings during nearest-neighbor inversion',

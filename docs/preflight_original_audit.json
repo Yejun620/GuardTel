@@ -1,0 +1,66 @@
+{
+  "passed": false,
+  "runs": [
+    {
+      "run": "pilot_nonprivate_seed42",
+      "passed": false,
+      "checks": {
+        "finite_encoded": true,
+        "finite_inverse": true,
+        "inverse_FLOW_DURATION_MILLISECONDS": true,
+        "inverse_IN_BYTES": false,
+        "inverse_IN_PKTS": false,
+        "inverse_OUT_BYTES": false,
+        "inverse_OUT_PKTS": false,
+        "roundtrip_L4_SRC_PORT": true,
+        "vocabulary_L4_SRC_PORT": true,
+        "roundtrip_L4_DST_PORT": true,
+        "vocabulary_L4_DST_PORT": true,
+        "roundtrip_PROTOCOL": true,
+        "vocabulary_PROTOCOL": true,
+        "synthetic_schema": true,
+        "synthetic_finite_nonnegative": true,
+        "domain_L4_SRC_PORT": true,
+        "domain_L4_DST_PORT": true,
+        "domain_PROTOCOL": true,
+        "completed_run_checks": true
+      },
+      "details": {
+        "FLOW_DURATION_MILLISECONDS": {
+          "max_absolute_error": 0.0028605731204152107,
+          "max_error_over_one_plus_value": 6.660312977616311e-10
+        },
+        "IN_BYTES": {
+          "max_absolute_error": 8605526.289344896,
+          "max_error_over_one_plus_value": 161.11858376477173
+        },
+        "IN_PKTS": {
+          "max_absolute_error": 9697.181038114286,
+          "max_error_over_one_plus_value": 7.242192715948542
+        },
+        "OUT_BYTES": {
+          "max_absolute_error": 229138.44146639862,
+          "max_error_over_one_plus_value": 268.66131897730673
+        },
+        "OUT_PKTS": {
+          "max_absolute_error": 437.99997934655335,
+          "max_error_over_one_plus_value": 12.483756228030616
+        },
+        "L4_SRC_PORT": {
+          "roundtrip_match_fraction": 1.0,
+          "vocabulary_match_fraction": 1.0
+        },
+        "L4_DST_PORT": {
+          "roundtrip_match_fraction": 1.0,
+          "vocabulary_match_fraction": 1.0
+        },
+        "PROTOCOL": {
+          "roundtrip_match_fraction": 1.0,
+          "vocabulary_match_fraction": 1.0
+        }
+      }
+    }
+  ],
+  "scope": "Artifact roundtrip/domain audit, not proof of statistical fidelity.",
+  "upstream_generation_note": "VAE_corr.generate uses decoder means for continuous fields; extra correlated noise is commented out upstream. Kept unchanged for reproduction; may limit distribution fidelity."
+}

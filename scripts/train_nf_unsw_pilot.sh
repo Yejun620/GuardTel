@@ -10,7 +10,7 @@ if [ ! -x "$CONDA_EXE_PATH" ]; then
   echo 'Conda was not found. Set up the environment using docs/SETUP.md.' >&2
   exit 1
 fi
-export PYTHONHASHSEED=42 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+export PYTHONHASHSEED="${GUARDTEL_SEED:-42}" OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 cd "$PROJECT_ROOT"
 "$CONDA_EXE_PATH" run --no-capture-output -n cse310 python scripts/run_prvtel_pilot.py \
   --config configs/nf_unsw_nb15_v2/pilot_nonprivate.json \
