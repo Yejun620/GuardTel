@@ -79,7 +79,7 @@ After this handoff is merged, use `main` as the base for future branches. Open a
 Code and wrappers go in `src/` and `scripts/`; settings go in `configs/`.
 Datasets belong in `data/`, generated results in `runs/` (both ignored by Git).
 A clone includes the small generated-only integration fixture and result summaries,
-not the raw archive or trained checkpoints. Run `python scripts/acquire_nf_unsw.py`
+not the raw archive or full training folders. A compressed, verified integration checkpoint is included under `artifacts/models/`. Run `python scripts/acquire_nf_unsw.py`
 after full setup to fetch the official research dataset when needed.
 Record upstream modifications explicitly rather than changing the initial pin silently.
 
@@ -87,3 +87,9 @@ Record upstream modifications explicitly rather than changing the initial pin si
 
 Follow [PILOT.md](PILOT.md) for the first dataset-based reproduction. An environment
 smoke check is not evidence of successful private telemetry reproduction.
+
+## CPU inference from the trained model
+
+Use [MODEL_INFERENCE.md](MODEL_INFERENCE.md) for the separate conda CPU environment,
+bundled-model installation and fresh-generation command. No GPU or dataset is required.
+The 33.3 MB model archive is in the sharing branch; setup installs it automatically.

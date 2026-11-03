@@ -2,6 +2,24 @@
 
 CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a lightweight **Answer / Abstain** gate can reduce serious query errors from a retained PrvTel telemetry generator when serving cannot read raw records.
 
+## Run the trained model
+
+The trained seed42 model archive (33.3 MB) is included in this checkout. On Linux
+or WSL2 with Miniforge/conda, setup installs both the CPU runtime and the verified
+model; no release download or training is needed:
+
+```bash
+git clone --recurse-submodules --branch yejun/prvtel-pilot https://github.com/Yejun620/GuardTel.git
+cd GuardTel
+bash scripts/setup_inference.sh
+conda activate "$PWD/.conda-inference"
+python scripts/sample_model.py --rows 2000 --out runs/demo/fresh.csv
+```
+
+After the handoff PR is merged, the default `main` clone supports these commands.
+See [MODEL_INFERENCE.md](docs/MODEL_INFERENCE.md) for the serving API and
+[validation](docs/INFERENCE_VALIDATION.md) for tested scope.
+
 ## Clone and run your first experiments
 
 Until this handoff is merged into `main`, use the sharing branch `yejun/prvtel-pilot` shown below. The default `main` checkout does not yet contain these examples.
@@ -43,7 +61,7 @@ Each group also passed its two-epoch smoke. Checkpoint reload, finite decoded ou
 
 The native-core reference is an **NF-UNSW-NB15-v2 eight-field adaptation**, not the paper's identical NF-IoT dataset/schema or published numerical reproduction. **The native DP path remains unresolved; no certified DP guarantee is claimed.** The detached school-server queue has completed four of twelve reservations and is waiting for reviewed native-DP input. Later conditional jobs have not run. Queue snapshots in this repository are historical; they do not auto-start on a new clone.
 
-The Answer/Abstain gate, full learned-generator serving adapter and final query evaluation remain future work. Final queries are frozen and unscored.
+The learned-generator adapter and its pinned model bundle are included. The Answer/Abstain gate and final query evaluation remain future work. Final queries are frozen and unscored.
 
 ## Full PrvTel environment and training
 
@@ -57,7 +75,7 @@ python scripts/check_environment.py --out runs/environment/validation.json
 
 If conda activation is unavailable, first source your own conda installation's `etc/profile.d/conda.sh`. Use `--gpu` on the environment check when you intend to train. Full setup installs pinned dependencies; the CPU handoff example above does not require them.
 
-Raw data and trained weights are intentionally outside Git. To prepare the official dataset after full setup:
+Raw data and full training folders stay outside Git. One verified, compressed integration model is included under `artifacts/models/`. To prepare the official dataset after full setup:
 
 ```bash
 python scripts/acquire_nf_unsw.py
