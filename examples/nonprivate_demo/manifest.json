@@ -1,0 +1,27 @@
+{
+  "backend": "csv_replay",
+  "rows": 512,
+  "columns": [
+    "L4_SRC_PORT",
+    "L4_DST_PORT",
+    "PROTOCOL",
+    "IN_BYTES",
+    "OUT_BYTES",
+    "IN_PKTS",
+    "OUT_PKTS",
+    "FLOW_DURATION_MILLISECONDS"
+  ],
+  "csv_sha256": "ec417d06fcc51e58bd23412c121c592d067275fe66ba8854f3de21ad430557bf",
+  "reference_rows": 20000,
+  "source_dataset": "NF-UNSW-NB15-v2, eight-field adaptation",
+  "source_run": "native_nonprivate_seed42",
+  "source_training_epochs": 200,
+  "source_model_seed": 42,
+  "source_generated_rows": 20000,
+  "source_synthetic_sha256": "63cc14a7506cafe687b4616461add0a241b7bc81117f10a75513add65410a727",
+  "preview_selection": "Uniform 512-row sample without replacement from generated rows, seed310.",
+  "raw_records_included": false,
+  "fresh_vae_inference": false,
+  "privacy_guarantee_claimed": false,
+  "scope": "Integration fixture only. This is a sample of non-private model output, not the raw archive or a formal evaluation set. It does not establish DP."
+}

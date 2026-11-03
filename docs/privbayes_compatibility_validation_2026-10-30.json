@@ -1,0 +1,275 @@
+{
+  "date": "2026-10-30",
+  "dependency_issue": "resolved through project-local launcher",
+  "scope": "CPU dependency/compatibility validation of native PrivBayes; no VAE training or private serving release.",
+  "upstream_commit": "87750339670b63a9568036fdc607df623b47bf71",
+  "regression_tests": {
+    "passed": 5,
+    "command": "python -B -m unittest discover -s tests -p test_privbayes_runtime.py -v"
+  },
+  "native_nf_unsw_smoke": {
+    "status": "completed",
+    "input_rows": 256,
+    "generated_rows": 256,
+    "columns": [
+      "L4_SRC_PORT",
+      "L4_DST_PORT",
+      "PROTOCOL",
+      "IN_BYTES",
+      "OUT_BYTES",
+      "IN_PKTS",
+      "OUT_PKTS",
+      "FLOW_DURATION_MILLISECONDS"
+    ],
+    "parameters": {
+      "epsilon_argument": 2.0,
+      "ip_columns": [],
+      "drop_columns": [],
+      "bayesian_degree": 1,
+      "categorical_threshold": 10,
+      "histogram_bins": 100,
+      "describer_seed": 0,
+      "generator_seed": 0,
+      "cpu_workers": 1
+    },
+    "checks": {
+      "row_count": true,
+      "schema": true,
+      "finite_numeric": true,
+      "no_missing": true
+    },
+    "elapsed_seconds": 0.7707792350556701
+  },
+  "runtime": {
+    "upstream_commit": "87750339670b63a9568036fdc607df623b47bf71",
+    "dependency_version": "0.1.13",
+    "bundled_root": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer",
+    "missing_lib_provider": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/lib",
+    "source_files": [
+      {
+        "provider": "prvtel",
+        "file": "DataDescriber.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/DataDescriber.py",
+        "sha256": "88f732b49072900b17ae8011d11ad00fb491b14557063e7cffb85ee7b066305d"
+      },
+      {
+        "provider": "prvtel",
+        "file": "DataGenerator.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/DataGenerator.py",
+        "sha256": "cd079fbc239a7888f053a79eca78baa68118dc8d0898e52c2fdeb6bdb1479873"
+      },
+      {
+        "provider": "prvtel",
+        "file": "ModelInspector.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/ModelInspector.py",
+        "sha256": "9bc1e0226689e8d10fd3b7246eec1960e23fde806d605c02057c2238c85b14e5"
+      },
+      {
+        "provider": "prvtel",
+        "file": "__init__.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/__init__.py",
+        "sha256": "e4df34c761d58cb47efcaed59fe07c8f0bd34576bdd5154432bb3cd38ab12ee0"
+      },
+      {
+        "provider": "prvtel",
+        "file": "datatypes/AbstractAttribute.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/AbstractAttribute.py",
+        "sha256": "ad41b67eb7757e734327771626cf4181de9278e186454c72d7d64ce6ddbeb520"
+      },
+      {
+        "provider": "prvtel",
+        "file": "datatypes/DateTimeAttribute.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/DateTimeAttribute.py",
+        "sha256": "66ece9636a2b9581264952726acbbaf9bc650930a014754be0d7949f45efe74e"
+      },
+      {
+        "provider": "prvtel",
+        "file": "datatypes/FloatAttribute.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/FloatAttribute.py",
+        "sha256": "0c54959cff619d2a1dba524e6276306c11d13415df7f45dc0fdc5161e3791285"
+      },
+      {
+        "provider": "prvtel",
+        "file": "datatypes/IntegerAttribute.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/IntegerAttribute.py",
+        "sha256": "9681a4430afebc109ec570568bad60221b5fa4cac0c67201199615354e9c31be"
+      },
+      {
+        "provider": "prvtel",
+        "file": "datatypes/SocialSecurityNumberAttribute.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/SocialSecurityNumberAttribute.py",
+        "sha256": "8585f9f9022a221015a340bd4ec5a27be5de262f21fc0c4a56bf5cd54c8b753e"
+      },
+      {
+        "provider": "prvtel",
+        "file": "datatypes/StringAttribute.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/StringAttribute.py",
+        "sha256": "272d41daaa17d7132ee0a19333732f2829c18d6e4dd36ecc8510d4a4563253ac"
+      },
+      {
+        "provider": "prvtel",
+        "file": "datatypes/__init__.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "provider": "prvtel",
+        "file": "datatypes/utils/AttributeLoader.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/utils/AttributeLoader.py",
+        "sha256": "90e781a103e6f80e3064fe963c6026dcf4727d078fe65841ee7cc6d2d3a5331b"
+      },
+      {
+        "provider": "prvtel",
+        "file": "datatypes/utils/DataType.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/utils/DataType.py",
+        "sha256": "ddcee35d45fb49d91c46e9e41f1318eea48a6023d857a9332448826841016a04"
+      },
+      {
+        "provider": "prvtel",
+        "file": "datatypes/utils/__init__.py",
+        "path": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/utils/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "DataDescriber.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/DataDescriber.py",
+        "sha256": "aae3153bb086a4d94c8945a569a11efa55aeff5bece9e85cf4d547ab2a99339b"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "DataGenerator.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/DataGenerator.py",
+        "sha256": "cd079fbc239a7888f053a79eca78baa68118dc8d0898e52c2fdeb6bdb1479873"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "ModelInspector.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/ModelInspector.py",
+        "sha256": "9bc1e0226689e8d10fd3b7246eec1960e23fde806d605c02057c2238c85b14e5"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "__init__.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/__init__.py",
+        "sha256": "e4df34c761d58cb47efcaed59fe07c8f0bd34576bdd5154432bb3cd38ab12ee0"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "datatypes/AbstractAttribute.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/datatypes/AbstractAttribute.py",
+        "sha256": "ad41b67eb7757e734327771626cf4181de9278e186454c72d7d64ce6ddbeb520"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "datatypes/DateTimeAttribute.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/datatypes/DateTimeAttribute.py",
+        "sha256": "66ece9636a2b9581264952726acbbaf9bc650930a014754be0d7949f45efe74e"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "datatypes/FloatAttribute.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/datatypes/FloatAttribute.py",
+        "sha256": "0c54959cff619d2a1dba524e6276306c11d13415df7f45dc0fdc5161e3791285"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "datatypes/IntegerAttribute.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/datatypes/IntegerAttribute.py",
+        "sha256": "9681a4430afebc109ec570568bad60221b5fa4cac0c67201199615354e9c31be"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "datatypes/SocialSecurityNumberAttribute.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/datatypes/SocialSecurityNumberAttribute.py",
+        "sha256": "8585f9f9022a221015a340bd4ec5a27be5de262f21fc0c4a56bf5cd54c8b753e"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "datatypes/StringAttribute.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/datatypes/StringAttribute.py",
+        "sha256": "272d41daaa17d7132ee0a19333732f2829c18d6e4dd36ecc8510d4a4563253ac"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "datatypes/__init__.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/datatypes/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "datatypes/utils/AttributeLoader.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/datatypes/utils/AttributeLoader.py",
+        "sha256": "90e781a103e6f80e3064fe963c6026dcf4727d078fe65841ee7cc6d2d3a5331b"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "datatypes/utils/DataType.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/datatypes/utils/DataType.py",
+        "sha256": "ddcee35d45fb49d91c46e9e41f1318eea48a6023d857a9332448826841016a04"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "datatypes/utils/__init__.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/datatypes/utils/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "lib/PrivBayes.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/lib/PrivBayes.py",
+        "sha256": "630731561bf3dabb116504f85e262a681f695871dccf5dc95ca52177de61d450"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "lib/__init__.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/lib/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "provider": "installed_0_1_13",
+        "file": "lib/utils.py",
+        "path": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/lib/utils.py",
+        "sha256": "fa29fa0d402a8adb7f172a111a7b14e21feab24e3f11aa2ba54875eed36d46f5"
+      }
+    ],
+    "intentional_differences": {
+      "DataDescriber.py": "--- DataSynthesizer-0.1.13/DataDescriber.py\n+++ PrvTel/DataDescriber.py\n@@ -48,7 +48,7 @@\n         Input dataset encoded into integers, taken as input by PrivBayes algorithm in correlated attribute mode.\n     \"\"\"\n \n-    def __init__(self, histogram_bins: Union[int, str] = 20, category_threshold=20, null_values=None):\n+    def __init__(self, histogram_bins: Union[int, str] = 100, category_threshold=20, null_values=None):\n         self.histogram_bins: Union[int, str] = histogram_bins\n         self.category_threshold: int = category_threshold\n         self.null_values = null_values\n"
+    },
+    "histogram_bins": 100,
+    "privacy_guarantee_validated": false,
+    "loaded_modules": {
+      "DataSynthesizer": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/__init__.py",
+      "DataSynthesizer.lib": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/lib/__init__.py",
+      "DataSynthesizer.datatypes": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/__init__.py",
+      "DataSynthesizer.datatypes.utils": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/utils/__init__.py",
+      "DataSynthesizer.datatypes.utils.DataType": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/utils/DataType.py",
+      "DataSynthesizer.lib.utils": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/lib/utils.py",
+      "DataSynthesizer.datatypes.AbstractAttribute": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/AbstractAttribute.py",
+      "DataSynthesizer.datatypes.DateTimeAttribute": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/DateTimeAttribute.py",
+      "DataSynthesizer.datatypes.FloatAttribute": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/FloatAttribute.py",
+      "DataSynthesizer.datatypes.IntegerAttribute": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/IntegerAttribute.py",
+      "DataSynthesizer.datatypes.SocialSecurityNumberAttribute": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/SocialSecurityNumberAttribute.py",
+      "DataSynthesizer.datatypes.StringAttribute": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/StringAttribute.py",
+      "DataSynthesizer.lib.PrivBayes": "/home/yjlee/miniforge3/envs/cse310/lib/python3.12/site-packages/DataSynthesizer/lib/PrivBayes.py",
+      "DataSynthesizer.DataDescriber": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/DataDescriber.py",
+      "DataSynthesizer.datatypes.utils.AttributeLoader": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/datatypes/utils/AttributeLoader.py",
+      "DataSynthesizer.DataGenerator": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/DataSynthesizer/DataGenerator.py"
+    },
+    "cpu_workers": 1,
+    "entry_point": "/home/yjlee/CSE310/external/PrvTel/scripts/privbayes/privbayes_noise.py",
+    "entry_point_sha256": "83a6200db9907735bc77eb62c58c0aa0903873c6b0fdea4948baa419afa0a1c0"
+  },
+  "privacy_guarantee_validated": false,
+  "privacy_review_pending": [
+    "Total privacy-budget composition",
+    "Public vs data-derived domains, ranges, row count and metadata",
+    "Native fixed seeds and release randomness",
+    "Raw-derived intermediate artifacts must not enter serving"
+  ],
+  "artifacts": "runs/privbayes_compat_2026-10-30/",
+  "pip_check": "passed; no dependency changes",
+  "upstream_files_modified": false,
+  "gpu_training_started": false,
+  "final_queries_evaluated": false
+}

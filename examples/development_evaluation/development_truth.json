@@ -1,0 +1,22 @@
+{
+  "reference_rows": 20000,
+  "primary_score_queries": [
+    "tcp",
+    "udp",
+    "udp_destination_53",
+    "udp_in_bytes_under_1024",
+    "sum_in_bytes"
+  ],
+  "answers": {
+    "tcp": 15311,
+    "udp": 4566,
+    "udp_destination_53": 3063,
+    "udp_in_bytes_under_1024": 4538,
+    "sum_in_bytes": 98737474.0
+  },
+  "dataset": "NF-UNSW-NB15-v2, eight selected fields",
+  "source": "Already-inspected development oracle values recorded in native_nonprivate_seed42/summary.json",
+  "privacy_guarantee_claimed": false,
+  "serving_use_permitted": false,
+  "scope": "Non-private development truth for offline evaluation only. No raw records or final-query answers are included. Never use this file as a serving/gate input."
+}

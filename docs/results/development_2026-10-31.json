@@ -1,0 +1,107 @@
+{
+  "as_of": "2026-10-31",
+  "dataset": "NF-UNSW-NB15-v2, eight-field adaptation",
+  "score": "Mean absolute relative error over five inspected development queries; not accuracy.",
+  "held_out_final_queries_evaluated": false,
+  "privacy_guarantee_claimed": false,
+  "groups": {
+    "nonprivate_200epochs": {
+      "mean_error": 0.328798412551497,
+      "sample_std_error": 0.02926037578242047,
+      "runs": [
+        {
+          "seed": 42,
+          "epochs": 200,
+          "rows": 20000,
+          "score": 0.33592715339563867,
+          "query_errors": {
+            "tcp": 0.07772189928809353,
+            "udp": 0.2483574244415243,
+            "udp_destination_53": 0.1149200130590924,
+            "udp_in_bytes_under_1024": 0.8353900396650507,
+            "sum_in_bytes": 0.4032463905244325
+          },
+          "elapsed_seconds": 2737.4242986280005
+        },
+        {
+          "seed": 43,
+          "epochs": 200,
+          "rows": 20000,
+          "score": 0.35383570958800725,
+          "query_errors": {
+            "tcp": 0.08294690092090654,
+            "udp": 0.30508103372755146,
+            "udp_destination_53": 0.5700293829578844,
+            "udp_in_bytes_under_1024": 0.750330542089026,
+            "sum_in_bytes": 0.06079068824466788
+          },
+          "elapsed_seconds": 2436.8062778511085
+        },
+        {
+          "seed": 44,
+          "epochs": 200,
+          "rows": 20000,
+          "score": 0.296632374670845,
+          "query_errors": {
+            "tcp": 0.04480438900137156,
+            "udp": 0.16272448532632502,
+            "udp_destination_53": 0.6898465556643814,
+            "udp_in_bytes_under_1024": 0.32811811370647864,
+            "sum_in_bytes": 0.25766832965566855
+          },
+          "elapsed_seconds": 1857.741365938913
+        }
+      ]
+    },
+    "noise_variant_v2_100epochs": {
+      "mean_error": 0.3472062663818524,
+      "sample_std_error": 0.023673925960491206,
+      "runs": [
+        {
+          "seed": 42,
+          "epochs": 100,
+          "rows": 20000,
+          "score": 0.3479874709865816,
+          "query_errors": {
+            "tcp": 0.13800535562667363,
+            "udp": 0.4358300481822164,
+            "udp_destination_53": 0.554031994776363,
+            "udp_in_bytes_under_1024": 0.5290877038342883,
+            "sum_in_bytes": 0.08298225251336691
+          },
+          "elapsed_seconds": 1365.5527310490143
+        },
+        {
+          "seed": 43,
+          "epochs": 100,
+          "rows": 20000,
+          "score": 0.37047992109100164,
+          "query_errors": {
+            "tcp": 0.1476716086473777,
+            "udp": 0.4682435392028033,
+            "udp_destination_53": 0.4730656219392752,
+            "udp_in_bytes_under_1024": 0.5350374614367562,
+            "sum_in_bytes": 0.22838137422879584
+          },
+          "elapsed_seconds": 1385.1464729660656
+        },
+        {
+          "seed": 44,
+          "epochs": 100,
+          "rows": 20000,
+          "score": 0.32315140706797396,
+          "query_errors": {
+            "tcp": 0.10750440859512769,
+            "udp": 0.33355234340779677,
+            "udp_destination_53": 0.4789422135161606,
+            "udp_in_bytes_under_1024": 0.5535478184222125,
+            "sum_in_bytes": 0.14221025139857235
+          },
+          "elapsed_seconds": 1368.710461173905
+        }
+      ]
+    }
+  },
+  "comparison_limit": "Different models and inputs; these groups do not isolate the effect of DP or epochs.",
+  "queue": "Four of twelve native-reference reservations completed; waiting for reviewed native-DP input. Remaining jobs have not run."
+}

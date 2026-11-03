@@ -1,0 +1,125 @@
+{
+  "date": "2026-10-31",
+  "output": "runs/nf_unsw_nb15_v2/privacy_v2_plan_2026-10-31",
+  "cpu_cases": [
+    {
+      "name": "wide_control_n2048",
+      "profile": "wide_control",
+      "engine": "v1",
+      "schema": "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/wide_control_n2048.json"
+    },
+    {
+      "name": "wide_control_n20000",
+      "profile": "wide_control",
+      "engine": "v1",
+      "schema": "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/wide_control_n20000.json"
+    },
+    {
+      "name": "grouped_16m_n2048",
+      "profile": "grouped_16m",
+      "engine": "v2",
+      "schema": "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/grouped_16m_n2048.json"
+    },
+    {
+      "name": "grouped_16m_n20000",
+      "profile": "grouped_16m",
+      "engine": "v2",
+      "schema": "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/grouped_16m_n20000.json"
+    },
+    {
+      "name": "grouped_1m_n2048",
+      "profile": "grouped_1m",
+      "engine": "v2",
+      "schema": "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/grouped_1m_n2048.json"
+    },
+    {
+      "name": "grouped_1m_n20000",
+      "profile": "grouped_1m",
+      "engine": "v2",
+      "schema": "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/grouped_1m_n20000.json"
+    },
+    {
+      "name": "grouped_16m_marginal_n2048",
+      "profile": "grouped_16m_marginal",
+      "engine": "v2",
+      "schema": "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/grouped_16m_marginal_n2048.json"
+    },
+    {
+      "name": "grouped_16m_marginal_n20000",
+      "profile": "grouped_16m_marginal",
+      "engine": "v2",
+      "schema": "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/grouped_16m_marginal_n20000.json"
+    }
+  ],
+  "gpu_admission": {
+    "score_below": 0.75,
+    "max_count_error_below": 0.5,
+    "sum_error_below": 1.0
+  },
+  "selection_rule": "Among v2 20k candidates passing all predeclared CPU gates, minimize the existing five-common-development-query mean absolute relative error; no final queries.",
+  "gpu_jobs": [
+    {
+      "stage": 4,
+      "rows": 2048,
+      "epochs": 2,
+      "seed": 42
+    },
+    {
+      "stage": 5,
+      "rows": 20000,
+      "epochs": 100,
+      "seed": 42
+    },
+    {
+      "stage": 6,
+      "rows": 20000,
+      "epochs": 100,
+      "seed": 43
+    },
+    {
+      "stage": 6,
+      "rows": 20000,
+      "epochs": 100,
+      "seed": 44
+    }
+  ],
+  "gpu_policy": {
+    "sequential": true,
+    "minimum_free_mib": 2048,
+    "torch_allocator_cap_gib": 1.0,
+    "expected_observed_process_mib": "previous pilot 268 MiB; actual per-run sampling recorded; not a hard total process cap"
+  },
+  "privacy": {
+    "mechanism_epsilon_each": 2,
+    "new_preprocessing_trials": 8,
+    "new_conditional_allocations_total": 16,
+    "with_previous_v1_conditional_allocations_total": 18,
+    "same_sanitized_20k_input_for_all_100ep_seeds": true,
+    "raw_oracle_selection_outside_dp_postprocessing": true,
+    "privacy_guarantee_claimed": false,
+    "scope": "Internal public-benchmark research, not a certified/private release. Bounds are conditional ideal-mechanism allocations, not an end-to-end system guarantee."
+  },
+  "tests_passed": 16,
+  "final_query_sha256": "5b61f84e8e708395482a04a1603590d7b645d306a7673fcf4ebc1628af8f8941",
+  "frozen_files": {
+    "scripts/public_schema_privbayes.py": "07d43d26a14823e968ee2bfcbd84bbcdf61e35efa3845d14a4b749816fec48cb",
+    "scripts/public_schema_privbayes_v2.py": "02db7e7392b49f91af5a101941c3d08b2dd429a424ee863581ebe1c420261db5",
+    "scripts/prvtel_privbayes_runtime.py": "2193c32a65ffcb094775e819edacc6379de35093794267d464af250dc627fd4f",
+    "scripts/privacy_boundary.py": "3e96a14e6799c7a7f7b5af92d70ddb129e269b307a0f4b22bedd6d034eba7ef7",
+    "scripts/run_prvtel_pilot.py": "978895eef17e5136580025eb6f05b413bf184484c030328f298c4f650e973d92",
+    "scripts/run_prvtel_preprocess_trial.py": "00181a45d530c91d48f3c3d14067d30fe3d4542606c31d2189e1a4b536d6d138",
+    "scripts/run_prvtel_v2_plan.py": "8c9e5d9296c2a397d06928e52c24626af42cd09818674aeadc34e2454a5c04c3",
+    "scripts/prvtel_progress.py": "82f66bdd1491ca15c05c9d61998ddcd8e214455d15df71dc417da9c95b0f5bfe",
+    "scripts/monitor_prvtel_gpu.py": "a9f3e5bed294213cb6d10d95b3bd73aef76d761195d6545a7e546e0f8532467a",
+    "configs/prvtel_privbayes_compat.json": "bb35670733c7823aa98401de2de91ae1e183d4ab0fe3d980797c73f03f37f4f1",
+    "configs/nf_unsw_nb15_v2/pilot_nonprivate.json": "bc936a4d09f18d7a6791a8d63804a5227186e057da3e2cfb4f8dddf83d5b9902",
+    "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/wide_control_n2048.json": "8d5fe6364a1b2ed368818affe16a21b1edb70d2ad22aea2b54185c14aee7024a",
+    "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/wide_control_n20000.json": "339f933d2961b77138e3a295f6c3b495f7869193888c6b12730e58fd54d26f90",
+    "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/grouped_16m_n2048.json": "fe18e1a8fe46bdb50ace946827b1f2b9db0455f92f16a2c81888d3599a5aad86",
+    "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/grouped_16m_n20000.json": "01be70a5f20c08358d889e622e01c8fcb86c91b75c8b5ee53160ed7963142057",
+    "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/grouped_1m_n2048.json": "760bdfae4c3669c63759a9b8d69766fdf724ad2360291e3a395b0a8cf1edf01e",
+    "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/grouped_1m_n20000.json": "9adfad735a8c578dc67926e66dcdcf1e870543674e070861176b8f9636516929",
+    "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/grouped_16m_marginal_n2048.json": "a85f4228cc39169f3ffc8142f25f15cff4f7cd81e2be3283a4481e65d886fe0d",
+    "configs/nf_unsw_nb15_v2/privacy_v2_plan_v1/grouped_16m_marginal_n20000.json": "c1c25b5e3e4419d63b7dd0e04d931cfeda497b6626670311399942bb21a8a68c"
+  }
+}

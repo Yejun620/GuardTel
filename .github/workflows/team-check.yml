@@ -1,0 +1,23 @@
+name: Team checkout
+
+on:
+  push:
+    branches: [main, yejun/prvtel-pilot]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  cpu-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Check dependency-free team interface
+        run: python3 -B -S -m unittest discover -s tests -p test_team_demo.py -v
+      - name: Run clone-ready example
+        run: python3 -B -S scripts/team_demo.py
+      - name: Reproduce frozen development results
+        run: python3 -B -S -m unittest discover -s tests -p test_saved_evaluation.py -v
+      - name: Check verified model installer
+        run: python3 -B -S -m unittest discover -s tests -p test_model_install.py -v

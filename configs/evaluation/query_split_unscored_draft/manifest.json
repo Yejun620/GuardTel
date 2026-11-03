@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "created_at": "2026-10-28T14:38:55+09:00",
+  "query_generation_seed": 20261028,
+  "generation_inputs": "Schema, fixed protocol/port values and fixed numeric thresholds only; no data reads or oracle answers.",
+  "development_count": 8,
+  "final_count": 96,
+  "final_by_complexity": {
+    "1": 32,
+    "2": 32,
+    "3": 32
+  },
+  "final_by_aggregation": {
+    "count": 48,
+    "sum_IN_BYTES": 24,
+    "mean_FLOW_DURATION_MILLISECONDS": 24
+  },
+  "sha256": {
+    "development.json": "ecbdda787af252bdbbfc2ceba530e50cdf3b2e1c7a20153597f6a7295568288f",
+    "final_queries.json": "0e5c9c98aae4e8aec82d0a4c4e0f139d959d8215bdc56de1a95b7cccc2d6061c"
+  },
+  "limitation": "Split created after earlier experiments. Query identities are disjoint but correlated queries may share predicates. Not a preregistered or statistically independent benchmark.",
+  "policy": "Freeze model, seed aggregation, gate implementation/thresholds and metrics before evaluating final queries. Do not tune or regenerate this suite from its answers. Report zero/rare support separately offline."
+}

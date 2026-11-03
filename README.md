@@ -1,41 +1,109 @@
 # GuardTel
 
-CSE310 AI-Augmented Networking team project by Yejun, Bilol and Sunghyun.
+CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a lightweight **Answer / Abstain** gate can reduce serious query errors from a retained PrvTel telemetry generator when serving cannot read raw records.
 
-GuardTel studies whether a lightweight query-risk gate can reduce seriously wrong
-answers from a retained PrvTel telemetry generator when serving has no access to
-raw records. The initial decisions are **Answer / Abstain**; private-summary routing
-is an optional extension. Benefits remain a research hypothesis until evaluated.
+## Run the trained model
 
-## Start here
-
-- [Team setup and Git workflow](docs/SETUP.md)
-- [Python/GPU environment and validation scope](docs/ENVIRONMENT.md)
-- [Pinned official PrvTel source](docs/UPSTREAM.md)
-- [First dataset pilot](docs/PILOT.md)
-
-## Existing school-server environment
+The trained seed42 model archive (33.3 MB) is included in this checkout. On Linux
+or WSL2 with Miniforge/conda, setup installs both the CPU runtime and the verified
+model; no release download or training is needed:
 
 ```bash
-cd ~/CSE310
-source ~/miniforge3/etc/profile.d/conda.sh
+git clone --recurse-submodules --branch yejun/prvtel-pilot https://github.com/Yejun620/GuardTel.git
+cd GuardTel
+bash scripts/setup_inference.sh
+conda activate "$PWD/.conda-inference"
+python scripts/sample_model.py --rows 2000 --out runs/demo/fresh.csv
+```
+
+After the handoff PR is merged, the default `main` clone supports these commands.
+See [MODEL_INFERENCE.md](docs/MODEL_INFERENCE.md) for the serving API and
+[validation](docs/INFERENCE_VALIDATION.md) for tested scope.
+
+## Clone and run your first experiments
+
+Until this handoff is merged into `main`, use the sharing branch `yejun/prvtel-pilot` shown below. The default `main` checkout does not yet contain these examples.
+
+```bash
+git clone --recurse-submodules --branch yejun/prvtel-pilot https://github.com/Yejun620/GuardTel.git
+cd GuardTel
+python3 scripts/team_demo.py
+python3 scripts/evaluate_saved_outputs.py
+```
+
+The first example needs **Python 3.10+ only**. It runs on CPU, with no pip packages, CUDA, conda, dataset download or training. It prints estimates for the eight already-inspected development queries using a bundled 512-row sample of generated data.
+
+**This example replays a fixed non-private synthetic CSV. It does not run fresh VAE inference, implement the risk gate, or establish privacy.** Its purpose is to let the team agree on the sampling and query interfaces immediately after cloning. See [the handoff guide](docs/TEAM_HANDOFF.md) for code examples and owners.
+
+Run the same dependency-free checks as CI:
+
+```bash
+python3 -m unittest discover -s tests -p test_team_demo.py -v
+python3 -m unittest discover -s tests -p test_saved_evaluation.py -v
+```
+
+On Windows, use `py -3` in place of `python3` if that is your Python launcher. If you cloned without submodules, run `git submodule update --init --recursive` before using the full PrvTel runtime.
+
+## Reproduce the saved experiment results
+
+`python3 scripts/evaluate_saved_outputs.py` evaluates all six bundled 20,000-row synthetic outputs against five inspected development-query answers. It reproduces the per-seed errors and group means below using only Python 3.10+; no GPU, pip packages or dataset download is needed. Integrity checks cover the CSVs, workload and truth file.
+
+The outputs are frozen results from the existing models, not fresh decoder samples. Subsampling/replaying these CSVs does not measure fresh VAE sampling variability. The development truths are **offline evaluator inputs** and must not be included in serving/gating. This small workload is a starting regression benchmark, not gate calibration or final performance validation.
+
+## Current evidence — October 31, 2026
+
+| Completed group | Input | Epochs per seed | Seeds | Mean development relative error | Seed sample SD |
+| --- | --- | ---: | --- | ---: | ---: |
+| Non-private native-core reference | 20k raw selected flows | 200 | 42, 43, 44 | 32.88% | 2.93 percentage points |
+| Internal noise-preprocessing v2 variant | One selected 20k sanitized table | 100 | 42, 43, 44 | 34.72% | 2.37 percentage points |
+
+Each group also passed its two-epoch smoke. Checkpoint reload, finite decoded output and schema checks passed. [Machine-readable results](docs/results/development_2026-10-31.json) contain per-seed/query results. These are five-query developmental scores, not accuracy or final evaluation. The two groups use different model/input settings and do not isolate the effect of DP or epoch count.
+
+The native-core reference is an **NF-UNSW-NB15-v2 eight-field adaptation**, not the paper's identical NF-IoT dataset/schema or published numerical reproduction. **The native DP path remains unresolved; no certified DP guarantee is claimed.** The detached school-server queue has completed four of twelve reservations and is waiting for reviewed native-DP input. Later conditional jobs have not run. Queue snapshots in this repository are historical; they do not auto-start on a new clone.
+
+The learned-generator adapter and its pinned model bundle are included. The Answer/Abstain gate and final query evaluation remain future work. Final queries are frozen and unscored.
+
+## Full PrvTel environment and training
+
+The neural runtime is separately supported on **Linux, conda and Python 3.12**. GPU training additionally needs a compatible NVIDIA driver/GPU. Creating this environment does not start training:
+
+```bash
+bash scripts/setup_environment.sh
 conda activate cse310
-python scripts/check_environment.py --gpu --out runs/environment/validation.json
+python scripts/check_environment.py --out runs/environment/validation.json
 ```
 
-For a new checkout, follow `docs/SETUP.md` and run `bash scripts/setup_environment.sh`.
+If conda activation is unavailable, first source your own conda installation's `etc/profile.d/conda.sh`. Use `--gpu` on the environment check when you intend to train. Full setup installs pinned dependencies; the CPU handoff example above does not require them.
 
-## Layout
+Raw data and full training folders stay outside Git. One verified, compressed integration model is included under `artifacts/models/`. To prepare the official dataset after full setup:
 
-```text
-external/PrvTel/  Official upstream source (Git submodule)
-src/             GuardTel implementation
-scripts/         Setup, validation and experiment entry points
-configs/         Dataset and experiment settings
-docs/            Setup, reproduction notes and design decisions
-data/            Local datasets (ignored)
-runs/            Generated artifacts, checkpoints and logs (ignored)
+```bash
+python scripts/acquire_nf_unsw.py
+python scripts/prepare_overnight_100k.py
 ```
 
-Final demo: December 7, 2026. The first milestone is a small end-to-end PrvTel
-reproduction; setup validation alone does not establish private query fidelity.
+See [dataset provenance](docs/datasets/NF_UNSW_NB15_V2.md), [setup](docs/SETUP.md), [training](docs/PILOT.md) and [tmux monitoring](docs/TMUX_MONITORING.md). Existing long experiment plans refer to school-server prerequisite artifacts; do not treat them as checkout smoke tests.
+
+## Team workflow
+
+Create a personal feature branch after cloning:
+
+```bash
+git switch -c bilol/query-workload
+# or: git switch -c sunghyun/serving
+```
+
+Push your branch and open a PR into `main`. Use development queries for implementation and calibration; keep final oracle answers uncomputed until the model/gate/evaluation settings are frozen. Bilol owns query semantics and offline evaluation, Sunghyun owns serving, and Yejun owns generator/privacy/gate integration. [TEAM_HANDOFF.md](docs/TEAM_HANDOFF.md) defines the first deliverables.
+
+## Documentation
+
+- [Team handoff and immediate next tasks](docs/TEAM_HANDOFF.md)
+- [Python/GPU environment](docs/ENVIRONMENT.md)
+- [Pinned official PrvTel source](docs/UPSTREAM.md)
+- [PrivBayes compatibility repair](docs/PRIVBAYES_COMPATIBILITY.md)
+- [Privacy audit](docs/PRIVACY_AUDIT_2026-10-30.md)
+- [Evaluation protocol](docs/EVALUATION_PROTOCOL.md)
+- [Reference queue and conditional prerequisites](docs/NATIVE_REFERENCE_QUEUE_2026-10-31.md)
+- [First meeting plan](docs/team_meeting_plan_2026-10-28.html) — dated October 28; its experiment status is historical.
+
+Final presentation/demo: **December 7, 2026**, per the proposal.

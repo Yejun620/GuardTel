@@ -19,6 +19,10 @@ os.environ.setdefault('MKL_NUM_THREADS', '1')
 os.environ.setdefault('MPLCONFIGDIR', str(root / 'runs' / 'environment' / 'matplotlib'))
 sys.path.insert(0, str(root / 'external' / 'PrvTel'))
 
+# Check the same PrvTel fork + audited missing-lib provider used by the CPU launcher.
+from prvtel_privbayes_runtime import load_runtime
+_, privbayes_runtime = load_runtime(workers=1)
+
 assert sys.version_info[:2] == (3, 12), sys.version
 modules = (
     'torch', 'numpy', 'scipy', 'pandas', 'sklearn', 'dask.dataframe', 'distributed',
@@ -58,13 +62,14 @@ report = {
     'cuda_available': torch.cuda.is_available(), 'checked_device': device,
     'gpu': torch.cuda.get_device_name(0) if args.gpu else None,
     'compute_capability': list(torch.cuda.get_device_capability(0)) if args.gpu else None,
-    'checked_imports': list(modules), 'upstream_vae_forward': 'passed',
+    'checked_imports': list(modules), 'privbayes_runtime': privbayes_runtime,
+    'upstream_vae_forward': 'passed',
     'upstream_decoder_forward': 'passed',
     'gpu_peak_allocated_mib': torch.cuda.max_memory_allocated() / 2**20 if args.gpu else None,
     'packages': {name: importlib.metadata.version(name) for name in (
         'numpy', 'scipy', 'pandas', 'scikit-learn', 'dask', 'distributed', 'dask-ml',
         'opacus', 'gensim', 'annoy', 'DataSynthesizer')},
-    'scope': 'Environment smoke check only; no dataset training, PrivBayes execution or DP guarantee validation.',
+    'scope': 'Environment/import smoke check including audited PrvTel PrivBayes dependency resolution; no dataset training, PrivBayes noise execution or DP guarantee validation.',
 }
 if args.out:
     args.out.parent.mkdir(parents=True, exist_ok=True)
