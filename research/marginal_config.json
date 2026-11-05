@@ -1,0 +1,20 @@
+{
+  "source": "research/runs/privbayes-corr-7/offline/source.csv",
+  "workload": "research/workloads/v1",
+  "upstream_releases": "research/runs/four-field-v1",
+  "split": "development",
+  "seeds": [7, 17, 27],
+  "epsilon_total": 2,
+  "byte_cap": 1048576,
+  "packet_cap": 65536,
+  "base_bins": 16,
+  "unit_bins": 4,
+  "bundles": {
+    "development_marginals": [["protocol", "port"], ["bytes"], ["packets"]],
+    "all_pairs": [["protocol", "port"], ["protocol", "bytes"], ["protocol", "packets"], ["port", "bytes"], ["port", "packets"], ["bytes", "packets"]]
+  },
+  "routing": "one fully covering marginal with fewest cells; lexical tie-break",
+  "budget": "half to count vectors and half to sum vectors, divided equally across marginals",
+  "storage_caps": [4096, 16384, 65536],
+  "privacy": "replace-one fixed public N; ideal Laplace accounting; seeded offline experiments"
+}

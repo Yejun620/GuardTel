@@ -1,0 +1,22 @@
+{
+  "source": "research/runs/privbayes-corr-7/offline/source.csv",
+  "workload": "research/workloads/v1",
+  "split": "development",
+  "layouts": ["uniform", "log"],
+  "seeds": [7, 17, 27],
+  "base_bins": 16,
+  "unit_bins": 4,
+  "byte_cap": 1048576,
+  "packet_cap": 65536,
+  "epsilon_count": 1,
+  "epsilon_sum": 1,
+  "epochs": 20,
+  "hidden_dim": 16,
+  "latent_dim": 4,
+  "batch_size": 512,
+  "training_rows": 50000,
+  "serving_rows": 100000,
+  "storage_caps": [4096, 16384, 65536],
+  "bounds_source": "base public bins plus development-range endpoints only",
+  "privacy": "replace-one; fixed public N; seeded offline research only"
+}

@@ -1,0 +1,48 @@
+{
+  "purpose": "development-only public representation comparison",
+  "source_run": "research/runs/privbayes-corr-7",
+  "byte_cap": 1048576,
+  "bin_count": 100,
+  "log_unit_bins": 16,
+  "protocol_codes": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "port_codes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seeds": [
+    7,
+    17,
+    27,
+    37,
+    47
+  ],
+  "epsilon_total": 2.0,
+  "adjacency": "replace-one flow in a fixed public-size archive",
+  "methods": [
+    "uniform_counts",
+    "log_counts",
+    "uniform_counts_group_sums",
+    "log_counts_group_sums",
+    "group_counts_sums"
+  ],
+  "storage_caps_bytes": [
+    4096,
+    16384,
+    65536
+  ],
+  "relative_error_floors": [
+    1,
+    1048576
+  ],
+  "selection": "no final-test queries, no automated winner selection",
+  "noise_streams": "SeedSequence(seed).spawn(2): independent count/sum streams, shared across methods for paired comparisons"
+}

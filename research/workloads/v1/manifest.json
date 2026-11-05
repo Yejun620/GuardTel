@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "queries_sha256": "ee19d6b58beb4edc8616b53cfef4e4b04a99230b2092da4fe0034838c5b811fb",
+  "counts": {
+    "development": 92,
+    "validation": 276,
+    "final_test": 1088
+  },
+  "families": {
+    "development": [
+      [],
+      [
+        "protocol"
+      ],
+      [
+        "port"
+      ],
+      [
+        "bytes"
+      ],
+      [
+        "packets"
+      ],
+      [
+        "protocol",
+        "port"
+      ]
+    ],
+    "validation": [
+      [
+        "protocol",
+        "bytes"
+      ],
+      [
+        "port",
+        "bytes"
+      ],
+      [
+        "protocol",
+        "packets"
+      ],
+      [
+        "port",
+        "packets"
+      ],
+      [
+        "bytes",
+        "packets"
+      ]
+    ],
+    "final_test": [
+      [
+        "protocol",
+        "port",
+        "bytes"
+      ],
+      [
+        "protocol",
+        "port",
+        "packets"
+      ],
+      [
+        "protocol",
+        "bytes",
+        "packets"
+      ],
+      [
+        "port",
+        "bytes",
+        "packets"
+      ]
+    ]
+  },
+  "byte_cap": 1048576,
+  "packet_cap": 65536,
+  "count_relative_floor": 1,
+  "sum_relative_floor": 1048576,
+  "strata": {
+    "zero": "oracle count == 0",
+    "rare": "0 < oracle count <= 50",
+    "common": "oracle count > 50"
+  },
+  "query_weighting": "uniform within split, report COUNT and SUM separately",
+  "semantics": "predicates apply after public clipping; ranges half-open; port is a category, never a raw port",
+  "final_test_policy": "definitions only until model, allocation, encoding and metric choices frozen; do not score now",
+  "caveat": "template-held-out on same archive; not independent data and related queries can imply aggregates"
+}
