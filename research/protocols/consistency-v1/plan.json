@@ -1,0 +1,97 @@
+{
+  "config": {
+    "version": 1,
+    "zip_path": "../data/raw/CIDDS-001.zip",
+    "workload": "research/workloads/v1",
+    "public_n": 50000,
+    "seeds": [
+      7,
+      17,
+      27,
+      37,
+      47
+    ],
+    "eps_count": 1.0,
+    "eps_sum": 1.0,
+    "byte_cap": 1048576,
+    "packet_cap": 65536,
+    "base_bins": 16,
+    "unit_bins": 4,
+    "layout": "log",
+    "windows": {
+      "development": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week2.csv",
+      "validation": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week3.csv",
+      "test": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week4.csv"
+    },
+    "methods": [
+      "baseline_clamp",
+      "simplex_global",
+      "sequential",
+      "joint"
+    ],
+    "query_use": "All 1456 existing public queries on each archive; archive-level split, no unseen-template claim",
+    "edge_source": "16 public log base bins plus original development-query endpoints only",
+    "objective": {
+      "name": "equal_aggregate_stabilized_relative_mae",
+      "count_floor": 1,
+      "sum_floor": 1048576,
+      "weights": {
+        "count": 0.5,
+        "sum_bytes": 0.5
+      }
+    },
+    "selection": {
+      "data": "validation archive only",
+      "method_score": "mean primary objective across all five release seeds",
+      "eligible": "all queries covered, outputs finite, required method constraints and diagnostics pass in every seed",
+      "tie_break": [
+        "primary objective",
+        "maximum complete retained bytes across seeds",
+        "lexical method name"
+      ],
+      "seed_selection": "none; all five seeds retained and reported",
+      "test_policy": "Freeze validation-selected method before computing test oracle; report selected method and all predetermined comparators without reselection"
+    },
+    "strata": {
+      "zero": "oracle COUNT=0",
+      "rare": "1<=oracle COUNT<=50",
+      "common": "oracle COUNT>50"
+    },
+    "storage_caps": [
+      16384,
+      32768,
+      65536,
+      131072,
+      262144
+    ],
+    "privacy": {
+      "adjacency": "replace one selected flow in a fixed public-size archive",
+      "count_l1_sensitivity": 2,
+      "sum_l1_sensitivity": 2097152,
+      "ideal_total_epsilon": 2.0,
+      "delta": 0,
+      "pairing": "One signed count/sum Laplace release per archive/seed, reused by all four methods",
+      "scope": "Postprocessing adds no measurements; seeded offline implementation is not a production private-release claim"
+    }
+  },
+  "config_hash": "56ca74738ebe4fe10b0c4b4558c884aee88445e683872bb7dee64e1d1408ceca",
+  "query_hash": "ee19d6b58beb4edc8616b53cfef4e4b04a99230b2092da4fe0034838c5b811fb",
+  "archive_hash": "5145d13b2c4ee278390743964f242759ffbf2823336dc7361b4d7255a04c54d9",
+  "dependency_hashes": {
+    "research/consistency_experiment.py": "5cc2699d0795987a96a5a6c764ddbf3c392b116d403a10f779c3e2aa989caf0c",
+    "research/consistency.py": "7509a5fda92d072c22621f731502d2b03afa7017c6cd2eac2c328f11991ff982",
+    "research/four_field.py": "b1953841ad572139faca4ec565a45c8d69bc39a550e2a4c3b18b344d730973bf",
+    "research/marginals.py": "0ab6caf4ad5b4cac5d23be924a19297e393dc04f91d5a9d5094f45c89ece4983",
+    "research/representations.py": "60e552b4884813961e592f571629f8bada31dd8b18e69a680af73c605f02143e",
+    "research/requirements-lock.txt": "473c54950c219f92c2709235c79b5f07ca61b508d25347a2ac62454c56c36d16"
+  },
+  "roles": [
+    "development",
+    "validation",
+    "test"
+  ],
+  "query_policy": "all 1456 existing public templates per fresh archive; archive replication, not unseen query identities",
+  "primary_objective": "0.5 mean COUNT stabilized relative error + 0.5 mean SUM stabilized relative error; floors1 and1048576",
+  "selection": "choose one method on validation, averaged over all5 seeds; tie by maximum serialized bytes then method name; never reselect on test",
+  "privacy": "paired same signed Laplace release per window/seed; methods postprocess only; fixed public N replacement; seeded offline study, not certified DP"
+}

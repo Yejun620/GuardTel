@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "zip_path": "../data/raw/CIDDS-001.zip",
+  "workload": "research/workloads/v1",
+  "public_n": 50000,
+  "seeds": [7, 17, 27, 37, 47],
+  "eps_count": 1.0,
+  "eps_sum": 1.0,
+  "byte_cap": 1048576,
+  "packet_cap": 65536,
+  "base_bins": 16,
+  "unit_bins": 4,
+  "layout": "log",
+  "windows": {
+    "development": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week2.csv",
+    "validation": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week3.csv",
+    "test": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week4.csv"
+  },
+  "methods": ["baseline_clamp", "simplex_global", "sequential", "joint"],
+  "query_use": "All 1456 existing public queries on each archive; archive-level split, no unseen-template claim",
+  "edge_source": "16 public log base bins plus original development-query endpoints only",
+  "objective": {
+    "name": "equal_aggregate_stabilized_relative_mae",
+    "count_floor": 1,
+    "sum_floor": 1048576,
+    "weights": {"count": 0.5, "sum_bytes": 0.5}
+  },
+  "selection": {
+    "data": "validation archive only",
+    "method_score": "mean primary objective across all five release seeds",
+    "eligible": "all queries covered, outputs finite, required method constraints and diagnostics pass in every seed",
+    "tie_break": ["primary objective", "maximum complete retained bytes across seeds", "lexical method name"],
+    "seed_selection": "none; all five seeds retained and reported",
+    "test_policy": "Freeze validation-selected method before computing test oracle; report selected method and all predetermined comparators without reselection"
+  },
+  "strata": {"zero": "oracle COUNT=0", "rare": "1<=oracle COUNT<=50", "common": "oracle COUNT>50"},
+  "storage_caps": [16384, 32768, 65536, 131072, 262144],
+  "privacy": {
+    "adjacency": "replace one selected flow in a fixed public-size archive",
+    "count_l1_sensitivity": 2,
+    "sum_l1_sensitivity": 2097152,
+    "ideal_total_epsilon": 2.0,
+    "delta": 0,
+    "pairing": "One signed count/sum Laplace release per archive/seed, reused by all four methods",
+    "scope": "Postprocessing adds no measurements; seeded offline implementation is not a production private-release claim"
+  }
+}
