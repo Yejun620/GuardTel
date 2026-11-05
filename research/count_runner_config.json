@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "mode": "real",
+  "archive": "research/runs/nf-ton-iot-v1-source/source.zip",
+  "public_n": 50000,
+  "synthetic_n": 48,
+  "seeds": [7, 17, 27, 37, 47],
+  "epsilons": [1.0, 2.0],
+  "caps": [16384, 32768, 65536, 131072],
+  "arms": ["flat", "generator", "hybrid", "pgm_full", "route", "pgm_marginal"],
+  "hidden_widths": [8, 16],
+  "hybrid_policies": ["uniform", "discrepancy"],
+  "generator": {"latent": 4, "epochs": 20, "training_rows": 2048, "batch_size": 256, "learning_rate": 0.0005, "beta": 0.01, "serving_draws": 1024},
+  "pgm_iterations": 1000,
+  "job_timeout_seconds": 300,
+  "phase_timeout_seconds": 14400
+}
