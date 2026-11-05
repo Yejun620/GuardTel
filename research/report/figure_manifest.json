@@ -1,0 +1,90 @@
+{
+  "inputs": {
+    "research/runs/final-v1/evaluation.json": "1f104cf43bd8ec39aff26d186e6a66d0182611a0bbe05e1efc4e5f5ea6248cf7",
+    "research/runs/final-v1/predictions.json": "ac7635a437e23cf8b25bd2f30d3e1e0aa9d5a1955cbfb36a97253c9848d329cb",
+    "research/runs/final-v1/offline_oracle.json": "7d9d9d482a0bb5d88cffe8e8647cc8a25bc6cf4f427b091884665d700114da73",
+    "research/runs/final-v1/plan.json": "3546b58de8852a9b4985ae8ca278c62fbdbba1b6cfb993babfbc1040a97b555c",
+    "research/runs/validation-v1/evaluation.json": "c0a0d93f93a2955ab02d53d7d5ada72998c3beb578e2ce6171d531a55dcb8d6e",
+    "research/runs/attribution-7/attribution.json": "863374f1cc914fcf099cf71b3c65db7aa758879c542066e79b01cbf8d6fef717"
+  },
+  "figure_data": [
+    {
+      "label": "Generator, 32 KiB",
+      "max_bytes": 29857,
+      "seed_mean_errors": [
+        [
+          499.4430147058824,
+          980425.946997549
+        ],
+        [
+          488.85661764705884,
+          999846.2484681372
+        ],
+        [
+          504.3210784313726,
+          1013982.1433823529
+        ]
+      ],
+      "final_objective": 58.70256702733884
+    },
+    {
+      "label": "Hybrid, 32 KiB",
+      "max_bytes": 32315,
+      "seed_mean_errors": [
+        [
+          499.4430147058824,
+          980425.946997549
+        ],
+        [
+          488.85661764705884,
+          999846.2484681372
+        ],
+        [
+          504.3210784313726,
+          1013982.1433823529
+        ]
+      ],
+      "final_objective": 58.70256702733884
+    },
+    {
+      "label": "Summaries, 32 KiB",
+      "max_bytes": 32741,
+      "seed_mean_errors": [
+        [
+          227.97058823529412,
+          2901725.7077205884
+        ],
+        [
+          221.20772058823528,
+          3037634.194852941
+        ],
+        [
+          223.63419117647058,
+          2955642.8345588236
+        ]
+      ],
+      "final_objective": 44.55897772158656
+    },
+    {
+      "label": "Hybrid, 64 KiB",
+      "max_bytes": 61762,
+      "seed_mean_errors": [
+        [
+          227.97058823529412,
+          2901725.7077205884
+        ],
+        [
+          221.20772058823528,
+          3037634.194852941
+        ],
+        [
+          223.63419117647058,
+          2955642.8345588236
+        ]
+      ],
+      "final_objective": 44.55897772158656
+    }
+  ],
+  "final_scoring_changed": false,
+  "description": "Post-hoc descriptive exports from already scored results; no tuning"
+}
