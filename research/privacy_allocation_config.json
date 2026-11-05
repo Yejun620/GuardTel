@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "zip_path": "../data/raw/CIDDS-001.zip",
+  "workload": "research/workloads/v1",
+  "public_n": 50000,
+  "start_row": 50000,
+  "end_row": 100000,
+  "seeds": [7, 17, 27, 37, 47],
+  "epsilon_total": 2.0,
+  "count_budget_fraction": 0.5,
+  "sum_budget_fraction": 0.5,
+  "byte_cap": 1048576,
+  "packet_cap": 65536,
+  "base_bins": 16,
+  "unit_bins": 4,
+  "layout": "log",
+  "windows": {
+    "development": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week2.csv",
+    "validation": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week3.csv",
+    "test": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week4.csv"
+  },
+  "families": [
+    ["protocol", "port", "bytes"],
+    ["protocol", "port", "packets"],
+    ["protocol", "bytes", "packets"],
+    ["port", "bytes", "packets"]
+  ],
+  "policies": ["uniform", "public_workload", "workload_cells"],
+  "public_query_scope": "All 1456 fixed public templates, on each archive block; archive replication, not unseen identities",
+  "routing": "one fully covering marginal with fewest public cells, lexical tie-break",
+  "edge_source": "public log base bins plus original development-template endpoints",
+  "objective": {
+    "name": "equal_aggregate_stabilized_relative_mae",
+    "count_floor": 1,
+    "sum_floor": 1048576,
+    "weights": {"count": 0.5, "sum_bytes": 0.5}
+  },
+  "selection": {
+    "data": "validation block only",
+    "method_score": "mean objective over all five seeds",
+    "eligible": "full query coverage, finite outputs and required per-marginal feasibility",
+    "tie_break": ["primary objective", "maximum complete retained bytes", "policy name"],
+    "test_policy": "Freeze validation-selected policy before test oracle; report all comparators without reselection"
+  },
+  "storage_caps": [16384, 32768, 65536, 131072, 262144],
+  "privacy": {
+    "adjacency": "replace one selected flow in a public fixed-size archive block",
+    "count_l1_sensitivity_per_table": 2,
+    "sum_l1_sensitivity_per_table": 2097152,
+    "composition": "Each table receives count epsilon=1*allocation_weight and sum epsilon=1*allocation_weight; sum over positive normalized weights gives total epsilon2",
+    "scope": "Public allocations use no raw records or oracle; seeded offline implementation is not a hardened private release"
+  }
+}

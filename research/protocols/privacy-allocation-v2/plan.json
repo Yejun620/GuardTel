@@ -1,0 +1,119 @@
+{
+  "config": {
+    "version": 1,
+    "zip_path": "../data/raw/CIDDS-001.zip",
+    "workload": "research/workloads/v1",
+    "public_n": 50000,
+    "start_row": 50000,
+    "end_row": 100000,
+    "seeds": [
+      7,
+      17,
+      27,
+      37,
+      47
+    ],
+    "epsilon_total": 2.0,
+    "count_budget_fraction": 0.5,
+    "sum_budget_fraction": 0.5,
+    "byte_cap": 1048576,
+    "packet_cap": 65536,
+    "base_bins": 16,
+    "unit_bins": 4,
+    "layout": "log",
+    "windows": {
+      "development": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week2.csv",
+      "validation": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week3.csv",
+      "test": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week4.csv"
+    },
+    "families": [
+      [
+        "protocol",
+        "port",
+        "bytes"
+      ],
+      [
+        "protocol",
+        "port",
+        "packets"
+      ],
+      [
+        "protocol",
+        "bytes",
+        "packets"
+      ],
+      [
+        "port",
+        "bytes",
+        "packets"
+      ]
+    ],
+    "policies": [
+      "uniform",
+      "public_workload",
+      "workload_cells"
+    ],
+    "public_query_scope": "All 1456 fixed public templates, on each archive block; archive replication, not unseen identities",
+    "routing": "one fully covering marginal with fewest public cells, lexical tie-break",
+    "edge_source": "public log base bins plus original development-template endpoints",
+    "objective": {
+      "name": "equal_aggregate_stabilized_relative_mae",
+      "count_floor": 1,
+      "sum_floor": 1048576,
+      "weights": {
+        "count": 0.5,
+        "sum_bytes": 0.5
+      }
+    },
+    "selection": {
+      "data": "validation block only",
+      "method_score": "mean objective over all five seeds",
+      "eligible": "full query coverage, finite outputs and required per-marginal feasibility",
+      "tie_break": [
+        "primary objective",
+        "maximum complete retained bytes",
+        "policy name"
+      ],
+      "test_policy": "Freeze validation-selected policy before test oracle; report all comparators without reselection"
+    },
+    "storage_caps": [
+      16384,
+      32768,
+      65536,
+      131072,
+      262144
+    ],
+    "privacy": {
+      "adjacency": "replace one selected flow in a public fixed-size archive block",
+      "count_l1_sensitivity_per_table": 2,
+      "sum_l1_sensitivity_per_table": 2097152,
+      "composition": "Each table receives count epsilon=1*allocation_weight and sum epsilon=1*allocation_weight; sum over positive normalized weights gives total epsilon2",
+      "scope": "Public allocations use no raw records or oracle; seeded offline implementation is not a hardened private release"
+    }
+  },
+  "query_hash": "ee19d6b58beb4edc8616b53cfef4e4b04a99230b2092da4fe0034838c5b811fb",
+  "archive_hash": "5145d13b2c4ee278390743964f242759ffbf2823336dc7361b4d7255a04c54d9",
+  "code_hashes": {
+    "research/run_privacy_allocation.py": "9b6e39ff6a8bd5aff7898603b3e4f1332f83f0e74ef4a0ad224ca5f0448d4682",
+    "research/privacy_allocation.py": "9ccda8cb8a0bdfd235a851034c3f7dd59d0839f3376ddeda7138a43b6526c0ff",
+    "research/consistency.py": "7509a5fda92d072c22621f731502d2b03afa7017c6cd2eac2c328f11991ff982",
+    "research/consistency_experiment.py": "5cc2699d0795987a96a5a6c764ddbf3c392b116d403a10f779c3e2aa989caf0c",
+    "research/four_field.py": "b1953841ad572139faca4ec565a45c8d69bc39a550e2a4c3b18b344d730973bf",
+    "research/marginals.py": "0ab6caf4ad5b4cac5d23be924a19297e393dc04f91d5a9d5094f45c89ece4983"
+  },
+  "roles": [
+    "development",
+    "validation",
+    "test"
+  ],
+  "policies": [
+    "uniform",
+    "frequency",
+    "cell_weighted",
+    "full_grid"
+  ],
+  "primary": "equal mean stabilized relative COUNT/SUM errors; floors1 and1048576",
+  "selection": "validation mean across allseeds; tie maximum retainedbytes thenpolicyname; never reselect ontest",
+  "scope": "record-index-disjoint next50k archives; reusedpublictemplates; not timestamp-independent data",
+  "privacy": "separate epsilon2 mechanism perpolicy; publicweights; seeded offline comparisons, not DP deployment"
+}
