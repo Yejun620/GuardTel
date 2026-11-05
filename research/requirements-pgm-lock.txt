@@ -1,0 +1,16 @@
+# Separate CPU feasibility environment; does not replace requirements-lock.txt.
+# Source pin plus exact runtime versions; no wheel hashes or build-tool lock.
+absl-py==2.5.1
+attrs==26.1.0
+chex==0.1.92
+jax==0.12.0.1
+jaxlib==0.12.0.1
+mbi @ git+https://github.com/ryan112358/mbi.git@501b613142644e68eb2f80193dc034ea2d84045c
+ml-dtypes==0.6.0
+networkx==3.7
+numpy==2.5.4
+opt-einsum==3.4.0
+optax==0.2.8
+scipy==1.18.1
+toolz==1.2.0
+typing-extensions==4.16.0

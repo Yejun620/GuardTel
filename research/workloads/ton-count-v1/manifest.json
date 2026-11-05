@@ -1,0 +1,206 @@
+{
+  "compiled_sha256": "23956a52a3d722770905778c5d8cda076dcdd217140ea3a3d54d76a7d514642a",
+  "compiler_sha256": "4595949aca8edd3278a2680eb12ece381b5d5ff1a8552d9ebe4f5e63676a92c6",
+  "counts": {
+    "development": 201,
+    "final": 864,
+    "validation": 135
+  },
+  "counts_by_arity": {
+    "development": {
+      "0": 1,
+      "1": 9,
+      "2": 51,
+      "3": 140
+    },
+    "final": {
+      "1": 4,
+      "2": 48,
+      "3": 252,
+      "4": 560
+    },
+    "validation": {
+      "1": 7,
+      "2": 48,
+      "3": 80
+    }
+  },
+  "domain": {
+    "bytes": 21,
+    "packets": 17,
+    "port": 6,
+    "protocol": 4
+  },
+  "encoding": {
+    "byte_cap": 1048576,
+    "byte_columns": [
+      "IN_BYTES",
+      "OUT_BYTES"
+    ],
+    "byte_edges": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192,
+      16384,
+      32768,
+      65536,
+      131072,
+      262144,
+      524288,
+      1048577
+    ],
+    "fields": [
+      "protocol",
+      "port",
+      "bytes",
+      "packets"
+    ],
+    "numeric_policy": "Require finite nonnegative integral units; sum directions using Python integers, clip totals once, then encode half-open public bins; missing/invalid rejects the block, no silent row dropping",
+    "packet_cap": 65536,
+    "packet_columns": [
+      "IN_PKTS",
+      "OUT_PKTS"
+    ],
+    "packet_edges": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192,
+      16384,
+      32768,
+      65537
+    ],
+    "port_column": "L4_DST_PORT",
+    "port_labels": [
+      0,
+      22,
+      53,
+      80,
+      443,
+      "OTHER"
+    ],
+    "port_values": [
+      0,
+      22,
+      53,
+      80,
+      443
+    ],
+    "protocol_labels": [
+      "TCP",
+      "UDP",
+      "ICMP",
+      "OTHER"
+    ],
+    "protocol_values": [
+      6,
+      17,
+      1
+    ]
+  },
+  "encoding_sha256": "f85be9250cf88a00048b2a575bd4da8a6349a62e88bce40ed3ff96661d27f0d3",
+  "evaluation_policy": "uniform query weights within split; report arity/support strata; validation selects once; final once after new plan freeze",
+  "experiment_status": "draft; measurement/selection/final execution not frozen",
+  "families": {
+    "development": [
+      [],
+      [
+        "protocol"
+      ],
+      [
+        "bytes"
+      ],
+      [
+        "protocol",
+        "port"
+      ],
+      [
+        "bytes",
+        "packets"
+      ],
+      [
+        "protocol",
+        "port",
+        "bytes"
+      ]
+    ],
+    "final": [
+      [
+        "packets"
+      ],
+      [
+        "protocol",
+        "packets"
+      ],
+      [
+        "port",
+        "bytes"
+      ],
+      [
+        "protocol",
+        "port",
+        "packets"
+      ],
+      [
+        "port",
+        "bytes",
+        "packets"
+      ],
+      [
+        "protocol",
+        "port",
+        "bytes",
+        "packets"
+      ]
+    ],
+    "validation": [
+      [
+        "port"
+      ],
+      [
+        "protocol",
+        "bytes"
+      ],
+      [
+        "port",
+        "packets"
+      ],
+      [
+        "protocol",
+        "bytes",
+        "packets"
+      ]
+    ]
+  },
+  "limitations": "not evidence of unseen mathematical predicates relative to earlier research; new definitions/splits on new source; no independent-traffic claim",
+  "name": "ton-count-v1",
+  "queries_sha256": "053f33b75b409b381238e7a840dc5973955020c41b2bcf32cb31f4226bbb2fff",
+  "scope": "public definitions only; zero answers evaluated",
+  "semantics": "COUNT after clipping; half-open numeric intervals; category membership; no partial bins; OTHER is a whole group",
+  "source_config_sha256": "d6469d64161cf8f89f71bd566b3db46db048cc89f58222f30b5adeb105c0df62",
+  "split_unit": "complete constrained-field family; four-field family final only",
+  "version": 1
+}

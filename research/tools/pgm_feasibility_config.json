@@ -1,0 +1,17 @@
+{
+  "scope": "synthetic count-only feasibility; no telemetry or final evaluation",
+  "upstream_url": "https://github.com/ryan112358/mbi.git",
+  "upstream_commit": "501b613142644e68eb2f80193dc034ea2d84045c",
+  "distribution": "mbi",
+  "distribution_version": "2.0.0",
+  "domain": {"A": 2, "B": 2, "C": 2},
+  "public_n": 48,
+  "measurements": [["A", "B"], ["B", "C"]],
+  "epsilon_total": 1.0,
+  "epsilon_weights": [0.6, 0.4],
+  "seed": 20261105,
+  "iterations": 1000,
+  "absolute_tolerance": 0.05,
+  "adjacency": "replace one row in a fixed public-size synthetic table",
+  "privacy_status": "ideal Laplace ledger only; seeded synthetic debugging, not certified DP"
+}
