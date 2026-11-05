@@ -1,0 +1,18 @@
+{
+  "input_runs": "research/runs/four-field-v1",
+  "workload": "research/workloads/v1",
+  "split": "development",
+  "seeds": [7, 17, 27],
+  "hidden_widths": [8, 16, 24],
+  "epochs": 20,
+  "latent_dim": 4,
+  "sampling_rows": 100000,
+  "byte_caps": [16384, 32768, 65536],
+  "strategies": ["generator_only", "uniform", "discrepancy"],
+  "candidate_dimensions": [1, 2],
+  "selection_scales": "COUNT: public N; SUM: public N times byte_cap",
+  "selection": "static discrepancy per serialized candidate byte, based on private intermediate answers only; no oracle",
+  "uniform": "one seeded permutation of the public catalog per release, shared across widths and caps",
+  "serving": "single covering summary with fewest cells, else generator; partial-bin queries fall back",
+  "privacy": "postprocessing existing release only; no fresh raw-data measurement"
+}

@@ -1,0 +1,16 @@
+{
+  "input_runs": "research/runs/four-field-v1",
+  "reuse_models": "research/runs/hybrid-v1",
+  "workload": "research/workloads/v1",
+  "split": "development",
+  "seeds": [7, 17, 27],
+  "hidden_widths": [8, 16, 24],
+  "candidate_dimensions": [1, 2, 3],
+  "byte_caps": [16384, 32768, 65536],
+  "strategies": ["generator_only", "uniform", "discrepancy"],
+  "summary_only_reference_width": 16,
+  "selection_scales": "COUNT=N; SUM=N*byte_cap; uniform development weights",
+  "summary_only_policy": "uniform/discrepancy ranking, no generator retained; unsupported=null; discrepancy reference model width16",
+  "coverage_only_splits": ["validation", "final_test"],
+  "privacy": "postprocess same private table; zero additional raw measurements"
+}
