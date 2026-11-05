@@ -1,0 +1,61 @@
+{
+  "config": {
+    "zip_path": "../data/raw/CIDDS-001.zip",
+    "workload": "research/workloads/v1",
+    "start_row": 100000,
+    "end_row": 150000,
+    "public_n": 50000,
+    "seeds": [
+      7,
+      17,
+      27,
+      37,
+      47
+    ],
+    "eps_count": 1,
+    "eps_sum": 1,
+    "byte_cap": 1048576,
+    "packet_cap": 65536,
+    "base_bins": 16,
+    "unit_bins": 4,
+    "branching": 4,
+    "windows": {
+      "development": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week2.csv",
+      "validation": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week3.csv",
+      "test": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week4.csv"
+    },
+    "methods": [
+      "flat_consistent",
+      "hierarchical",
+      "exact_reduced_nonprivate"
+    ],
+    "objective": "equal aggregate mean stabilized-relative error, floors1 and1048576",
+    "storage_caps": [
+      16384,
+      32768,
+      65536,
+      131072,
+      262144
+    ],
+    "policy": "predeclared comparison on new record blocks, no tuning; select private method on validation before test scoring; exact table excluded from private selection"
+  },
+  "archive_hash": "5145d13b2c4ee278390743964f242759ffbf2823336dc7361b4d7255a04c54d9",
+  "workload_hash": "ee19d6b58beb4edc8616b53cfef4e4b04a99230b2092da4fe0034838c5b811fb",
+  "code_hashes": {
+    "research/run_hierarchical.py": "d800bfa88767cf23bf6a8cf38baccf7865e5eec075698022243710382aa0b66d",
+    "research/hierarchical_baseline.py": "77b203ca4e664828ef770854382bfc4be0a70b62eb7d3fcf6bb1c817319d515a",
+    "research/run_privacy_allocation.py": "9b6e39ff6a8bd5aff7898603b3e4f1332f83f0e74ef4a0ad224ca5f0448d4682",
+    "research/consistency_experiment.py": "5cc2699d0795987a96a5a6c764ddbf3c392b116d403a10f779c3e2aa989caf0c",
+    "research/consistency.py": "7509a5fda92d072c22621f731502d2b03afa7017c6cd2eac2c328f11991ff982",
+    "research/four_field.py": "b1953841ad572139faca4ec565a45c8d69bc39a550e2a4c3b18b344d730973bf",
+    "research/representations.py": "60e552b4884813961e592f571629f8bada31dd8b18e69a680af73c605f02143e"
+  },
+  "roles": [
+    "development",
+    "validation",
+    "test"
+  ],
+  "source_scope": "next unscored record indices; reused templates, not independent network",
+  "selection": "private methods only, validation mean objective over5seeds; tie maximum complete bytes then name",
+  "privacy": "two private mechanisms each ideal epsilon2; seeded experimental alternatives not jointly private; exact reduced table explicitly nonprivate"
+}

@@ -1,0 +1,24 @@
+{
+  "zip_path": "../data/raw/CIDDS-001.zip",
+  "workload": "research/workloads/v1",
+  "start_row": 100000,
+  "end_row": 150000,
+  "public_n": 50000,
+  "seeds": [7, 17, 27, 37, 47],
+  "eps_count": 1,
+  "eps_sum": 1,
+  "byte_cap": 1048576,
+  "packet_cap": 65536,
+  "base_bins": 16,
+  "unit_bins": 4,
+  "branching": 4,
+  "windows": {
+    "development": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week2.csv",
+    "validation": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week3.csv",
+    "test": "CIDDS-001/traffic/ExternalServer/CIDDS-001-external-week4.csv"
+  },
+  "methods": ["flat_consistent", "hierarchical", "exact_reduced_nonprivate"],
+  "objective": "equal aggregate mean stabilized-relative error, floors1 and1048576",
+  "storage_caps": [16384, 32768, 65536, 131072, 262144],
+  "policy": "predeclared comparison on new record blocks, no tuning; select private method on validation before test scoring; exact table excluded from private selection"
+}
