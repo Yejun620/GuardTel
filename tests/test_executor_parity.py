@@ -7,7 +7,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
-SERVING_MODULES = ['executor', 'query', 'contract', 'estimate', 'features', 'baselines', 'gate', 'pools']
+SERVING_MODULES = ['executor', 'query', 'contract', 'estimate', 'features', 'baselines', 'gate', 'pools', 'serving', 'metrics']
 
 try:
     import numpy  # noqa: F401
