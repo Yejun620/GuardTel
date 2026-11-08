@@ -1,0 +1,215 @@
+{
+  "report": "docs/reports/00_READINESS.md",
+  "run_id": "20261108T071742Z",
+  "environment": {
+    "utc": "2026-11-08T07:17:43+00:00",
+    "git_commit": "5e360e649dc3e1ce2d9ad10d96dd292f20428e57",
+    "git_branch": "jungu/readiness",
+    "git_dirty": false,
+    "python": "3.12.16",
+    "torch": "2.5.1+cpu",
+    "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu_count": 8,
+    "artifact": "native_nonprivate_seed42_v1"
+  },
+  "verdict": "GO for CPU-only GuardTel MVP; R8 (local GPU) not run",
+  "results": {
+    "R1": {
+      "title": "CPU throughput and memory",
+      "status": "pass",
+      "criteria": "K=20 x 20,000-row pool builds in <=15 min on CPU and peak RSS <=4 GiB",
+      "measured": {
+        "model_load_seconds": 6.01,
+        "generation": [
+          {
+            "batch_size": 512,
+            "seconds": 5.472,
+            "rows_per_second": 3655
+          },
+          {
+            "batch_size": 2048,
+            "seconds": 4.04,
+            "rows_per_second": 4951
+          },
+          {
+            "batch_size": 8192,
+            "seconds": 3.974,
+            "rows_per_second": 5033
+          }
+        ],
+        "best_batch_size": 8192,
+        "projected_pool_minutes_k20": 1.32,
+        "list_executor_ms_per_query_20k_rows": 5.2,
+        "peak_rss_mib": 647
+      }
+    },
+    "R2": {
+      "title": "Cross-process determinism",
+      "status": "pass",
+      "criteria": "two separate processes with seed 42 give identical CSV bytes; seed 43 differs",
+      "measured": {
+        "sha256": {
+          "a_seed42": "606940301ce42ba30fe81d5e6a5c4431fc547252f3a1bf9da5035c89195884a3",
+          "b_seed42": "606940301ce42ba30fe81d5e6a5c4431fc547252f3a1bf9da5035c89195884a3",
+          "c_seed43": "cc85725a1fcbb5ecec54d10d9853e0b05419c9f0e2335de622fe12ee539eb664"
+        },
+        "identical_same_seed": true,
+        "different_seed_differs": true
+      }
+    },
+    "R3": {
+      "title": "Model identity vs reported results",
+      "status": "pass",
+      "criteria": "|mean fresh dev score - saved seed42 score| <= 0.05 and max per-column KS (fresh vs saved seed42) <= 0.05",
+      "measured": {
+        "fresh_scores": {
+          "42": 0.3321,
+          "1001": 0.3321,
+          "1002": 0.3318
+        },
+        "fresh_per_query_seed42": {
+          "tcp": 0.0865,
+          "udp": 0.2744,
+          "udp_destination_53": 0.0764,
+          "udp_in_bytes_under_1024": 0.8332,
+          "sum_in_bytes": 0.3899
+        },
+        "fresh_mean": 0.332,
+        "saved_scores": {
+          "native_nonprivate_seed42": {
+            "group": "nonprivate_200epochs",
+            "score": 0.3359
+          },
+          "native_nonprivate_seed43": {
+            "group": "nonprivate_200epochs",
+            "score": 0.3538
+          },
+          "native_nonprivate_seed44": {
+            "group": "nonprivate_200epochs",
+            "score": 0.2966
+          },
+          "stage5_main_seed42_e100": {
+            "group": "noise_variant_v2_100epochs",
+            "score": 0.348
+          },
+          "stage6_repeat43_seed43_e100": {
+            "group": "noise_variant_v2_100epochs",
+            "score": 0.3705
+          },
+          "stage6_repeat44_seed44_e100": {
+            "group": "noise_variant_v2_100epochs",
+            "score": 0.3232
+          }
+        },
+        "gap_vs_saved_seed42": 0.0039,
+        "ks_statistic": {
+          "L4_SRC_PORT": 0.0035,
+          "L4_DST_PORT": 0.0071,
+          "PROTOCOL": 0.0068,
+          "IN_BYTES": 0.0067,
+          "OUT_BYTES": 0.0053,
+          "IN_PKTS": 0.0044,
+          "OUT_PKTS": 0.0034,
+          "FLOW_DURATION_MILLISECONDS": 0.0012
+        },
+        "max_ks": 0.0071
+      }
+    },
+    "R4": {
+      "title": "Dataset acquisition and oracle",
+      "status": "pass",
+      "criteria": "archive size and CSV SHA-256 match the documented values; 20,000-row pilot; oracle reproduces all five development truths exactly",
+      "measured": {
+        "checks": {
+          "archive_bytes": true,
+          "csv_sha256": true,
+          "pilot_rows": true,
+          "primary_truths_exact": true
+        },
+        "primary_match": {
+          "tcp": true,
+          "udp": true,
+          "udp_destination_53": true,
+          "udp_in_bytes_under_1024": true,
+          "sum_in_bytes": true
+        },
+        "pilot_sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+        "pilot_matches_training_source_sha256": true,
+        "acquire_log": "runs/readiness/20261108T071742Z/R4_acquire.log"
+      }
+    },
+    "R5": {
+      "title": "Executor cross-check",
+      "status": "pass",
+      "criteria": "0 mismatches over 200 fuzzed queries x 2 archive scales per dataset (support, defined flag, estimate)",
+      "measured": {
+        "datasets": {
+          "fresh_synthetic_seed2026": {
+            "queries": 400,
+            "empty_selections": 66
+          },
+          "raw_pilot_offline": {
+            "queries": 400,
+            "empty_selections": 64
+          }
+        },
+        "mismatches": 0,
+        "first_mismatches": [],
+        "mean_query_time": {
+          "fresh_synthetic_seed2026": {
+            "list_executor_ms": 4.3,
+            "numpy_ms": 0.087
+          },
+          "raw_pilot_offline": {
+            "list_executor_ms": 4.25,
+            "numpy_ms": 0.081
+          }
+        },
+        "raw_pilot_included": true
+      }
+    },
+    "R6": {
+      "title": "Final-suite integrity and calibration space",
+      "status": "pass",
+      "criteria": "manifest hashes match, split files unchanged vs HEAD, all 96 final queries valid for the executor, no canonical overlap with development",
+      "measured": {
+        "hash_match": {
+          "development.json": true,
+          "final_queries.json": true
+        },
+        "unchanged_vs_head": true,
+        "final_queries": 96,
+        "shape_problems": [],
+        "dev_final_overlap": 0,
+        "column_sets_total": 92,
+        "column_sets_used_by_final": 48,
+        "column_sets_free_for_calibration": 44,
+        "free_by_complexity": {
+          "1": 0,
+          "2": 11,
+          "3": 33
+        }
+      }
+    },
+    "R7": {
+      "title": "Serving raw-access boundary",
+      "status": "pass",
+      "criteria": "(a) sampling + query succeed with data/, examples/, configs/evaluation/ blocked by an audit hook; (b) inside a mount namespace with data/ hidden, raw files that exist outside are invisible and sampling still works",
+      "measured": {
+        "audit_hook": {
+          "passed": true,
+          "rows": 2000,
+          "estimate_defined": true,
+          "blocked": []
+        },
+        "mount_namespace": {
+          "status": "pass",
+          "raw_exists_outside": true,
+          "data_entries_visible": [],
+          "raw_files_visible": false,
+          "rows": 500
+        }
+      }
+    }
+  }
+}
