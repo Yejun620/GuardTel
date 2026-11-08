@@ -1,5 +1,7 @@
 # 11 — P1–P3 implementation plan
 
+> **2026-11-08:** P1–P3 are done. The plan from the release freeze (P3-7) to the 12-07 demo, plus the verification gates (V3–V7), now lives in `12_MASTER_PLAN.md` (for people) and `12_AGENT_RUNBOOK.md` (for Claude).
+
 - Date: 2026-11-08. Author: Jungu (with Claude Code). Depends on `10_EVAL_CONTRACT.md` (v0.9 draft).
 - Scope: P1 (evaluation contract), P2 (baselines and signal study), P3 (combined gate and release
   freeze). P4 (serving and dashboard) is planned only after the P2 result.

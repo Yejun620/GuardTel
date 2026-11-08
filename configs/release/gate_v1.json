@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "contract_sha256": "39f2109b908164ef398664be70d447dedf8e66f91ccbaff66e4c1783a7923d9c",
+  "calibration_sha256": "0d23e24f478ffa3307e913e2ded37d0b7e27e4c32e89bf37aaf86d181ca19b38",
+  "pool_sha256": "8f03a9b0d65cc223b7d34a99038325790b46ccf94da81eec4f253f27a5bdb12b",
+  "params": {
+    "family": "G2",
+    "disagreement": "d_seed",
+    "lambda": 4,
+    "feature_names": [
+      "complexity",
+      "agg_count",
+      "agg_sum",
+      "agg_mean",
+      "log_support",
+      "min_log_atom_support",
+      "dependence_ratio",
+      "log_s_var",
+      "log_d_seed",
+      "log_d_all",
+      "oov",
+      "top1_share"
+    ]
+  },
+  "threshold": 0.27696136321023435,
+  "threshold_rule": "score of the round(0.7*n)-th lowest answerable calibration query; ANSWER iff score <= threshold",
+  "calibration_in_sample": {
+    "sr_at_coverage": 0.12267657992565056,
+    "coverage": 0.7005208333333334,
+    "risk": 0.12267657992565056
+  },
+  "baseline_thresholds": {
+    "support_only": -0.0,
+    "variance_only": 0.08049462209845415,
+    "disagreement_seed": 1.6045195451973917,
+    "disagreement_all": 1.9764344262320275
+  },
+  "primary_comparator": "disagreement_seed",
+  "primary_comparator_source": "docs/reports/20_SIGNAL_STUDY.md \u00a74 (calibration SR@70 tie broken by AURC)",
+  "privacy_guarantee_claimed": false,
+  "raw_derived_parameters": "Fitted on calibration labels computed from the raw archive (non-private)."
+}
