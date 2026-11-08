@@ -53,3 +53,8 @@ Non-private reference runs and internal noise-preprocessing variant runs now
 exist. None establishes a certified DP guarantee. Reviewed native-DP input and
 system privacy accounting remain separate work. Neither this split nor CPU
 diagnostics establishes full PrvTel paper reproduction.
+
+The frozen GuardTel evaluation contract (serious-error label, calibration workload v1,
+metrics and decision rules) is `docs/reports/10_EVAL_CONTRACT.md` (v1.0, 2026-11-08).
+Where it is more specific it takes precedence; in particular, gate fitting and thresholds use
+the development and calibration suites, never the final suite.
