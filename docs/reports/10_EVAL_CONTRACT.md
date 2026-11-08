@@ -251,6 +251,12 @@ answerable queries. Forced abstentions always come last.
   relative to ours. If a reference's MEAN is undefined while ê is defined, that reference contributes +∞.
 - **Primary comparator:** whichever of {support-only, variance-only, disagreement-seed,
   disagreement-all} has the lowest **calibration** SR@70. It is recorded in the release manifest before P5.
+  **Tie rule (amendment 2026-11-09):** if several baselines share the lowest calibration SR@70, the
+  one with the lower calibration AURC is chosen; if they still tie, the earlier one in the order
+  support, variance, disagreement-seed, disagreement-all wins. Applied in P2: variance-only and
+  disagreement-seed tied at 0.15985, and disagreement-seed won on AURC (0.0944 vs 0.0964).
+  Variance-only is still reported in full alongside it.
+
 - **Ties:** when the cutoff splits a group of equal scores, use the expected value under uniform
   random tie-breaking (fractional inclusion of the tied group). This is exact and needs no seed.
 
@@ -375,3 +381,7 @@ an offline label only). A stratum with fewer than 10 queries reports counts, not
 - 2026-11-08 — v1.0 frozen. Approved without numeric changes. Clarified §3.2 sampling (complexity 1:
   without replacement from 72 atoms; complexity 2–3: one round-robin pointer). Recorded §3.6 hashes.
   No final-suite information was used beyond parsing definitions for the leak audit.
+- 2026-11-09 — amendment found in the V3-6 review: §7 had no tie rule for choosing the primary
+  comparator. The rule already applied in P2 (lower calibration AURC, then list order) is now written
+  into §7. It uses calibration data only; no final-suite information was used. Also, the P5 report now
+  records whether the 70% coverage point was feasible.

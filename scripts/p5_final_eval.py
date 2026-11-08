@@ -131,7 +131,7 @@ def main():
         k = sr['answered']
         threshold = gate_doc['threshold'] if p == 'guardtel' else gate_doc['baseline_thresholds'][p]
         dep = deployment(s, records, threshold)
-        pol[p] = {'sr_at_coverage': sr['risk'], 'answered': k, 'coverage': sr['coverage'],
+        pol[p] = {'sr_at_coverage': sr['risk'], 'answered': k, 'coverage': sr['coverage'], 'coverage_feasible': sr['feasible'],
                   'false_reassurance': (sr['expected_serious'] / serious_total) if serious_total else None,
                   'aurc': M.aurc(s, lab, ans), 'auroc': M.auroc(s[ans], lab[ans]),
                   'deployment': {kk: v for kk, v in dep.items() if kk != 'decisions'},
