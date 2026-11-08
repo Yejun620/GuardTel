@@ -1,0 +1,42 @@
+{
+  "frozen_before_p5": true,
+  "rules": "D1 development query `tcp` (common query)\n  D2 gate-ANSWERed calibration COUNT with the largest synthetic support\n  D3 gate-ABSTAINed calibration query with true support 1-99 that would be serious, lowest id\n  D4 calibration query with an out-of-vocabulary eq port, lowest id\n  D5 gate-ANSWERed, serious, d_seed <= 0.25 (\"stable but wrong\"), lowest id",
+  "release_commit": "2ab0964588b62490339bc85643d958e5664d01c3",
+  "queries": [
+    {
+      "key": "D1",
+      "title": "Common query (development: all TCP flows)",
+      "source_id": "tcp",
+      "query": "count where PROTOCOL = 6",
+      "expected_decision": "ANSWER"
+    },
+    {
+      "key": "D2",
+      "title": "Highest-support answered query",
+      "source_id": "cal_c1_count_064",
+      "query": "count where L4_SRC_PORT != 67",
+      "expected_decision": "ANSWER"
+    },
+    {
+      "key": "D3",
+      "title": "Rare and risky: the gate abstains",
+      "source_id": "cal_c2_count_002",
+      "query": "count where FLOW_DURATION_MILLISECONDS >= 5 and L4_DST_PORT = 143",
+      "expected_decision": "ABSTAIN"
+    },
+    {
+      "key": "D4",
+      "title": "Port the model can never emit",
+      "source_id": "cal_c2_count_014",
+      "query": "count where FLOW_DURATION_MILLISECONDS < 1 and L4_SRC_PORT = 20",
+      "expected_decision": "ANSWER"
+    },
+    {
+      "key": "D5",
+      "title": "Honest limitation: stable but wrong, still answered",
+      "source_id": "cal_c1_sum_027",
+      "query": "sum IN_BYTES where IN_PKTS < 16",
+      "expected_decision": "ANSWER"
+    }
+  ]
+}
