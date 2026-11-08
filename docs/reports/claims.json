@@ -1,0 +1,22 @@
+{
+  "note": "Every number in slides or the final report must appear here and pass scripts/v6_claims_check.py. Add the final-suite claims after P5 (source: runs/p5/final/report.json, runs/p6/final/summary.json).",
+  "claims": [
+    {"id": "p2.base_rate", "text": "보정 세트에서 모두 답변 시 심각 오류 비율 26.5%", "file": "runs/p2/signal_study.json", "path": "base_rate", "value": 0.265, "tol": 0.0005},
+    {"id": "p2.support_auroc", "text": "지지도 신호 AUROC 0.568 (무작위와 구분 불가)", "file": "runs/p2/signal_study.json", "path": "signals.support_only.auroc", "value": 0.568, "tol": 0.0005},
+    {"id": "p2.support_ci_low", "text": "지지도 AUROC 95% CI 하한 0.380", "file": "runs/p2/signal_study.json", "path": "signals.support_only.auroc_ci_template_cluster.0", "value": 0.380, "tol": 0.0005},
+    {"id": "p2.variance_auroc", "text": "변동 신호 AUROC 0.859", "file": "runs/p2/signal_study.json", "path": "signals.variance_only.auroc", "value": 0.859, "tol": 0.0005},
+    {"id": "p2.dseed_auroc", "text": "seed 간 불일치 AUROC 0.846", "file": "runs/p2/signal_study.json", "path": "signals.disagreement_seed.auroc", "value": 0.846, "tol": 0.0005},
+    {"id": "p2.support_sr70", "text": "지지도 게이트 SR@70 0.321 (무작위 0.265보다 나쁨)", "file": "runs/p2/signal_study.json", "path": "signals.support_only.sr_at_coverage", "value": 0.321, "tol": 0.0005},
+    {"id": "p2.c3_support_auroc", "text": "복잡도 3에서 지지도 AUROC 0.164 (역전)", "file": "runs/p2/signal_study.json", "path": "auroc_by_complexity.3.support_only", "value": 0.164, "tol": 0.0005},
+    {"id": "p2.comparator", "text": "주 비교 대상: seed 간 불일치", "file": "runs/p2/signal_study.json", "path": "primary_comparator", "value": "disagreement_seed"},
+    {"id": "p2.shared_bias", "text": "보정 세트 심각 오류 92개 중 9개는 모델 간 일치 (shared bias)", "file": "runs/p2/signal_study.json", "path": ["shared_bias_serious_with_d_seed_le_0.25"], "value": 9},
+    {"id": "v3.shuffle_median", "text": "라벨 셔플 1,000회 SR@70 중앙값 0.261", "file": "runs/v3/negative_controls.json", "path": "label_shuffle.median", "value": 0.261, "tol": 0.0005},
+    {"id": "v3.shuffle_p", "text": "라벨 셔플 순열 p ≈ 0.001", "file": "runs/v3/negative_controls.json", "path": "label_shuffle.p_value", "value": 0.000999, "tol": 0.000001},
+    {"id": "v3.real_cv", "text": "게이트 교차검증 SR@70 0.117", "file": "runs/v3/negative_controls.json", "path": "real_cv_sr", "value": 0.117, "tol": 0.0005},
+    {"id": "v3.independent", "text": "독립 재계산 불일치 0", "file": "runs/v3/independent_check_calibration.json", "path": "passed", "value": true},
+    {"id": "v3.serving_identical", "text": "원본 차단 여부와 무관하게 서빙 출력 동일", "file": "runs/v3/serving_independence.json", "path": "identical", "value": true},
+    {"id": "gate.threshold", "text": "동결 임계값 t* = 0.277", "file": "configs/release/gate_v1.json", "path": "threshold", "value": 0.27696, "tol": 0.000005},
+    {"id": "gate.lambda", "text": "게이트 G2, λ = 4", "file": "configs/release/gate_v1.json", "path": "params.lambda", "value": 4},
+    {"id": "release.files", "text": "릴리스가 동결됨 (frozen = true)", "file": "configs/release/release_v1.json", "path": "frozen", "value": true}
+  ]
+}

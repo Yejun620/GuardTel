@@ -47,7 +47,8 @@
 | P3 선택 | 완료, 커밋됨(`410dfa5`) | G2(d_seed, λ=4), t\*=0.27696, 비교 대상 disagreement_seed |
 | V3 | 자동 검사 V3-1~5 **통과** (2026-11-08, `32_V3_VERIFICATION.md`), V3-6은 작성자 자가 리뷰로 완료(2026-11-09, 발견 2건 수정) | 다음: 사용자 커밋 → 동결 |
 | P3-F 동결 | **완료** 2026-11-09 (UTC 11-08 15:06), 기준 커밋 `2ab0964`, 47개 파일 고정 | `release_v1.json` 커밋 필요. 이제 `10_EVAL_CONTRACT.md` 포함 고정 파일은 오타 수정도 금지 |
-| P4 | 1차 완료(2026-11-09): `app/` 서비스·결정 로그·DSL·CLI·대시보드·평가 화면, `scripts/p4_demo_boundary.sh`, 데모 쿼리 고정(`app/demo_queries.json`), Streamlit 1.67.0을 기존 버전 고정으로 설치(dry-run 동일 확인) | 다음: P6-prep(그림·보고서 생성기), V7용 `demo_check.sh` |
+| P4 | 1차 완료(2026-11-09): `app/` 서비스·결정 로그·DSL·CLI·대시보드·평가 화면, `scripts/p4_demo_boundary.sh`, 데모 쿼리 고정(`app/demo_queries.json`), Streamlit 1.67.0을 기존 버전 고정으로 설치(dry-run 동일 확인) | 완료 |
+| P6-prep | **완료** (2026-11-09): `scripts/p6_make_report.py`(그림 4개 + 보고서 + summary.json, 보정 dry-run으로 검증), 실패 분류 고정 `40_FAILURE_TAXONOMY.md`, `scripts/v6_claims_check.py` + `docs/reports/claims.json`(17개 통과), `scripts/demo_check.sh`(V7, PASS), `scripts/p5_run_once.sh` | 다음: 11-22 P5까지 대기. 그사이 P7 준비(대체 자료 `docs/demo_fallback/`, 슬라이드 초안), 선택 G 트랙 |
 | P5 | 11-22 고정 | 6.4절 |
 
 일정: V3 11-09–13, 동결 11-13–14(최종 기한 11-21), P4 ~12-01, P6-prep 11-15–21, P5 11-22, V5 11-22–23, P6 11-23–29, G 트랙 go/no-go 11-24, P7 11-30–12-06, V7 12-04·12-05, 데모 12-07.
@@ -141,7 +142,7 @@
 
 ### 6.4 P5와 V5
 
-- 11-22에 한 번만 실행해요: `.conda-inference/bin/python scripts/p5_final_eval.py --suite final --release configs/release/release_v1.json`
+- 11-22에 한 번만 실행해요: `bash scripts/p5_run_once.sh --i-understand-this-runs-once`. 이 스크립트가 demo_check → P5 → V5(독립 재계산) → P6 보고서(`docs/reports/40_FINAL_RESULTS.md`)를 차례로 실행하고, `runs/p5/final_run.log`를 남겨요. 트리가 깨끗해야 하고, `runs/p5/final`이 이미 있으면 거부해요.
 - 직후 V5를 해요.
   1. `v3_independent_check.py --suite final`이 일치해야 해요.
   2. `runs/p5/final/report.json`의 sha256을 `40_FINAL_RESULTS.md`에 기록해요.
