@@ -29,3 +29,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_gate_zero_support.py -v
       - name: Check saved-output consensus probe
         run: python3 -B -S -m unittest discover -s tests -p test_saved_zero_consensus.py -v
+      - name: Check frozen consensus validation and pre-label seal
+        run: python3 -B -S -m unittest discover -s tests -p test_consensus_validation.py -v

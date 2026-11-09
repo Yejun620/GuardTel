@@ -9,7 +9,12 @@ The [saved-output consensus probe](SAVED_ZERO_CONSENSUS_RESULTS.md) now reaches
 52.2% calibration coverage with21.3% serious error among answers. This adaptive
 development result uses two additional saved synthetic outputs, not fresh
 checkpoint inference, and leaves all prior gates/results unchanged. It is not
-the default serving policy or a new validation/final result.
+the default serving policy. A separate
+[frozen-rule validation extension](SAVED_CONSENSUS_VALIDATION_RESULTS.md) now
+answers99/180 validation queries (55.0%) with28/99 serious errors (28.3%),
+versus v1’s59.4% coverage and31.8% serious-error rate. Both fixed descriptive
+criteria pass. This is previously inspected development-validation, not a final
+test; no rule was refitted and the96-query final remains unscored.
 The original sharing-branch/pending-merge instructions below are historical.
 
 ## First five minutes

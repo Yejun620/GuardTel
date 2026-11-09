@@ -21,6 +21,8 @@ Read [protocol](GATE_CALIBRATION_PROTOCOL.md) before
 | Saved-policy adapter enforcing model/budget metadata | `src/guardtel/gate_policy.py` |
 | Fixed saved-output zero-consensus signal | `src/guardtel/saved_zero_consensus.py` |
 | Guarded auxiliary feature extraction | `scripts/collect_saved_zero_support.py` |
+| Frozen-rule validation wrapper and guarded worker | `src/guardtel/consensus_validation.py`, `scripts/collect_consensus_validation.py` |
+| One development-validation comparison and pre-label decision seal | `scripts/validate_saved_zero_consensus.py` |
 | New unit/leakage/selection tests | `tests/test_gate_calibration.py` |
 
 The saved-policy adapter was added after the development run; it calls the
@@ -178,12 +180,28 @@ artifact budgets differ, so no superiority at matched coverage/cost or new
 generalization result is established. It uses an extra40k saved synthetic
 records (1,170,534 CSV bytes), not additional fresh VAE samples.
 
-Preserve all three studies. The candidate is a calibration-only feasibility
-probe and is not the default serving gate. The next evaluation decision should
-freeze this exact candidate and declare how to assess it on further development
-data, without more threshold searches on these calibration results. The already
-inspected validation set is development evidence, not a fresh final. A final
-release still needs its own complete freeze and explicit final authorization.
+The exact candidate has now completed one separate
+[development-validation comparison](SAVED_CONSENSUS_VALIDATION_RESULTS.md),
+under a new protocol with both criteria fixed before execution. All baseline
+and candidate decisions were saved and hash-sealed before label values were
+parsed. Its original decision function and calibration parameters are unchanged;
+the earlier calibration-only study remains sealed with its original scope.
+
+Validation v1 reproduces exactly:107/180 answers (59.4%),34/107 serious errors
+(31.8%). Consensus answers99/180 (55.0%), with28/99 serious errors (28.3%).
+It removes six serious errors and two exact correct zeros. Both descriptive
+criteria pass: coverage >=50% and serious-error rate below v1. Fifteen serious
+primary-zero answers still survive model agreement. MEAN remains4/8 serious,
+so the pooled rate does not imply reliability for every aggregate. This is a
+comparison at different achieved coverages and costs, not a matched comparison.
+
+Preserve all studies and the frozen candidate. The validation queries were
+already inspected earlier, so this remains development evidence and is not a
+new untouched test. There was no rule/threshold reselection or default serving
+policy promotion. Next work should focus on the API/artifact boundary and an
+honest consolidated handoff, without further tuning these scored queries.
+A final release still needs its own complete freeze and explicit final
+authorization; the96-query final stays unscored.
 Only the seed42 weights are installed; saved seed43/44 CSVs cannot provide fresh
 cross-checkpoint inference. Obtain the compatible weights/manifests first.
 Integrate with the team serving API. Freeze the complete release and gate
