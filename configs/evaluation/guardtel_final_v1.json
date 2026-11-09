@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "study": "guardtel_consensus_96_final_v1",
+  "scope": "Nonprivate single-primary-model retained-archive final; offline evaluator, not an HTTP release",
+  "suite_sha256": "5b61f84e8e708395482a04a1603590d7b645d306a7673fcf4ebc1628af8f8941",
+  "suite_manifest_sha256": "8d3d335c47557eca33646e3d087f47c2363df0aceccdc36c7e9599cd326cd8a5",
+  "query_count": 96,
+  "reference_rows": 20000,
+  "reference_sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+  "bundle_artifact_version": "guardtel-dev-consensus-5c10d3f5a60c77e10111",
+  "primary_training_seed": 42,
+  "auxiliary_training_seeds": [
+    43,
+    44
+  ],
+  "inference_seeds": [
+    2104729,
+    2130363,
+    2155921,
+    2181081,
+    2206369
+  ],
+  "rows_per_seed": 4096,
+  "rule": "saved_output_zero_consensus_probe_v1",
+  "base_policy": {
+    "name": "combined",
+    "min_support": 0,
+    "max_relative_se": 0.02
+  },
+  "source_parameters_sha256": "6909f8e7765362bb50e60a11477765865155cc21b7a5bab9aa67e4a6014a32f1",
+  "coverage_targets": [
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    1.0
+  ],
+  "minimum_candidate_coverage": 0.5,
+  "serious_error_threshold": 0.5,
+  "stabilized_error_floor": 1,
+  "support_bins": [
+    "0",
+    "1-9",
+    "10-99",
+    "100+"
+  ],
+  "training_seed_repetition": false,
+  "privacy_guarantee_claimed": false,
+  "reruns_allowed": false
+}
