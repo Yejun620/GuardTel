@@ -19,6 +19,8 @@ Read [protocol](GATE_CALIBRATION_PROTOCOL.md) before
 | Per-query Answer/Abstain policies | `src/guardtel/gating.py` |
 | Calibration fit, fixed-policy validation and matched batch quotas | `src/guardtel/calibration.py` |
 | Saved-policy adapter enforcing model/budget metadata | `src/guardtel/gate_policy.py` |
+| Fixed saved-output zero-consensus signal | `src/guardtel/saved_zero_consensus.py` |
+| Guarded auxiliary feature extraction | `scripts/collect_saved_zero_support.py` |
 | New unit/leakage/selection tests | `tests/test_gate_calibration.py` |
 
 The saved-policy adapter was added after the development run; it calls the
@@ -159,10 +161,29 @@ calibration_features = json.load(open('runs/guardtel_calibration/fresh_v1/calibr
 decisions_v2 = apply_zero_support_policy(calibration_features, parameters_v2)
 ```
 
-Before another development study, state the required coverage and identify a
-stronger reliability signal or an alternative answer source for the abstained
-groups. Preserve both versions; do not tune the current results further.
-Replicate across additional trained checkpoints if available.
+The next [saved-output consensus feasibility probe](SAVED_ZERO_CONSENSUS_RESULTS.md)
+is also complete. Its protocol fixed >=50% coverage and lower answered serious
+error than v1 as descriptive development criteria. The sole new rule accepts
+a primary-zero answer only when the full saved nonprivate seed43 and44 outputs
+also contain no matching records. All other v1 decisions and thresholds stay
+unchanged. A guarded worker reads only the two synthetic CSVs and public config;
+it does not read the offline labels in their source bundle.
+
+The candidate answers94/180 queries (52.2%) with20/94 serious errors (21.3%).
+Compared with v1, it removes eight serious errors and two exact correct zeros.
+Compared with v2, it recovers60 answers, including46 exact correct zeros and14
+serious errors. Those14 shared misses show that model agreement does not prove
+accuracy. Both fixed descriptive criteria are met, but achieved coverage and
+artifact budgets differ, so no superiority at matched coverage/cost or new
+generalization result is established. It uses an extra40k saved synthetic
+records (1,170,534 CSV bytes), not additional fresh VAE samples.
+
+Preserve all three studies. The candidate is a calibration-only feasibility
+probe and is not the default serving gate. The next evaluation decision should
+freeze this exact candidate and declare how to assess it on further development
+data, without more threshold searches on these calibration results. The already
+inspected validation set is development evidence, not a fresh final. A final
+release still needs its own complete freeze and explicit final authorization.
 Only the seed42 weights are installed; saved seed43/44 CSVs cannot provide fresh
 cross-checkpoint inference. Obtain the compatible weights/manifests first.
 Integrate with the team serving API. Freeze the complete release and gate

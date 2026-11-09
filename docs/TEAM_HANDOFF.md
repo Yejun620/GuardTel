@@ -5,6 +5,11 @@ The separate `codex/bilol-guardtel-calibration` branch adds the
 [development gate pipeline](GATE_CALIBRATION.md) and
 [first development results](GATE_CALIBRATION_RESULTS.md). It uses one nonprivate
 checkpoint; the96-query final and native-DP certification remain unfinished.
+The [saved-output consensus probe](SAVED_ZERO_CONSENSUS_RESULTS.md) now reaches
+52.2% calibration coverage with21.3% serious error among answers. This adaptive
+development result uses two additional saved synthetic outputs, not fresh
+checkpoint inference, and leaves all prior gates/results unchanged. It is not
+the default serving policy or a new validation/final result.
 The original sharing-branch/pending-merge instructions below are historical.
 
 ## First five minutes
