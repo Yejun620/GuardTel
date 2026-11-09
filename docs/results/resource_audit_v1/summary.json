@@ -1,0 +1,309 @@
+{
+  "startup_to_health": {
+    "n": 3,
+    "minimum_seconds": 0.2033619589637965,
+    "median_seconds": 0.20397854200564325,
+    "p95_seconds": 0.2063791670370847,
+    "maximum_seconds": 0.2063791670370847
+  },
+  "first_calibration_request": {
+    "n": 3,
+    "minimum_seconds": 6.010948583018035,
+    "median_seconds": 6.021676833042875,
+    "p95_seconds": 7.510767749976367,
+    "maximum_seconds": 7.510767749976367
+  },
+  "first_validation_role_request": {
+    "n": 3,
+    "minimum_seconds": 3.105238666990772,
+    "median_seconds": 3.1318163339747116,
+    "p95_seconds": 3.1530682500451803,
+    "maximum_seconds": 3.1530682500451803
+  },
+  "warm_all": {
+    "n": 135,
+    "minimum_seconds": 0.08727104205172509,
+    "median_seconds": 0.09111754200421274,
+    "p95_seconds": 0.09410779201425612,
+    "maximum_seconds": 0.09805783303454518
+  },
+  "warm_by_aggregate_arity": {
+    "count;arity=1": {
+      "n": 15,
+      "minimum_seconds": 0.08981575001962483,
+      "median_seconds": 0.0911376669537276,
+      "p95_seconds": 0.09490087500307709,
+      "maximum_seconds": 0.09490087500307709
+    },
+    "sum;arity=1": {
+      "n": 15,
+      "minimum_seconds": 0.09035329101607203,
+      "median_seconds": 0.09111754200421274,
+      "p95_seconds": 0.09371679206378758,
+      "maximum_seconds": 0.09371679206378758
+    },
+    "mean;arity=1": {
+      "n": 15,
+      "minimum_seconds": 0.08727104205172509,
+      "median_seconds": 0.08808474999386817,
+      "p95_seconds": 0.09032495797146112,
+      "maximum_seconds": 0.09032495797146112
+    },
+    "count;arity=2": {
+      "n": 15,
+      "minimum_seconds": 0.09003670804668218,
+      "median_seconds": 0.09110362501814961,
+      "p95_seconds": 0.09714408393483609,
+      "maximum_seconds": 0.09714408393483609
+    },
+    "sum;arity=2": {
+      "n": 15,
+      "minimum_seconds": 0.09054533299058676,
+      "median_seconds": 0.09197212499566376,
+      "p95_seconds": 0.09370774996932596,
+      "maximum_seconds": 0.09370774996932596
+    },
+    "mean;arity=2": {
+      "n": 15,
+      "minimum_seconds": 0.09058025002013892,
+      "median_seconds": 0.09182454203255475,
+      "p95_seconds": 0.09526049997657537,
+      "maximum_seconds": 0.09526049997657537
+    },
+    "count;arity=3": {
+      "n": 15,
+      "minimum_seconds": 0.0903222500346601,
+      "median_seconds": 0.09148529206868261,
+      "p95_seconds": 0.09429237502627075,
+      "maximum_seconds": 0.09429237502627075
+    },
+    "sum;arity=3": {
+      "n": 15,
+      "minimum_seconds": 0.08994229207746685,
+      "median_seconds": 0.09106224996503443,
+      "p95_seconds": 0.09410779201425612,
+      "maximum_seconds": 0.09410779201425612
+    },
+    "mean;arity=3": {
+      "n": 15,
+      "minimum_seconds": 0.08982429094612598,
+      "median_seconds": 0.09109087497927248,
+      "p95_seconds": 0.09805783303454518,
+      "maximum_seconds": 0.09805783303454518
+    }
+  },
+  "process_peak_rss_bytes": [
+    608681984,
+    612990976,
+    612728832
+  ],
+  "process_tree_peak_summed_rss_bytes": [
+    608681984,
+    612990976,
+    612728832
+  ],
+  "artifact_version": "guardtel-dev-consensus-5c10d3f5a60c77e10111",
+  "process_repetitions": 3,
+  "warm_requests": 135,
+  "bundle_bytes": 44395977,
+  "bundle_storage_components": {
+    "artifacts/model/": 42858364,
+    "artifacts/auxiliary/": 1170534,
+    "code_configs_docs_manifest": 367079
+  },
+  "environment_prefix": {
+    "regular_file_paths": 42627,
+    "logical_regular_path_bytes": 1156884874,
+    "unique_regular_inodes": 42627,
+    "unique_inode_content_bytes": 1156884874,
+    "unique_inode_allocated_bytes": 1261789184,
+    "symlinks_not_followed": 1135
+  },
+  "hardware": {
+    "logical_cpus": 10,
+    "physical_cpus": 10,
+    "system_ram_bytes": 17179869184
+  },
+  "runtime": {
+    "python": "3.12.16 (main, Oct 26 2026, 11:31:43) [Clang 21.1.8 ]",
+    "executable": "/tmp/guardtel-calibration-runtime/bin/python",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "packages": {
+      "DataSynthesizer": "0.1.13",
+      "Faker": "40.44.0",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.4",
+      "PyYAML": "6.0.3",
+      "annoy": "1.17.3",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "click": "8.5.1",
+      "cloudpickle": "3.1.2",
+      "contourpy": "1.3.3",
+      "cycler": "0.12.1",
+      "dask": "2024.12.1",
+      "dask-expr": "1.1.21",
+      "dask-glm": "0.4.0",
+      "dask-ml": "2024.4.4",
+      "dask-pytorch-ddp": "0.2.2",
+      "distributed": "2024.12.1",
+      "filelock": "4.2.9",
+      "fonttools": "4.68.0",
+      "fsspec": "2026.9.0",
+      "gensim": "4.3.2",
+      "idna": "3.20",
+      "joblib": "1.6.0",
+      "jsonpatch": "1.44",
+      "jsonpointer": "3.10",
+      "kiwisolver": "1.5.1",
+      "llvmlite": "0.43.0",
+      "locket": "1.0.0",
+      "matplotlib": "3.10.0",
+      "mpmath": "1.3.0",
+      "msgpack": "1.2.4",
+      "multipledispatch": "1.0.0",
+      "networkx": "3.7",
+      "numba": "0.60.0",
+      "numpy": "1.26.4",
+      "opacus": "1.5.2",
+      "opt_einsum": "3.4.0",
+      "packaging": "26.3",
+      "pandas": "2.2.3",
+      "partd": "1.4.2",
+      "pillow": "13.0.0",
+      "pip": "26.2.2",
+      "psutil": "6.1.0",
+      "pyarrow": "18.1.0",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "rdt": "1.13.2",
+      "requests": "2.34.2",
+      "scikit-learn": "1.5.2",
+      "scipy": "1.12.0",
+      "seaborn": "0.13.2",
+      "setuptools": "75.6.0",
+      "six": "1.17.0",
+      "smart_open": "9.0.2",
+      "sortedcontainers": "2.4.0",
+      "sparse": "0.19.3",
+      "sympy": "1.13.1",
+      "tblib": "3.2.2",
+      "threadpoolctl": "3.7.0",
+      "toolz": "1.2.0",
+      "torch": "2.5.1",
+      "tornado": "6.6",
+      "tqdm": "4.67.1",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0",
+      "visdom": "0.2.4",
+      "websocket-client": "1.9.2",
+      "wheel": "0.45.1",
+      "wrapt": "2.5.2",
+      "zict": "3.0.0"
+    }
+  },
+  "source_hashes": {
+    "docs/RESOURCE_AUDIT_PROTOCOL.md": "beda28fcd92d61b31e5aee0111fd181533ae116480a29b973db348a782784754",
+    "src/guardtel/resource_audit.py": "51ddb30f46e30bb0965c14b5ca9e799f8c9a4ed060012a021cf92beb7dba77f4",
+    "scripts/benchmark_serving_resources.py": "156ffb1cf0bcbc75b3fbbb034ec3de9a9cd7d9093d5095318165092cd23f6a7a"
+  },
+  "final_queries_evaluated": false,
+  "no_oracle_scoring": true,
+  "thresholds_changed": false,
+  "rss_units": "bytes, sampled process resident set; process-tree sum may double-count shared pages",
+  "per_process": [
+    {
+      "process": 1,
+      "startup_seconds": 0.2063791670370847,
+      "first_calibration_seconds": 7.510767749976367,
+      "first_validation_seconds": 3.105238666990772,
+      "warm": {
+        "n": 45,
+        "minimum_seconds": 0.08759020804427564,
+        "median_seconds": 0.09070625004824251,
+        "p95_seconds": 0.09306450001895428,
+        "maximum_seconds": 0.09526049997657537
+      },
+      "peak_main_rss_bytes": 608681984,
+      "peak_tree_rss_bytes": 608681984,
+      "memory_samples": 561,
+      "maximum_sample_gap_seconds": 0.03231404104735702,
+      "maximum_process_count": 1,
+      "phase_peak_rss_bytes": {
+        "startup": 67076096,
+        "warm_calibration": 595312640,
+        "untimed_warmup": 595312640,
+        "first_validation_request": 608681984,
+        "first_calibration_request": 595312640,
+        "idle_both_caches": 608681984
+      },
+      "server_stopped": true
+    },
+    {
+      "process": 2,
+      "startup_seconds": 0.2033619589637965,
+      "first_calibration_seconds": 6.010948583018035,
+      "first_validation_seconds": 3.1318163339747116,
+      "warm": {
+        "n": 45,
+        "minimum_seconds": 0.08727104205172509,
+        "median_seconds": 0.09127287496812642,
+        "p95_seconds": 0.09490087500307709,
+        "maximum_seconds": 0.09714408393483609
+      },
+      "peak_main_rss_bytes": 612990976,
+      "peak_tree_rss_bytes": 612990976,
+      "memory_samples": 510,
+      "maximum_sample_gap_seconds": 0.03395025001373142,
+      "maximum_process_count": 1,
+      "phase_peak_rss_bytes": {
+        "startup": 67829760,
+        "warm_calibration": 605011968,
+        "untimed_warmup": 605028352,
+        "first_validation_request": 612990976,
+        "first_calibration_request": 605028352,
+        "idle_both_caches": 612990976
+      },
+      "server_stopped": true
+    },
+    {
+      "process": 3,
+      "startup_seconds": 0.20397854200564325,
+      "first_calibration_seconds": 6.021676833042875,
+      "first_validation_seconds": 3.1530682500451803,
+      "warm": {
+        "n": 45,
+        "minimum_seconds": 0.08786929200869054,
+        "median_seconds": 0.09153408405836672,
+        "p95_seconds": 0.09410779201425612,
+        "maximum_seconds": 0.09805783303454518
+      },
+      "peak_main_rss_bytes": 612728832,
+      "peak_tree_rss_bytes": 612728832,
+      "memory_samples": 513,
+      "maximum_sample_gap_seconds": 0.03286070900503546,
+      "maximum_process_count": 1,
+      "phase_peak_rss_bytes": {
+        "startup": 68354048,
+        "warm_calibration": 598540288,
+        "untimed_warmup": 598392832,
+        "first_validation_request": 612728832,
+        "first_calibration_request": 598343680,
+        "idle_both_caches": 612728832
+      },
+      "server_stopped": true
+    }
+  ],
+  "source_plan_sha256": "7998ecacb1b49e2c74e54da92472fe59151d73b8ec780e3bb6f0838bf7a7d394",
+  "source_seal_sha256": "a8288f07ad1cd4ccf171b758cd830c6b881b08d7b6fd78ec2e744a16a6855ba9",
+  "rss_definition_source": "https://raw.githubusercontent.com/giampaolo/psutil/release-6.1.0/psutil/__init__.py",
+  "exporter_sha256": "35474aedc38d79a45183fc6b1989da76260099ba84447e3252db2110ef910ff0",
+  "outputs": {
+    "docs/RESOURCE_AUDIT_RESULTS.md": "592fad47d621d646605f586ed7e690da8c1bb3d1aaa80a90c3d552d9e0dd5472",
+    "docs/results/resource_audit_v1/costs.png": "3c20285d6acf60e1a44aafcaede1a047866a0604476404494057d63ec237dc98",
+    "docs/results/resource_audit_v1/costs.svg": "5dce2ca0a8d8fb1e7857605d033315509c6a62a447a838f7fb096c93037ff06e"
+  }
+}
