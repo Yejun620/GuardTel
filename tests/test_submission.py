@@ -32,10 +32,15 @@ class SubmissionTests(unittest.TestCase):
     def test_paths_deny_traversal_secrets_raw_runs_and_new_truths(self):
         for name in ('../escape','/absolute','source/a/../b','source/.env','source/.git/config',
                      'source/data/raw.csv','source/runs/final/result.json','source/research/report.md',
-                     'source/final_truth.json','serving/final_truth.json','source/id_ed25519','source/key.pem'):
+                     'source/final_truth.json','serving/final_truth.json','source/id_ed25519','source/key.pem',
+                     'serving/data/raw.csv','serving/external/PrvTel/prvtel/data/raw.csv',
+                     'serving/external/PrvTel/prvtel/data/preprocessing.py/raw.csv'):
             with self.assertRaises(ValueError,msg=name):admitted_path(name)
         for name in ('source/data/.gitkeep','source/runs/.gitkeep',
-                     'source/examples/development_evaluation/development_truth.json','serving/src/a.py'):
+                     'source/examples/development_evaluation/development_truth.json','serving/src/a.py',
+                     'serving/external/PrvTel/prvtel/data/preprocessing.py',
+                     'serving/external/PrvTel/prvtel/data/dataloaders.py',
+                     'serving/external/PrvTel/prvtel/data/big_data_transforms.py'):
             admitted_path(name)
 
     def test_manifest_verifies_then_rejects_file_tampering(self):

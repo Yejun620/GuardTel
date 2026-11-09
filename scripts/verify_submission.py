@@ -19,7 +19,11 @@ def admitted_path(name):
             raise ValueError('Private raw/run/research payload is forbidden')
         if p.name.endswith('_truth.json') and name!='source/examples/development_evaluation/development_truth.json':
             raise ValueError('New offline oracle labels are forbidden')
-    if p.parts[0]=='serving' and (p.name.endswith('_truth.json') or any(part in ('data','runs','research') for part in p.parts[1:])):
+    serving_data_modules={
+        'serving/external/PrvTel/prvtel/data/'+module
+        for module in ('preprocessing.py','dataloaders.py','big_data_transforms.py')}
+    if p.parts[0]=='serving' and (p.name.endswith('_truth.json') or
+            any(part in ('data','runs','research') for part in p.parts[1:]) and name not in serving_data_modules):
         raise ValueError('Serving raw/offline payload is forbidden')
     if p.name in ('id_rsa','id_ed25519','credentials') or p.suffix in ('.pem','.key'):raise ValueError('Credential payload is forbidden')
 
