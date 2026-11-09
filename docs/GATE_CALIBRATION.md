@@ -138,9 +138,31 @@ answers. The five-batch zero dispersion accepts these missing groups. Five of
 the22 have at least100 matching reference rows; rare sampling misses alone do
 not explain the whole pattern. This is an empirical diagnosis, not a bias bound.
 
-Design any further calibration changes in a separately versioned development
-study, report the coverage cost of abstaining on zero synthetic support, and
-replicate across additional trained checkpoints if available.
+The separate [zero-support gate v2 ablation](ZERO_SUPPORT_GATE_V2_RESULTS.md)
+is complete. It keeps the v1 thresholds and additionally abstains on zero total
+synthetic support. On the same calibration queries, it removes22 serious errors
+and48 exact correct zero answers. Coverage falls from104/180 (57.8%) to34/180
+(18.9%); serious errors among answered queries fall from28/104 (26.9%) to6/34
+(17.6%). It misses the original50% coverage target. The two remaining SUM
+answers are both serious errors, so the aggregate rate must not be read as
+uniform improvement across query types. This is adaptive calibration evidence,
+not new validation or final evidence. V1 remains the frozen baseline.
+
+The optional serving adapter takes only the existing synthetic feature payload
+and separately versioned parameters:
+
+```python
+from guardtel.zero_support_gate import apply_zero_support_policy
+
+parameters_v2 = json.load(open('runs/guardtel_calibration/zero_support_v2/gate_parameters_v2.json'))
+calibration_features = json.load(open('runs/guardtel_calibration/fresh_v1/calibration_features.json'))
+decisions_v2 = apply_zero_support_policy(calibration_features, parameters_v2)
+```
+
+Before another development study, state the required coverage and identify a
+stronger reliability signal or an alternative answer source for the abstained
+groups. Preserve both versions; do not tune the current results further.
+Replicate across additional trained checkpoints if available.
 Only the seed42 weights are installed; saved seed43/44 CSVs cannot provide fresh
 cross-checkpoint inference. Obtain the compatible weights/manifests first.
 Integrate with the team serving API. Freeze the complete release and gate

@@ -1,0 +1,329 @@
+{
+  "role": "calibration",
+  "rule": "zero_synthetic_support_abstention_v2",
+  "post_hoc": true,
+  "calibration_labels_previously_inspected": true,
+  "base_policy": {
+    "name": "combined",
+    "min_support": 0,
+    "max_relative_se": 0.02
+  },
+  "threshold_refitting": false,
+  "validation_evaluated": false,
+  "final_queries_evaluated": false,
+  "new_sampling": false,
+  "privacy_guarantee_claimed": false,
+  "answer_all": {
+    "total_queries": 180,
+    "answered": 150,
+    "coverage": 0.8333333333333334,
+    "serious_answered": 60,
+    "serious_error_rate": 0.4,
+    "mean_stabilized_relative_error": 40.60817941771583,
+    "mean_relative_error_nonzero_truth": 64.50388086816838,
+    "mae_by_aggregate": {
+      "count": 756.6015625,
+      "sum": 11019942.932421874,
+      "mean": 220756.13905036228
+    },
+    "normalized_count_mae": 0.037830078125,
+    "undefined_truth_queries": 24,
+    "undefined_estimate_queries": 30,
+    "answered_undefined_truth": 1,
+    "strata": {
+      "arity1": {
+        "total": 60,
+        "answered": 58,
+        "serious": 30
+      },
+      "support_100+": {
+        "total": 79,
+        "answered": 78,
+        "serious": 38
+      },
+      "count": {
+        "total": 60,
+        "answered": 60,
+        "serious": 23
+      },
+      "support_1-9": {
+        "total": 22,
+        "answered": 17,
+        "serious": 15
+      },
+      "support_0": {
+        "total": 73,
+        "answered": 50,
+        "serious": 2
+      },
+      "support_10-99": {
+        "total": 6,
+        "answered": 5,
+        "serious": 5
+      },
+      "sum": {
+        "total": 60,
+        "answered": 60,
+        "serious": 28
+      },
+      "mean": {
+        "total": 60,
+        "answered": 30,
+        "serious": 9
+      },
+      "arity2": {
+        "total": 60,
+        "answered": 47,
+        "serious": 18
+      },
+      "arity3": {
+        "total": 60,
+        "answered": 45,
+        "serious": 12
+      }
+    }
+  },
+  "baseline": {
+    "total_queries": 180,
+    "answered": 104,
+    "coverage": 0.5777777777777777,
+    "serious_answered": 28,
+    "serious_error_rate": 0.2692307692307692,
+    "mean_stabilized_relative_error": 4.541334649258071,
+    "mean_relative_error_nonzero_truth": 9.638751092302845,
+    "mae_by_aggregate": {
+      "count": 826.77234375,
+      "sum": 2549636.0525760134,
+      "mean": 208673.4694217216
+    },
+    "normalized_count_mae": 0.0413386171875,
+    "undefined_truth_queries": 24,
+    "undefined_estimate_queries": 30,
+    "answered_undefined_truth": 0,
+    "strata": {
+      "arity1": {
+        "total": 60,
+        "answered": 33,
+        "serious": 14
+      },
+      "support_100+": {
+        "total": 79,
+        "answered": 37,
+        "serious": 11
+      },
+      "count": {
+        "total": 60,
+        "answered": 50,
+        "serious": 17
+      },
+      "support_1-9": {
+        "total": 22,
+        "answered": 15,
+        "serious": 13
+      },
+      "support_0": {
+        "total": 73,
+        "answered": 48,
+        "serious": 0
+      },
+      "support_10-99": {
+        "total": 6,
+        "answered": 4,
+        "serious": 4
+      },
+      "sum": {
+        "total": 60,
+        "answered": 37,
+        "serious": 11
+      },
+      "mean": {
+        "total": 60,
+        "answered": 17,
+        "serious": 0
+      },
+      "arity2": {
+        "total": 60,
+        "answered": 33,
+        "serious": 9
+      },
+      "arity3": {
+        "total": 60,
+        "answered": 38,
+        "serious": 5
+      }
+    }
+  },
+  "zero_support_v2": {
+    "total_queries": 180,
+    "answered": 34,
+    "coverage": 0.18888888888888888,
+    "serious_answered": 6,
+    "serious_error_rate": 0.17647058823529413,
+    "mean_stabilized_relative_error": 13.2440824565541,
+    "mean_relative_error_nonzero_truth": 16.677733463808867,
+    "mae_by_aggregate": {
+      "count": 2511.8411458333335,
+      "sum": 36900140.47265625,
+      "mean": 208673.4694217216
+    },
+    "normalized_count_mae": 0.12559205729166667,
+    "undefined_truth_queries": 24,
+    "undefined_estimate_queries": 30,
+    "answered_undefined_truth": 0,
+    "strata": {
+      "arity1": {
+        "total": 60,
+        "answered": 20,
+        "serious": 4
+      },
+      "support_100+": {
+        "total": 79,
+        "answered": 32,
+        "serious": 6
+      },
+      "count": {
+        "total": 60,
+        "answered": 15,
+        "serious": 4
+      },
+      "support_1-9": {
+        "total": 22,
+        "answered": 2,
+        "serious": 0
+      },
+      "support_0": {
+        "total": 73,
+        "answered": 0,
+        "serious": 0
+      },
+      "support_10-99": {
+        "total": 6,
+        "answered": 0,
+        "serious": 0
+      },
+      "sum": {
+        "total": 60,
+        "answered": 2,
+        "serious": 2
+      },
+      "mean": {
+        "total": 60,
+        "answered": 17,
+        "serious": 0
+      },
+      "arity2": {
+        "total": 60,
+        "answered": 10,
+        "serious": 1
+      },
+      "arity3": {
+        "total": 60,
+        "answered": 4,
+        "serious": 1
+      }
+    }
+  },
+  "removed_answers": {
+    "total": 70,
+    "serious": 22,
+    "within_tolerance": 48,
+    "exact_correct_zeros": 48,
+    "metrics": {
+      "total_queries": 180,
+      "answered": 70,
+      "coverage": 0.3888888888888889,
+      "serious_answered": 22,
+      "serious_error_rate": 0.3142857142857143,
+      "mean_stabilized_relative_error": 0.3142857142857143,
+      "mean_relative_error_nonzero_truth": 1.0,
+      "mae_by_aggregate": {
+        "count": 104.6,
+        "sum": 586750.0857142857,
+        "mean": null
+      },
+      "normalized_count_mae": 0.005229999999999999,
+      "undefined_truth_queries": 24,
+      "undefined_estimate_queries": 30,
+      "answered_undefined_truth": 0,
+      "strata": {
+        "arity1": {
+          "total": 60,
+          "answered": 13,
+          "serious": 10
+        },
+        "support_100+": {
+          "total": 79,
+          "answered": 5,
+          "serious": 5
+        },
+        "count": {
+          "total": 60,
+          "answered": 35,
+          "serious": 13
+        },
+        "support_1-9": {
+          "total": 22,
+          "answered": 13,
+          "serious": 13
+        },
+        "support_0": {
+          "total": 73,
+          "answered": 48,
+          "serious": 0
+        },
+        "support_10-99": {
+          "total": 6,
+          "answered": 4,
+          "serious": 4
+        },
+        "sum": {
+          "total": 60,
+          "answered": 35,
+          "serious": 9
+        },
+        "mean": {
+          "total": 60,
+          "answered": 0,
+          "serious": 0
+        },
+        "arity2": {
+          "total": 60,
+          "answered": 23,
+          "serious": 8
+        },
+        "arity3": {
+          "total": 60,
+          "answered": 34,
+          "serious": 4
+        }
+      }
+    }
+  },
+  "changes": {
+    "coverage_percentage_points": -38.888888888888886,
+    "serious_error_rate_percentage_points": -9.276018099547509,
+    "serious_errors_avoided": 22,
+    "within_tolerance_answers_lost": 48
+  },
+  "reaches_original_50_percent_calibration_target": false,
+  "model_artifact_version": "native_nonprivate_seed42_v1",
+  "source_hashes": {
+    "docs/ZERO_SUPPORT_GATE_V2_PROTOCOL.md": "09ed7899b0d5f02ddd60f3c365e33d7145a934305c5b112b6a702a3be7ad935f",
+    "src/guardtel/zero_support_gate.py": "65fd927a215eb14c3281c4ca56e16994b7b6ff45e9136ad1ff54c2355bbaf360",
+    "src/guardtel/gate_policy.py": "18b13f4f33259c610bb09468e8f0cf86a3d0b194b9c387b64b6d59559af6c25a",
+    "scripts/analyze_gate_failures.py": "afbd92222c65fa36268e68fc034d8a78b230e9d1461e8cc736329cd0aec23538",
+    "scripts/evaluate_zero_support_gate.py": "01d2d02908ab8ba695430409945aff18c749c2a302f485220c9fd4675535169e",
+    "runs/guardtel_calibration/fresh_v1/plan.json": "ce65006b6767099a1590e94e07972086cbc3f1b342bc4812406a2bc638a28a06",
+    "runs/guardtel_calibration/fresh_v1/seal.json": "e177bc479883d59306a201a397711da02963371cf97a8bbc020ce0b169bcf6a0",
+    "runs/guardtel_calibration/fresh_v1/fitted.json": "bcfb0cfe3586bbb83fd3a4431e184186baf131854d683ee9c305d67add218bac",
+    "runs/guardtel_calibration/fresh_v1/gate_parameters.json": "1f9cc4bd73efc3f8068c611c193cf94fb77254438c9d0e126b885acd4e590c32",
+    "runs/guardtel_calibration/fresh_v1/calibration_features.json": "aba4bf5b1fceb2d5d8fabae6e72158c9cf72db2c60d8412902009fa9b3f3199b",
+    "runs/guardtel_calibration/oracle_v1/manifest.json": "f50784ea4c8f6825c1b408fce076b63f513888d2b1bc0b5392fdf2ec11866a3d",
+    "runs/guardtel_calibration/oracle_v1/calibration_truth.json": "4abc278976f70bb0ec725932443f3bc608752332392d94db0b7a09becd367271",
+    "configs/evaluation/calibration_v1/calibration.json": "b2a68c52f8a3f60dc817b315eed6fb3ace24134a2b8a26ba362089d7c5e70114"
+  },
+  "run_seal_sha256": "647098dfb72370ba6614cddeaf5186ba2709103e9a2b3d98ca06d21e92cf80af",
+  "outputs": {
+    "docs/ZERO_SUPPORT_GATE_V2_RESULTS.md": "f86ffb0096a23ea8daad5873261b9864fb13e32f6a94c1e10ec4a4aaf126eba0"
+  }
+}

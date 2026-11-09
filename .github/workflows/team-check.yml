@@ -25,3 +25,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_gate_calibration.py -v
       - name: Check calibration-only failure diagnostics
         run: python3 -B -S -m unittest discover -s tests -p test_gate_failure_analysis.py -v
+      - name: Check zero-support gate ablation
+        run: python3 -B -S -m unittest discover -s tests -p test_gate_zero_support.py -v
