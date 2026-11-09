@@ -1,5 +1,12 @@
 # GuardTel team handoff
 
+November9 update: main already includes the merged model/inference handoff.
+The separate `codex/bilol-guardtel-calibration` branch adds the
+[development gate pipeline](GATE_CALIBRATION.md) and
+[first development results](GATE_CALIBRATION_RESULTS.md). It uses one nonprivate
+checkpoint; the96-query final and native-DP certification remain unfinished.
+The original sharing-branch/pending-merge instructions below are historical.
+
 ## First five minutes
 
 Before the handoff PR is merged, clone the sharing branch below. This provides the current code even while `main` still points to the initial workspace.

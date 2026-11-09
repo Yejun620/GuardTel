@@ -1,5 +1,14 @@
 # Development and final archive-query evaluation
 
+November9 development extension: [GATE_CALIBRATION_PROTOCOL.md](GATE_CALIBRATION_PROTOCOL.md)
+and [GATE_CALIBRATION.md](GATE_CALIBRATION.md) describe360 additional development
+queries and the first calibration/validation pipeline. The original96 final
+definitions and their hashes are unchanged and remain unscored. The extension
+reads the public catalogue solely to exclude reserved canonical identities;
+its oracle evaluates only the separately generated development definitions.
+The earlier gate-future statements below record the original main-stage status;
+the extension implements a development prototype, not a frozen final release.
+
 The project summarizes a retained network-telemetry archive. Comparing synthetic
 answers to the same archive used for model training is valid for this task.
 The held-out unit in this protocol is **query identity**, not a previously unseen

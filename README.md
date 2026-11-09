@@ -2,6 +2,17 @@
 
 CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a lightweight **Answer / Abstain** gate can reduce serious query errors from a retained PrvTel telemetry generator when serving cannot read raw records.
 
+## GuardTel calibration development — November 9
+
+The separate `codex/bilol-guardtel-calibration` branch adds a development-only
+Answer/Abstain pipeline:360 public queries, an exact offline oracle, fresh-model
+sampling features, calibrated support/variance/combined rules and coverage/error
+reporting. Read [the runbook](docs/GATE_CALIBRATION.md),
+[protocol](docs/GATE_CALIBRATION_PROTOCOL.md) and
+[first development results](docs/GATE_CALIBRATION_RESULTS.md).
+The original96 final queries remain unscored. The new result represents one
+nonprivate seed42 checkpoint and is not a final performance or DP claim.
+
 ## Run the trained model
 
 The trained seed42 model archive (33.3 MB) is included in this checkout. On Linux
@@ -9,23 +20,24 @@ or WSL2 with Miniforge/conda, setup installs both the CPU runtime and the verifi
 model; no release download or training is needed:
 
 ```bash
-git clone --recurse-submodules --branch yejun/prvtel-pilot https://github.com/Yejun620/GuardTel.git
+git clone --recurse-submodules https://github.com/Yejun620/GuardTel.git
 cd GuardTel
 bash scripts/setup_inference.sh
 conda activate "$PWD/.conda-inference"
 python scripts/sample_model.py --rows 2000 --out runs/demo/fresh.csv
 ```
 
-After the handoff PR is merged, the default `main` clone supports these commands.
+The merged `main` branch contains the inference handoff and bundled model.
 See [MODEL_INFERENCE.md](docs/MODEL_INFERENCE.md) for the serving API and
 [validation](docs/INFERENCE_VALIDATION.md) for tested scope.
 
 ## Clone and run your first experiments
 
-Until this handoff is merged into `main`, use the sharing branch `yejun/prvtel-pilot` shown below. The default `main` checkout does not yet contain these examples.
+The default `main` checkout contains these examples. Check out the separate
+calibration branch for the November9 development pipeline above.
 
 ```bash
-git clone --recurse-submodules --branch yejun/prvtel-pilot https://github.com/Yejun620/GuardTel.git
+git clone --recurse-submodules https://github.com/Yejun620/GuardTel.git
 cd GuardTel
 python3 scripts/team_demo.py
 python3 scripts/evaluate_saved_outputs.py
@@ -61,7 +73,9 @@ Each group also passed its two-epoch smoke. Checkpoint reload, finite decoded ou
 
 The native-core reference is an **NF-UNSW-NB15-v2 eight-field adaptation**, not the paper's identical NF-IoT dataset/schema or published numerical reproduction. **The native DP path remains unresolved; no certified DP guarantee is claimed.** The detached school-server queue has completed four of twelve reservations and is waiting for reviewed native-DP input. Later conditional jobs have not run. Queue snapshots in this repository are historical; they do not auto-start on a new clone.
 
-The learned-generator adapter and its pinned model bundle are included. The Answer/Abstain gate and final query evaluation remain future work. Final queries are frozen and unscored.
+The learned-generator adapter and its pinned model bundle are included. The
+development gate prototype is described above; the final model/gate release
+and final-query evaluation remain future work. Final queries are frozen and unscored.
 
 ## Full PrvTel environment and training
 

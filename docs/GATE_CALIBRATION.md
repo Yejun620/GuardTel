@@ -1,0 +1,142 @@
+# Development gate pipeline: runbook and handoff
+
+November9,2026. Branch: `codex/bilol-guardtel-calibration`, based on main
+`5e360e649dc3e1ce2d9ad10d96dd292f20428e57`. The published retention-study branch
+is unchanged. This work implements the next team GuardTel milestone.
+
+Read [protocol](GATE_CALIBRATION_PROTOCOL.md) before
+[development results](GATE_CALIBRATION_RESULTS.md).
+
+## What is implemented
+
+| Component | File |
+| --- | --- |
+| Strict numeric QuerySpec and shared COUNT/SUM/MEAN semantics | `src/guardtel/query_spec.py` |
+| Public development catalogue and checksum/family checks | `src/guardtel/calibration_workload.py` |
+| Separate exact development oracle | `src/guardtel/offline_oracle.py` |
+| Synthetic-only support and replicate-uncertainty features | `src/guardtel/gate_features.py` |
+| Feature-worker raw/truth read boundary | `src/guardtel/feature_boundary.py` |
+| Per-query Answer/Abstain policies | `src/guardtel/gating.py` |
+| Calibration fit, fixed-policy validation and matched batch quotas | `src/guardtel/calibration.py` |
+| Saved-policy adapter enforcing model/budget metadata | `src/guardtel/gate_policy.py` |
+| New unit/leakage/selection tests | `tests/test_gate_calibration.py` |
+
+The saved-policy adapter was added after the development run; it calls the
+unchanged decision rule and checks model/backend/public N, sampling seeds and
+budget before applying thresholds. Its decisions match the recorded fixed
+validation-policy answer counts. It does not refit, load truth or rescore queries.
+
+## First development observation
+
+Using fresh CPU samples from the fixed nonprivate seed42 checkpoint:
+
+- Answer-all produces defined estimates for141/180 validation queries (78.3%);
+  60/141 answered queries have serious errors (42.6%). Undefined estimates are
+  retained in the coverage denominator, not discarded from the workload.
+- At exactly50% batch coverage, support ranking answers90 queries with49 serious
+  errors (54.4%). Variance and combined ranking each answer90 with25 serious
+  errors (27.8%). These are offline feature-rank quotas, not per-query guarantees.
+- The fixed combined policy fitted for a50% calibration target selects minimum
+  support0 and relative-SE threshold.02, identical to variance-only. On validation
+  it answers107/180 (59.4%) with34/107 serious errors (31.8%). This is lower
+  achieved coverage than answer-all; it is not a matched-coverage comparison.
+- No additional benefit from the combined support rule is established. The
+  nonmonotonic quota curves also show that sampling uncertainty is not a model
+  correctness guarantee. No post-validation threshold or metric change was made.
+
+These results are development evidence for one training seed, not a final
+benchmark, multi-checkpoint result or certified private system. The original96
+final queries remain unscored. The protocol's stabilized50% error criterion and
+native-unit floor1 are declared conventions, not a universal severity definition.
+
+## Environment
+
+Fresh macOS arm64 CPU inference passed in an isolated Python3.12 runtime under
+`/tmp/guardtel-calibration-runtime`. The original frozen research environments
+were not modified. The main `requirements.txt` pins were retained. A prebuilt
+conda environment supplied numpy/scipy/pandas/scikit-learn/gensim/Annoy; pinned
+setuptools75.6.0 and wheel.45.1 were installed before the remaining requirements
+with `--no-build-isolation` because visdom's isolated build lacked pkg_resources.
+`pip check` passed. This does not make the original Linux setup script a tested
+cross-platform installer; the runtime's complete inventory is in the local run plan.
+An aggregate-safe copy with its sealed-plan hash is available in
+[runtime.json](results/gate_calibration_v1/runtime.json).
+
+Verification: the initial full suite ran51 tests, with50 passing and the opt-in
+learned-inference test skipped. That learned test passed separately in the fresh
+runtime. All20 new calibration/policy tests also pass with site packages
+disabled. Added saved-policy checks do not alter the sealed gate rules or
+numerical results. This is local verification, not a clean-clone GPU audit.
+
+For the supported Linux setup, follow [MODEL_INFERENCE.md](MODEL_INFERENCE.md).
+Use a separate environment; do not install into the retention experiment's
+frozen runtime. No new model training is needed for this seed42 checkpoint.
+
+## Commands from GuardTel root
+
+Public query JSON files are already included. Verify them without loading data:
+
+```bash
+PYTHONPATH=src python -c "from guardtel.calibration_workload import load; load(enforce_reserved=True)"
+```
+
+To regenerate into an absent catalogue directory only:
+`python scripts/build_calibration_workload.py`. It refuses overwrites.
+
+Reconstruct the original reference with the dataset acquisition script. The new
+oracle refuses any selected-pilot checksum other than the model's recorded one.
+Use new output paths or reuse preserved artifacts explicitly; do not overwrite.
+
+```bash
+python scripts/acquire_nf_unsw.py
+python scripts/build_calibration_oracle.py \
+  --reference data/processed/nf_unsw_nb15_v2/pilot_selected.csv \
+  --out runs/guardtel_calibration/oracle_v1
+python scripts/download_team_model.py
+python scripts/run_gate_calibration.py \
+  --backend fresh \
+  --artifact runs/artifacts/native_nonprivate_seed42_v1 \
+  --oracle runs/guardtel_calibration/oracle_v1 \
+  --out runs/guardtel_calibration/fresh_v1
+python scripts/report_gate_calibration.py \
+  --run runs/guardtel_calibration/fresh_v1 \
+  --out docs/results/gate_calibration_v1 \
+  --report docs/GATE_CALIBRATION_RESULTS.md
+```
+
+Those named artifacts already exist on the development machine; the commands
+document provenance, not a request to rerun them. Choose new names for an
+explicitly labeled later development run. The report exporter reads stored
+metrics and hashes only. Its public summary omits labels and per-query results.
+
+`--backend replay` is available solely as a labeled software check. Resampling
+the512-row fixture is not fresh VAE variability or scientific gate validation.
+Raw/oracle data remain outside the feature process; the Python guard is not an
+OS sandbox or end-to-end DP proof.
+
+## Apply a recorded per-query policy
+
+```python
+import json
+from guardtel.gate_policy import apply_saved_policy
+
+features = json.load(open('runs/guardtel_calibration/fresh_v1/validation_features.json'))
+parameters = json.load(open('runs/guardtel_calibration/fresh_v1/gate_parameters.json'))
+decisions = apply_saved_policy(features, parameters, name='combined', target=.5)
+```
+
+An abstention returns `estimate=None` with its reason. This development adapter
+admits only the recorded feature-budget/model contract; it is not the final
+team API or a statistical accuracy guarantee. Never pass oracle labels/support.
+
+## Remaining work before the final
+
+Review the bias/rare/zero-support failures, choose any further development
+changes honestly, replicate across additional trained checkpoints if available,
+and integrate with the team serving API. Freeze the complete release and gate
+thresholds before the final96-query pass. Resolve native-DP accounting separately
+before any private end-to-end claim. The prototype is packaged locally on
+`codex/bilol-guardtel-calibration` in three focused commits: public workload and
+oracle; gate implementation and tests; aggregate results and documentation.
+The completed development run remains sealed. No final evaluation or new
+training has been performed; publication is a separate step.

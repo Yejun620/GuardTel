@@ -1,0 +1,2166 @@
+{
+  "fixed_policies": {
+    "answer_all;target=0.25": {
+      "policy": {
+        "name": "answer_all",
+        "min_support": 0,
+        "max_relative_se": null
+      },
+      "metrics": {
+        "total_queries": 180,
+        "answered": 141,
+        "coverage": 0.7833333333333333,
+        "serious_answered": 60,
+        "serious_error_rate": 0.425531914893617,
+        "mean_stabilized_relative_error": 4436.023117517087,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 9680419.162890624,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 61,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 60,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 46,
+            "serious": 15
+          }
+        }
+      }
+    },
+    "answer_all;target=0.5": {
+      "policy": {
+        "name": "answer_all",
+        "min_support": 0,
+        "max_relative_se": null
+      },
+      "metrics": {
+        "total_queries": 180,
+        "answered": 141,
+        "coverage": 0.7833333333333333,
+        "serious_answered": 60,
+        "serious_error_rate": 0.425531914893617,
+        "mean_stabilized_relative_error": 4436.023117517087,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 9680419.162890624,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 61,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 60,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 46,
+            "serious": 15
+          }
+        }
+      }
+    },
+    "answer_all;target=0.75": {
+      "policy": {
+        "name": "answer_all",
+        "min_support": 0,
+        "max_relative_se": null
+      },
+      "metrics": {
+        "total_queries": 180,
+        "answered": 141,
+        "coverage": 0.7833333333333333,
+        "serious_answered": 60,
+        "serious_error_rate": 0.425531914893617,
+        "mean_stabilized_relative_error": 4436.023117517087,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 9680419.162890624,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 61,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 60,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 46,
+            "serious": 15
+          }
+        }
+      }
+    },
+    "answer_all;target=0.9": null,
+    "answer_all;target=1.0": null,
+    "support_only;target=0.25": {
+      "policy": {
+        "name": "support_only",
+        "min_support": 0,
+        "max_relative_se": null
+      },
+      "metrics": {
+        "total_queries": 180,
+        "answered": 141,
+        "coverage": 0.7833333333333333,
+        "serious_answered": 60,
+        "serious_error_rate": 0.425531914893617,
+        "mean_stabilized_relative_error": 4436.023117517087,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 9680419.162890624,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 61,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 60,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 46,
+            "serious": 15
+          }
+        }
+      }
+    },
+    "support_only;target=0.5": {
+      "policy": {
+        "name": "support_only",
+        "min_support": 0,
+        "max_relative_se": null
+      },
+      "metrics": {
+        "total_queries": 180,
+        "answered": 141,
+        "coverage": 0.7833333333333333,
+        "serious_answered": 60,
+        "serious_error_rate": 0.425531914893617,
+        "mean_stabilized_relative_error": 4436.023117517087,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 9680419.162890624,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 61,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 60,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 46,
+            "serious": 15
+          }
+        }
+      }
+    },
+    "support_only;target=0.75": {
+      "policy": {
+        "name": "support_only",
+        "min_support": 0,
+        "max_relative_se": null
+      },
+      "metrics": {
+        "total_queries": 180,
+        "answered": 141,
+        "coverage": 0.7833333333333333,
+        "serious_answered": 60,
+        "serious_error_rate": 0.425531914893617,
+        "mean_stabilized_relative_error": 4436.023117517087,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 9680419.162890624,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 61,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 60,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 46,
+            "serious": 15
+          }
+        }
+      }
+    },
+    "support_only;target=0.9": null,
+    "support_only;target=1.0": null,
+    "variance_only;target=0.25": {
+      "policy": {
+        "name": "variance_only",
+        "min_support": 0,
+        "max_relative_se": 0.02
+      },
+      "metrics": {
+        "total_queries": 180,
+        "answered": 107,
+        "coverage": 0.5944444444444444,
+        "serious_answered": 34,
+        "serious_error_rate": 0.3177570093457944,
+        "mean_stabilized_relative_error": 12.140790087021953,
+        "mean_relative_error_nonzero_truth": 26.557978315360522,
+        "mae_by_aggregate": {
+          "count": 320.14953125,
+          "sum": 8814904.698660715,
+          "mean": 170737.40149181322
+        },
+        "normalized_count_mae": 0.0160074765625,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 39,
+            "serious": 17
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 31,
+            "serious": 13
+          },
+          "count": {
+            "total": 60,
+            "answered": 50,
+            "serious": 16
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 57,
+            "serious": 2
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 11,
+            "serious": 11
+          },
+          "sum": {
+            "total": 60,
+            "answered": 49,
+            "serious": 14
+          },
+          "mean": {
+            "total": 60,
+            "answered": 8,
+            "serious": 4
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 34,
+            "serious": 11
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 34,
+            "serious": 6
+          }
+        }
+      }
+    },
+    "variance_only;target=0.5": {
+      "policy": {
+        "name": "variance_only",
+        "min_support": 0,
+        "max_relative_se": 0.02
+      },
+      "metrics": {
+        "total_queries": 180,
+        "answered": 107,
+        "coverage": 0.5944444444444444,
+        "serious_answered": 34,
+        "serious_error_rate": 0.3177570093457944,
+        "mean_stabilized_relative_error": 12.140790087021953,
+        "mean_relative_error_nonzero_truth": 26.557978315360522,
+        "mae_by_aggregate": {
+          "count": 320.14953125,
+          "sum": 8814904.698660715,
+          "mean": 170737.40149181322
+        },
+        "normalized_count_mae": 0.0160074765625,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 39,
+            "serious": 17
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 31,
+            "serious": 13
+          },
+          "count": {
+            "total": 60,
+            "answered": 50,
+            "serious": 16
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 57,
+            "serious": 2
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 11,
+            "serious": 11
+          },
+          "sum": {
+            "total": 60,
+            "answered": 49,
+            "serious": 14
+          },
+          "mean": {
+            "total": 60,
+            "answered": 8,
+            "serious": 4
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 34,
+            "serious": 11
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 34,
+            "serious": 6
+          }
+        }
+      }
+    },
+    "variance_only;target=0.75": {
+      "policy": {
+        "name": "variance_only",
+        "min_support": 0,
+        "max_relative_se": 0.1
+      },
+      "metrics": {
+        "total_queries": 180,
+        "answered": 129,
+        "coverage": 0.7166666666666667,
+        "serious_answered": 48,
+        "serious_error_rate": 0.37209302325581395,
+        "mean_stabilized_relative_error": 14.273663872561878,
+        "mean_relative_error_nonzero_truth": 22.903383142251574,
+        "mae_by_aggregate": {
+          "count": 373.45298549107144,
+          "sum": 8994310.993923612,
+          "mean": 270058.2837991332
+        },
+        "normalized_count_mae": 0.018672649274553574,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 49,
+            "serious": 23
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 51,
+            "serious": 25
+          },
+          "count": {
+            "total": 60,
+            "answered": 56,
+            "serious": 19
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 58,
+            "serious": 3
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 12,
+            "serious": 12
+          },
+          "sum": {
+            "total": 60,
+            "answered": 54,
+            "serious": 18
+          },
+          "mean": {
+            "total": 60,
+            "answered": 19,
+            "serious": 11
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 42,
+            "serious": 18
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 38,
+            "serious": 7
+          }
+        }
+      }
+    },
+    "variance_only;target=0.9": null,
+    "variance_only;target=1.0": null,
+    "combined;target=0.25": {
+      "policy": {
+        "name": "combined",
+        "min_support": 0,
+        "max_relative_se": 0.02
+      },
+      "metrics": {
+        "total_queries": 180,
+        "answered": 107,
+        "coverage": 0.5944444444444444,
+        "serious_answered": 34,
+        "serious_error_rate": 0.3177570093457944,
+        "mean_stabilized_relative_error": 12.140790087021953,
+        "mean_relative_error_nonzero_truth": 26.557978315360522,
+        "mae_by_aggregate": {
+          "count": 320.14953125,
+          "sum": 8814904.698660715,
+          "mean": 170737.40149181322
+        },
+        "normalized_count_mae": 0.0160074765625,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 39,
+            "serious": 17
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 31,
+            "serious": 13
+          },
+          "count": {
+            "total": 60,
+            "answered": 50,
+            "serious": 16
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 57,
+            "serious": 2
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 11,
+            "serious": 11
+          },
+          "sum": {
+            "total": 60,
+            "answered": 49,
+            "serious": 14
+          },
+          "mean": {
+            "total": 60,
+            "answered": 8,
+            "serious": 4
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 34,
+            "serious": 11
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 34,
+            "serious": 6
+          }
+        }
+      }
+    },
+    "combined;target=0.5": {
+      "policy": {
+        "name": "combined",
+        "min_support": 0,
+        "max_relative_se": 0.02
+      },
+      "metrics": {
+        "total_queries": 180,
+        "answered": 107,
+        "coverage": 0.5944444444444444,
+        "serious_answered": 34,
+        "serious_error_rate": 0.3177570093457944,
+        "mean_stabilized_relative_error": 12.140790087021953,
+        "mean_relative_error_nonzero_truth": 26.557978315360522,
+        "mae_by_aggregate": {
+          "count": 320.14953125,
+          "sum": 8814904.698660715,
+          "mean": 170737.40149181322
+        },
+        "normalized_count_mae": 0.0160074765625,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 39,
+            "serious": 17
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 31,
+            "serious": 13
+          },
+          "count": {
+            "total": 60,
+            "answered": 50,
+            "serious": 16
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 57,
+            "serious": 2
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 11,
+            "serious": 11
+          },
+          "sum": {
+            "total": 60,
+            "answered": 49,
+            "serious": 14
+          },
+          "mean": {
+            "total": 60,
+            "answered": 8,
+            "serious": 4
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 34,
+            "serious": 11
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 34,
+            "serious": 6
+          }
+        }
+      }
+    },
+    "combined;target=0.75": {
+      "policy": {
+        "name": "combined",
+        "min_support": 0,
+        "max_relative_se": 0.1
+      },
+      "metrics": {
+        "total_queries": 180,
+        "answered": 129,
+        "coverage": 0.7166666666666667,
+        "serious_answered": 48,
+        "serious_error_rate": 0.37209302325581395,
+        "mean_stabilized_relative_error": 14.273663872561878,
+        "mean_relative_error_nonzero_truth": 22.903383142251574,
+        "mae_by_aggregate": {
+          "count": 373.45298549107144,
+          "sum": 8994310.993923612,
+          "mean": 270058.2837991332
+        },
+        "normalized_count_mae": 0.018672649274553574,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 49,
+            "serious": 23
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 51,
+            "serious": 25
+          },
+          "count": {
+            "total": 60,
+            "answered": 56,
+            "serious": 19
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 58,
+            "serious": 3
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 12,
+            "serious": 12
+          },
+          "sum": {
+            "total": 60,
+            "answered": 54,
+            "serious": 18
+          },
+          "mean": {
+            "total": 60,
+            "answered": 19,
+            "serious": 11
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 42,
+            "serious": 18
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 38,
+            "serious": 7
+          }
+        }
+      }
+    },
+    "combined;target=0.9": null,
+    "combined;target=1.0": null
+  },
+  "matched_coverage": [
+    {
+      "name": "support_only",
+      "target_coverage": 0.25,
+      "quota_limited": false,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 45,
+        "coverage": 0.25,
+        "serious_answered": 21,
+        "serious_error_rate": 0.4666666666666667,
+        "mean_stabilized_relative_error": 33.60107923525457,
+        "mean_relative_error_nonzero_truth": 35.16392012991758,
+        "mae_by_aggregate": {
+          "count": 1181.5052083333333,
+          "sum": 25814599.15716912,
+          "mean": 349763.33108745405
+        },
+        "normalized_count_mae": 0.059075260416666664,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 0,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 28,
+            "serious": 11
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 42,
+            "serious": 18
+          },
+          "count": {
+            "total": 60,
+            "answered": 12,
+            "serious": 2
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 2,
+            "serious": 2
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 0,
+            "serious": 0
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 1,
+            "serious": 1
+          },
+          "sum": {
+            "total": 60,
+            "answered": 17,
+            "serious": 11
+          },
+          "mean": {
+            "total": 60,
+            "answered": 16,
+            "serious": 8
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 12,
+            "serious": 10
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 5,
+            "serious": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "variance_only",
+      "target_coverage": 0.25,
+      "quota_limited": false,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 45,
+        "coverage": 0.25,
+        "serious_answered": 17,
+        "serious_error_rate": 0.37777777777777777,
+        "mean_stabilized_relative_error": 0.3778167348415282,
+        "mean_relative_error_nonzero_truth": 0.8500876533934385,
+        "mae_by_aggregate": {
+          "count": 73.71428571428571,
+          "sum": 2925771.75,
+          "mean": 238268.68421052632
+        },
+        "normalized_count_mae": 0.0036857142857142852,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 0,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 22,
+            "serious": 10
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 7,
+            "serious": 4
+          },
+          "count": {
+            "total": 60,
+            "answered": 28,
+            "serious": 12
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 4,
+            "serious": 4
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 25,
+            "serious": 0
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 9,
+            "serious": 9
+          },
+          "sum": {
+            "total": 60,
+            "answered": 16,
+            "serious": 4
+          },
+          "mean": {
+            "total": 60,
+            "answered": 1,
+            "serious": 1
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 23,
+            "serious": 7
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 0,
+            "serious": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "combined",
+      "target_coverage": 0.25,
+      "quota_limited": false,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 45,
+        "coverage": 0.25,
+        "serious_answered": 17,
+        "serious_error_rate": 0.37777777777777777,
+        "mean_stabilized_relative_error": 0.3778167348415282,
+        "mean_relative_error_nonzero_truth": 0.8500876533934385,
+        "mae_by_aggregate": {
+          "count": 73.71428571428571,
+          "sum": 2925771.75,
+          "mean": 238268.68421052632
+        },
+        "normalized_count_mae": 0.0036857142857142852,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 0,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 22,
+            "serious": 10
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 7,
+            "serious": 4
+          },
+          "count": {
+            "total": 60,
+            "answered": 28,
+            "serious": 12
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 4,
+            "serious": 4
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 25,
+            "serious": 0
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 9,
+            "serious": 9
+          },
+          "sum": {
+            "total": 60,
+            "answered": 16,
+            "serious": 4
+          },
+          "mean": {
+            "total": 60,
+            "answered": 1,
+            "serious": 1
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 23,
+            "serious": 7
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 0,
+            "serious": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "support_only",
+      "target_coverage": 0.5,
+      "quota_limited": false,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 90,
+        "coverage": 0.5,
+        "serious_answered": 49,
+        "serious_error_rate": 0.5444444444444444,
+        "mean_stabilized_relative_error": 7006.764320566761,
+        "mean_relative_error_nonzero_truth": 23.229929556985002,
+        "mae_by_aggregate": {
+          "count": 599.28125,
+          "sum": 18149777.805419922,
+          "mean": 449143.0451393316
+        },
+        "normalized_count_mae": 0.0299640625,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 56,
+            "serious": 30
+          },
+          "count": {
+            "total": 60,
+            "answered": 38,
+            "serious": 16
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 6,
+            "serious": 6
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 20,
+            "serious": 5
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 8,
+            "serious": 8
+          },
+          "sum": {
+            "total": 60,
+            "answered": 32,
+            "serious": 21
+          },
+          "mean": {
+            "total": 60,
+            "answered": 20,
+            "serious": 12
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 24,
+            "serious": 15
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 16,
+            "serious": 10
+          }
+        }
+      }
+    },
+    {
+      "name": "variance_only",
+      "target_coverage": 0.5,
+      "quota_limited": false,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 90,
+        "coverage": 0.5,
+        "serious_answered": 25,
+        "serious_error_rate": 0.2777777777777778,
+        "mean_stabilized_relative_error": 0.2747049133286185,
+        "mean_relative_error_nonzero_truth": 0.7640230401952202,
+        "mae_by_aggregate": {
+          "count": 283.60056515957444,
+          "sum": 2722161.4064555923,
+          "mean": 145144.01994925435
+        },
+        "normalized_count_mae": 0.014180028257978722,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 1,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 28,
+            "serious": 12
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 17,
+            "serious": 7
+          },
+          "count": {
+            "total": 60,
+            "answered": 47,
+            "serious": 15
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 6,
+            "serious": 6
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 56,
+            "serious": 1
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 11,
+            "serious": 11
+          },
+          "sum": {
+            "total": 60,
+            "answered": 38,
+            "serious": 8
+          },
+          "mean": {
+            "total": 60,
+            "answered": 5,
+            "serious": 2
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 29,
+            "serious": 8
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 33,
+            "serious": 5
+          }
+        }
+      }
+    },
+    {
+      "name": "combined",
+      "target_coverage": 0.5,
+      "quota_limited": false,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 90,
+        "coverage": 0.5,
+        "serious_answered": 25,
+        "serious_error_rate": 0.2777777777777778,
+        "mean_stabilized_relative_error": 0.2747049133286185,
+        "mean_relative_error_nonzero_truth": 0.7640230401952202,
+        "mae_by_aggregate": {
+          "count": 283.60056515957444,
+          "sum": 2722161.4064555923,
+          "mean": 145144.01994925435
+        },
+        "normalized_count_mae": 0.014180028257978722,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 1,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 28,
+            "serious": 12
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 17,
+            "serious": 7
+          },
+          "count": {
+            "total": 60,
+            "answered": 47,
+            "serious": 15
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 6,
+            "serious": 6
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 56,
+            "serious": 1
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 11,
+            "serious": 11
+          },
+          "sum": {
+            "total": 60,
+            "answered": 38,
+            "serious": 8
+          },
+          "mean": {
+            "total": 60,
+            "answered": 5,
+            "serious": 2
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 29,
+            "serious": 8
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 33,
+            "serious": 5
+          }
+        }
+      }
+    },
+    {
+      "name": "support_only",
+      "target_coverage": 0.75,
+      "quota_limited": false,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 135,
+        "coverage": 0.75,
+        "serious_answered": 60,
+        "serious_error_rate": 0.4444444444444444,
+        "mean_stabilized_relative_error": 4636.144461164474,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 10756021.292100694,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 55,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 54,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 40,
+            "serious": 15
+          }
+        }
+      }
+    },
+    {
+      "name": "variance_only",
+      "target_coverage": 0.75,
+      "quota_limited": false,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 135,
+        "coverage": 0.75,
+        "serious_answered": 54,
+        "serious_error_rate": 0.4,
+        "mean_stabilized_relative_error": 13.672295553695562,
+        "mean_relative_error_nonzero_truth": 21.14657911522013,
+        "mae_by_aggregate": {
+          "count": 383.2603717672414,
+          "sum": 10179127.649808114,
+          "mean": 449143.0451393316
+        },
+        "normalized_count_mae": 0.01916301858836207,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 56,
+            "serious": 30
+          },
+          "count": {
+            "total": 60,
+            "answered": 58,
+            "serious": 21
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 58,
+            "serious": 3
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 13,
+            "serious": 13
+          },
+          "sum": {
+            "total": 60,
+            "answered": 57,
+            "serious": 21
+          },
+          "mean": {
+            "total": 60,
+            "answered": 20,
+            "serious": 12
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 44,
+            "serious": 20
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 41,
+            "serious": 10
+          }
+        }
+      }
+    },
+    {
+      "name": "combined",
+      "target_coverage": 0.75,
+      "quota_limited": false,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 135,
+        "coverage": 0.75,
+        "serious_answered": 54,
+        "serious_error_rate": 0.4,
+        "mean_stabilized_relative_error": 13.672295553695562,
+        "mean_relative_error_nonzero_truth": 21.14657911522013,
+        "mae_by_aggregate": {
+          "count": 383.2603717672414,
+          "sum": 10179127.649808114,
+          "mean": 449143.0451393316
+        },
+        "normalized_count_mae": 0.01916301858836207,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 56,
+            "serious": 30
+          },
+          "count": {
+            "total": 60,
+            "answered": 58,
+            "serious": 21
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 58,
+            "serious": 3
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 13,
+            "serious": 13
+          },
+          "sum": {
+            "total": 60,
+            "answered": 57,
+            "serious": 21
+          },
+          "mean": {
+            "total": 60,
+            "answered": 20,
+            "serious": 12
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 44,
+            "serious": 20
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 41,
+            "serious": 10
+          }
+        }
+      }
+    },
+    {
+      "name": "support_only",
+      "target_coverage": 0.9,
+      "quota_limited": true,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 141,
+        "coverage": 0.7833333333333333,
+        "serious_answered": 60,
+        "serious_error_rate": 0.425531914893617,
+        "mean_stabilized_relative_error": 4436.023117517087,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 9680419.162890624,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 61,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 60,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 46,
+            "serious": 15
+          }
+        }
+      }
+    },
+    {
+      "name": "variance_only",
+      "target_coverage": 0.9,
+      "quota_limited": true,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 141,
+        "coverage": 0.7833333333333333,
+        "serious_answered": 60,
+        "serious_error_rate": 0.425531914893617,
+        "mean_stabilized_relative_error": 4436.023117517087,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 9680419.162890624,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 61,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 60,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 46,
+            "serious": 15
+          }
+        }
+      }
+    },
+    {
+      "name": "combined",
+      "target_coverage": 0.9,
+      "quota_limited": true,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 141,
+        "coverage": 0.7833333333333333,
+        "serious_answered": 60,
+        "serious_error_rate": 0.425531914893617,
+        "mean_stabilized_relative_error": 4436.023117517087,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 9680419.162890624,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 61,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 60,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 46,
+            "serious": 15
+          }
+        }
+      }
+    },
+    {
+      "name": "support_only",
+      "target_coverage": 1.0,
+      "quota_limited": true,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 141,
+        "coverage": 0.7833333333333333,
+        "serious_answered": 60,
+        "serious_error_rate": 0.425531914893617,
+        "mean_stabilized_relative_error": 4436.023117517087,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 9680419.162890624,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 61,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 60,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 46,
+            "serious": 15
+          }
+        }
+      }
+    },
+    {
+      "name": "variance_only",
+      "target_coverage": 1.0,
+      "quota_limited": true,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 141,
+        "coverage": 0.7833333333333333,
+        "serious_answered": 60,
+        "serious_error_rate": 0.425531914893617,
+        "mean_stabilized_relative_error": 4436.023117517087,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 9680419.162890624,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 61,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 60,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 46,
+            "serious": 15
+          }
+        }
+      }
+    },
+    {
+      "name": "combined",
+      "target_coverage": 1.0,
+      "quota_limited": true,
+      "metrics": {
+        "total_queries": 180,
+        "answered": 141,
+        "coverage": 0.7833333333333333,
+        "serious_answered": 60,
+        "serious_error_rate": 0.425531914893617,
+        "mean_stabilized_relative_error": 4436.023117517087,
+        "mean_relative_error_nonzero_truth": 20.37993858814077,
+        "mae_by_aggregate": {
+          "count": 381.82734375,
+          "sum": 9680419.162890624,
+          "mean": 561213.32158122
+        },
+        "normalized_count_mae": 0.0190913671875,
+        "undefined_truth_queries": 24,
+        "undefined_estimate_queries": 39,
+        "answered_undefined_truth": 2,
+        "strata": {
+          "arity1": {
+            "total": 60,
+            "answered": 50,
+            "serious": 24
+          },
+          "support_100+": {
+            "total": 61,
+            "answered": 58,
+            "serious": 32
+          },
+          "count": {
+            "total": 60,
+            "answered": 60,
+            "serious": 23
+          },
+          "support_10-99": {
+            "total": 11,
+            "answered": 8,
+            "serious": 8
+          },
+          "support_0": {
+            "total": 83,
+            "answered": 61,
+            "serious": 6
+          },
+          "support_1-9": {
+            "total": 25,
+            "answered": 14,
+            "serious": 14
+          },
+          "sum": {
+            "total": 60,
+            "answered": 60,
+            "serious": 24
+          },
+          "mean": {
+            "total": 60,
+            "answered": 21,
+            "serious": 13
+          },
+          "arity2": {
+            "total": 60,
+            "answered": 45,
+            "serious": 21
+          },
+          "arity3": {
+            "total": 60,
+            "answered": 46,
+            "serious": 15
+          }
+        }
+      }
+    }
+  ],
+  "answer_all": {
+    "total_queries": 180,
+    "answered": 141,
+    "coverage": 0.7833333333333333,
+    "serious_answered": 60,
+    "serious_error_rate": 0.425531914893617,
+    "mean_stabilized_relative_error": 4436.023117517087,
+    "mean_relative_error_nonzero_truth": 20.37993858814077,
+    "mae_by_aggregate": {
+      "count": 381.82734375,
+      "sum": 9680419.162890624,
+      "mean": 561213.32158122
+    },
+    "normalized_count_mae": 0.0190913671875,
+    "undefined_truth_queries": 24,
+    "undefined_estimate_queries": 39,
+    "answered_undefined_truth": 2,
+    "strata": {
+      "arity1": {
+        "total": 60,
+        "answered": 50,
+        "serious": 24
+      },
+      "support_100+": {
+        "total": 61,
+        "answered": 58,
+        "serious": 32
+      },
+      "count": {
+        "total": 60,
+        "answered": 60,
+        "serious": 23
+      },
+      "support_10-99": {
+        "total": 11,
+        "answered": 8,
+        "serious": 8
+      },
+      "support_0": {
+        "total": 83,
+        "answered": 61,
+        "serious": 6
+      },
+      "support_1-9": {
+        "total": 25,
+        "answered": 14,
+        "serious": 14
+      },
+      "sum": {
+        "total": 60,
+        "answered": 60,
+        "serious": 24
+      },
+      "mean": {
+        "total": 60,
+        "answered": 21,
+        "serious": 13
+      },
+      "arity2": {
+        "total": 60,
+        "answered": 45,
+        "serious": 21
+      },
+      "arity3": {
+        "total": 60,
+        "answered": 46,
+        "serious": 15
+      }
+    }
+  },
+  "selection_role": "calibration",
+  "validation_reselection": false,
+  "ranking_combined_policy": {
+    "name": "combined",
+    "min_support": 0,
+    "max_relative_se": 0.02
+  },
+  "quota_scope": "Batch quota comparison, not deployable per-query thresholds",
+  "scope": "Development-validation only, not final or an independent dataset test",
+  "backend": "fresh",
+  "fresh_vae_inference": true,
+  "model_artifact_version": "native_nonprivate_seed42_v1",
+  "model_training_seeds": [
+    42
+  ],
+  "inference_replicates": 5,
+  "rows_per_replicate": 4096,
+  "final_queries_evaluated": false,
+  "privacy_guarantee_claimed": false,
+  "seconds": 17.599884082912467,
+  "source_hashes": {
+    "plan.json": "ce65006b6767099a1590e94e07972086cbc3f1b342bc4812406a2bc638a28a06",
+    "seal.json": "e177bc479883d59306a201a397711da02963371cf97a8bbc020ce0b169bcf6a0",
+    "fitted.json": "bcfb0cfe3586bbb83fd3a4431e184186baf131854d683ee9c305d67add218bac",
+    "validation_report.json": "afc1c07af7b226b93b96a578f2acca5c40efc5e8e41c23fd9b9d6ee773940c51",
+    "gate_parameters.json": "1f9cc4bd73efc3f8068c611c193cf94fb77254438c9d0e126b885acd4e590c32"
+  },
+  "exporter_sha256": "c995a2c4bc73bd14815220d9b7bf7c541aa171f3d03a091930b4ec7542cc17e8",
+  "outputs": {
+    "docs/results/gate_calibration_v1/coverage_error.png": "b03a3e5e9a270436c6c0678ea2356bc14655b27604d32289acf09239c1d58d45",
+    "docs/results/gate_calibration_v1/coverage_error.svg": "1592e48e588d43dd5df58a60ff8f5b32170793cff0c7c718c12019d813b7dce0",
+    "docs/GATE_CALIBRATION_RESULTS.md": "2a512e9cd78ca825d1b7d53c9f99aaee3b1b406169b4943f3d4ab4c116f8f295"
+  }
+}
