@@ -179,6 +179,7 @@ records the earlier handoff context.
 
 ## Documentation
 
+- [Verified branch-local submission and archive checksum](docs/results/submission_v1/README.md)
 - [Team handoff and immediate next tasks](docs/TEAM_HANDOFF.md)
 - [Python/GPU environment](docs/ENVIRONMENT.md)
 - [Pinned official PrvTel source](docs/UPSTREAM.md)

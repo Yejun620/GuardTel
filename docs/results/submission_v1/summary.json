@@ -1,0 +1,135 @@
+{
+  "scope": "guardtel_branch_submission_v1",
+  "status": "verified_local_package",
+  "source_snapshot": {
+    "directory": "/Users/meliboevbilol/Desktop/prvtel/GuardTel/runs/submission/GuardTel-submission-v1",
+    "archive": "/Users/meliboevbilol/Desktop/prvtel/GuardTel/runs/submission/GuardTel-submission-v1.tar.gz",
+    "source_revision": "002b83046f3b97740538d85a80f1ce8c5ac8727d",
+    "archive_sha256": "1b4bef6ff3d47c77f2764291afe7ca8e5a12bf9d4c8834a471f2b50f6cce6e00",
+    "archive_bytes": 73497402,
+    "manifest_sha256": "d46c104a7a6e10daa90009d6054b63f9c684c93f0f2da9d08903b362e01f22ee",
+    "payload_files": 320,
+    "uncompressed_bytes": 88833077,
+    "serving_artifact_version": "guardtel-dev-consensus-5c10d3f5a60c77e10111"
+  },
+  "source_snapshot_note": "Archive contains the committed source revision above. This later verification record is intentionally outside that archive.",
+  "dependencies": "External compatible Python 3.12 inference environment; not bundled.",
+  "full_extracted_software_tests": {
+    "run": 122,
+    "passed": 121,
+    "skipped": 1,
+    "skip_reason": "Opt-in learned-generator regression disabled by default."
+  },
+  "extracted_dependency_free_ci": {
+    "commands": 13,
+    "tests_passed": 99,
+    "all_passed": true,
+    "commands_and_status": [
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_team_demo.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S scripts/team_demo.py",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_saved_evaluation.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_model_install.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_gate_calibration.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_gate_failure_analysis.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_gate_zero_support.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_saved_zero_consensus.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_consensus_validation.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_query_api.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_guardtel_final.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_resource_audit.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_submission.py -v",
+        "exit_code": 0
+      }
+    ]
+  },
+  "extracted_demo_passed": true,
+  "extracted_payload_unchanged_after_checks": true,
+  "archive_reproducibility": {
+    "archive_sha256": "1b4bef6ff3d47c77f2764291afe7ca8e5a12bf9d4c8834a471f2b50f6cce6e00",
+    "byte_identical": true,
+    "archive_bytes": 73497402
+  },
+  "extracted_serving_check": {
+    "artifact_version": "guardtel-dev-consensus-5c10d3f5a60c77e10111",
+    "actual_fresh_cpu_inference": true,
+    "auxiliary_backend": "saved_synthetic_outputs",
+    "empty_cwd": true,
+    "oracle_names_denied": true,
+    "unknown_query_status": 403,
+    "answer_and_abstain_verified": true,
+    "consensus_abstention_verified": true,
+    "repeated_response_identical": true,
+    "server_stopped_after_check": true,
+    "final_queries_evaluated": false,
+    "no_oracle_scoring": true,
+    "primary_role_tested": "calibration",
+    "secondary_role_live_tested": false,
+    "seconds": 9.17165916704107,
+    "source_tree_reads_denied": "/private/tmp/guardtel-submission-audit/extracted/GuardTel-submission-v1/source"
+  },
+  "preservation": {
+    "preserved_prior_files": 4894,
+    "refs": {
+      "branch": "codex/bilol-guardtel-calibration",
+      "research_branch": "ef8f4fbfec48096edc250f5edc163f6aed2afc7e",
+      "main": "5e360e649dc3e1ce2d9ad10d96dd292f20428e57"
+    },
+    "final_seal_verified": true,
+    "resource_seal_verified": true,
+    "resource_source_and_outputs_verified": true,
+    "extracted_final_guard_rejects_without_private_runs": true
+  },
+  "final_evaluation_rerun": false,
+  "thresholds_changed": false,
+  "remote_mutations": false,
+  "legacy_public_offline_fixture": "source/examples/development_evaluation/development_truth.json (five pre-existing public development truths, source only)",
+  "local_evidence_hashes": {
+    "build-primary.log": "4b91acaedc07e5f6d39572800c721ed46d45e38d0404315693ba1672a5bf65db",
+    "build-retry.log": "27beaaf76449b6356dc785dffdeae08ec22ed5e0509cad65f82712ef69f3a564",
+    "extracted-tests.log": "dd3f5071f94e5db708c834eb9356782cff671e29184bd1bdb74849b1553c652a",
+    "extracted-ci.log": "d02d0eff756790380f6da0ad75194556a401ba172dffb8e47f5be21029e2107d",
+    "extracted-demo.log": "7e5289d7f9c235403bcfb43291909d504be0c3be5a92f6e7626a0124d3bd75be",
+    "extracted-http.log": "6317c49efec6f6225a37561b6c0db04e8313ec154d304a65cfb590f340217c16",
+    "extracted-http-v1/result.json": "26585a615cb41ae90774a08781a0519ee0fd9e1d4ebeb26b3e3957b13080f991",
+    "extracted-http-v1/server.log": "cb372da5e4715ca73da2d9dc49b23f30a223a51b213d8dbe2863d9bf15d3f54f",
+    "reproducibility.json": "911ed14e58a4b1640a66b1dcfe961b2a042a5b32d5b1593dc1bd2fffb4525921",
+    "integrity.json": "122dda8bf02ac46879c9f1d0248a833a457d677b51ffc60f122c1a7e907f96d7"
+  }
+}
