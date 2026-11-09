@@ -37,3 +37,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_guardtel_final.py -v
       - name: Check resource accounting and development-only schedule
         run: python3 -B -S -m unittest discover -s tests -p test_resource_audit.py -v
+      - name: Check submission integrity and deterministic archive
+        run: python3 -B -S -m unittest discover -s tests -p test_submission.py -v

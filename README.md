@@ -19,6 +19,28 @@ serving reports retain their dated pre-final statements and hashes. This is one
 primary retained model, not a full multi-training-seed or certified-DP benchmark.
 All earlier retention-study finals remain unchanged. No publication is involved.
 
+## Research write-up, resource audit and submission
+
+The [research report](docs/GUARDTEL_RESEARCH_REPORT.md) consolidates the methods,
+development/final outcomes, failure analysis and limitations. A separate
+[resource audit](docs/RESOURCE_AUDIT_RESULTS.md) used development queries only:
+median first query6.02s, warm median91.12ms/p9594.11ms, and sampled peak RSS about
+580–585MiB across three local CPU processes. The44.4MB serving bundle and1.16GB
+environment-prefix content are measured separately, with sharing/measurement
+limits documented. These are local resource observations, not new accuracy scores.
+
+See the [submission/reproduction guide](docs/SUBMISSION_GUIDE.md). From a clean
+committed checkout with the verified serving bundle already built:
+
+```bash
+python3 -B -S scripts/build_submission.py --out runs/submission/GuardTel-submission-v1
+python3 -B -S runs/submission/GuardTel-submission-v1/verify_submission.py
+```
+
+Large package payloads stay ignored. The package contains source/public evidence
+and the isolated serving artifact, with a manifest; private raw/new oracle/run
+files are excluded. The completed final remains closed and nothing is published.
+
 ## GuardTel calibration development — November 9
 
 The separate `codex/bilol-guardtel-calibration` branch adds a development-only
