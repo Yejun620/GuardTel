@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "role": "unseen_development",
+  "reference_rows": 20000,
+  "reference_sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+  "rows_per_seed": 4096,
+  "inference_seeds": [
+    3104729,
+    3130363,
+    3155921,
+    3181081,
+    3206369
+  ],
+  "families": [
+    [
+      "IN_PKTS",
+      "PROTOCOL"
+    ],
+    [
+      "IN_BYTES",
+      "L4_DST_PORT",
+      "L4_SRC_PORT"
+    ],
+    [
+      "L4_DST_PORT",
+      "L4_SRC_PORT",
+      "PROTOCOL"
+    ]
+  ],
+  "queries_per_aggregate": 60,
+  "source_primary_training_seed": 42,
+  "auxiliary_training_seeds": [
+    43,
+    44
+  ],
+  "construction_seed": 2026110910,
+  "final_queries_evaluated": false,
+  "privacy_guarantee_claimed": false,
+  "api_promoted": false
+}
