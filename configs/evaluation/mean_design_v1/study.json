@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "role": "mean_design_development",
+  "construction_seed": 2026110912,
+  "reference_rows": 20000,
+  "reference_sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+  "rows_per_seed": 4096,
+  "inference_seeds": [
+    5104729,
+    5130363,
+    5155921,
+    5181081,
+    5206369
+  ],
+  "defined_answer_fraction": 0.5,
+  "cv_folds": 5,
+  "l2_penalty": 0.1,
+  "gradient_steps": 2000,
+  "learning_rate": 0.2,
+  "candidate_order": [
+    "baseline",
+    "disagreement",
+    "concentration",
+    "combined"
+  ],
+  "selection_role": "calibration",
+  "final_queries_evaluated": false,
+  "privacy_guarantee_claimed": false,
+  "count_sum_unchanged": true,
+  "api_promoted": false
+}
