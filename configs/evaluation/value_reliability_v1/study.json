@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "role": "fresh_development",
+  "construction_seed": 2026110911,
+  "reference_rows": 20000,
+  "reference_sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+  "rows_per_seed": 4096,
+  "inference_seeds": [
+    4104729,
+    4130363,
+    4155921,
+    4181081,
+    4206369
+  ],
+  "primary_training_seed": 42,
+  "auxiliary_training_seeds": [
+    43,
+    44
+  ],
+  "queries_per_aggregate": 60,
+  "queries_per_arity": 60,
+  "queries_per_aggregate_arity": 20,
+  "feature_modes": [
+    "disagreement",
+    "concentration",
+    "combined"
+  ],
+  "cv_folds": 5,
+  "cv_assignment": "sorted_family_round_robin",
+  "selection_criterion": "oof_serious_count_at_frozen_score_aggregate_quotas",
+  "l2_penalty": 0.1,
+  "gradient_steps": 2000,
+  "learning_rate": 0.2,
+  "calibration_threshold_target": 0.5,
+  "resource_gate": "strictly_fewer_matched_serious_errors_and_no_worse_matched_sum_mean_mae_when_both_defined",
+  "calibration_only_selection": true,
+  "unseen_field_families_claimed": false,
+  "independent_reference_records_claimed": false,
+  "final_queries_evaluated": false,
+  "privacy_guarantee_claimed": false,
+  "api_promoted": false
+}
