@@ -1,0 +1,84 @@
+{
+  "preserved_preexisting_files": 5433,
+  "branch": "codex/bilol-guardtel-calibration",
+  "other_refs_unchanged": true,
+  "new_source_and_input_bindings_verified": true,
+  "new_run_seal_verified": true,
+  "new_public_output_hash_verified": true,
+  "completed_attempt_refuses_repeat_before_git_or_fitting": true,
+  "final_results_and_submission_bytes_unchanged": true,
+  "actual_experiment_python": "3.13.1 (v3.13.1:06714517797, Dec  3 2024, 14:00:22) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "experiment_command": "python3 -B -S scripts/run_reliability_experiment.py",
+  "post_hoc_tie_diagnostic": {
+    "per_aggregate": {
+      "by_aggregate": {
+        "count": {
+          "boundary_group": 7,
+          "boundary_selected": 6,
+          "boundary_serious": 3,
+          "possible_serious_minimum": 10,
+          "possible_serious_maximum": 11
+        },
+        "sum": {
+          "boundary_group": 1,
+          "boundary_selected": 1,
+          "boundary_serious": 0,
+          "possible_serious_minimum": 10,
+          "possible_serious_maximum": 10
+        },
+        "mean": {
+          "boundary_group": 1,
+          "boundary_selected": 1,
+          "boundary_serious": 0,
+          "possible_serious_minimum": 4,
+          "possible_serious_maximum": 4
+        }
+      },
+      "total_serious_minimum": 24,
+      "total_serious_maximum": 25
+    },
+    "pooled": {
+      "by_aggregate": {
+        "count": {
+          "boundary_group": 7,
+          "boundary_selected": 7,
+          "boundary_serious": 3,
+          "possible_serious_minimum": 11,
+          "possible_serious_maximum": 11
+        },
+        "sum": {
+          "boundary_group": 1,
+          "boundary_selected": 1,
+          "boundary_serious": 0,
+          "possible_serious_minimum": 11,
+          "possible_serious_maximum": 11
+        },
+        "mean": {
+          "boundary_group": 1,
+          "boundary_selected": 1,
+          "boundary_serious": 0,
+          "possible_serious_minimum": 3,
+          "possible_serious_maximum": 3
+        }
+      },
+      "total_serious_minimum": 25,
+      "total_serious_maximum": 25
+    }
+  },
+  "tie_diagnostic_scope": "Counts possible errors within the existing cutoff tie groups only. No new model, ranking, threshold, candidate selection, final data or evaluation run.",
+  "software_tests": {
+    "total": 134,
+    "passed": 133,
+    "skipped": 1,
+    "new_invented_data_tests": 12,
+    "runtime": "Python 3.12.16 compatible inference environment",
+    "skip": "Opt-in learned-generator regression disabled by default"
+  },
+  "local_evidence_sha256": {
+    "before.json": "7329eb314ee4de459ef43b24055f5ebe0ab53a0ad47ef00af370779b48b15e3a",
+    "unit-tests.log": "08d376d9cb04e3ccb893939682b9e54dc8ef7b7442f20f60915bb57237ad0f34",
+    "full-tests.log": "9855d0c7ae35744b69e2a4a4df130f859cd9ae3eabf5e4a4067591609c64b159",
+    "experiment.log": "3f9030eb682a74c28bae118ec314e8d7adb0cdb134a23d7f86feeee0b3740a3a",
+    "verification.json": "8774b13341ff9556eafb981b905ba4ce47b7e7fa28caa0fc2763f8e0c031db4d"
+  }
+}
