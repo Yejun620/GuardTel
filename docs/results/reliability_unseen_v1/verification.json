@@ -1,0 +1,40 @@
+{
+  "branch": "codex/bilol-guardtel-calibration",
+  "preserved_preexisting_files": 5454,
+  "main_and_retention_refs_unchanged": true,
+  "frozen_sources_and_inputs_verified": true,
+  "decision_seal_verified": true,
+  "new_run_seal_verified": true,
+  "public_report_hash_verified": true,
+  "completed_attempt_refuses_repeat": true,
+  "private_run_files_mode": "0600",
+  "private_run_directory_mode": "0700",
+  "final_api_and_submission_bytes_unchanged": true,
+  "thresholds_unchanged": true,
+  "remote_mutations": false,
+  "source_revision": "dfdaa11bb97001a5755adc4be3d186fc1bc88654",
+  "experiment_runtime": {
+    "python": "3.12.16 (main, Oct 26 2026, 11:31:43) [Clang 21.1.8 ]",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "packages": {
+      "torch": "2.5.1",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3"
+    }
+  },
+  "local_evidence_sha256": {
+    "before.json": "de9f7f84ed5820f77e48f2c83e446244f0c6e57eb7e3a3b70b043b686273936c",
+    "unit-tests.log": "5a8b0280548bf8a6cb2ad17aff39e2d70c1718f24441c461b5dc4b3cfea327d7",
+    "experiment.log": "e13c135883c3d56cf2675e0cfdbeefca281a1a22217c4bf30cc39db100efea10",
+    "full-tests.log": "26d14cd4418613bd458b058d4e31535ab3f2fed90a5749c803c805234780567d"
+  },
+  "software_tests": {
+    "total": 142,
+    "passed": 141,
+    "skipped": 1,
+    "new_invented_data_tests": 8,
+    "runtime": "Python 3.12.16",
+    "skip_reason": "Opt-in learned-generator regression disabled by default"
+  },
+  "submission_standalone_verifier_passed": true
+}
