@@ -1,0 +1,226 @@
+{
+  "study": "guardtel_consensus_96_final_v1",
+  "status": "frozen_before_scoring",
+  "source_revision": "3d27210abea17874d65c114757fb88e5611f12ee",
+  "branch": "codex/bilol-guardtel-calibration",
+  "choices": {
+    "version": 1,
+    "study": "guardtel_consensus_96_final_v1",
+    "scope": "Nonprivate single-primary-model retained-archive final; offline evaluator, not an HTTP release",
+    "suite_sha256": "5b61f84e8e708395482a04a1603590d7b645d306a7673fcf4ebc1628af8f8941",
+    "suite_manifest_sha256": "8d3d335c47557eca33646e3d087f47c2363df0aceccdc36c7e9599cd326cd8a5",
+    "query_count": 96,
+    "reference_rows": 20000,
+    "reference_sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+    "bundle_artifact_version": "guardtel-dev-consensus-5c10d3f5a60c77e10111",
+    "primary_training_seed": 42,
+    "auxiliary_training_seeds": [
+      43,
+      44
+    ],
+    "inference_seeds": [
+      2104729,
+      2130363,
+      2155921,
+      2181081,
+      2206369
+    ],
+    "rows_per_seed": 4096,
+    "rule": "saved_output_zero_consensus_probe_v1",
+    "base_policy": {
+      "name": "combined",
+      "min_support": 0,
+      "max_relative_se": 0.02
+    },
+    "source_parameters_sha256": "6909f8e7765362bb50e60a11477765865155cc21b7a5bab9aa67e4a6014a32f1",
+    "coverage_targets": [
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      1.0
+    ],
+    "minimum_candidate_coverage": 0.5,
+    "serious_error_threshold": 0.5,
+    "stabilized_error_floor": 1,
+    "support_bins": [
+      "0",
+      "1-9",
+      "10-99",
+      "100+"
+    ],
+    "training_seed_repetition": false,
+    "privacy_guarantee_claimed": false,
+    "reruns_allowed": false
+  },
+  "plan_sha256": "aabf225dcc6748ad3e11d836eb16adf2d0cbb01dd5d206212fe0b8d8418af904",
+  "source_hashes": {
+    "configs/evaluation/guardtel_final_v1.json": "bd473eb75c63837ca0fdf34466690235370d1db68a67a4a199048ef2b709f3af",
+    "docs/GUARDTEL_FINAL_PROTOCOL.md": "3d42b8e71adf17ee006213a94ff945f29a0485b5a1ad63e539b432b0b51ed306",
+    "src/guardtel/final_protocol.py": "1a1c24edbbf46ef5710fc67a88ded9ac4c05bcdb3fd5118edf855445830050ca",
+    "src/guardtel/calibration.py": "c5bc6138b366876c674f24c84bd86260cd899f81b7a60338d3614c6b3bba65cd",
+    "src/guardtel/offline_oracle.py": "1df86230fee03489496bc81d69edde341bd08ba19b155c7d7a3ed585095b3521",
+    "src/guardtel/query_spec.py": "92e0acda3b0a568358588ff20ce8cd5fbb24ea9953a591435bc44dcb8f0409c8",
+    "src/guardtel/gate_features.py": "1f4a3d8820d8aede63ff3eabc0f7099af40ee11142420cd47dc3c7edac977bb9",
+    "src/guardtel/gating.py": "01e2af2ce9b0dfcf9e2d108c250702c951dca8180277a2b8197f9917f60921db",
+    "scripts/collect_guardtel_final.py": "5b0b9a0123ecd7ea84f19c16ef7d40ab3827842e50303ebef6070ae3496a6553",
+    "scripts/run_guardtel_final.py": "75bd6aa1193d74f512a6676de89530e55ac468145ba6948200413ec89466d73e",
+    "docs/datasets/nf_unsw_nb15_v2_profile.json": "6dd37d9f833f6390953afa22a2a436956e6252a1ec62d9808ba11191d1d9cf5c",
+    "configs/evaluation/query_split_v1/manifest.json": "8d3d335c47557eca33646e3d087f47c2363df0aceccdc36c7e9599cd326cd8a5",
+    "configs/evaluation/query_split_v1/final_queries.json": "5b61f84e8e708395482a04a1603590d7b645d306a7673fcf4ebc1628af8f8941",
+    "runs/guardtel_calibration/saved_zero_consensus_v1/parameters.json": "6909f8e7765362bb50e60a11477765865155cc21b7a5bab9aa67e4a6014a32f1",
+    "runs/guardtel_calibration/fresh_v1/gate_parameters.json": "1f9cc4bd73efc3f8068c611c193cf94fb77254438c9d0e126b885acd4e590c32",
+    "runs/serving/consensus_v1/manifest.json": "5c2d970b31f35290a8eab690e00b58688e189c285f21c115e5b6c7d61f5acc9b"
+  },
+  "bundle_manifest_sha256": "5c2d970b31f35290a8eab690e00b58688e189c285f21c115e5b6c7d61f5acc9b",
+  "runtime": {
+    "executable": "/tmp/guardtel-calibration-runtime/bin/python",
+    "python": "3.12.16 (main, Oct 26 2026, 11:31:43) [Clang 21.1.8 ]",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "packages": {
+      "DataSynthesizer": "0.1.13",
+      "Faker": "40.44.0",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.4",
+      "PyYAML": "6.0.3",
+      "annoy": "1.17.3",
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "click": "8.5.1",
+      "cloudpickle": "3.1.2",
+      "contourpy": "1.3.3",
+      "cycler": "0.12.1",
+      "dask": "2024.12.1",
+      "dask-expr": "1.1.21",
+      "dask-glm": "0.4.0",
+      "dask-ml": "2024.4.4",
+      "dask-pytorch-ddp": "0.2.2",
+      "distributed": "2024.12.1",
+      "filelock": "4.2.9",
+      "fonttools": "4.68.0",
+      "fsspec": "2026.9.0",
+      "gensim": "4.3.2",
+      "idna": "3.20",
+      "joblib": "1.6.0",
+      "jsonpatch": "1.44",
+      "jsonpointer": "3.10",
+      "kiwisolver": "1.5.1",
+      "llvmlite": "0.43.0",
+      "locket": "1.0.0",
+      "matplotlib": "3.10.0",
+      "mpmath": "1.3.0",
+      "msgpack": "1.2.4",
+      "multipledispatch": "1.0.0",
+      "networkx": "3.7",
+      "numba": "0.60.0",
+      "numpy": "1.26.4",
+      "opacus": "1.5.2",
+      "opt_einsum": "3.4.0",
+      "packaging": "26.3",
+      "pandas": "2.2.3",
+      "partd": "1.4.2",
+      "pillow": "13.0.0",
+      "pip": "26.2.2",
+      "psutil": "6.1.0",
+      "pyarrow": "18.1.0",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "rdt": "1.13.2",
+      "requests": "2.34.2",
+      "scikit-learn": "1.5.2",
+      "scipy": "1.12.0",
+      "seaborn": "0.13.2",
+      "setuptools": "75.6.0",
+      "six": "1.17.0",
+      "smart_open": "9.0.2",
+      "sortedcontainers": "2.4.0",
+      "sparse": "0.19.3",
+      "sympy": "1.13.1",
+      "tblib": "3.2.2",
+      "threadpoolctl": "3.7.0",
+      "toolz": "1.2.0",
+      "torch": "2.5.1",
+      "tornado": "6.6",
+      "tqdm": "4.67.1",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "urllib3": "2.8.0",
+      "visdom": "0.2.4",
+      "websocket-client": "1.9.2",
+      "wheel": "0.45.1",
+      "wrapt": "2.5.2",
+      "zict": "3.0.0"
+    }
+  },
+  "saved_policies": {
+    "answer_all;target=0.25": {
+      "name": "answer_all",
+      "min_support": 0,
+      "max_relative_se": null
+    },
+    "answer_all;target=0.5": {
+      "name": "answer_all",
+      "min_support": 0,
+      "max_relative_se": null
+    },
+    "answer_all;target=0.75": {
+      "name": "answer_all",
+      "min_support": 0,
+      "max_relative_se": null
+    },
+    "answer_all;target=0.9": null,
+    "answer_all;target=1.0": null,
+    "support_only;target=0.25": {
+      "name": "support_only",
+      "min_support": 0,
+      "max_relative_se": null
+    },
+    "support_only;target=0.5": {
+      "name": "support_only",
+      "min_support": 0,
+      "max_relative_se": null
+    },
+    "support_only;target=0.75": {
+      "name": "support_only",
+      "min_support": 0,
+      "max_relative_se": null
+    },
+    "support_only;target=0.9": null,
+    "support_only;target=1.0": null,
+    "variance_only;target=0.25": {
+      "name": "variance_only",
+      "min_support": 0,
+      "max_relative_se": 0.02
+    },
+    "variance_only;target=0.5": {
+      "name": "variance_only",
+      "min_support": 0,
+      "max_relative_se": 0.02
+    },
+    "variance_only;target=0.75": {
+      "name": "variance_only",
+      "min_support": 0,
+      "max_relative_se": 0.1
+    },
+    "variance_only;target=0.9": null,
+    "variance_only;target=1.0": null,
+    "combined;target=0.25": {
+      "name": "combined",
+      "min_support": 0,
+      "max_relative_se": 0.02
+    },
+    "combined;target=0.5": {
+      "name": "combined",
+      "min_support": 0,
+      "max_relative_se": 0.02
+    },
+    "combined;target=0.75": {
+      "name": "combined",
+      "min_support": 0,
+      "max_relative_se": 0.1
+    },
+    "combined;target=0.9": null,
+    "combined;target=1.0": null
+  }
+}
