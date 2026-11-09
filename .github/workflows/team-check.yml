@@ -23,3 +23,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_model_install.py -v
       - name: Check development calibration and no-truth gate boundary
         run: python3 -B -S -m unittest discover -s tests -p test_gate_calibration.py -v
+      - name: Check calibration-only failure diagnostics
+        run: python3 -B -S -m unittest discover -s tests -p test_gate_failure_analysis.py -v

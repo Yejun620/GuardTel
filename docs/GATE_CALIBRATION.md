@@ -131,9 +131,19 @@ team API or a statistical accuracy guarantee. Never pass oracle labels/support.
 
 ## Remaining work before the final
 
-Review the bias/rare/zero-support failures, choose any further development
-changes honestly, replicate across additional trained checkpoints if available,
-and integrate with the team serving API. Freeze the complete release and gate
+The [calibration-only failure analysis](GATE_FAILURE_ANALYSIS.md) describes the
+fixed gate's remaining errors without refitting: 22 of28 accepted serious errors
+are COUNT/SUM answers with no synthetic matches despite nonzero reference
+answers. The five-batch zero dispersion accepts these missing groups. Five of
+the22 have at least100 matching reference rows; rare sampling misses alone do
+not explain the whole pattern. This is an empirical diagnosis, not a bias bound.
+
+Design any further calibration changes in a separately versioned development
+study, report the coverage cost of abstaining on zero synthetic support, and
+replicate across additional trained checkpoints if available.
+Only the seed42 weights are installed; saved seed43/44 CSVs cannot provide fresh
+cross-checkpoint inference. Obtain the compatible weights/manifests first.
+Integrate with the team serving API. Freeze the complete release and gate
 thresholds before the final96-query pass. Resolve native-DP accounting separately
 before any private end-to-end claim. The prototype is packaged locally on
 `codex/bilol-guardtel-calibration` in three focused commits: public workload and
