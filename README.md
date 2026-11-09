@@ -2,6 +2,23 @@
 
 CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a lightweight **Answer / Abstain** gate can reduce serious query errors from a retained PrvTel telemetry generator when serving cannot read raw records.
 
+## Branch-local final completed — November 9
+
+The fixed nonprivate consensus candidate has completed one96-query final on
+`codex/bilol-guardtel-calibration`. It answers51/96 queries (53.1%) with20/51
+serious errors (39.2%), versus frozen v1’s54/96 answers and23/54 serious errors
+(42.6%). It removes three serious COUNT errors without losing a correct zero
+answer. Both predeclared descriptive criteria pass, but errors remain substantial;
+this is not a uniform improvement across error metrics or a production guarantee.
+
+Read the [final report](docs/GUARDTEL_FINAL_RESULTS.md),
+[frozen protocol](docs/GUARDTEL_FINAL_PROTOCOL.md) and
+[completion record](docs/results/guardtel_final_v1/completion.json).
+The final is now scored and closed to reruns/retuning. Earlier development and
+serving reports retain their dated pre-final statements and hashes. This is one
+primary retained model, not a full multi-training-seed or certified-DP benchmark.
+All earlier retention-study finals remain unchanged. No publication is involved.
+
 ## GuardTel calibration development — November 9
 
 The separate `codex/bilol-guardtel-calibration` branch adds a development-only
@@ -10,8 +27,9 @@ sampling features, calibrated support/variance/combined rules and coverage/error
 reporting. Read [the runbook](docs/GATE_CALIBRATION.md),
 [protocol](docs/GATE_CALIBRATION_PROTOCOL.md) and
 [first development results](docs/GATE_CALIBRATION_RESULTS.md).
-The original96 final queries remain unscored. The new result represents one
-nonprivate seed42 checkpoint and is not a final performance or DP claim.
+Those development results represent one nonprivate seed42 checkpoint and are
+separate from the now-completed limited final linked above. The original query
+definitions and their hashes remain unchanged; no certified-DP claim is made.
 
 ## Local frozen-consensus query API
 
@@ -31,7 +49,8 @@ requires the compatible CPU inference environment. Existing bundle paths are
 refused. The API binds localhost and admits only the360 approved development
 queries. It returns Answer/Abstain, estimate/null, reason and artifact versions.
 Raw data, offline truths, research runs and final-query definitions are excluded.
-The fixed candidate is experimental/nonprivate; final scoring remains closed.
+The fixed candidate is experimental/nonprivate. Its separate numerical final is
+complete; the HTTP API still blocks final and new query definitions.
 
 ## Run the trained model
 
@@ -94,8 +113,9 @@ Each group also passed its two-epoch smoke. Checkpoint reload, finite decoded ou
 The native-core reference is an **NF-UNSW-NB15-v2 eight-field adaptation**, not the paper's identical NF-IoT dataset/schema or published numerical reproduction. **The native DP path remains unresolved; no certified DP guarantee is claimed.** The detached school-server queue has completed four of twelve reservations and is waiting for reviewed native-DP input. Later conditional jobs have not run. Queue snapshots in this repository are historical; they do not auto-start on a new clone.
 
 The learned-generator adapter and its pinned model bundle are included. The
-development gate prototype is described above; the final model/gate release
-and final-query evaluation remain future work. Final queries are frozen and unscored.
+development gate prototype is described above. Its branch-local numerical final
+is complete; a production model/gate/API release remains future work. Preserve
+the scored final queries and do not reuse them as an untouched test.
 
 ## Full PrvTel environment and training
 
@@ -127,7 +147,13 @@ git switch -c bilol/query-workload
 # or: git switch -c sunghyun/serving
 ```
 
-Push your branch and open a PR into `main`. Use development queries for implementation and calibration; keep final oracle answers uncomputed until the model/gate/evaluation settings are frozen. Bilol owns query semantics and offline evaluation, Sunghyun owns serving, and Yejun owns generator/privacy/gate integration. [TEAM_HANDOFF.md](docs/TEAM_HANDOFF.md) defines the first deliverables.
+The general team workflow uses feature branches and PRs into `main`; this user's
+current research work remains local on their personal branch. Use development
+queries for implementation/calibration. The96-query final has been scored once
+after its freeze and is closed to further tuning or reruns. Bilol owns query
+semantics and offline evaluation, Sunghyun owns serving, and Yejun owns
+generator/privacy/gate integration. [TEAM_HANDOFF.md](docs/TEAM_HANDOFF.md)
+records the earlier handoff context.
 
 ## Documentation
 

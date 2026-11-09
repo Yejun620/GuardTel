@@ -1,5 +1,13 @@
 # GuardTel team handoff
 
+**Later branch-local final update:** the [96-query final](GUARDTEL_FINAL_RESULTS.md)
+is now complete and closed to reruns. The unchanged consensus candidate answers
+51/96 queries, with20/51 serious errors, after a separately committed freeze.
+This is a nonprivate single-primary-model evaluation, not a production/API release
+or completed multi-training-seed benchmark. Earlier statements below that the
+final was unscored describe the pre-final handoff. All earlier runs/snapshots
+remain unchanged; the current work stays local on the user's personal branch.
+
 November9 update: main already includes the merged model/inference handoff.
 The separate `codex/bilol-guardtel-calibration` branch adds the
 [development gate pipeline](GATE_CALIBRATION.md) and

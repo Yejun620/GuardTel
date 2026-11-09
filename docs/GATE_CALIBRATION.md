@@ -1,5 +1,16 @@
 # Development gate pipeline: runbook and handoff
 
+**Latest branch-local status:** the [96-query final](GUARDTEL_FINAL_RESULTS.md)
+has completed once under a separately committed freeze. Consensus answers51/96
+(53.1%) with20/51 serious errors (39.2%), versus v1’s54/96 and23/54 (42.6%).
+Three serious COUNT errors are removed with no correct zero answers lost. Both
+descriptive criteria pass, but COUNT MAE and nonzero-truth mean relative error do
+not improve; SUM still has9/14 serious answers and MEAN answers only1/24 queries.
+This is a limited coverage/risk tradeoff, not uniform reliability or a full
+multi-training-seed benchmark. The final is now closed to reruns and retuning.
+The HTTP API remains development-only; earlier study/serving snapshots stay
+byte-identical. The remainder records the earlier development-stage handoff.
+
 November9,2026. Branch: `codex/bilol-guardtel-calibration`, based on main
 `5e360e649dc3e1ce2d9ad10d96dd292f20428e57`. The published retention-study branch
 is unchanged. This work implements the next team GuardTel milestone.
@@ -204,14 +215,16 @@ approved-file bundle, a frozen development-only query interface and actual
 isolated CPU/HTTP checks. See [verification scope](SERVING_API_VALIDATION.md).
 The earlier replay demo and all scored study artifacts remain unchanged. No
 further threshold tuning or new quality evaluation was performed in this step.
-A final release still needs its own complete freeze and explicit final
-authorization; the96-query final stays unscored.
+That was the pre-final API handoff state. A separately authorized branch-local
+numerical final has since completed; see the latest status above. A production
+API release remains separate, and the scored final must not be repeated.
 Only the seed42 weights are installed; saved seed43/44 CSVs cannot provide fresh
 cross-checkpoint inference. Obtain the compatible weights/manifests first.
-Review the serving contract/artifact boundary with the team. Freeze the complete release and gate
-thresholds before the final96-query pass. Resolve native-DP accounting separately
-before any private end-to-end claim. The prototype is packaged locally on
+Keep follow-up work on the user's branch and preserve the completed final.
+Resolve native-DP accounting separately before any private end-to-end claim.
+The initial prototype was packaged locally on
 `codex/bilol-guardtel-calibration` in three focused commits: public workload and
 oracle; gate implementation and tests; aggregate results and documentation.
-The completed development run remains sealed. No final evaluation or new
-training has been performed; publication is a separate step.
+The completed development run remains sealed and no new training was performed.
+Final evaluation is recorded separately; nothing has been pushed or moved to a
+team workflow as part of this branch-local continuation.
