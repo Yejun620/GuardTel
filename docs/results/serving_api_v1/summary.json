@@ -1,0 +1,66 @@
+{
+  "artifact_version": "guardtel-dev-consensus-5c10d3f5a60c77e10111",
+  "implementation_commit": "29ee7aefbbfa464da6e960adc702e06386f15a23",
+  "scope": "development_only",
+  "files": 49,
+  "directory_bytes": 44395977,
+  "additional_synthetic_csv_bytes": 1170534,
+  "approved_development_queries": 360,
+  "final_definitions_included": false,
+  "guarded_build_identical": true,
+  "full_suite": {
+    "run": 100,
+    "passed": 99,
+    "skipped": 1
+  },
+  "clean_checkout": {
+    "ci_suites": [
+      5,
+      3,
+      3,
+      20,
+      8,
+      9,
+      9,
+      9,
+      11
+    ],
+    "passed": 77,
+    "demo_pass": true
+  },
+  "isolated_learned_http": {
+    "actual_fresh_cpu_inference": true,
+    "empty_cwd": true,
+    "original_workspace_python_reads_denied": true,
+    "oracle_names_denied": true,
+    "unknown_query_status": 403,
+    "answer_and_abstain_verified": true,
+    "consensus_abstention_verified": true,
+    "repeated_response_identical": true,
+    "primary_role_tested": "calibration",
+    "secondary_role_live_tested": false,
+    "seconds": 6.88647929194849,
+    "server_stopped": true
+  },
+  "no_oracle_scoring": true,
+  "final_queries_evaluated": false,
+  "thresholds_refitted": false,
+  "privacy_guarantee_claimed": false,
+  "source_hashes": {
+    "configs/serving/consensus_development_v1.json": "50e0c7e4ca7df59519cdc76d776a504cfe8d6c068ad0959a381c4e61ca4e899b",
+    "scripts/build_serving_bundle.py": "b98c859533071747c49b5797d855c0f11cc0a59917192b4bd6eb631fcff574aa",
+    "scripts/serve_guardtel.py": "6aa24610ac30436cfac1491608d0c5b8ca3e6f523c026a9d1f2beaa56a407b8a",
+    "scripts/smoke_serving_bundle.py": "e19a3078b2d4c2b9e3386a7ac0f7317d14d59dcafeb941587ce8a947eb0b8346",
+    "src/guardtel/serving_artifacts.py": "794ccc4d9a09fab1a1d9ba04dd5bd6746e994f541674fd84317ab5cb51aa977c",
+    "src/guardtel/query_api.py": "f71d2dc2b3e52fc59a22947e1de3902fbcbbc46e138b4e686be53677f68129d7",
+    "tests/test_query_api.py": "80afdae60abfb12c79acf281f77d117bc1485550d30f564409007917944aebe4"
+  },
+  "private_smoke_result_sha256": "68c93ea3fd017eea1a8a75fc89758c51b845292b67dae2fab213740cc2369e71",
+  "outputs": {
+    "docs/SERVING_API.md": "87fa24b0985c7e19f037015053c97b26c1a42df1e887344be412ac694087d7ac",
+    "docs/SERVING_API_VALIDATION.md": "0513d43e00f10defb6a4e83663f91542c015b10ce2c56700a0c451c77cad8766",
+    "docs/CONSENSUS_HANDOFF.md": "c4ed0296fbbed746f0091921cd925167a737c9f44531743215bc2c72242e56a6",
+    "docs/results/serving_api_v1/inventory.json": "5c2d970b31f35290a8eab690e00b58688e189c285f21c115e5b6c7d61f5acc9b"
+  },
+  "raw_oracle_or_research_files_included": false
+}

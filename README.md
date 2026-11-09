@@ -13,6 +13,26 @@ reporting. Read [the runbook](docs/GATE_CALIBRATION.md),
 The original96 final queries remain unscored. The new result represents one
 nonprivate seed42 checkpoint and is not a final performance or DP claim.
 
+## Local frozen-consensus query API
+
+The calibration branch now includes a local development API and an explicit
+serving-bundle builder. Read the [API runbook](docs/SERVING_API.md),
+[integration checks](docs/SERVING_API_VALIDATION.md) and
+[consolidated handoff](docs/CONSENSUS_HANDOFF.md).
+
+```bash
+python3 -B -S scripts/build_serving_bundle.py --out runs/serving/consensus_v1
+python -B runs/serving/consensus_v1/scripts/serve_guardtel.py \
+  --bundle runs/serving/consensus_v1 --port 8767
+```
+
+Building uses tracked inputs and the initialized pinned submodule; serving
+requires the compatible CPU inference environment. Existing bundle paths are
+refused. The API binds localhost and admits only the360 approved development
+queries. It returns Answer/Abstain, estimate/null, reason and artifact versions.
+Raw data, offline truths, research runs and final-query definitions are excluded.
+The fixed candidate is experimental/nonprivate; final scoring remains closed.
+
 ## Run the trained model
 
 The trained seed42 model archive (33.3 MB) is included in this checkout. On Linux

@@ -15,6 +15,11 @@ answers99/180 validation queries (55.0%) with28/99 serious errors (28.3%),
 versus v1’s59.4% coverage and31.8% serious-error rate. Both fixed descriptive
 criteria pass. This is previously inspected development-validation, not a final
 test; no rule was refitted and the96-query final remains unscored.
+The [local development API](SERVING_API.md) and
+[consolidated evidence handoff](CONSENSUS_HANDOFF.md) are ready. Its isolated
+bundle excludes raw/offline/final artifacts and passed real CPU HTTP checks;
+it is separate from the historical replay demo below. Review the
+[verification limits](SERVING_API_VALIDATION.md) before integration or release.
 The original sharing-branch/pending-merge instructions below are historical.
 
 ## First five minutes

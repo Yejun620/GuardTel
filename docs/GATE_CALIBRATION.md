@@ -198,13 +198,17 @@ comparison at different achieved coverages and costs, not a matched comparison.
 Preserve all studies and the frozen candidate. The validation queries were
 already inspected earlier, so this remains development evidence and is not a
 new untouched test. There was no rule/threshold reselection or default serving
-policy promotion. Next work should focus on the API/artifact boundary and an
-honest consolidated handoff, without further tuning these scored queries.
+policy promotion. The [local API/artifact integration](SERVING_API.md) and
+[consolidated handoff](CONSENSUS_HANDOFF.md) are now complete, with an explicit
+approved-file bundle, a frozen development-only query interface and actual
+isolated CPU/HTTP checks. See [verification scope](SERVING_API_VALIDATION.md).
+The earlier replay demo and all scored study artifacts remain unchanged. No
+further threshold tuning or new quality evaluation was performed in this step.
 A final release still needs its own complete freeze and explicit final
 authorization; the96-query final stays unscored.
 Only the seed42 weights are installed; saved seed43/44 CSVs cannot provide fresh
 cross-checkpoint inference. Obtain the compatible weights/manifests first.
-Integrate with the team serving API. Freeze the complete release and gate
+Review the serving contract/artifact boundary with the team. Freeze the complete release and gate
 thresholds before the final96-query pass. Resolve native-DP accounting separately
 before any private end-to-end claim. The prototype is packaged locally on
 `codex/bilol-guardtel-calibration` in three focused commits: public workload and
