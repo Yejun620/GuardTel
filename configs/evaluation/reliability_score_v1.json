@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "scope": "adaptive_development_only",
+  "training_role": "calibration",
+  "comparison_role": "validation",
+  "primary_candidate": "per_aggregate",
+  "ablation": "pooled",
+  "l2_penalty": 0.1,
+  "gradient_steps": 2000,
+  "learning_rate": 0.2,
+  "calibration_threshold_target": 0.5,
+  "secondary_quota_targets": [0.25, 0.5, 0.75],
+  "reference_rows": 20000,
+  "final_queries_evaluated": false,
+  "privacy_guarantee_claimed": false
+}
