@@ -31,3 +31,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_saved_zero_consensus.py -v
       - name: Check frozen consensus validation and pre-label seal
         run: python3 -B -S -m unittest discover -s tests -p test_consensus_validation.py -v
+      - name: Check isolated query API and serving inventory
+        run: python3 -B -S -m unittest discover -s tests -p test_query_api.py -v

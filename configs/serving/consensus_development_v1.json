@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "scope": "development_only",
+  "rule": "saved_output_zero_consensus_probe_v1",
+  "base_policy": {
+    "name": "combined",
+    "min_support": 0,
+    "max_relative_se": 0.02
+  },
+  "reference_rows": 20000,
+  "rows_per_seed": 4096,
+  "seeds_by_role": {
+    "calibration": [
+      104729,
+      130363,
+      155921,
+      181081,
+      206369
+    ],
+    "validation": [
+      1104729,
+      1130363,
+      1155921,
+      1181081,
+      1206369
+    ]
+  },
+  "model_artifact_version": "native_nonprivate_seed42_v1",
+  "model_manifest_sha256": "ce2e80e573b2a82a26a0bdb5e404fd31e560db9fe5ba843ec46356b827fb76ef",
+  "upstream_commit": "87750339670b63a9568036fdc607df623b47bf71",
+  "auxiliary_outputs": [
+    {
+      "training_seed": 43,
+      "epochs": 200,
+      "rows": 20000,
+      "file": "native_nonprivate_seed43.csv",
+      "sha256": "f6fa3813673a6d0c6e10bf54c1f0a699368a8493542221715f63fab5048a7529"
+    },
+    {
+      "training_seed": 44,
+      "epochs": 200,
+      "rows": 20000,
+      "file": "native_nonprivate_seed44.csv",
+      "sha256": "e87e71dde695f1a2ff7784ad19b28b70d19331ddf77c4d6b2fff262cc6721d06"
+    }
+  ],
+  "workload_manifest_sha256": "91354255e814c8fb389b30b727a9d027ac9d23e6b988af92329f10d2cf856377",
+  "source_parameters_sha256": "6909f8e7765362bb50e60a11477765865155cc21b7a5bab9aa67e4a6014a32f1",
+  "source_validation_seal_sha256": "9ee83e00ffbcf5757feefcf91761a947a2675bb669c933226132c8c2c7b93d43"
+}
