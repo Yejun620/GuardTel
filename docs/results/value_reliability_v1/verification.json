@@ -1,0 +1,101 @@
+{
+  "branch": "codex/bilol-guardtel-calibration",
+  "preserved_preexisting_files": 5573,
+  "other_refs_unchanged": true,
+  "frozen_source_input_bindings_verified": true,
+  "selection_and_decision_seals_verified": true,
+  "run_seal_verified": true,
+  "public_report_hash_verified": true,
+  "original_calibration_features_and_aux_support_match_exactly": true,
+  "new_catalogue_unique_queries": 180,
+  "excluded_prior_canonical_identities": 644,
+  "count_fixed_and_matched_sets_unchanged": true,
+  "completed_attempt_refuses_repeat": true,
+  "private_run_directory_mode": "0700",
+  "private_run_file_modes": "0600",
+  "final_api_optin_and_submission_bytes_unchanged": true,
+  "no_remote_mutations": true,
+  "conditional_resource_gate_passed": false,
+  "conditional_resource_followup": "Not run: no matched serious-error improvement",
+  "no_reselection_after_fresh_labels": true,
+  "final_queries_evaluated": false,
+  "exact_answer_set_comparison": {
+    "fixed_candidate_baseline_sets_identical": true,
+    "matched_candidate_baseline_sets_identical": true
+  },
+  "source_revision": "f4fe698b2fd4cc60b404d5c2683311374fe4bfc7",
+  "local_evidence_sha256": {
+    "before.json": "f448f9edf3b801cd0c6547ac06c0970fb2fd084449f48d18749b1d7c336dd8b8",
+    "unit-tests-final.log": "943945caa0d25c736264d321224faafe17c1e519dab19685f7c5e8bd6cea5100",
+    "experiment.log": "49ce19519e02992872dd1db0475124141214d6f00f4291d25b8c8c501be0d914",
+    "full-tests.log": "dde76f714e1e05281ab6a0bacc59ba4c8f677737319788d7e2d5f5c57627f94a"
+  },
+  "software_tests": {
+    "total": 179,
+    "passed": 178,
+    "skipped": 1,
+    "new_invented_data_tests": 24,
+    "skip_reason": "Opt-in learned-generator regression disabled by default",
+    "runtime": "Python 3.12.16"
+  },
+  "submission_standalone_verifier_passed": true,
+  "parallel_work": {
+    "feature_agent": "Pure synthetic-value features/scorer and read-only integration audit",
+    "workload_protocol_agent": "Fresh public catalogue/protocol and independent result audit",
+    "tests_agent": "24 invented-data boundary/lifecycle tests",
+    "controller": "Root froze sources, selected with calibration only, ran the one fresh check and verified preservation"
+  },
+  "recorded_oof_fit_diagnostics": {
+    "disagreement": {
+      "count": {
+        "min_training_queries": 36,
+        "max_gradient_l2": 4.1894420568082265e-16,
+        "one_class_training_folds": 0
+      },
+      "sum": {
+        "min_training_queries": 44,
+        "max_gradient_l2": 4.81004504058774e-16,
+        "one_class_training_folds": 0
+      },
+      "mean": {
+        "min_training_queries": 14,
+        "max_gradient_l2": 2.013231774870244e-11,
+        "one_class_training_folds": 0
+      }
+    },
+    "concentration": {
+      "count": {
+        "min_training_queries": 36,
+        "max_gradient_l2": 4.1894420568082265e-16,
+        "one_class_training_folds": 0
+      },
+      "sum": {
+        "min_training_queries": 44,
+        "max_gradient_l2": 4.156308274888692e-16,
+        "one_class_training_folds": 0
+      },
+      "mean": {
+        "min_training_queries": 14,
+        "max_gradient_l2": 1.6845091936509212e-13,
+        "one_class_training_folds": 0
+      }
+    },
+    "combined": {
+      "count": {
+        "min_training_queries": 36,
+        "max_gradient_l2": 4.1894420568082265e-16,
+        "one_class_training_folds": 0
+      },
+      "sum": {
+        "min_training_queries": 44,
+        "max_gradient_l2": 4.550355630172911e-16,
+        "one_class_training_folds": 0
+      },
+      "mean": {
+        "min_training_queries": 14,
+        "max_gradient_l2": 4.858095464194941e-10,
+        "one_class_training_folds": 0
+      }
+    }
+  }
+}
