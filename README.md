@@ -2,6 +2,21 @@
 
 CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a lightweight **Answer / Abstain** gate can reduce serious query errors from a retained PrvTel telemetry generator when serving cannot read raw records.
 
+## Start here: studies organized by topic
+
+Read the [study index](docs/studies/README.md),
+[documentation entry point](docs/README.md), and
+[file structure map](docs/FILE_STRUCTURE.md).
+The latest [separate MEAN cutoff study](docs/studies/07_mean_cutoff_transfer/README.md)
+uses a fixed combined score model and a separate calibration cohort. On its new
+180-query test, it answers54 queries within tolerance with no serious errors
+observed, versus17 for the old cutoff. This is bounded development evidence on a
+new public query mix, not a new final, error guarantee or API-default promotion.
+
+Reading guides now live in topic folders. Frozen source, protocols, reports and
+evidence retain their exact paths and hashes; old guide paths point to the new
+locations. All completed final evaluations remain closed.
+
 ## Branch-local final completed — November 9
 
 The fixed nonprivate consensus candidate has completed one96-query final on
@@ -170,7 +185,8 @@ git switch -c bilol/query-workload
 ```
 
 The general team workflow uses feature branches and PRs into `main`; this user's
-current research work remains local on their personal branch. Use development
+current research work stays on `codex/bilol-guardtel-calibration`; pushing that
+personal branch does not merge or publish a team release. Use development
 queries for implementation/calibration. The96-query final has been scored once
 after its freeze and is closed to further tuning or reruns. Bilol owns query
 semantics and offline evaluation, Sunghyun owns serving, and Yejun owns
@@ -179,6 +195,8 @@ records the earlier handoff context.
 
 ## Documentation
 
+- [Study folders and reading order](docs/studies/README.md)
+- [Full file structure](docs/FILE_STRUCTURE.md)
 - [Verified branch-local submission and archive checksum](docs/results/submission_v1/README.md)
 - [Team handoff and immediate next tasks](docs/TEAM_HANDOFF.md)
 - [Python/GPU environment](docs/ENVIRONMENT.md)

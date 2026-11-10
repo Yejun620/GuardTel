@@ -1,0 +1,80 @@
+# GuardTel file structure
+
+Updated November10,2026. Paths below are inside the GuardTel checkout, not the
+parent PrvTel workspace. The main reading route is topic-first; source, configs,
+test contracts and sealed evidence retain their reproducible paths.
+
+```text
+GuardTel/
+├── README.md                       # Current overview and starting links
+├── docs/
+│   ├── README.md                   # Documentation entry point
+│   ├── FILE_STRUCTURE.md           # This map
+│   ├── studies/
+│   │   ├── README.md               # Topic index and study status
+│   │   ├── 01_gate_calibration/
+│   │   ├── 02_zero_support_consensus/
+│   │   ├── 03_frozen_final/
+│   │   ├── 04_reliability_scores/   # Development + family-transfer guides
+│   │   ├── 05_value_features/      # Negative feature result and diagnosis
+│   │   ├── 06_mean_calibration/    # Defined-answer denominator repair
+│   │   ├── 07_mean_cutoff_transfer/# Separate calibration and test cohorts
+│   │   ├── 08_serving_and_resources/
+│   │   └── 09_reproducibility_submission/
+│   ├── results/<study>/            # Stable aggregate JSON/figures/seals
+│   ├── datasets/                   # Public provenance, schema and profiles
+│   └── *.md                       # Stable frozen reports/protocols/runbooks
+├── configs/
+│   ├── evaluation/<study>/         # Versioned public workloads and choices
+│   ├── serving/                   # Original serving policy contract
+│   ├── inference/                 # Trusted model release identity
+│   └── nf_unsw_nb15_v2/            # Earlier model/privacy/native plans
+├── src/guardtel/                   # Stable import paths, no labels in serving
+├── scripts/                        # Stable CLI paths and lifecycle guards
+├── tests/                          # Software checks, primarily invented data
+├── artifacts/models/               # Existing tracked integration model archive
+├── examples/                       # Existing public synthetic/regression fixtures
+├── external/PrvTel/                # Pinned upstream submodule
+├── .github/workflows/              # Clone-ready dependency-free CI
+└── runs/                           # Ignored local artifacts; not pushed
+    ├── guardtel_calibration/<study>/# Private features, labels and decisions
+    ├── guardtel_final/             # Closed final and permanent guards
+    ├── serving/                   # Original + explicit opt-in serving bundles
+    ├── resource_audit/<study>/     # Private timing and memory records
+    └── submission/                # Preserved local package/archive/checksum
+```
+
+## Exact reading-guide moves
+
+The following editable completion guides now live beside related study guides.
+Each original README path is a small regular Markdown pointer. Relative links
+were rebased; frozen protocols, reports, data, code and provenance were not moved.
+
+| Previous location | Canonical topic guide |
+| --- | --- |
+| `docs/results/reliability_score_v1/README.md` | [04/development.md](studies/04_reliability_scores/development.md) |
+| `docs/results/reliability_unseen_v1/README.md` | [04/family_transfer.md](studies/04_reliability_scores/family_transfer.md) |
+| `docs/results/value_reliability_v1/README.md` | [05/README.md](studies/05_value_features/README.md) |
+| `docs/results/mean_design_v1/README.md` | [06/README.md](studies/06_mean_calibration/README.md) |
+| `docs/results/mean_cutoff_v1/README.md` | [07/README.md](studies/07_mean_cutoff_transfer/README.md) |
+| `docs/results/optin_api_v1/README.md` | [08/README.md](studies/08_serving_and_resources/README.md) |
+| `docs/results/submission_v1/README.md` | [09/README.md](studies/09_reproducibility_submission/README.md) |
+
+## Why some paths remain flat
+
+Completed plans bind exact source/config/report paths and bytes; launchers also
+derive their checkout root from stable script/module locations. Moving those
+files would invalidate source seals or runtime contracts. They remain canonical
+where the completed studies expect them, with topic guides providing navigation.
+There are no duplicate copies, symlink overlays, modified experiment wrappers or
+rewritten seals. A file's location at the documentation root does not make its
+dated status statement current; consult the completion ledger and topic index.
+
+`docs/results/<study>` holds public evidence; `runs/...` holds private/local
+artifacts. Raw records, newly computed oracle labels, serving builds, environments
+and submission payloads remain ignored. The few pre-existing public regression
+truths in `examples/` are historical offline fixtures, never serving inputs.
+
+Earlier retention research belongs to the separate
+[`codex/bilol-query-workload` branch](https://github.com/Yejun620/GuardTel/tree/codex/bilol-query-workload/research/studies).
+This organization does not merge it or change its completed evaluations.

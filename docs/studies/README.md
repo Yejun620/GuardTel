@@ -1,0 +1,38 @@
+# Research studies by topic
+
+Updated November10,2026. This index describes the personal branch
+`codex/bilol-guardtel-calibration` in [GuardTel](https://github.com/Yejun620/GuardTel).
+The folders provide a reading order, with stable links to methods, code, configs
+and public evidence. A negative result remains part of its study.
+
+| Folder | Question and reading guide |
+| --- | --- |
+| [01_gate_calibration](01_gate_calibration/README.md) | Can synthetic support and sampling variation identify unreliable answers? |
+| [02_zero_support_consensus](02_zero_support_consensus/README.md) | Can saved-output agreement help distinguish missing groups from true zeros? |
+| [03_frozen_final](03_frozen_final/README.md) | What happened on the one closed96-query final? |
+| [04_reliability_scores](04_reliability_scores/README.md) | Do learned scores improve selection, and do they transfer across query families? |
+| [05_value_features](05_value_features/README.md) | Do numerical disagreement and contribution concentration improve SUM/MEAN reliability? |
+| [06_mean_calibration](06_mean_calibration/README.md) | Can MEAN selection reject examples instead of accepting every defined answer? |
+| [07_mean_cutoff_transfer](07_mean_cutoff_transfer/README.md) | Does a separate cutoff-calibration cohort improve useful per-query coverage? |
+| [08_serving_and_resources](08_serving_and_resources/README.md) | How are the fixed policies served, and what do they cost locally? |
+| [09_reproducibility_submission](09_reproducibility_submission/README.md) | What is packaged, verified and deliberately excluded? |
+
+The latest separate-cutoff test answered54 of180 MEAN questions with no observed
+serious errors, compared with17 for the old cutoff using identical model scores.
+This is development evidence on a newly declared public query mix, with shared
+training/reference records. It is not a guarantee, new final, independent-record
+holdout or automatic API promotion. See study07 for all limits and calibration
+versus test coverage.
+
+The frozen final remains51/96 answers with20 serious errors; later studies do not
+rewrite it. Model fitting, numerical errors, coverage and query mixes differ
+between studies, so these rows do not form a pooled performance leaderboard.
+
+The earlier retention/compression project is separate on
+[`codex/bilol-query-workload`](https://github.com/Yejun620/GuardTel/tree/codex/bilol-query-workload/research/studies).
+Its completed evaluations and branch are unchanged.
+
+Read [FILE_STRUCTURE.md](../FILE_STRUCTURE.md) for the full tree, exact guide
+moves, stable-path exceptions and local-only artifact folders. Completion guides
+contain historical verification/publishing statements from their own dates;
+this topic organization does not revise their experimental evidence.
