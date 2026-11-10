@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "scope": "separate_mean_cutoff_development",
+  "construction_seed": 2026111001,
+  "counts": {
+    "cutoff_calibration": 360,
+    "cutoff_test": 180
+  },
+  "rows_per_seed": 4096,
+  "inference_seeds": {
+    "cutoff_calibration": [
+      6104729,
+      6130363,
+      6155921,
+      6181081,
+      6206369
+    ],
+    "cutoff_test": [
+      7104729,
+      7130363,
+      7155921,
+      7181081,
+      7206369
+    ]
+  },
+  "reference_rows": 20000,
+  "reference_sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+  "defined_fraction": 0.5,
+  "score_model_fixed": true,
+  "cutoff_uses_labels": false,
+  "final_queries_evaluated": false,
+  "api_promoted": false,
+  "privacy_guarantee_claimed": false
+}

@@ -1,0 +1,3425 @@
+{
+  "role": "cutoff_test",
+  "queries": [
+    {
+      "id": "cutoff_test_c1_equality_001",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_002",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 8192
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_003",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 77
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_004",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 11264
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_005",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 32768
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_006",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 512
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_007",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 195
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_008",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 65536
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_009",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 5120
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_010",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 524288
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_011",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 2048
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_012",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 34816
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_013",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 131072
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_014",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_015",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 4096
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_016",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 9216
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_017",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 256
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_018",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 4194304
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_019",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 119
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_020",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 16384
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_021",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 8388608
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_022",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 32768
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_023",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 4096
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_024",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 1024
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_025",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 39936
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_026",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 2048
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_027",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 21504
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_028",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 268435456
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_029",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 26
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_equality_030",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 536870912
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_001",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 16384
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_002",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 128
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_003",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 3072
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_004",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 4194304
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_005",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 65536
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_006",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 8388608
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_007",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 256
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_008",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 12288
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_009",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 58368
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_010",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 14336
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_011",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_012",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 43008
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_013",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 67108864
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_014",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 106
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_015",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 67108864
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_016",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 145
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_017",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 16777216
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_018",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 536870912
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_019",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 2097152
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_020",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 10240
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_021",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 26
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_022",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 33554432
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_023",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 33
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_024",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_025",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_026",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 38912
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_027",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 524288
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_028",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 8080
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_029",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 48128
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c1_complement_030",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 41984
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_001",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 32768
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 217
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_002",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 1048576
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 234
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_003",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 32
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 7168
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_004",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 2048
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_005",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 2
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 204
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_006",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 16
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 2048
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_007",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 56320
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 1024
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_008",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 16384
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 16777216
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_009",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 512
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 27648
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_010",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 14336
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 255
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_011",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 524288
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 27648
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_012",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 41984
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 268435456
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_013",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 16777216
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 61
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_014",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 16384
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 4096
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_015",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 32768
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 245
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_016",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 0
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 87
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_017",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 60416
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 65536
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_018",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 524288
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 202
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_019",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 27648
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_020",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 2048
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 49152
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_021",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 256
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_022",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 16
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 2048
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_023",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 1024
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 69
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_024",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 1048576
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 16384
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_025",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 16
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 35
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_026",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 262144
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 40960
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_027",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 1024
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 22528
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_028",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 64
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 512
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_029",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 512
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 2048
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_equality_030",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 51200
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 12288
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_001",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 41984
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 159
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_002",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 4
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 206
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_003",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 4
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 256
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_004",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 28672
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 203
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_005",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 19456
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 2048
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_006",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 4096
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 1048576
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_007",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 32768
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 16
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_008",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 49152
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_009",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 8192
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 256
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_010",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 43008
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_011",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 65536
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 222
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_012",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 2048
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 65
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_013",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 8080
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 268435456
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_014",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 8192
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 221
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_015",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 1
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 195
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_016",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 524288
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 177
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_017",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 8192
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_018",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 2048
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 21
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_019",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 0
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 58368
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_020",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 8192
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 139
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_021",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 32
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 256
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_022",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 46080
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 67
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_023",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 1024
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 101
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_024",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 524288
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 53
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_025",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 134217728
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1024
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_026",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 2
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 32768
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_027",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 256
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_028",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 1048576
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 8192
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_029",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 8
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 53248
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c2_complement_030",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 2
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 32768
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_001",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 4194304
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 32
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 42
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_002",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 8
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 25600
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 8192
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_003",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 131072
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 40960
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 65536
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_004",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 60416
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 234
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_005",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 32768
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 32768
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 4194304
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_006",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 3072
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 19456
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 218
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_007",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 2
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 2
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_008",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 33792
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 256
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 16384
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_009",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 16
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 1073741824
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 133
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_010",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 65536
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 16384
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 3072
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_011",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 33554432
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 33554432
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 4096
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_012",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 54272
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 536870912
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 64
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_013",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 256
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 16
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 24576
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_014",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 17408
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 69
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_015",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 536870912
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 43008
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 512
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_016",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 34816
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 12288
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 84
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_017",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 2
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 1024
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_018",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 16
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 53
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 45056
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_019",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 2097152
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 34816
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 262144
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_020",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 16384
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 38912
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 32768
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_021",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 16
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_022",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 22
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 4096
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 108
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_023",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 16777216
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 52224
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 54
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_024",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 64
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 44032
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_025",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 268435456
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 64
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 115
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_026",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 36864
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 8080
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 38
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_027",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 32
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 61440
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 54
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_028",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 536870912
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 46080
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 16777216
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_029",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 16384
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 32
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 32768
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_equality_030",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 16777216
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 25600
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 162
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_001",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 8192
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 1
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 32768
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_002",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 1073741824
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 51200
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 16
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_003",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 262144
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 46080
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 181
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_004",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 262144
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 6144
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_005",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 536870912
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 8
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 233
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_006",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 4096
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1073741824
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 25
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_007",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 33554432
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 4096
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 80
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_008",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 33554432
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 64512
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 241
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_009",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 1073741824
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 16384
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 60
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_010",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 256
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 65536
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_011",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 16
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 50176
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 65536
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_012",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 59392
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 2048
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 2048
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_013",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 268435456
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 110
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 16384
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_014",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 53
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 38912
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 8192
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_015",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 13312
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 268435456
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 44
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_016",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 16
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 32
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 186
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_017",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 26624
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 32
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_018",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 25
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 65536
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 16
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_019",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 67108864
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 4
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_020",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 16
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 53
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 16
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_021",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 2
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 0
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 35
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_022",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 64
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 49152
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 118
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_023",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 33554432
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 67108864
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 39
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_024",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 24576
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 100
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_025",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 8388608
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 60416
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 14336
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_026",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 2097152
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 256
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 155
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_027",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 25600
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 123
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_028",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 131072
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 268435456
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 27648
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_029",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 52224
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 8192
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 512
+        }
+      ]
+    },
+    {
+      "id": "cutoff_test_c3_complement_030",
+      "aggregate": {
+        "function": "mean",
+        "column": "FLOW_DURATION_MILLISECONDS"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 4294967296
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 67108864
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 35840
+        }
+      ]
+    }
+  ]
+}
