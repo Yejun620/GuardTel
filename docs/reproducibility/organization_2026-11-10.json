@@ -1,0 +1,184 @@
+{
+  "date": "2026-11-10",
+  "timezone": "Asia/Seoul",
+  "scope": "topic_navigation_and_personal_branch_packaging",
+  "branch": "codex/bilol-guardtel-calibration",
+  "layout_commit": "5cb4315",
+  "ci_commit": "f0d587c",
+  "integrity": {
+    "authorized_modified_existing_files": [
+      ".github/workflows/team-check.yml",
+      "README.md",
+      "docs/results/mean_cutoff_v1/README.md",
+      "docs/results/mean_design_v1/README.md",
+      "docs/results/optin_api_v1/README.md",
+      "docs/results/reliability_score_v1/README.md",
+      "docs/results/reliability_unseen_v1/README.md",
+      "docs/results/submission_v1/README.md",
+      "docs/results/value_reliability_v1/README.md"
+    ],
+    "unchanged_existing_files": 5659,
+    "metadata_bound_paths_preserved": 133,
+    "other_branch_refs_unchanged": true,
+    "guide_moves": [
+      {
+        "old": "docs/results/reliability_score_v1/README.md",
+        "new": "docs/studies/04_reliability_scores/development.md",
+        "compatibility_pointer": "docs/results/reliability_score_v1/README.md"
+      },
+      {
+        "old": "docs/results/reliability_unseen_v1/README.md",
+        "new": "docs/studies/04_reliability_scores/family_transfer.md",
+        "compatibility_pointer": "docs/results/reliability_unseen_v1/README.md"
+      },
+      {
+        "old": "docs/results/value_reliability_v1/README.md",
+        "new": "docs/studies/05_value_features/README.md",
+        "compatibility_pointer": "docs/results/value_reliability_v1/README.md"
+      },
+      {
+        "old": "docs/results/mean_design_v1/README.md",
+        "new": "docs/studies/06_mean_calibration/README.md",
+        "compatibility_pointer": "docs/results/mean_design_v1/README.md"
+      },
+      {
+        "old": "docs/results/mean_cutoff_v1/README.md",
+        "new": "docs/studies/07_mean_cutoff_transfer/README.md",
+        "compatibility_pointer": "docs/results/mean_cutoff_v1/README.md"
+      },
+      {
+        "old": "docs/results/optin_api_v1/README.md",
+        "new": "docs/studies/08_serving_and_resources/README.md",
+        "compatibility_pointer": "docs/results/optin_api_v1/README.md"
+      },
+      {
+        "old": "docs/results/submission_v1/README.md",
+        "new": "docs/studies/09_reproducibility_submission/README.md",
+        "compatibility_pointer": "docs/results/submission_v1/README.md"
+      }
+    ],
+    "links": {
+      "files_checked": 22,
+      "local_links_checked": 194,
+      "missing": []
+    },
+    "frozen_sources_configs_results_runs_api_and_submission_preserved": true,
+    "compatibility_pointers_are_regular_markdown": true,
+    "symlinks_introduced": false
+  },
+  "clean_source_verification": {
+    "source_revision": "f0d587cf549f37317ad703d299a3e658ab5c6ce8",
+    "commands": [
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_team_demo.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S scripts/team_demo.py",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_saved_evaluation.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_model_install.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_gate_calibration.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_gate_failure_analysis.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_gate_zero_support.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_saved_zero_consensus.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_consensus_validation.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_query_api.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_guardtel_final.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_resource_audit.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_submission.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_reliability_score.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_unseen_development.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_optin_api.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_optin_resources.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_value_reliability.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_mean_design.py -v",
+        "exit_code": 0
+      },
+      {
+        "command": "python3 -B -S -m unittest discover -s tests -p test_cutoff_transfer.py -v",
+        "exit_code": 0
+      }
+    ],
+    "tests_run": 175,
+    "all_commands_passed": true,
+    "private_runs_present": false,
+    "all_site_packages_disabled": true
+  },
+  "pre_push_history_scan": {
+    "new_history_paths_checked": 200,
+    "private_raw_run_truth_credential_paths_found": [],
+    "private_key_or_github_token_patterns_found": false,
+    "target_remote": "origin",
+    "target_branch": "codex/bilol-guardtel-calibration",
+    "force_push": false,
+    "local_commits_after_main": 31
+  },
+  "original_serving_and_optin_bundles_verify": true,
+  "original_submission_verifier_passed": true,
+  "new_real_data_evaluations": false,
+  "final_reruns": false,
+  "new_private_artifacts_tracked": false,
+  "remote_mutation_requested_by_user": "Push current personal branch only; no force, merge, PR, tag or release",
+  "record_status": "Pre-push verification; actual push outcome is reported separately",
+  "local_evidence_sha256": {
+    "before.json": "fb4751130f7e5cd972bf19ee6ca59f69f24106b6d8e5c441494d6ad1ebdfbbc2",
+    "layout-plan.json": "3c0a1abed98baa341d3d48023a2361ef5277a5ff54a5ae6aea5887a535104606",
+    "moves.json": "f32c6c6ed127e9e7cc6e0b8a4a9e5013cee26140eb1a03e2cb8030abd0a24a87",
+    "links.json": "3023dc13a7fa14882605f905887b47a3296dadba16d819dfb1be35d00f6324d6",
+    "integrity.json": "b17a9383ef0b78239f6c651c0197b3ab606a7377fda776ede9665e56e7b7ef83",
+    "clean-source-tests.log": "48704453095e61696c50d87f38ed502510ef43ae7744efa6c676dca24f7867db",
+    "clean-source-tests.json": "9e820e15209d06a68daeae42a429057a7010b325508631bf71bd8f90d0519c58",
+    "push-payload.json": "aa183bc5b6510cf81e6f6c0ac389a4269f4c11555d9de7eb422997d532dcbf59"
+  }
+}

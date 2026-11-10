@@ -78,3 +78,6 @@ truths in `examples/` are historical offline fixtures, never serving inputs.
 Earlier retention research belongs to the separate
 [`codex/bilol-query-workload` branch](https://github.com/Yejun620/GuardTel/tree/codex/bilol-query-workload/research/studies).
 This organization does not merge it or change its completed evaluations.
+
+The [organization audit](reproducibility/ORGANIZATION_2026-11-10.md) records the
+exact preservation scope, clean-source checks and personal-branch push preparation.
