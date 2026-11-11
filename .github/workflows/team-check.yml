@@ -53,3 +53,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_mean_design.py -v
       - name: Check separate cutoff and test lifecycle
         run: python3 -B -S -m unittest discover -s tests -p test_cutoff_transfer.py -v
+      - name: Check record-disjoint transfer with invented data
+        run: python3 -B -S -m unittest discover -s tests -p test_record_transfer.py -v
