@@ -1,0 +1,40 @@
+{
+  "scope": "record_transfer_completion_2026-11-11",
+  "source_freeze": "2bfd92204f15f2220a9ca17622fff1f8f97e4389",
+  "protected_existing_files": 5700,
+  "unchanged_existing_files": 5695,
+  "changed_existing_navigation_and_ci": [
+    ".github/workflows/team-check.yml",
+    "README.md",
+    "docs/FILE_STRUCTURE.md",
+    "docs/README.md",
+    "docs/studies/README.md"
+  ],
+  "old_scientific_files_changed": false,
+  "old_finals_executed": false,
+  "inference_rerun": false,
+  "frozen_input_bindings_verified": 46,
+  "tests": {
+    "research_runtime": {
+      "ran": 215,
+      "passed": 214,
+      "skipped_optional": 1
+    },
+    "new_stdlib_tests": {
+      "ran": 17,
+      "passed": 17
+    }
+  },
+  "initial_full_suite_without_site_packages": "Failed because legacy tests require numpy, opacus and DataSynthesizer; existing compatible research environment passed without installation or environment changes.",
+  "result": {
+    "candidate_answers": 54,
+    "candidate_serious_errors": 0,
+    "old_cutoff_answers": 17,
+    "old_cutoff_serious_errors": 0,
+    "source_id_overlap": 0,
+    "modeled_tuple_overlap_rows": 363,
+    "full_source_row_text_overlap_rows": 0
+  },
+  "public_run_seal_sha256": "97e67a52e276cb009a06689080dfc4867db95897dcd9d1994b282f069d5701bf",
+  "public_decision_seal_sha256": "e355513a1150741184f729ca107664114cfca495fd5a340a2f24865ebadbed9a"
+}

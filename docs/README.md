@@ -4,7 +4,8 @@ Start with the [topic study index](studies/README.md) and
 [repository file map](FILE_STRUCTURE.md). Research reading guides are grouped by
 question under `studies/`; public evidence stays under `results/<study>/`.
 
-The latest study is [separate MEAN cutoff calibration](studies/07_mean_cutoff_transfer/README.md).
+The latest study is [fixed-policy record transfer](studies/10_record_transfer/README.md),
+following [separate MEAN cutoff calibration](studies/07_mean_cutoff_transfer/README.md).
 The original [96-query final](studies/03_frozen_final/README.md) is completed and
 closed. Later development studies do not replace or reopen that final.
 

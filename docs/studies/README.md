@@ -1,6 +1,6 @@
 # Research studies by topic
 
-Updated November10,2026. This index describes the personal branch
+Updated November11,2026. This index describes the personal branch
 `codex/bilol-guardtel-calibration` in [GuardTel](https://github.com/Yejun620/GuardTel).
 The folders provide a reading order, with stable links to methods, code, configs
 and public evidence. A negative result remains part of its study.
@@ -16,13 +16,19 @@ and public evidence. A negative result remains part of its study.
 | [07_mean_cutoff_transfer](07_mean_cutoff_transfer/README.md) | Does a separate cutoff-calibration cohort improve useful per-query coverage? |
 | [08_serving_and_resources](08_serving_and_resources/README.md) | How are the fixed policies served, and what do they cost locally? |
 | [09_reproducibility_submission](09_reproducibility_submission/README.md) | What is packaged, verified and deliberately excluded? |
+| [10_record_transfer](10_record_transfer/README.md) | Do the fixed MEAN predictions and decisions transfer to source rows outside training? |
 
 The latest separate-cutoff test answered54 of180 MEAN questions with no observed
 serious errors, compared with17 for the old cutoff using identical model scores.
 This is development evidence on a newly declared public query mix, with shared
 training/reference records. It is not a guarantee, new final, independent-record
 holdout or automatic API promotion. See study07 for all limits and calibration
-versus test coverage.
+versus test coverage. The subsequent [record-transfer diagnostic](10_record_transfer/README.md)
+kept those same predictions and decisions fixed and found54 answers with no
+observed serious errors on a reserved20k-row cohort outside training. This is
+known-query, same-source transfer:363 cohort rows share modeled eight-field
+values with training, despite zero source-ID or full-row-text overlap. It adds
+transfer evidence rather than a further coverage increase or independence claim.
 
 The frozen final remains51/96 answers with20 serious errors; later studies do not
 rewrite it. Model fitting, numerical errors, coverage and query mixes differ

@@ -7,11 +7,16 @@ CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a
 Read the [study index](docs/studies/README.md),
 [documentation entry point](docs/README.md), and
 [file structure map](docs/FILE_STRUCTURE.md).
-The latest [separate MEAN cutoff study](docs/studies/07_mean_cutoff_transfer/README.md)
+The [separate MEAN cutoff study](docs/studies/07_mean_cutoff_transfer/README.md)
 uses a fixed combined score model and a separate calibration cohort. On its new
 180-query test, it answers54 queries within tolerance with no serious errors
 observed, versus17 for the old cutoff. This is bounded development evidence on a
 new public query mix, not a new final, error guarantee or API-default promotion.
+The subsequent [record-transfer check](docs/studies/10_record_transfer/README.md)
+preserved those exact predictions and decisions and again found54 answers with
+no observed serious errors on20k source rows outside training. This is known-query,
+same-source development;363 cohort rows share modeled eight-field values with
+training. It does not establish independent traffic or a future error guarantee.
 
 Reading guides now live in topic folders. Frozen source, protocols, reports and
 evidence retain their exact paths and hashes; old guide paths point to the new
