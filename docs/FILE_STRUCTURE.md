@@ -1,6 +1,6 @@
 # GuardTel file structure
 
-Updated November11,2026. Paths below are inside the GuardTel checkout, not the
+Updated November16,2026. Paths below are inside the GuardTel checkout, not the
 parent PrvTel workspace. The main reading route is topic-first; source, configs,
 test contracts and sealed evidence retain their reproducible paths.
 
@@ -21,7 +21,8 @@ GuardTel/
 │   │   ├── 07_mean_cutoff_transfer/# Separate calibration and test cohorts
 │   │   ├── 08_serving_and_resources/
 │   │   ├── 09_reproducibility_submission/
-│   │   └── 10_record_transfer/     # Fixed predictions on nontraining source rows
+│   │   ├── 10_record_transfer/     # Fixed predictions on nontraining source rows
+│   │   └── 11_generator_and_evidence/ # Alternative model + standalone evidence
 │   ├── results/<study>/            # Stable aggregate JSON/figures/seals
 │   ├── datasets/                   # Public provenance, schema and profiles
 │   └── *.md                       # Stable frozen reports/protocols/runbooks

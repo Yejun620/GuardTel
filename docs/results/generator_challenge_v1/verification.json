@@ -1,0 +1,44 @@
+{
+  "source_revision": "d0163a92deb8c29729aeda7ab4aabe1d6d31e29d",
+  "frozen_input_bindings": 61,
+  "all_seals_verified": true,
+  "private_permissions_verified": true,
+  "repeat_refused_before_execution": true,
+  "oracle_batches": 1,
+  "stored_oracle_only_evidence_audit": {
+    "exact_including_undefined": 151,
+    "bounds_contain_all_defined_truths": true
+  },
+  "veto_audit": {
+    "prvtel": {
+      "removed": 23,
+      "all_removed_were_serious": true,
+      "within_tolerance_lost": 0
+    },
+    "chow_liu": {
+      "removed": 5,
+      "all_removed_were_serious": true,
+      "within_tolerance_lost": 0
+    }
+  },
+  "protected_existing_files": 5721,
+  "unchanged_existing_files": 5716,
+  "changed_existing_files": [
+    ".github/workflows/team-check.yml",
+    "README.md",
+    "docs/FILE_STRUCTURE.md",
+    "docs/README.md",
+    "docs/studies/README.md"
+  ],
+  "old_scientific_files_changed": false,
+  "old_finals_rerun": false,
+  "regression": {
+    "ran": 230,
+    "passed": 229,
+    "optional_skip": 1,
+    "new_dependency_free_tests": 15,
+    "fresh_learned_component_check_passed": true
+  },
+  "source_run_seal_sha256": "32d11376d8311f97c9a5a4a027df423782d280bb7d61fb8862849d3e5049c40c",
+  "scientific_oracle_recomputed": false
+}

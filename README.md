@@ -7,6 +7,14 @@ CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a
 Read the [study index](docs/studies/README.md),
 [documentation entry point](docs/README.md), and
 [file structure map](docs/FILE_STRUCTURE.md).
+The latest [generator/evidence comparison](docs/studies/11_generator_and_evidence/README.md)
+tests whether another generator makes learned GuardTel unnecessary. On its
+declared360-query workload, a tree plus simple variance gate answers141 with5
+serious errors, versus137/7 for the tree plus frozen learned GuardTel. The tested
+tree/GuardTel/retained-evidence fallback answers202 with2, while evidence alone
+answers132 with0. These are development tradeoffs on a structured workload;
+simple variance plus evidence remains untested, and no default is promoted.
+
 The [separate MEAN cutoff study](docs/studies/07_mean_cutoff_transfer/README.md)
 uses a fixed combined score model and a separate calibration cohort. On its new
 180-query test, it answers54 queries within tolerance with no serious errors

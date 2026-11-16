@@ -1,6 +1,6 @@
 # Research studies by topic
 
-Updated November11,2026. This index describes the personal branch
+Updated November16,2026. This index describes the personal branch
 `codex/bilol-guardtel-calibration` in [GuardTel](https://github.com/Yejun620/GuardTel).
 The folders provide a reading order, with stable links to methods, code, configs
 and public evidence. A negative result remains part of its study.
@@ -17,6 +17,15 @@ and public evidence. A negative result remains part of its study.
 | [08_serving_and_resources](08_serving_and_resources/README.md) | How are the fixed policies served, and what do they cost locally? |
 | [09_reproducibility_submission](09_reproducibility_submission/README.md) | What is packaged, verified and deliberately excluded? |
 | [10_record_transfer](10_record_transfer/README.md) | Do the fixed MEAN predictions and decisions transfer to source rows outside training? |
+| [11_generator_and_evidence](11_generator_and_evidence/README.md) | Does another generator make the learned gate unnecessary, and does small retained evidence help? |
+
+The latest [generator/evidence study](11_generator_and_evidence/README.md)
+found that a simple variance gate on a classical tree answers141/360 with5
+serious errors, versus137/7 for frozen learned GuardTel on the same tree.
+The tested tree/GuardTel/evidence fallback answers202 with2 serious errors;
+standalone evidence answers132 with0. This is a deliberately structured new
+workload, not a general model ranking or proof learned gating is needed. The
+missing simple-gate/evidence arm requires a fresh study before comparison.
 
 The latest separate-cutoff test answered54 of180 MEAN questions with no observed
 serious errors, compared with17 for the old cutoff using identical model scores.
