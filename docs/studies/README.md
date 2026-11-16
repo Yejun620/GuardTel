@@ -19,8 +19,15 @@ and public evidence. A negative result remains part of its study.
 | [10_record_transfer](10_record_transfer/README.md) | Do the fixed MEAN predictions and decisions transfer to source rows outside training? |
 | [11_generator_and_evidence](11_generator_and_evidence/README.md) | Does another generator make the learned gate unnecessary, and does small retained evidence help? |
 | [12_simple_gate_and_evidence](12_simple_gate_and_evidence/README.md) | Can a simple gate plus the fixed summary match the learned combination with less retained state? |
+| [13_private_transfer_feasibility](13_private_transfer_feasibility/README.md) | Can the retained pipeline be privatized fairly, and is a second source compatible? Audit/draft only. |
 
-The latest [simple/evidence comparison](12_simple_gate_and_evidence/README.md)
+The latest [privacy/second-source audit](13_private_transfer_feasibility/README.md)
+identifies the raw-dependent assets that require replacement, verifies the
+official NF-ToN-IoT-v2 header/dictionary, and calculates conservative public noise
+scenarios. The next draft starts with a synthetic COUNT prototype. No target
+records, training, private measurements or new query scores were used.
+
+The latest completed accuracy [simple/evidence comparison](12_simple_gate_and_evidence/README.md)
 answers219/360 with4 serious errors versus220/3 for learned fallback on identical
 fresh samples. The simple version uses234,613 declared component bytes versus
 1,458,909, excluding the shared interpreter. Both meet the descriptive5% error

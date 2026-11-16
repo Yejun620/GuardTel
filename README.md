@@ -7,7 +7,14 @@ CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a
 Read the [study index](docs/studies/README.md),
 [documentation entry point](docs/README.md), and
 [file structure map](docs/FILE_STRUCTURE.md).
-The latest [simple/evidence comparison](docs/studies/12_simple_gate_and_evidence/README.md)
+The new [privacy and second-source feasibility audit](docs/studies/13_private_transfer_feasibility/README.md)
+finds that private retention requires a fresh ingest mechanism; current artifacts
+remain nonprivate. NF-ToN-IoT-v2 is compatible at the header/dictionary level,
+but conservative private MEAN bounds are a feasibility concern. The concrete
+next protocol is a draft, starting with synthetic COUNT measurements and bounds;
+no new real-data training or accuracy evaluation has begun.
+
+The latest completed [simple/evidence comparison](docs/studies/12_simple_gate_and_evidence/README.md)
 tests the previously missing simpler combination on fresh queries. Simple fallback
 answers219/360 with4 serious errors, versus learned220/3, using about84% less
 declared retained component state (shared Python runtime excluded). Both meet

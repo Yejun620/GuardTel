@@ -2,9 +2,14 @@
 
 Start with the [topic study index](studies/README.md) and
 [repository file map](FILE_STRUCTURE.md). Research reading guides are grouped by
-question under `studies/`; public evidence stays under `results/<study>/`.
+question under `studies/`; historical public evidence stays under
+`results/<study>/`. The new feasibility audit keeps its public metadata and
+analytical scenarios together in its topic folder.
 
-The latest study is [simple versus learned gate with evidence](studies/12_simple_gate_and_evidence/README.md),
+The latest [privacy and second-source audit](studies/13_private_transfer_feasibility/README.md)
+provides public feasibility calculations and a draft COUNT-first protocol, with
+no new accuracy run or privacy certification. The latest completed accuracy
+study is [simple versus learned gate with evidence](studies/12_simple_gate_and_evidence/README.md),
 following [generator replacement and retained evidence](studies/11_generator_and_evidence/README.md).
 The original [96-query final](studies/03_frozen_final/README.md) is completed and
 closed. Later development studies do not replace or reopen that final.
