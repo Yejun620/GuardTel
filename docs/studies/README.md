@@ -21,8 +21,15 @@ and public evidence. A negative result remains part of its study.
 | [12_simple_gate_and_evidence](12_simple_gate_and_evidence/README.md) | Can a simple gate plus the fixed summary match the learned combination with less retained state? |
 | [13_private_transfer_feasibility](13_private_transfer_feasibility/README.md) | Can the retained pipeline be privatized fairly, and is a second source compatible? Audit/draft only. |
 | [14_synthetic_count_prototype](14_synthetic_count_prototype/README.md) | Do noisy COUNT intervals support useful certified answers on invented archives? Synthetic engineering only. |
+| [15_count_mechanism_review](15_count_mechanism_review/README.md) | Which sampler, encoding and retained-state conditions are required? Review complete; private-release gate open. |
 
-The latest [synthetic COUNT prototype](14_synthetic_count_prototype/README.md)
+The latest [COUNT mechanism review](15_count_mechanism_review/README.md) adds
+total recordwise encoding and exact integer COUNT contracts, tests a pinned
+OpenDP candidate on invented input, and inventories the full planned pipeline.
+No new accuracy result is claimed. Component vetting, process isolation and full
+privacy/storage accounting remain open before a protected-data release.
+
+The preceding [synthetic COUNT prototype](14_synthetic_count_prototype/README.md)
 implements full-grid noisy counts, raw-measurement uncertainty and all-truth
 acceptance. It answers 488/1,760 non-public-domain query instances at count
 epsilon=1 and 480/1,760 at epsilon=0.5 with no observed serious errors, while

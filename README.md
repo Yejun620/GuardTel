@@ -21,6 +21,12 @@ and 480/1,760 at epsilon=0.5, with no observed serious errors; unretained source
 queries remain unanswered. These are engineering diagnostics, not real-traffic
 accuracy, a full model comparison or a certified private release.
 
+The [COUNT mechanism review](docs/studies/15_count_mechanism_review/README.md)
+adds fixed recordwise encoding, exact integer confidence contracts and a pinned
+OpenDP API smoke on invented input. OpenDP remains a provisional candidate;
+component vetting and whole-pipeline release gates are still open. No new
+real-data evaluation or private deployment is claimed.
+
 The latest completed [simple/evidence comparison](docs/studies/12_simple_gate_and_evidence/README.md)
 tests the previously missing simpler combination on fresh queries. Simple fallback
 answers219/360 with4 serious errors, versus learned220/3, using about84% less

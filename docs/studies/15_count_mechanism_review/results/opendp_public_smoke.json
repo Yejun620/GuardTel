@@ -1,0 +1,62 @@
+{
+  "status": "review_complete_private_release_gate_not_passed",
+  "real_data_accessed": false,
+  "real_oracle_batches": 0,
+  "models_trained": 0,
+  "scientific_finals_reopened": false,
+  "dp_implementation_certified": false,
+  "fully_vetted_component": false,
+  "required_feature_opt_in": [
+    "contrib"
+  ],
+  "noise_seed_supplied_or_recorded": false,
+  "opendp_version": "0.16.0",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python_version": "3.12.16",
+  "binary_name": "opendp.abi3.so",
+  "binary_sha256": "b44e8ee7c965558fe7b810cb9ad1bcebbad41df09bc105c158ff8322567e4cf3",
+  "source_hashes": {
+    "src/guardtel/count_privacy_contract.py": "1358425fcb2a13818e53e3c3df8323eaf6aedc848e13d7d557d865f2951a0003",
+    "scripts/review_count_mechanism.py": "9de0592805d08b551b3dc9b37966637a59cb7111cd3f184f7fcf6f36509f8fd5"
+  },
+  "checks": [
+    {
+      "count_epsilon": "1",
+      "scale": 2,
+      "library_map_at_l1_two": 1.0,
+      "library_check": true,
+      "input_domain": "VectorDomain(AtomDomain(T=i64), size=4352)",
+      "input_metric": "L1Distance(i64)",
+      "output_measure": "MaxDivergence",
+      "output_coordinates": 4352,
+      "output_signed_integers": true,
+      "integer_radius": 38,
+      "manifest_allowlist_passed": true,
+      "integer_confidence_region_consistent": true,
+      "interval_computed": true
+    },
+    {
+      "count_epsilon": "1/2",
+      "scale": 4,
+      "library_map_at_l1_two": 0.5,
+      "library_check": true,
+      "input_domain": "VectorDomain(AtomDomain(T=i64), size=4352)",
+      "input_metric": "L1Distance(i64)",
+      "output_measure": "MaxDivergence",
+      "output_coordinates": 4352,
+      "output_signed_integers": true,
+      "integer_radius": 76,
+      "manifest_allowlist_passed": true,
+      "integer_confidence_region_consistent": true,
+      "interval_computed": true
+    }
+  ],
+  "limitations": [
+    "Only the COUNT measurement API was exercised on fixed invented input",
+    "API map checks and output types do not independently prove DP or randomness security",
+    "Contrib component vetting and known-issue assessment remain conditions on any real release",
+    "Sampler is not constant-time; trusted-host timing/cache/memory threat model required",
+    "No full generator, calibration, budget accountant or isolated real-data controller exists",
+    "Prior float-simulation intervals and accuracy numbers do not validate this discrete path"
+  ]
+}

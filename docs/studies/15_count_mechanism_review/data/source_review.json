@@ -1,0 +1,118 @@
+{
+  "checked_date": "2026-11-16",
+  "selected_package": "opendp",
+  "version": "0.16.0",
+  "source_tag": "v0.16.0",
+  "source_commit": "813ce5fa6efbeeda93e775aa7880e1a91207cfc9",
+  "release_published_at": "2026-10-06T17:53:10Z",
+  "selection": "provisional COUNT integration candidate, not full-vetting approval",
+  "wheels": [
+    {
+      "name": "Deprecated",
+      "version": "3.0.1",
+      "filename": "deprecated-3.0.1-py3-none-any.whl",
+      "sha256": "eda314c115e8bc0fe52b90a6869e19240ac3cedb7449adfdba5981cf9ef693e1",
+      "url": "https://files.pythonhosted.org/packages/82/f0/07de837adfa09d592747b82fd74316e88285d2d7057551f30e4b5ef81bd8/deprecated-3.0.1-py3-none-any.whl"
+    },
+    {
+      "name": "opendp",
+      "version": "0.16.0",
+      "filename": "opendp-0.16.0-cp310-abi3-macosx_11_0_arm64.whl",
+      "sha256": "27dbbf0cb7cc63e504ee85137ec361f707ed4fc171812fe0544d85355889cb32",
+      "url": "https://files.pythonhosted.org/packages/a2/e5/8bd56a92855402f32a79a8f78cc82b1d0a9d8c245cfbaada0559a6529262/opendp-0.16.0-cp310-abi3-macosx_11_0_arm64.whl"
+    },
+    {
+      "name": "wrapt",
+      "version": "2.5.2",
+      "filename": "wrapt-2.5.2-cp312-cp312-macosx_11_0_arm64.whl",
+      "sha256": "e57d79e3338b3cecee1dd80d6ef8f945f8ea7b92f0d8d5591f840ffa0afc14dc",
+      "url": "https://files.pythonhosted.org/packages/d5/ca/a61d994df49fa422abd859e525e04b95ef2888e3818a0f451aa7d4d3527f/wrapt-2.5.2-cp312-cp312-macosx_11_0_arm64.whl"
+    }
+  ],
+  "scope": "macOS arm64 CPython 3.12 review environment only; not a deployment lock for other platforms",
+  "source_files": [
+    {
+      "path": "rust/src/measurements/noise/distribution/geometric/mod.rs",
+      "sha256": "6dab43e12d9408fbe305b57865579d532b98585790e43b5e036b331bad43b5a6",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/geometric/mod.rs"
+    },
+    {
+      "path": "rust/src/measurements/noise/distribution/laplace/mod.rs",
+      "sha256": "8343bd8e508128d5b358d4e03dc5ea22157b8d4f7811f0fe5b826bb0e0d971ca",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/laplace/mod.rs"
+    },
+    {
+      "path": "rust/src/measurements/noise/mod.rs",
+      "sha256": "1b233796662a0b9cad65ce6bdb4906ec8ef82eee623d0288ffbcaac86ede8aa1",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/mod.rs"
+    },
+    {
+      "path": "rust/src/measurements/noise/nature/integer/mod.rs",
+      "sha256": "6f976982ba19e44f2e6c2c93c1d66079d1034ae03c992c1df3af586de5607806",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/nature/integer/mod.rs"
+    },
+    {
+      "path": "rust/src/traits/samplers/cks20/mod.rs",
+      "sha256": "a15da382ea644ee580c1e36009bbfa3909a6c3a62fac17958fea7a31e4b540e6",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/traits/samplers/cks20/mod.rs"
+    },
+    {
+      "path": "rust/src/traits/samplers/mod.rs",
+      "sha256": "9b3b73a7a255aba380dd78025c9254995b15864fd2e1de6b33ebc23bf22bafa4",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/traits/samplers/mod.rs"
+    },
+    {
+      "path": "rust/Cargo.toml",
+      "sha256": "bfef6c5b6d9d4da91e282277abb032755d14d5ebb5e3b82a684aad5511a5dd4a",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/Cargo.toml"
+    },
+    {
+      "path": ".github/workflows/.build.yml",
+      "sha256": "e9c0f9a7ab322de33c1fb692c7fed03f0ea564ba4aa241c9ec08bfc35b39cf95",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/.github/workflows/.build.yml"
+    },
+    {
+      "path": "rust/src/measurements/noise/distribution/laplace/MakeNoise_for_DiscreteLaplace.tex",
+      "sha256": "a90719d0c2e81aedfacb61f3709e0aa88207715bab22bc81b0b1da091b3e090c",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/laplace/MakeNoise_for_DiscreteLaplace.tex"
+    },
+    {
+      "path": "rust/src/measurements/noise/distribution/laplace/NoisePrivacyMap_for_ZExpFamily1.tex",
+      "sha256": "494c38079735bc57a713f7a9d1ab5ae816dbc7690bc2e5f15fd818c503d1ba1b",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/laplace/NoisePrivacyMap_for_ZExpFamily1.tex"
+    },
+    {
+      "path": "rust/src/traits/samplers/cks20/sample_discrete_laplace.tex",
+      "sha256": "b3bec97e23e27f6a436111695196e045b729900b84f83d94aa2b0830875502b2",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/traits/samplers/cks20/sample_discrete_laplace.tex"
+    }
+  ],
+  "known_issue_triage": [
+    {
+      "number": 2957,
+      "title": "Robustness: directed-rounding arithmetic sometimes rounds to the wrong direction",
+      "state": "closed",
+      "url": "https://github.com/opendp/opendp/issues/2957",
+      "assessment": "Reported arithmetic edge cases require path-specific review; no claim that closure or our map checks certify all paths."
+    },
+    {
+      "number": 2958,
+      "title": "The RoundCast float \u2192 conversion truncates its input towards zero, but claims to round it to nearest",
+      "state": "open",
+      "url": "https://github.com/opendp/opendp/issues/2958",
+      "assessment": "Reporter did not identify a privacy impact; not a blanket guarantee."
+    }
+  ],
+  "binary_crypto_symbol_evidence": [
+    "0000000001af9390 t _RAND_priv_bytes",
+    "0000000001af9200 t _RAND_priv_bytes_ex",
+    "0000000001a0dd88 t __RNvNtCs5hLRIvbrIlz_7openssl4rand15rand_priv_bytes"
+  ],
+  "crypto_evidence_limit": "Source defaults and linked symbol presence support intended OpenSSL path; not binary reproducible-build attestation or entropy-quality proof.",
+  "private_release_approved": false,
+  "fully_vetted_component": false,
+  "primary_documentation": [
+    "https://docs.opendp.org/en/stable/api/user-guide/limitations.html",
+    "https://docs.opendp.org/en/stable/api/user-guide/measurements/additive-noise-mechanisms.html"
+  ]
+}

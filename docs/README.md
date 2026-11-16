@@ -6,7 +6,11 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
-The latest [synthetic COUNT prototype](studies/14_synthetic_count_prototype/README.md)
+The latest [COUNT mechanism review](studies/15_count_mechanism_review/README.md)
+selects a provisional sampler, tests total encoding/exact integer contracts and
+audits all planned retained dependencies. The review is complete; private
+release gates remain open. The preceding
+[synthetic COUNT prototype](studies/14_synthetic_count_prototype/README.md)
 implements noisy-summary intervals and abstention on invented archives. It is
 not a real-data comparison or certified DP mechanism. The preceding
 [privacy and second-source audit](studies/13_private_transfer_feasibility/README.md)

@@ -25,7 +25,8 @@ GuardTel/
 │   │   ├── 11_generator_and_evidence/ # Alternative model + standalone evidence
 │   │   ├── 12_simple_gate_and_evidence/ # Missing control on fresh queries
 │   │   ├── 13_private_transfer_feasibility/ # Public audit + draft, no new scoring
-│   │   └── 14_synthetic_count_prototype/ # Invented-data uncertainty checks
+│   │   ├── 14_synthetic_count_prototype/ # Invented-data uncertainty checks
+│   │   └── 15_count_mechanism_review/ # Encoding, sampler and retained-state review
 │   ├── results/<study>/            # Stable aggregate JSON/figures/seals
 │   ├── datasets/                   # Public provenance, schema and profiles
 │   └── *.md                       # Stable frozen reports/protocols/runbooks
@@ -75,8 +76,9 @@ There are no duplicate copies, symlink overlays, modified experiment wrappers or
 rewritten seals. A file's location at the documentation root does not make its
 dated status statement current; consult the completion ledger and topic index.
 
-`docs/results/<study>` holds historical public evidence; topics 13 and 14 keep
-their public metadata, analytical scenarios and synthetic results in their topic folders.
+`docs/results/<study>` holds historical public evidence; topics 13 through 15 keep
+their public metadata, analytical scenarios, synthetic results and review evidence
+in their topic folders.
 `runs/...` holds private/local artifacts. Raw records, newly computed oracle labels, serving builds, environments
 and submission payloads remain ignored. The few pre-existing public regression
 truths in `examples/` are historical offline fixtures, never serving inputs.
