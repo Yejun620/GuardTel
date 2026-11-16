@@ -22,7 +22,8 @@ GuardTel/
 │   │   ├── 08_serving_and_resources/
 │   │   ├── 09_reproducibility_submission/
 │   │   ├── 10_record_transfer/     # Fixed predictions on nontraining source rows
-│   │   └── 11_generator_and_evidence/ # Alternative model + standalone evidence
+│   │   ├── 11_generator_and_evidence/ # Alternative model + standalone evidence
+│   │   └── 12_simple_gate_and_evidence/ # Missing control on fresh queries
 │   ├── results/<study>/            # Stable aggregate JSON/figures/seals
 │   ├── datasets/                   # Public provenance, schema and profiles
 │   └── *.md                       # Stable frozen reports/protocols/runbooks

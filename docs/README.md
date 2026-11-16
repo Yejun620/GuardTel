@@ -4,8 +4,8 @@ Start with the [topic study index](studies/README.md) and
 [repository file map](FILE_STRUCTURE.md). Research reading guides are grouped by
 question under `studies/`; public evidence stays under `results/<study>/`.
 
-The latest study is [generator replacement and retained evidence](studies/11_generator_and_evidence/README.md),
-following [fixed-policy record transfer](studies/10_record_transfer/README.md).
+The latest study is [simple versus learned gate with evidence](studies/12_simple_gate_and_evidence/README.md),
+following [generator replacement and retained evidence](studies/11_generator_and_evidence/README.md).
 The original [96-query final](studies/03_frozen_final/README.md) is completed and
 closed. Later development studies do not replace or reopen that final.
 

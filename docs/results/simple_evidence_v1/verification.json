@@ -1,0 +1,59 @@
+{
+  "source_revision": "871b64823a96d40950f873d5e5b6eb8a0429a173",
+  "all_seals_verified": true,
+  "frozen_input_bindings": 42,
+  "copied_artifacts_byte_identical": true,
+  "identical_primary_batches_and_features": true,
+  "simple_worker_requires_no_learned_inputs": true,
+  "private_permissions_verified": true,
+  "repeat_refused": true,
+  "oracle_batches": 1,
+  "old_finals_rerun": false,
+  "stored_oracle_only_audit": {
+    "exact_determinations_including_undefined": 158,
+    "all_defined_truths_within_bounds": true,
+    "veto": {
+      "simple": {
+        "removed_serious": 4,
+        "within_tolerance_lost": 0
+      },
+      "learned": {
+        "removed_serious": 9,
+        "within_tolerance_lost": 0
+      }
+    }
+  },
+  "protected_existing_files": 5751,
+  "unchanged_existing_files": 5746,
+  "changed_existing_files": [
+    ".github/workflows/team-check.yml",
+    "README.md",
+    "docs/FILE_STRUCTURE.md",
+    "docs/README.md",
+    "docs/studies/README.md"
+  ],
+  "old_scientific_files_changed": false,
+  "regression": {
+    "full_suite_ran": 243,
+    "full_suite_passed": 242,
+    "optional_skip": 1,
+    "current_new_stdlib_tests": 14,
+    "current_new_stdlib_passed": 14
+  },
+  "scientific_oracle_recomputed": false,
+  "source_run_seal_sha256": "db6d6486790414b5ccffe2b88279564af531ada162a3402d2f2bccb3623c2565",
+  "posthoc_stored_decision_decomposition": {
+    "simple_summary_fallback": {
+      "exact_summary_answers": 133,
+      "approximate_answers": 86,
+      "approximate_serious": 4,
+      "approximate_error_rate": 0.046511627906976744
+    },
+    "learned_summary_fallback": {
+      "exact_summary_answers": 133,
+      "approximate_answers": 87,
+      "approximate_serious": 3,
+      "approximate_error_rate": 0.034482758620689655
+    }
+  }
+}

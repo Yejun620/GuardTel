@@ -18,14 +18,22 @@ and public evidence. A negative result remains part of its study.
 | [09_reproducibility_submission](09_reproducibility_submission/README.md) | What is packaged, verified and deliberately excluded? |
 | [10_record_transfer](10_record_transfer/README.md) | Do the fixed MEAN predictions and decisions transfer to source rows outside training? |
 | [11_generator_and_evidence](11_generator_and_evidence/README.md) | Does another generator make the learned gate unnecessary, and does small retained evidence help? |
+| [12_simple_gate_and_evidence](12_simple_gate_and_evidence/README.md) | Can a simple gate plus the fixed summary match the learned combination with less retained state? |
 
-The latest [generator/evidence study](11_generator_and_evidence/README.md)
+The latest [simple/evidence comparison](12_simple_gate_and_evidence/README.md)
+answers219/360 with4 serious errors versus220/3 for learned fallback on identical
+fresh samples. The simple version uses234,613 declared component bytes versus
+1,458,909, excluding the shared interpreter. Both meet the descriptive5% error
+target, but different SUM/MEAN coverage prevents an unqualified replacement or
+equivalence claim. This is structured same-archive development, not a new final.
+
+The earlier [generator/evidence study](11_generator_and_evidence/README.md)
 found that a simple variance gate on a classical tree answers141/360 with5
 serious errors, versus137/7 for frozen learned GuardTel on the same tree.
 The tested tree/GuardTel/evidence fallback answers202 with2 serious errors;
 standalone evidence answers132 with0. This is a deliberately structured new
 workload, not a general model ranking or proof learned gating is needed. The
-missing simple-gate/evidence arm requires a fresh study before comparison.
+then-missing simple-gate/evidence arm is addressed in study12; old results stay fixed.
 
 The latest separate-cutoff test answered54 of180 MEAN questions with no observed
 serious errors, compared with17 for the old cutoff using identical model scores.
