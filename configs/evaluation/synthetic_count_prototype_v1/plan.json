@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "status": "public_synthetic_diagnostic_not_scientific_final",
+  "real_data_access_allowed": false,
+  "public_rows": 20000,
+  "public_cells": 4352,
+  "measurement_confidence_beta": 0.05,
+  "count_beta_fraction": 0.3333333333333333,
+  "serious_error_tolerance": 0.5,
+  "simulation_seeds": [16001,16002,16003,16004,16005,16006,16007,16008,16009,16010,16011,16012,16013,16014,16015,16016,16017,16018,16019,16020,16021,16022,16023,16024,16025,16026,16027,16028,16029,16030,16031,16032,16033,16034,16035,16036,16037,16038,16039,16040],
+  "fixtures": ["concentrated", "diffuse", "rare_groups", "other_collision"],
+  "axes": {
+    "future_evidence_only_count_allocation": {
+      "future_total_epsilon": 2.0,
+      "future_ledger": {"counts": 1.0, "normalized_byte_sums": 0.5, "normalized_duration_sums": 0.5},
+      "simulated_count_epsilon": 1.0
+    },
+    "future_hybrid_count_allocation": {
+      "future_total_epsilon": 2.0,
+      "future_ledger": {"generator_star_joint_counts": 1.0, "counts": 0.5, "normalized_byte_sums": 0.25, "normalized_duration_sums": 0.25},
+      "simulated_count_epsilon": 0.5
+    }
+  },
+  "scope": "Only COUNT noise is simulated. Other ledger entries are unimplemented reservations, not spent measurements. Same public simulation seeds across axes are paired diagnostics, not private randomness. No model comparison or storage matching claim.",
+  "success_checks": [
+    "No real source or historical final opened",
+    "Full public support retained, with no exact-zero mask or raw fitted metadata",
+    "Projection used for points only; intervals derived from original noisy coordinates",
+    "Decisions written and hashed before any invented-record query truths computed",
+    "On bounded-noise event, no accepted serious errors or missed truth intervals",
+    "Report all fixtures, axes, seeds, slices and noise-region failures without selection"
+  ]
+}

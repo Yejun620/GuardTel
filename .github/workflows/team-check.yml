@@ -61,3 +61,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_simple_evidence.py -v
       - name: Check public privacy planning and bounded source metadata audit
         run: python3 -B -S -m unittest discover -s tests -p test_privacy_feasibility.py -v
+      - name: Check synthetic COUNT uncertainty and labels-last boundary
+        run: python3 -B -S -m unittest discover -s tests -p test_synthetic_count.py -v
