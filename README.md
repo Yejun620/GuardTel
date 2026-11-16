@@ -14,6 +14,13 @@ but conservative private MEAN bounds are a feasibility concern. The concrete
 next protocol is a draft, starting with synthetic COUNT measurements and bounds;
 no new real-data training or accuracy evaluation has begun.
 
+The subsequent [synthetic COUNT prototype](docs/studies/14_synthetic_count_prototype/README.md)
+tests noisy summary intervals on invented archives. Excluding public-domain
+answers, strict certification answers 488/1,760 query instances at count epsilon=1
+and 480/1,760 at epsilon=0.5, with no observed serious errors; unretained source-port
+queries remain unanswered. These are engineering diagnostics, not real-traffic
+accuracy, a full model comparison or a certified private release.
+
 The latest completed [simple/evidence comparison](docs/studies/12_simple_gate_and_evidence/README.md)
 tests the previously missing simpler combination on fresh queries. Simple fallback
 answers219/360 with4 serious errors, versus learned220/3, using about84% less

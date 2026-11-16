@@ -20,8 +20,16 @@ and public evidence. A negative result remains part of its study.
 | [11_generator_and_evidence](11_generator_and_evidence/README.md) | Does another generator make the learned gate unnecessary, and does small retained evidence help? |
 | [12_simple_gate_and_evidence](12_simple_gate_and_evidence/README.md) | Can a simple gate plus the fixed summary match the learned combination with less retained state? |
 | [13_private_transfer_feasibility](13_private_transfer_feasibility/README.md) | Can the retained pipeline be privatized fairly, and is a second source compatible? Audit/draft only. |
+| [14_synthetic_count_prototype](14_synthetic_count_prototype/README.md) | Do noisy COUNT intervals support useful certified answers on invented archives? Synthetic engineering only. |
 
-The latest [privacy/second-source audit](13_private_transfer_feasibility/README.md)
+The latest [synthetic COUNT prototype](14_synthetic_count_prototype/README.md)
+implements full-grid noisy counts, raw-measurement uncertainty and all-truth
+acceptance. It answers 488/1,760 non-public-domain query instances at count
+epsilon=1 and 480/1,760 at epsilon=0.5 with no observed serious errors, while
+declining all tested unretained-source-port predicates. These are paired
+invented-data diagnostics, not a private release or real-traffic model comparison.
+
+The preceding [privacy/second-source audit](13_private_transfer_feasibility/README.md)
 identifies the raw-dependent assets that require replacement, verifies the
 official NF-ToN-IoT-v2 header/dictionary, and calculates conservative public noise
 scenarios. The next draft starts with a synthetic COUNT prototype. No target

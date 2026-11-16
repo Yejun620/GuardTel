@@ -6,7 +6,10 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
-The latest [privacy and second-source audit](studies/13_private_transfer_feasibility/README.md)
+The latest [synthetic COUNT prototype](studies/14_synthetic_count_prototype/README.md)
+implements noisy-summary intervals and abstention on invented archives. It is
+not a real-data comparison or certified DP mechanism. The preceding
+[privacy and second-source audit](studies/13_private_transfer_feasibility/README.md)
 provides public feasibility calculations and a draft COUNT-first protocol, with
 no new accuracy run or privacy certification. The latest completed accuracy
 study is [simple versus learned gate with evidence](studies/12_simple_gate_and_evidence/README.md),
