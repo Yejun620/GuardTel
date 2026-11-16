@@ -57,3 +57,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_record_transfer.py -v
       - name: Check generator replacement and retained evidence on invented data
         run: python3 -B -S -m unittest discover -s tests -p test_generator_challenge.py -v
+      - name: Check auxiliary-free simple gate and fresh evidence lifecycle
+        run: python3 -B -S -m unittest discover -s tests -p test_simple_evidence.py -v

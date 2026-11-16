@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "scope": "fresh_simple_vs_learned_evidence_development",
+  "construction_seed": 2026111602,
+  "reference_rows": 20000,
+  "reference_sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+  "rows_per_seed": 4096,
+  "worker_timeout_seconds": 300,
+  "total_cap_bytes": 50331648,
+  "runtime": {
+    "python": "3.12.16 (main, Oct 26 2026, 11:31:43) [Clang 21.1.8 ]",
+    "executable": "/tmp/guardtel-generator-challenge-conda-v1/bin/python",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "no_site": true
+  },
+  "excluded_catalogues": {
+    "configs/evaluation/calibration_v1/calibration.json": "b2a68c52f8a3f60dc817b315eed6fb3ace24134a2b8a26ba362089d7c5e70114",
+    "configs/evaluation/calibration_v1/validation.json": "d07b289f21ece191be5a8db920ad9f8b9a442abf74ca6a59d2a5f934e43208ca",
+    "configs/evaluation/reliability_unseen_v1/queries.json": "56281996357bfba1f7234482ec051c12f8bcfb4641f063f1d52239fb99f2bf9f",
+    "configs/evaluation/query_split_v1/development.json": "ecbdda787af252bdbbfc2ceba530e50cdf3b2e1c7a20153597f6a7295568288f",
+    "configs/evaluation/query_split_v1/final_queries.json": "5b61f84e8e708395482a04a1603590d7b645d306a7673fcf4ebc1628af8f8941",
+    "configs/evaluation/value_reliability_v1/queries.json": "17f58b811d0462816afd0d5982568b6bf92ea60f1f72a9d696a1e0050f2a6437",
+    "configs/evaluation/mean_design_v1/queries.json": "a20fe647e039f7d42bada522dd2c94172a4a998146913eea1875026f2eae75ab",
+    "configs/evaluation/mean_cutoff_v1/cutoff_calibration.json": "2aeae0aa64e9e5af2523f2853aeba1f82c301886a5db530d27694b95dbedffc7",
+    "configs/evaluation/mean_cutoff_v1/cutoff_test.json": "b1b4ac63564aea1aaab953b7fbada82b817474284c2c78281576e9987b956fa7",
+    "configs/evaluation/generator_challenge_v1/queries.json": "247996528149535f761ed848f07b17283f141454a266949b9976c726086889de"
+  },
+  "prior_canonical_count": 1904,
+  "artifacts": {
+    "tree_model.json": {
+      "path": "runs/guardtel_calibration/generator_challenge_v1/tree_model.json",
+      "sha256": "3ab2b7e983ff1fd7981da1b5d88d466b12ae9e4833796e293f824e40ceef2383"
+    },
+    "evidence.bin": {
+      "path": "runs/guardtel_calibration/generator_challenge_v1/evidence.bin",
+      "sha256": "fbaac97a69f51059bb0658f0b330139ef8750a3c68b8c17caadf31e64b87fec2"
+    },
+    "learned_parameters.json": {
+      "path": "runs/guardtel_calibration/generator_challenge_v1/parameters.json",
+      "sha256": "7fba4a929670893d0402e78b1a098d6f0ff6faaeef70953f93fd14b3d9e6ca8e"
+    }
+  },
+  "auxiliary_outputs": [
+    {
+      "training_seed": 43,
+      "path": "runs/serving/consensus_v1/artifacts/auxiliary/native_nonprivate_seed43.csv",
+      "sha256": "f6fa3813673a6d0c6e10bf54c1f0a699368a8493542221715f63fab5048a7529"
+    },
+    {
+      "training_seed": 44,
+      "path": "runs/serving/consensus_v1/artifacts/auxiliary/native_nonprivate_seed44.csv",
+      "sha256": "e87e71dde695f1a2ff7784ad19b28b70d19331ddf77c4d6b2fff262cc6721d06"
+    }
+  ],
+  "simple_source_files": [
+    "scripts/run_simple_evidence.py",
+    "src/guardtel/__init__.py",
+    "src/guardtel/calibration_workload.py",
+    "src/guardtel/gate_features.py",
+    "src/guardtel/query_spec.py",
+    "src/guardtel/record_transfer.py",
+    "src/guardtel/retained_evidence.py",
+    "src/guardtel/simple_evidence.py",
+    "src/guardtel/tree_generator.py"
+  ],
+  "learned_source_files": [
+    "scripts/run_simple_evidence.py",
+    "src/guardtel/__init__.py",
+    "src/guardtel/calibration_workload.py",
+    "src/guardtel/gate_features.py",
+    "src/guardtel/gate_policy.py",
+    "src/guardtel/gating.py",
+    "src/guardtel/generator_challenge.py",
+    "src/guardtel/mean_policy.py",
+    "src/guardtel/query_spec.py",
+    "src/guardtel/record_transfer.py",
+    "src/guardtel/reliability_score.py",
+    "src/guardtel/retained_evidence.py",
+    "src/guardtel/saved_zero_consensus.py",
+    "src/guardtel/simple_evidence.py",
+    "src/guardtel/tree_generator.py",
+    "src/guardtel/value_features.py",
+    "src/guardtel/value_protocol.py",
+    "src/guardtel/value_score.py",
+    "src/guardtel/zero_support_gate.py"
+  ],
+  "worker_hashes": {
+    "simple": {
+      "scripts/run_simple_evidence.py": "2d6068e31fdd613c0957f8d7cab6e70357e434b070baa63bb75a8e944dec42a9",
+      "src/guardtel/__init__.py": "2b0a57753eba82ce5f6af256bb7c5d1e0e9edd266ee20f7ef8f764af35825186",
+      "src/guardtel/calibration_workload.py": "1c26a7544b9374f3f733ec5df180290bb1516beb88ffd19f2d15372564eb3953",
+      "src/guardtel/gate_features.py": "1f4a3d8820d8aede63ff3eabc0f7099af40ee11142420cd47dc3c7edac977bb9",
+      "src/guardtel/query_spec.py": "92e0acda3b0a568358588ff20ce8cd5fbb24ea9953a591435bc44dcb8f0409c8",
+      "src/guardtel/record_transfer.py": "e4a18684621cce8482e3c7577d22fe15ad78a14d32de0b7fcf3bfec38f297bd0",
+      "src/guardtel/retained_evidence.py": "4073f10d7b96aa3806e0db9ebe5caa0b4f3372e708f5ce1bc6e7fed5d5949f53",
+      "src/guardtel/simple_evidence.py": "c738ed28489934bffa19b69b61f877500fd6d3c9b8ca08f798c566d66ee7f801",
+      "src/guardtel/tree_generator.py": "87807a96f232c50c9d9418d6846a14e1772e0f9509d109bc2f6d592bc7ced4c6",
+      "configs/evaluation/simple_evidence_v1/queries.json": "5c3a0b3db97b10af2a40fbf2dbfb75e72864ec66804a3f20addf0ae5e82418ae"
+    },
+    "learned": {
+      "scripts/run_simple_evidence.py": "2d6068e31fdd613c0957f8d7cab6e70357e434b070baa63bb75a8e944dec42a9",
+      "src/guardtel/__init__.py": "2b0a57753eba82ce5f6af256bb7c5d1e0e9edd266ee20f7ef8f764af35825186",
+      "src/guardtel/calibration_workload.py": "1c26a7544b9374f3f733ec5df180290bb1516beb88ffd19f2d15372564eb3953",
+      "src/guardtel/gate_features.py": "1f4a3d8820d8aede63ff3eabc0f7099af40ee11142420cd47dc3c7edac977bb9",
+      "src/guardtel/gate_policy.py": "18b13f4f33259c610bb09468e8f0cf86a3d0b194b9c387b64b6d59559af6c25a",
+      "src/guardtel/gating.py": "01e2af2ce9b0dfcf9e2d108c250702c951dca8180277a2b8197f9917f60921db",
+      "src/guardtel/generator_challenge.py": "2c363d099760378134f5d0c86c1a5113f4d5db250aa8197d7bc032a3367ece06",
+      "src/guardtel/mean_policy.py": "11b02d67914b736b12584d8694d0f435c993bff2e510a044db6f42d25cc9ac34",
+      "src/guardtel/query_spec.py": "92e0acda3b0a568358588ff20ce8cd5fbb24ea9953a591435bc44dcb8f0409c8",
+      "src/guardtel/record_transfer.py": "e4a18684621cce8482e3c7577d22fe15ad78a14d32de0b7fcf3bfec38f297bd0",
+      "src/guardtel/reliability_score.py": "9dbab0713244d5d358fea99e295337f3713034708ff72dabfec9362446c6e326",
+      "src/guardtel/retained_evidence.py": "4073f10d7b96aa3806e0db9ebe5caa0b4f3372e708f5ce1bc6e7fed5d5949f53",
+      "src/guardtel/saved_zero_consensus.py": "ecddd0db14dd96ac92665431a797b7df9c3e163a9bd8db244b5c1ca79cb2383f",
+      "src/guardtel/simple_evidence.py": "c738ed28489934bffa19b69b61f877500fd6d3c9b8ca08f798c566d66ee7f801",
+      "src/guardtel/tree_generator.py": "87807a96f232c50c9d9418d6846a14e1772e0f9509d109bc2f6d592bc7ced4c6",
+      "src/guardtel/value_features.py": "a067d27c707daac4382ef7add6d92c0cdd2b792fa0c019889db07d9e6c40c5c9",
+      "src/guardtel/value_protocol.py": "6ab830f143e023cc185101c2407ee1c0f2d5c70851537436c4f20a4dd347691a",
+      "src/guardtel/value_score.py": "a864e83c08bcc1daaaa0cb7f47b2e35e8c54868f8ba988ee4a74a1643e6ac6b5",
+      "src/guardtel/zero_support_gate.py": "65fd927a215eb14c3281c4ca56e16994b7b6ff45e9136ad1ff54c2355bbaf360",
+      "configs/evaluation/simple_evidence_v1/queries.json": "5c3a0b3db97b10af2a40fbf2dbfb75e72864ec66804a3f20addf0ae5e82418ae"
+    }
+  },
+  "frozen_inputs": {
+    "configs/evaluation/calibration_v1/calibration.json": "b2a68c52f8a3f60dc817b315eed6fb3ace24134a2b8a26ba362089d7c5e70114",
+    "configs/evaluation/calibration_v1/validation.json": "d07b289f21ece191be5a8db920ad9f8b9a442abf74ca6a59d2a5f934e43208ca",
+    "configs/evaluation/generator_challenge_v1/queries.json": "247996528149535f761ed848f07b17283f141454a266949b9976c726086889de",
+    "configs/evaluation/mean_cutoff_v1/cutoff_calibration.json": "2aeae0aa64e9e5af2523f2853aeba1f82c301886a5db530d27694b95dbedffc7",
+    "configs/evaluation/mean_cutoff_v1/cutoff_test.json": "b1b4ac63564aea1aaab953b7fbada82b817474284c2c78281576e9987b956fa7",
+    "configs/evaluation/mean_design_v1/queries.json": "a20fe647e039f7d42bada522dd2c94172a4a998146913eea1875026f2eae75ab",
+    "configs/evaluation/query_split_v1/development.json": "ecbdda787af252bdbbfc2ceba530e50cdf3b2e1c7a20153597f6a7295568288f",
+    "configs/evaluation/query_split_v1/final_queries.json": "5b61f84e8e708395482a04a1603590d7b645d306a7673fcf4ebc1628af8f8941",
+    "configs/evaluation/reliability_unseen_v1/queries.json": "56281996357bfba1f7234482ec051c12f8bcfb4641f063f1d52239fb99f2bf9f",
+    "configs/evaluation/simple_evidence_v1/queries.json": "5c3a0b3db97b10af2a40fbf2dbfb75e72864ec66804a3f20addf0ae5e82418ae",
+    "configs/evaluation/value_reliability_v1/queries.json": "17f58b811d0462816afd0d5982568b6bf92ea60f1f72a9d696a1e0050f2a6437",
+    "docs/SIMPLE_EVIDENCE_PROTOCOL.md": "daca077886def6beb7dfdfd84cd6bc0bb1422b9abe3942bd7d88f720d8b783f3",
+    "docs/datasets/nf_unsw_nb15_v2_profile.json": "6dd37d9f833f6390953afa22a2a436956e6252a1ec62d9808ba11191d1d9cf5c",
+    "runs/guardtel_calibration/generator_challenge_v1/evidence.bin": "fbaac97a69f51059bb0658f0b330139ef8750a3c68b8c17caadf31e64b87fec2",
+    "runs/guardtel_calibration/generator_challenge_v1/model_seal.json": "9fba1a6fdb60d23dc461715945d4f17e4ecf1da218db4ed88b5e0b88b691fc0f",
+    "runs/guardtel_calibration/generator_challenge_v1/parameters.json": "7fba4a929670893d0402e78b1a098d6f0ff6faaeef70953f93fd14b3d9e6ca8e",
+    "runs/guardtel_calibration/generator_challenge_v1/tree_model.json": "3ab2b7e983ff1fd7981da1b5d88d466b12ae9e4833796e293f824e40ceef2383",
+    "runs/serving/consensus_v1/artifacts/auxiliary/native_nonprivate_seed43.csv": "f6fa3813673a6d0c6e10bf54c1f0a699368a8493542221715f63fab5048a7529",
+    "runs/serving/consensus_v1/artifacts/auxiliary/native_nonprivate_seed44.csv": "e87e71dde695f1a2ff7784ad19b28b70d19331ddf77c4d6b2fff262cc6721d06",
+    "scripts/run_generator_challenge.py": "5b4e247ef0506ad8156858e8745be9134c0c66373f9be04b8d3d7144c4dc5efd",
+    "scripts/run_simple_evidence.py": "2d6068e31fdd613c0957f8d7cab6e70357e434b070baa63bb75a8e944dec42a9",
+    "src/guardtel/__init__.py": "2b0a57753eba82ce5f6af256bb7c5d1e0e9edd266ee20f7ef8f764af35825186",
+    "src/guardtel/calibration_workload.py": "1c26a7544b9374f3f733ec5df180290bb1516beb88ffd19f2d15372564eb3953",
+    "src/guardtel/gate_features.py": "1f4a3d8820d8aede63ff3eabc0f7099af40ee11142420cd47dc3c7edac977bb9",
+    "src/guardtel/gate_policy.py": "18b13f4f33259c610bb09468e8f0cf86a3d0b194b9c387b64b6d59559af6c25a",
+    "src/guardtel/gating.py": "01e2af2ce9b0dfcf9e2d108c250702c951dca8180277a2b8197f9917f60921db",
+    "src/guardtel/generator_challenge.py": "2c363d099760378134f5d0c86c1a5113f4d5db250aa8197d7bc032a3367ece06",
+    "src/guardtel/mean_policy.py": "11b02d67914b736b12584d8694d0f435c993bff2e510a044db6f42d25cc9ac34",
+    "src/guardtel/offline_oracle.py": "1df86230fee03489496bc81d69edde341bd08ba19b155c7d7a3ed585095b3521",
+    "src/guardtel/query_spec.py": "92e0acda3b0a568358588ff20ce8cd5fbb24ea9953a591435bc44dcb8f0409c8",
+    "src/guardtel/record_transfer.py": "e4a18684621cce8482e3c7577d22fe15ad78a14d32de0b7fcf3bfec38f297bd0",
+    "src/guardtel/reliability_score.py": "9dbab0713244d5d358fea99e295337f3713034708ff72dabfec9362446c6e326",
+    "src/guardtel/retained_evidence.py": "4073f10d7b96aa3806e0db9ebe5caa0b4f3372e708f5ce1bc6e7fed5d5949f53",
+    "src/guardtel/saved_zero_consensus.py": "ecddd0db14dd96ac92665431a797b7df9c3e163a9bd8db244b5c1ca79cb2383f",
+    "src/guardtel/simple_evidence.py": "c738ed28489934bffa19b69b61f877500fd6d3c9b8ca08f798c566d66ee7f801",
+    "src/guardtel/tree_generator.py": "87807a96f232c50c9d9418d6846a14e1772e0f9509d109bc2f6d592bc7ced4c6",
+    "src/guardtel/value_features.py": "a067d27c707daac4382ef7add6d92c0cdd2b792fa0c019889db07d9e6c40c5c9",
+    "src/guardtel/value_protocol.py": "6ab830f143e023cc185101c2407ee1c0f2d5c70851537436c4f20a4dd347691a",
+    "src/guardtel/value_score.py": "a864e83c08bcc1daaaa0cb7f47b2e35e8c54868f8ba988ee4a74a1643e6ac6b5",
+    "src/guardtel/zero_support_gate.py": "65fd927a215eb14c3281c4ca56e16994b7b6ff45e9136ad1ff54c2355bbaf360",
+    "tests/test_simple_evidence.py": "fa1c67cf1f576b3dfafdb9a38f454387e04b081e07fee7bbc7096564e12eb91b",
+    "runs/guardtel_calibration/generator_challenge_v1/plan.json": "8ac291415a027f1bba11f8c08120292ad2bcbdd4fd0a93649ea939e8b4818e08"
+  },
+  "historical_calibration": {
+    "labeled_query_calibration_count": 180,
+    "separate_cutoff_score_question_count": 360,
+    "cutoff_score_labels_used": false,
+    "new_label_calibration": false,
+    "historical_training_and_calibration_timings": "unavailable_not_zero",
+    "exact_parameters_are_nonprivate": true
+  },
+  "privacy_guarantee_claimed": false,
+  "origin_model_seal": "runs/guardtel_calibration/generator_challenge_v1/model_seal.json"
+}
