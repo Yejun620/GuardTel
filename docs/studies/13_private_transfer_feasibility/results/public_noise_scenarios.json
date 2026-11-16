@@ -1,0 +1,656 @@
+{
+  "scope": "public_analytic_feasibility_not_real_accuracy_or_dp_implementation",
+  "public_rows": 20000,
+  "evidence_cells": 4352,
+  "beta": 0.05,
+  "axes": {
+    "generator_only_full_budget": {
+      "privacy_ledger": {
+        "total_epsilon": 2.0,
+        "allocations": {
+          "generator_star_joint_counts": 2.0
+        },
+        "adjacency": "fixed_size_replace_one_selected_flow",
+        "ideal_mechanism_delta": 0,
+        "implementation_certified": false
+      },
+      "fixed_public_star_joint_count_laplace_scale": 7.0
+    },
+    "evidence_only_full_budget": {
+      "privacy_ledger": {
+        "total_epsilon": 2.0,
+        "allocations": {
+          "counts": 1.0,
+          "normalized_byte_sums": 0.5,
+          "normalized_duration_sums": 0.5
+        },
+        "adjacency": "fixed_size_replace_one_selected_flow",
+        "ideal_mechanism_delta": 0,
+        "implementation_certified": false
+      },
+      "evidence_noise": {
+        "counts": {
+          "scale": 2.0,
+          "simultaneous_radius": 24.94547070151576,
+          "coordinates": 4352,
+          "confidence_failure_probability": 0.016666666666666666
+        },
+        "normalized_byte_sums": {
+          "scale": 4.0,
+          "simultaneous_radius": 49.89094140303152,
+          "coordinates": 4352,
+          "confidence_failure_probability": 0.016666666666666666
+        },
+        "normalized_duration_sums": {
+          "scale": 4.0,
+          "simultaneous_radius": 49.89094140303152,
+          "coordinates": 4352,
+          "confidence_failure_probability": 0.016666666666666666
+        }
+      },
+      "single_cell_mean_scenarios": [
+        {
+          "normalized_mean": 0.001,
+          "required_support_for_half_relative_error": 99857,
+          "fits_public_N": false,
+          "bounds": [
+            {
+              "support": 10,
+              "normalized_absolute_bound": null,
+              "relative_bound": null,
+              "denominator_certified_positive": false
+            },
+            {
+              "support": 50,
+              "normalized_absolute_bound": 1.992289948019613,
+              "relative_bound": 1992.289948019613,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 100,
+              "normalized_absolute_bound": 0.6650616204016498,
+              "relative_bound": 665.0616204016499,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 1000,
+              "normalized_absolute_bound": 0.051192918317753654,
+              "relative_bound": 51.19291831775365,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 10000,
+              "normalized_absolute_bound": 0.005004071579470701,
+              "relative_bound": 5.004071579470701,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 20000,
+              "normalized_absolute_bound": 0.002498911169454818,
+              "relative_bound": 2.4989111694548183,
+              "denominator_certified_positive": true
+            }
+          ]
+        },
+        {
+          "normalized_mean": 0.01,
+          "required_support_for_half_relative_error": 10054,
+          "fits_public_N": true,
+          "bounds": [
+            {
+              "support": 10,
+              "normalized_absolute_bound": null,
+              "relative_bound": null,
+              "denominator_certified_positive": false
+            },
+            {
+              "support": 50,
+              "normalized_absolute_bound": 2.0012507723735244,
+              "relative_bound": 200.12507723735243,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 100,
+              "normalized_absolute_bound": 0.6680529020526319,
+              "relative_bound": 66.80529020526319,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 1000,
+              "normalized_absolute_bound": 0.05142317132368058,
+              "relative_bound": 5.142317132368058,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 10000,
+              "normalized_absolute_bound": 0.005026578648044033,
+              "relative_bound": 0.5026578648044032,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 20000,
+              "normalized_absolute_bound": 0.002510150649977104,
+              "relative_bound": 0.25101506499771037,
+              "denominator_certified_positive": true
+            }
+          ]
+        },
+        {
+          "normalized_mean": 0.1,
+          "required_support_for_half_relative_error": 1073,
+          "fits_public_N": true,
+          "bounds": [
+            {
+              "support": 10,
+              "normalized_absolute_bound": null,
+              "relative_bound": null,
+              "denominator_certified_positive": false
+            },
+            {
+              "support": 50,
+              "normalized_absolute_bound": 2.090859015912637,
+              "relative_bound": 20.90859015912637,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 100,
+              "normalized_absolute_bound": 0.6979657185624512,
+              "relative_bound": 6.979657185624511,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 1000,
+              "normalized_absolute_bound": 0.05372570138294985,
+              "relative_bound": 0.5372570138294985,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 10000,
+              "normalized_absolute_bound": 0.0052516493337773475,
+              "relative_bound": 0.05251649333777347,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 20000,
+              "normalized_absolute_bound": 0.0026225454551999593,
+              "relative_bound": 0.02622545455199959,
+              "denominator_certified_positive": true
+            }
+          ]
+        },
+        {
+          "normalized_mean": 0.5,
+          "required_support_for_half_relative_error": 275,
+          "fits_public_N": true,
+          "bounds": [
+            {
+              "support": 10,
+              "normalized_absolute_bound": null,
+              "relative_bound": null,
+              "denominator_certified_positive": false
+            },
+            {
+              "support": 50,
+              "normalized_absolute_bound": 2.489117876086473,
+              "relative_bound": 4.978235752172946,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 100,
+              "normalized_absolute_bound": 0.8309115697172037,
+              "relative_bound": 1.6618231394344074,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 1000,
+              "normalized_absolute_bound": 0.06395916831303554,
+              "relative_bound": 0.12791833662607108,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 10000,
+              "normalized_absolute_bound": 0.00625196349259208,
+              "relative_bound": 0.01250392698518416,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 20000,
+              "normalized_absolute_bound": 0.003122077922857094,
+              "relative_bound": 0.006244155845714188,
+              "denominator_certified_positive": true
+            }
+          ]
+        }
+      ]
+    },
+    "hybrid_separate_measurements": {
+      "privacy_ledger": {
+        "total_epsilon": 2.0,
+        "allocations": {
+          "generator_star_joint_counts": 1.0,
+          "counts": 0.5,
+          "normalized_byte_sums": 0.25,
+          "normalized_duration_sums": 0.25
+        },
+        "adjacency": "fixed_size_replace_one_selected_flow",
+        "ideal_mechanism_delta": 0,
+        "implementation_certified": false
+      },
+      "evidence_noise": {
+        "counts": {
+          "scale": 4.0,
+          "simultaneous_radius": 49.89094140303152,
+          "coordinates": 4352,
+          "confidence_failure_probability": 0.016666666666666666
+        },
+        "normalized_byte_sums": {
+          "scale": 8.0,
+          "simultaneous_radius": 99.78188280606304,
+          "coordinates": 4352,
+          "confidence_failure_probability": 0.016666666666666666
+        },
+        "normalized_duration_sums": {
+          "scale": 8.0,
+          "simultaneous_radius": 99.78188280606304,
+          "coordinates": 4352,
+          "confidence_failure_probability": 0.016666666666666666
+        }
+      },
+      "single_cell_mean_scenarios": [
+        {
+          "normalized_mean": 0.001,
+          "required_support_for_half_relative_error": 199714,
+          "fits_public_N": false,
+          "bounds": [
+            {
+              "support": 10,
+              "normalized_absolute_bound": null,
+              "relative_bound": null,
+              "denominator_certified_positive": false
+            },
+            {
+              "support": 50,
+              "normalized_absolute_bound": 915.395727824359,
+              "relative_bound": 915395.727824359,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 100,
+              "normalized_absolute_bound": 1.992289948019613,
+              "relative_bound": 1992.289948019613,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 1000,
+              "normalized_absolute_bound": 0.10507401528713792,
+              "relative_bound": 105.07401528713791,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 10000,
+              "normalized_absolute_bound": 0.010033234124324565,
+              "relative_bound": 10.033234124324565,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 20000,
+              "normalized_absolute_bound": 0.005004071579470701,
+              "relative_bound": 5.004071579470701,
+              "denominator_certified_positive": true
+            }
+          ]
+        },
+        {
+          "normalized_mean": 0.01,
+          "required_support_for_half_relative_error": 20107,
+          "fits_public_N": false,
+          "bounds": [
+            {
+              "support": 10,
+              "normalized_absolute_bound": null,
+              "relative_bound": null,
+              "denominator_certified_positive": false
+            },
+            {
+              "support": 50,
+              "normalized_absolute_bound": 919.5129499884866,
+              "relative_bound": 91951.29499884867,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 100,
+              "normalized_absolute_bound": 2.0012507723735244,
+              "relative_bound": 200.12507723735243,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 1000,
+              "normalized_absolute_bound": 0.10554661205754483,
+              "relative_bound": 10.554661205754483,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 10000,
+              "normalized_absolute_bound": 0.010078361114388992,
+              "relative_bound": 1.0078361114388992,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 20000,
+              "normalized_absolute_bound": 0.005026578648044033,
+              "relative_bound": 0.5026578648044032,
+              "denominator_certified_positive": true
+            }
+          ]
+        },
+        {
+          "normalized_mean": 0.1,
+          "required_support_for_half_relative_error": 2146,
+          "fits_public_N": true,
+          "bounds": [
+            {
+              "support": 10,
+              "normalized_absolute_bound": null,
+              "relative_bound": null,
+              "denominator_certified_positive": false
+            },
+            {
+              "support": 50,
+              "normalized_absolute_bound": 960.6851716297621,
+              "relative_bound": 9606.85171629762,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 100,
+              "normalized_absolute_bound": 2.090859015912637,
+              "relative_bound": 20.90859015912637,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 1000,
+              "normalized_absolute_bound": 0.11027257976161399,
+              "relative_bound": 1.1027257976161398,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 10000,
+              "normalized_absolute_bound": 0.010529631015033276,
+              "relative_bound": 0.10529631015033275,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 20000,
+              "normalized_absolute_bound": 0.0052516493337773475,
+              "relative_bound": 0.05251649333777347,
+              "denominator_certified_positive": true
+            }
+          ]
+        },
+        {
+          "normalized_mean": 0.5,
+          "required_support_for_half_relative_error": 549,
+          "fits_public_N": true,
+          "bounds": [
+            {
+              "support": 10,
+              "normalized_absolute_bound": null,
+              "relative_bound": null,
+              "denominator_certified_positive": false
+            },
+            {
+              "support": 50,
+              "normalized_absolute_bound": 1143.6728233687643,
+              "relative_bound": 2287.3456467375286,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 100,
+              "normalized_absolute_bound": 2.489117876086473,
+              "relative_bound": 4.978235752172946,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 1000,
+              "normalized_absolute_bound": 0.1312768806685881,
+              "relative_bound": 0.2625537613371762,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 10000,
+              "normalized_absolute_bound": 0.012535275017896757,
+              "relative_bound": 0.025070550035793514,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 20000,
+              "normalized_absolute_bound": 0.00625196349259208,
+              "relative_bound": 0.01250392698518416,
+              "denominator_certified_positive": true
+            }
+          ]
+        }
+      ],
+      "fixed_public_star_joint_count_laplace_scale": 14.0
+    },
+    "shared_release_postprocessing_diagnostic": {
+      "privacy_ledger": {
+        "total_epsilon": 2.0,
+        "allocations": {
+          "shared_protocol_dstport_counts": 0.5,
+          "other_six_generator_joint_tables": 0.5,
+          "normalized_byte_sums": 0.5,
+          "normalized_duration_sums": 0.5
+        },
+        "adjacency": "fixed_size_replace_one_selected_flow",
+        "ideal_mechanism_delta": 0,
+        "implementation_certified": false
+      },
+      "evidence_noise": {
+        "counts": {
+          "scale": 4.0,
+          "simultaneous_radius": 49.89094140303152,
+          "coordinates": 4352,
+          "confidence_failure_probability": 0.016666666666666666
+        },
+        "normalized_byte_sums": {
+          "scale": 4.0,
+          "simultaneous_radius": 49.89094140303152,
+          "coordinates": 4352,
+          "confidence_failure_probability": 0.016666666666666666
+        },
+        "normalized_duration_sums": {
+          "scale": 4.0,
+          "simultaneous_radius": 49.89094140303152,
+          "coordinates": 4352,
+          "confidence_failure_probability": 0.016666666666666666
+        }
+      },
+      "single_cell_mean_scenarios": [
+        {
+          "normalized_mean": 0.001,
+          "required_support_for_half_relative_error": 99932,
+          "fits_public_N": false,
+          "bounds": [
+            {
+              "support": 10,
+              "normalized_absolute_bound": null,
+              "relative_bound": null,
+              "denominator_certified_positive": false
+            },
+            {
+              "support": 50,
+              "normalized_absolute_bound": 457.9265984768533,
+              "relative_bound": 457926.5984768533,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 100,
+              "normalized_absolute_bound": 0.9966427975850238,
+              "relative_bound": 996.6427975850238,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 1000,
+              "normalized_absolute_bound": 0.052563263019702676,
+              "relative_bound": 52.563263019702674,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 10000,
+              "normalized_absolute_bound": 0.005019124117165862,
+              "relative_bound": 5.019124117165862,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 20000,
+              "normalized_absolute_bound": 0.002503286182433869,
+              "relative_bound": 2.503286182433869,
+              "denominator_certified_positive": true
+            }
+          ]
+        },
+        {
+          "normalized_mean": 0.01,
+          "required_support_for_half_relative_error": 10128,
+          "fits_public_N": true,
+          "bounds": [
+            {
+              "support": 10,
+              "normalized_absolute_bound": null,
+              "relative_bound": null,
+              "denominator_certified_positive": false
+            },
+            {
+              "support": 50,
+              "normalized_absolute_bound": 462.0438206409808,
+              "relative_bound": 46204.38206409808,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 100,
+              "normalized_absolute_bound": 1.005603621938935,
+              "relative_bound": 100.5603621938935,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 1000,
+              "normalized_absolute_bound": 0.05303585979010959,
+              "relative_bound": 5.3035859790109585,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 10000,
+              "normalized_absolute_bound": 0.005064251107230289,
+              "relative_bound": 0.506425110723029,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 20000,
+              "normalized_absolute_bound": 0.0025257932510072004,
+              "relative_bound": 0.25257932510072,
+              "denominator_certified_positive": true
+            }
+          ]
+        },
+        {
+          "normalized_mean": 0.1,
+          "required_support_for_half_relative_error": 1148,
+          "fits_public_N": true,
+          "bounds": [
+            {
+              "support": 10,
+              "normalized_absolute_bound": null,
+              "relative_bound": null,
+              "denominator_certified_positive": false
+            },
+            {
+              "support": 50,
+              "normalized_absolute_bound": 503.2160422822563,
+              "relative_bound": 5032.160422822562,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 100,
+              "normalized_absolute_bound": 1.095211865478048,
+              "relative_bound": 10.95211865478048,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 1000,
+              "normalized_absolute_bound": 0.05776182749417876,
+              "relative_bound": 0.5776182749417876,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 10000,
+              "normalized_absolute_bound": 0.005515521007874573,
+              "relative_bound": 0.05515521007874573,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 20000,
+              "normalized_absolute_bound": 0.002750863936740515,
+              "relative_bound": 0.02750863936740515,
+              "denominator_certified_positive": true
+            }
+          ]
+        },
+        {
+          "normalized_mean": 0.5,
+          "required_support_for_half_relative_error": 350,
+          "fits_public_N": true,
+          "bounds": [
+            {
+              "support": 10,
+              "normalized_absolute_bound": null,
+              "relative_bound": null,
+              "denominator_certified_positive": false
+            },
+            {
+              "support": 50,
+              "normalized_absolute_bound": 686.2036940212586,
+              "relative_bound": 1372.4073880425171,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 100,
+              "normalized_absolute_bound": 1.4934707256518838,
+              "relative_bound": 2.9869414513037675,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 1000,
+              "normalized_absolute_bound": 0.07876612840115285,
+              "relative_bound": 0.1575322568023057,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 10000,
+              "normalized_absolute_bound": 0.007521165010738054,
+              "relative_bound": 0.015042330021476109,
+              "denominator_certified_positive": true
+            },
+            {
+              "support": 20000,
+              "normalized_absolute_bound": 0.003751178095555248,
+              "relative_bound": 0.007502356191110496,
+              "denominator_certified_positive": true
+            }
+          ]
+        }
+      ],
+      "other_six_joint_count_laplace_scale": 24.0
+    }
+  },
+  "actual_record_values_read": false,
+  "new_oracle_batches": 0,
+  "models_trained": 0,
+  "new_private_measurements": 0,
+  "dp_implementation_certified": false,
+  "limitations": [
+    "Conservative cellwise simultaneous bounds are not impossibility lower bounds",
+    "True means/supports in scenarios are public hypothetical values, not serving inputs",
+    "Bounds for unions of cells widen; single-cell results are favorable cases",
+    "Measurement confidence beta is distinct from DP delta and answered-error target"
+  ]
+}

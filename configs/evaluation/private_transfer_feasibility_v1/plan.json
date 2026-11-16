@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "status": "draft_analytic_only",
+  "real_data_access_allowed": false,
+  "public_rows": 20000,
+  "evidence_cells": 4352,
+  "epsilon_total": 2.0,
+  "measurement_confidence_beta": 0.05,
+  "answered_serious_error_target": 0.05,
+  "generator_pair_tables": 7,
+  "public_byte_cap": 1048575,
+  "public_duration_cap_ms": 16777215,
+  "cap_scope": "Public engineering hypotheses, not observed maxima; original/clipped utility must be separate",
+  "hypothetical_supports": [10, 50, 100, 1000, 10000, 20000],
+  "hypothetical_normalized_means": [0.001, 0.01, 0.1, 0.5],
+  "axes": {
+    "generator_only_full_budget": {
+      "ledger": {"generator_star_joint_counts": 2.0},
+      "generator_epsilon": 2.0
+    },
+    "evidence_only_full_budget": {
+      "ledger": {"counts": 1.0, "normalized_byte_sums": 0.5, "normalized_duration_sums": 0.5},
+      "evidence_allocations": {"counts": 1.0, "normalized_byte_sums": 0.5, "normalized_duration_sums": 0.5}
+    },
+    "hybrid_separate_measurements": {
+      "ledger": {"generator_star_joint_counts": 1.0, "counts": 0.5, "normalized_byte_sums": 0.25, "normalized_duration_sums": 0.25},
+      "generator_epsilon": 1.0,
+      "evidence_allocations": {"counts": 0.5, "normalized_byte_sums": 0.25, "normalized_duration_sums": 0.25}
+    },
+    "shared_release_postprocessing_diagnostic": {
+      "ledger": {"shared_protocol_dstport_counts": 0.5, "other_six_generator_joint_tables": 0.5, "normalized_byte_sums": 0.5, "normalized_duration_sums": 0.5},
+      "evidence_allocations": {"counts": 0.5, "normalized_byte_sums": 0.5, "normalized_duration_sums": 0.5},
+      "scope": "Diagnostic only; shared counts cost once, errors are correlated, not a best standalone allocation"
+    }
+  }
+}
