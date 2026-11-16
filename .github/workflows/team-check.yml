@@ -55,3 +55,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_cutoff_transfer.py -v
       - name: Check record-disjoint transfer with invented data
         run: python3 -B -S -m unittest discover -s tests -p test_record_transfer.py -v
+      - name: Check generator replacement and retained evidence on invented data
+        run: python3 -B -S -m unittest discover -s tests -p test_generator_challenge.py -v
