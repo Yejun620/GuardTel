@@ -12,6 +12,10 @@ passes its precision criterion in all five invented-data replicates. Projected
 midpoint keeps the adaptive rule's 26 answers per target while reducing matched
 SUM MAE by 97.9–98.3% and MEAN MAE by 75.0–77.6%. These are structured synthetic
 results, with zero observed serious errors; no real-data or private-release gain is claimed.
+The subsequent [weighted-integer review](docs/studies/24_weighted_sum_review/README.md)
+passed all six invented-input library-map/type checks. Source proof documentation,
+component vetting and deployment conditions remain unresolved; no private release
+or real-data construction is approved.
 
 The new [summary point-selection rule](docs/studies/22_summary_point_selection/README.md)
 is specified and verified with exact interval checks. It preserves certified

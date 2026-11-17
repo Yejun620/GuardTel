@@ -32,7 +32,7 @@ observed serious rate<=5%, separately for both targets in at least four of five
 seeds. It passed5/5 for each target. Structural and cost conditions passed too.
 All comparisons use exact rational error sums for the pass/fail decision.
 
-On the two additional cases per target where midpoint abstains, projected
+On the two additional cases per target (one paired-shape group) where midpoint abstains, projected
 answers also improve over adaptive in every seed. Additional-subset MAE ranges
 from5.81–26.99 million bytes versus26.72–48.06 million for SUM, and2,084,215–
 2,785,309 ms versus3,558,690–3,909,237 ms for MEAN. These are ranges across seeds,

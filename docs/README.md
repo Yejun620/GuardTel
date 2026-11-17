@@ -11,6 +11,10 @@ preserves adaptive coverage and passes the predeclared numerical-error criterion
 in every replicate for both targets. The same 26 answered cases have much lower
 projected-point MAE. This supports a weighted-sum implementation review, not
 real construction, private approval or a new generator claim.
+The subsequent [weighted-sum implementation review](studies/24_weighted_sum_review/README.md)
+has completed its six pinned native-integer API checks on invented input. It
+records a proof-documentation discrepancy and open vetting/host/accounting gates.
+Actual discrete-noise utility and any real release require separate work.
 
 The preceding [point-selection specification](studies/22_summary_point_selection/README.md)
 proves and checks a projected midpoint rule. It preserves certified midpoint

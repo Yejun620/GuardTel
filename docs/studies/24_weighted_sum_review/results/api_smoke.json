@@ -1,0 +1,127 @@
+{
+  "status": "weighted_integer_API_checks_complete_private_release_not_approved",
+  "source_commit": "1f72c7b13fbb86c53ba6af3d901892577119c7d0",
+  "opendp_version": "0.16.0",
+  "binary_sha256": "b44e8ee7c965558fe7b810cb9ad1bcebbad41df09bc105c158ff8322567e4cf3",
+  "checks": [
+    {
+      "id": "full_counts",
+      "component": "counts",
+      "epsilon": "1",
+      "sensitivity": 2,
+      "scale": 2,
+      "radius": 38,
+      "library_map": 1.0,
+      "library_check": true,
+      "output_coordinates": 4352,
+      "signed_i64_output": true,
+      "output_sha256": "45321aff393efdbe164a7297a3a3519125794cb01c4459abdc9db2d792a1810b"
+    },
+    {
+      "id": "full_byte_sums",
+      "component": "byte_sums",
+      "epsilon": "1/2",
+      "sensitivity": 2097150,
+      "scale": 4194300,
+      "radius": 79691700,
+      "library_map": 0.5,
+      "library_check": true,
+      "output_coordinates": 4352,
+      "signed_i64_output": true,
+      "output_sha256": "8751403b55ef95441b7f5b3bf7d9effebe699646339cf946301976e9955aad26"
+    },
+    {
+      "id": "full_duration_sums",
+      "component": "duration_sums",
+      "epsilon": "1/2",
+      "sensitivity": 33554430,
+      "scale": 67108860,
+      "radius": 1275068340,
+      "library_map": 0.5,
+      "library_check": true,
+      "output_coordinates": 4352,
+      "signed_i64_output": true,
+      "output_sha256": "025811d82c0f68192bad956bcba9ac3a68199be792e3fe3689ef840d4a4ca303"
+    },
+    {
+      "id": "split_counts",
+      "component": "counts",
+      "epsilon": "1/2",
+      "sensitivity": 2,
+      "scale": 4,
+      "radius": 76,
+      "library_map": 0.5,
+      "library_check": true,
+      "output_coordinates": 4352,
+      "signed_i64_output": true,
+      "output_sha256": "771a7354cfe747a11b76d4023226e3582f990a9aace446b5b27976d8abf646ce"
+    },
+    {
+      "id": "split_byte_sums",
+      "component": "byte_sums",
+      "epsilon": "1/4",
+      "sensitivity": 2097150,
+      "scale": 8388600,
+      "radius": 159383400,
+      "library_map": 0.25,
+      "library_check": true,
+      "output_coordinates": 4352,
+      "signed_i64_output": true,
+      "output_sha256": "d0fbef3d7b3a83fd095f7ae1fa32e4477f13d66a051137a92ecad225a9a9fd82"
+    },
+    {
+      "id": "split_duration_sums",
+      "component": "duration_sums",
+      "epsilon": "1/4",
+      "sensitivity": 33554430,
+      "scale": 134217720,
+      "radius": 2550136680,
+      "library_map": 0.25,
+      "library_check": true,
+      "output_coordinates": 4352,
+      "signed_i64_output": true,
+      "output_sha256": "5b340c71d7a3500be516c4e2dc7eb62f90d896e0ab2628c8fd057971f8bbfa8b"
+    }
+  ],
+  "API_invocations": 6,
+  "real_records_accessed": false,
+  "query_utility_scores_computed": false,
+  "noise_seed_supplied": false,
+  "private_release_approved": false,
+  "fully_vetted_component": false,
+  "required_features": [
+    "contrib"
+  ],
+  "idealized_numerics_enabled": false,
+  "installed_constructor_dependency_bytes": {
+    "Deprecated": 144500,
+    "opendp": 236964419,
+    "wrapt": 686604
+  },
+  "elapsed_seconds": 0.33968974999152124,
+  "dependency_versions": {
+    "opendp": "0.16.0",
+    "Deprecated": "3.0.1",
+    "wrapt": "2.5.2"
+  },
+  "python": "3.12.16 (main, Oct 26 2026, 11:31:43) [Clang 21.1.8 ]",
+  "platform": "Darwin",
+  "architecture": "arm64",
+  "source_hashes": {
+    "scripts/review_weighted_sums.py": "8ef2a3d5b1fbdcffebb3c7be3965f250477adc7b0012c9d7251fc6294a670434",
+    "tests/test_weighted_sum_review.py": "cf1500a4b0933e34cb4ef05d59a63efca2bb8ca841988e77d233561338f4471e",
+    "src/guardtel/__init__.py": "2b0a57753eba82ce5f6af256bb7c5d1e0e9edd266ee20f7ef8f764af35825186",
+    "src/guardtel/weighted_sum_review.py": "da526cc249e217f88dd68c59b4b4236e2ca6d1a3d0aed18d678815bdc3ff3ce2",
+    "src/guardtel/count_privacy_contract.py": "1358425fcb2a13818e53e3c3df8323eaf6aedc848e13d7d557d865f2951a0003",
+    "src/guardtel/retained_evidence.py": "4073f10d7b96aa3806e0db9ebe5caa0b4f3372e708f5ce1bc6e7fed5d5949f53",
+    "src/guardtel/query_spec.py": "92e0acda3b0a568358588ff20ce8cd5fbb24ea9953a591435bc44dcb8f0409c8"
+  },
+  "source_binding_sha256": "9fb1bdc0b5b27fd7367287d38ef38f6a47addaed0bade911c5a3be0c583c2153",
+  "limits": [
+    "API maps/types are checks, not an independent DP proof or entropy audit",
+    "Correct grouped record sensitivity remains a caller obligation outside the noise API",
+    "Pinned source/binary identity is not reproducible-build attestation",
+    "Contrib vetting, timing/cache/host threat model and complete dependency/OS closure remain open",
+    "No real construction, private release or geometric-implementation utility evaluation occurred"
+  ]
+}

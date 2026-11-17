@@ -30,6 +30,13 @@ and public evidence. A negative result remains part of its study.
 | [21_sum_mean_prototype](21_sum_mean_prototype/README.md) | Can noisy summaries certify useful SUM/MEAN answers on invented archives? Full budget passes; split SUM fails; adaptive coverage has a large native-error cost. Completed and closed. |
 | [22_summary_point_selection](22_summary_point_selection/README.md) | Can a point rule preserve certified midpoint answers and adaptive acceptance? Rule proved and checked; no new records, draws or query scores. |
 | [23_point_comparison](23_point_comparison/README.md) | Does projected midpoint improve native error on fresh invented archives? Practical criterion passes 5/5 for both targets; same adaptive coverage, no real-data claim. |
+| [24_weighted_sum_review](24_weighted_sum_review/README.md) | Does the pinned native weighted API match grouped sensitivities and scales? Six checks pass; proof/vetting/host/accounting findings keep the release gate open. |
+
+The subsequent [weighted-sum review](24_weighted_sum_review/README.md) completes
+source/binary inspection and six invented-input API checks. Native maps/types
+pass, but a proof normalization-sign discrepancy, incomplete vetting and full
+deployment/accounting conditions remain unresolved. No real data or private
+release was approved; actual discrete-noise utility is not measured by this smoke.
 
 The latest [fresh point comparison](23_point_comparison/README.md) preserves
 26 adaptive answers per target while reducing full-summary matched SUM MAE by
