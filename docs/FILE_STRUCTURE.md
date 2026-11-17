@@ -33,7 +33,8 @@ GuardTel/
 │   │   ├── 19_ton_count_evaluation/ # Frozen COUNT comparison; scored and closed
 │   │   ├── 20_sum_mean_feasibility/ # Specification + deterministic public arithmetic
 │   │   ├── 21_sum_mean_prototype/  # Closed invented SUM/MEAN diagnostic
-│   │   └── 22_summary_point_selection/ # Point-rule proof + exact geometry checks
+│   │   ├── 22_summary_point_selection/ # Point-rule proof + exact geometry checks
+│   │   └── 23_point_comparison/    # Closed fresh invented point-quality comparison
 │   ├── results/<study>/            # Stable aggregate JSON/figures/seals
 │   ├── datasets/                   # Public provenance, schema and profiles
 │   └── *.md                       # Stable frozen reports/protocols/runbooks
@@ -61,6 +62,8 @@ GuardTel/
     ├── ton_count_evaluation_v1.attempt.json # Permanent spent evaluation marker
     ├── sum_mean_prototype_v1/      # Closed invented states, decisions and seals
     ├── sum_mean_prototype_v1.attempt.json # Permanent spent simulation marker
+    ├── point_comparison_v1/        # Closed fresh inputs, three-rule decisions and seals
+    ├── point_comparison_v1.attempt.json # Permanent spent fresh-comparison marker
     └── submission/                # Preserved local package/archive/checksum
 ```
 
@@ -90,7 +93,7 @@ There are no duplicate copies, symlink overlays, modified experiment wrappers or
 rewritten seals. A file's location at the documentation root does not make its
 dated status statement current; consult the completion ledger and topic index.
 
-`docs/results/<study>` holds historical public evidence; topics 13 through 22 keep
+`docs/results/<study>` holds historical public evidence; topics 13 through 23 keep
 their public metadata, analytical scenarios, synthetic results and review evidence
 in their topic folders.
 `runs/...` holds private/local artifacts. Raw records, newly computed oracle labels, serving builds, environments

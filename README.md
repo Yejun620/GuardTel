@@ -7,6 +7,12 @@ CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a
 Read the [study index](docs/studies/README.md),
 [documentation entry point](docs/README.md), and
 [file structure map](docs/FILE_STRUCTURE.md).
+The fresh [point-rule comparison](docs/studies/23_point_comparison/README.md)
+passes its precision criterion in all five invented-data replicates. Projected
+midpoint keeps the adaptive rule's 26 answers per target while reducing matched
+SUM MAE by 97.9–98.3% and MEAN MAE by 75.0–77.6%. These are structured synthetic
+results, with zero observed serious errors; no real-data or private-release gain is claimed.
+
 The new [summary point-selection rule](docs/studies/22_summary_point_selection/README.md)
 is specified and verified with exact interval checks. It preserves certified
 midpoints and adaptive acceptance, while minimizing worst absolute interval error

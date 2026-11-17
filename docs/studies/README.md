@@ -29,12 +29,20 @@ and public evidence. A negative result remains part of its study.
 | [20_sum_mean_feasibility](20_sum_mean_feasibility/README.md) | Are clipped SUM/MEAN, joint budgets and definedness specified before a new prototype? Specification and public arithmetic only; no samples or scoring. |
 | [21_sum_mean_prototype](21_sum_mean_prototype/README.md) | Can noisy summaries certify useful SUM/MEAN answers on invented archives? Full budget passes; split SUM fails; adaptive coverage has a large native-error cost. Completed and closed. |
 | [22_summary_point_selection](22_summary_point_selection/README.md) | Can a point rule preserve certified midpoint answers and adaptive acceptance? Rule proved and checked; no new records, draws or query scores. |
+| [23_point_comparison](23_point_comparison/README.md) | Does projected midpoint improve native error on fresh invented archives? Practical criterion passes 5/5 for both targets; same adaptive coverage, no real-data claim. |
 
-The new [point-selection rule](22_summary_point_selection/README.md) projects
+The latest [fresh point comparison](23_point_comparison/README.md) preserves
+26 adaptive answers per target while reducing full-summary matched SUM MAE by
+97.9–98.3% and MEAN MAE by 75.0–77.6%, across five new simulation seeds. Every
+midpoint answer stays unchanged; both additional cases also improve. This is a
+structured invented-data result, not independent traffic, a new algorithm or a
+private release. The earlier failed split-SUM experiment remains unchanged.
+
+The preceding [point-selection rule](22_summary_point_selection/README.md) projects
 the truth-interval midpoint onto certified answers. It preserves midpoint
 answers and adaptive acceptance and minimizes worst absolute error over the
 supplied outer interval. Exact checks passed; no empirical accuracy gain or
-individual-truth dominance is claimed. A fresh invented-data comparison is next.
+individual-truth dominance is claimed. The subsequent comparison is in study23.
 
 The latest [invented SUM/MEAN prototype](21_sum_mean_prototype/README.md) answers
 18/84 SUM and18/72 defined MEAN cases for full adaptive summary in all five
