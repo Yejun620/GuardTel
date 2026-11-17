@@ -77,3 +77,5 @@ jobs:
         run: python3 -B -S scripts/check_sum_mean_spec.py
       - name: Check invented SUM and MEAN bounds and retained-only boundary
         run: python3 -B -S -m unittest discover -s tests -p test_sum_mean_prototype.py -v
+      - name: Check exact certified-point projection properties
+        run: python3 -B -S -m unittest discover -s tests -p test_point_selection.py -v

@@ -6,6 +6,12 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
+The new [point-selection specification](studies/22_summary_point_selection/README.md)
+proves and checks a projected midpoint rule. It preserves certified midpoint
+answers and adaptive acceptance while minimizing worst native absolute error
+over the supplied interval. Individual-truth and average-error superiority do
+not follow; a fresh invented-data comparison remains next.
+
 The latest [invented SUM/MEAN prototype](studies/21_sum_mean_prototype/README.md)
 passes the full-budget summary hurdle in all five replicates; the split-budget
 summary fails SUM. The adaptive policy answers more cases but has much larger

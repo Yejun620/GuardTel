@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "status": "rule_specification_and_exact_geometry_only",
+  "record_access_allowed": false,
+  "noise_sampling_allowed": false,
+  "query_scoring_allowed": false,
+  "old_prediction_replay_allowed": false,
+  "real_execution_authorized": false,
+  "tolerance": "1/2",
+  "native_absolute_stabilizer": "1",
+  "rule": "project truth-interval midpoint onto the nonempty certified-answer interval intersected with the public domain",
+  "requires_valid_truth_interval": true,
+  "requires_guaranteed_definedness": true,
+  "mean_definedness_source": "positive minimum feasible qualifying count from a separately valid count/sum region",
+  "public_domain": "[0,M], where 0<=L<=U<=M",
+  "properties_to_verify": [
+    "accepts exactly when a certified answer exists for the supplied interval/domain",
+    "preserves every already-certified midpoint exactly",
+    "returned answer is certified for every feasible truth",
+    "minimizes worst native absolute error among all certified answers",
+    "same interval-domain acceptance set as the old adaptive point rule",
+    "does not imply smaller error for every individual truth or better average error"
+  ],
+  "verification_grid": {
+    "endpoint_numerators": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+    "endpoint_denominator": 4,
+    "domain_offsets_above_upper": ["0", "1/2", "2"],
+    "candidate_denominator": 8,
+    "truth_denominator": 4,
+    "interval_domain_cases": 459
+  },
+  "scope_limits": [
+    "mathematical proof plus exact manually constructed interval checks, not a dataset experiment",
+    "no re-scoring, sampling, fitting or modification of completed studies",
+    "no real or invented-record accuracy improvement claimed",
+    "no production/API integration or private mechanism added",
+    "standard constrained postprocessing; no algorithmic novelty claimed",
+    "future empirical comparison needs fresh cases, seeds and a separate prospective freeze"
+  ]
+}

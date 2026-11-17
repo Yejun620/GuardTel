@@ -7,6 +7,11 @@ CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a
 Read the [study index](docs/studies/README.md),
 [documentation entry point](docs/README.md), and
 [file structure map](docs/FILE_STRUCTURE.md).
+The new [summary point-selection rule](docs/studies/22_summary_point_selection/README.md)
+is specified and verified with exact interval checks. It preserves certified
+midpoints and adaptive acceptance, while minimizing worst absolute interval error
+among certified points. No new record accuracy result or simulation is claimed.
+
 The latest [invented SUM/MEAN prototype](docs/studies/21_sum_mean_prototype/README.md)
 passes the full-summary feasibility hurdle: adaptive answers18/84 SUM and18/72
 defined MEAN cases in every replicate, with zero observed serious errors.
