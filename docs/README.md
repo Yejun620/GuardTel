@@ -6,15 +6,22 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
-The latest [ToN COUNT candidate construction](studies/18_ton_count_candidates/README.md)
+The latest [ToN COUNT comparison](studies/19_ton_count_evaluation/README.md)
+completed once after a committed fresh-query/criteria freeze and six sealed
+prediction payloads. Simple and learned hybrids answer 39/180 with zero observed
+serious errors; adaptive summary answers 47/180 with zero. Neither improvement
+criterion passes. Coverage and native-error tradeoffs are reported together;
+the scored catalogue is closed and no private release is claimed.
+
+The preceding [ToN COUNT candidate construction](studies/18_ton_count_candidates/README.md)
 builds the fixed cohort's generator/summary states once, without query inference
 or scoring. The [COUNT comparison infrastructure](studies/17_count_comparison_infrastructure/README.md)
 implements matched candidate privacy allocations, resource caps and retained-only
-workers on invented target data. Scientific query/criteria freeze and scoring remain
-pending; an adaptive summary diagnostic tests whether the generator is needed.
+workers on invented target data. Study19 subsequently freezes and scores the
+comparison, including stronger adaptive summary controls at both budgets.
 The preceding [ToN V2 source admission](studies/16_ton_v2_source_ingest/README.md)
 fully validates the public archive and eight query fields and prepares a fixed
-20,000-row local cohort. No new model or query comparison has run. The preceding
+20,000-row local cohort, without model construction or scoring in that stage. The preceding
 [COUNT mechanism review](studies/15_count_mechanism_review/README.md)
 selects a provisional sampler, tests total encoding/exact integer contracts and
 audits all planned retained dependencies. The review is complete; private
@@ -24,7 +31,7 @@ implements noisy-summary intervals and abstention on invented archives. It is
 not a real-data comparison or certified DP mechanism. The preceding
 [privacy and second-source audit](studies/13_private_transfer_feasibility/README.md)
 provides public feasibility calculations and a draft COUNT-first protocol, with
-no new accuracy run or privacy certification. The latest completed accuracy
+no new accuracy run or privacy certification. The preceding mixed-aggregate accuracy
 study is [simple versus learned gate with evidence](studies/12_simple_gate_and_evidence/README.md),
 following [generator replacement and retained evidence](studies/11_generator_and_evidence/README.md).
 The original [96-query final](studies/03_frozen_final/README.md) is completed and

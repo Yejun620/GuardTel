@@ -24,12 +24,21 @@ and public evidence. A negative result remains part of its study.
 | [15_count_mechanism_review](15_count_mechanism_review/README.md) | Which sampler, encoding and retained-state conditions are required? Review complete; private-release gate open. |
 | [16_ton_v2_source_ingest](16_ton_v2_source_ingest/README.md) | Does the full second source pass integrity/schema checks, and is its fixed local cohort prepared? Source admission only. |
 | [17_count_comparison_infrastructure](17_count_comparison_infrastructure/README.md) | Are four arms/budgets/boundaries implemented, and can an adaptive summary make the generator unnecessary? Invented-target implementation checks only. |
-| [18_ton_count_candidates](18_ton_count_candidates/README.md) | Were the fixed ToN cohort's generator/summary candidates constructed once without inference or scoring? Unscored internal research state. |
+| [18_ton_count_candidates](18_ton_count_candidates/README.md) | Were the fixed ToN cohort's generator/summary candidates constructed once without inference or scoring? Construction-only receipt; later scoring in19. |
+| [19_ton_count_evaluation](19_ton_count_evaluation/README.md) | Does either hybrid beat stronger summary controls on 180 fresh COUNT queries? Completed once; neither improvement criterion passes. |
 
-The latest [ToN COUNT construction](18_ton_count_candidates/README.md) creates
+The latest [ToN COUNT comparison](19_ton_count_evaluation/README.md) answers
+39/180 with zero observed serious errors for either hybrid, versus 47/180 with
+zero for the adaptive summary. Learned and simple acceptance/answer fields match;
+both improvement criteria fail. Generator-alone makes 86 serious errors among
+180 answers. All six methods were sealed before one reference batch. The study
+is closed; native-error tradeoffs, sparse-count abstention and privacy limits
+are retained. A synthetic-only SUM/MEAN feasibility audit is the next direction.
+
+The preceding [ToN COUNT construction](18_ton_count_candidates/README.md) creates
 the preserved cohort's full-budget generator/summary and shared hybrid pair once.
 No query catalogue, predictions or labels were opened. Internal candidates are
-ignored and unapproved for private release; scientific freeze/scoring remain next.
+ignored and unapproved for private release; study19 records the later freeze/scoring.
 
 The [COUNT comparison infrastructure](17_count_comparison_infrastructure/README.md)
 builds a fixed-star generator, count summary, four policies and a stronger
@@ -65,7 +74,7 @@ official NF-ToN-IoT-v2 header/dictionary, and calculates conservative public noi
 scenarios. The next draft starts with a synthetic COUNT prototype. No target
 records, training, private measurements or new query scores were used.
 
-The latest completed accuracy [simple/evidence comparison](12_simple_gate_and_evidence/README.md)
+The preceding mixed-aggregate [simple/evidence comparison](12_simple_gate_and_evidence/README.md)
 answers219/360 with4 serious errors versus220/3 for learned fallback on identical
 fresh samples. The simple version uses234,613 declared component bytes versus
 1,458,909, excluding the shared interpreter. Both meet the descriptive5% error

@@ -7,12 +7,19 @@ CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a
 Read the [study index](docs/studies/README.md),
 [documentation entry point](docs/README.md), and
 [file structure map](docs/FILE_STRUCTURE.md).
+The latest [one-shot ToN COUNT comparison](docs/studies/19_ton_count_evaluation/README.md)
+is completed and closed: simple and learned hybrids each answer 39/180 queries
+with zero observed serious errors; the adaptive summary answers 47/180 with zero.
+Neither hybrid meets the improvement criterion, and learned gating adds no answers.
+Generator-alone answers all 180 with 86 serious errors. Native error and coverage
+tradeoffs remain explicit; this is a structured benchmark, not a private release.
+
 The new [privacy and second-source feasibility audit](docs/studies/13_private_transfer_feasibility/README.md)
 finds that private retention requires a fresh ingest mechanism; current artifacts
 remain nonprivate. NF-ToN-IoT-v2 is compatible at the header/dictionary level,
-but conservative private MEAN bounds are a feasibility concern. The concrete
-next protocol is a draft, starting with synthetic COUNT measurements and bounds;
-no new real-data training or accuracy evaluation has begun.
+but conservative private MEAN bounds are a feasibility concern. That audit
+proposed a COUNT-first draft; subsequent construction and evaluation are
+recorded in studies18–19 below.
 
 The subsequent [synthetic COUNT prototype](docs/studies/14_synthetic_count_prototype/README.md)
 tests noisy summary intervals on invented archives. Excluding public-domain
@@ -42,10 +49,10 @@ the generator adds useful coverage.
 The [ToN COUNT candidates](docs/studies/18_ton_count_candidates/README.md) have
 now been constructed once on the fixed 20,000-row cohort, with full-budget
 generator/summary artifacts and a shared split-budget hybrid pair. They remain
-ignored, unscored and unapproved for private release. No query predictions or
-labels were produced; fresh query/criteria freeze and evaluation remain next.
+ignored and unapproved for private release. Construction itself produced no query
+predictions or labels; the subsequent frozen comparison is recorded in study19.
 
-The latest completed [simple/evidence comparison](docs/studies/12_simple_gate_and_evidence/README.md)
+The preceding mixed-aggregate [simple/evidence comparison](docs/studies/12_simple_gate_and_evidence/README.md)
 tests the previously missing simpler combination on fresh queries. Simple fallback
 answers219/360 with4 serious errors, versus learned220/3, using about84% less
 declared retained component state (shared Python runtime excluded). Both meet
