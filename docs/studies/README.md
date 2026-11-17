@@ -32,6 +32,14 @@ and public evidence. A negative result remains part of its study.
 | [23_point_comparison](23_point_comparison/README.md) | Does projected midpoint improve native error on fresh invented archives? Practical criterion passes 5/5 for both targets; same adaptive coverage, no real-data claim. |
 | [24_weighted_sum_review](24_weighted_sum_review/README.md) | Does the pinned native weighted API match grouped sensitivities and scales? Six checks pass; proof/vetting/host/accounting findings keep the release gate open. |
 | [25_integer_noise_utility](25_integer_noise_utility/README.md) | Do point-rule gains survive actual integer noise? Frozen criteria pass 5/5 for SUM and MEAN; same adaptive coverage, lower error on invented data. Completed and closed; release gates open. |
+| [26_mechanism_reconciliation](26_mechanism_reconciliation/README.md) | Are the sign discrepancy and known-issue scope resolved? Positive normalization reconciled; rounding fix verified in pinned source. Component vetting remains incomplete; no new sampling/scoring. |
+
+The [mechanism reconciliation](26_mechanism_reconciliation/README.md) checks the
+pinned proof/source chain and current issue metadata. It derives the positive
+normalization and standard Delta/s argument, identifies a third sign-error
+location, and verifies the rounding fix's ancestry. The review does not complete
+component vetting or attest the wheel build. Next specify the trusted boundary
+and complete dependency/release accounting; all completed experiments stay closed.
 
 The new [integer-noise utility experiment](25_integer_noise_utility/README.md)
 completed its 1,230 scheduled native-vector invocations on 41 shared invented

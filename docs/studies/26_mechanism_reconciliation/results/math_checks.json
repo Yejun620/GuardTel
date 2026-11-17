@@ -1,0 +1,50 @@
+{
+  "scope": "Exact rational public spot checks supplementing a general mathematical argument; not native implementation or security validation",
+  "normalization_and_wrong_sign_checks": 5,
+  "signed_geometric_rejection_checks": 85,
+  "partial_mass_plus_exact_tail_checks": 25,
+  "scalar_privacy_ratio_checks": 3645,
+  "saturated_privacy_ratio_checks": 625,
+  "exact_parameter_maps": {
+    "full": [
+      {
+        "sensitivity": 2,
+        "scale": 2,
+        "epsilon": "1"
+      },
+      {
+        "sensitivity": 2097150,
+        "scale": 4194300,
+        "epsilon": "1/2"
+      },
+      {
+        "sensitivity": 33554430,
+        "scale": 67108860,
+        "epsilon": "1/2"
+      }
+    ],
+    "split": [
+      {
+        "sensitivity": 2,
+        "scale": 4,
+        "epsilon": "1/2"
+      },
+      {
+        "sensitivity": 2097150,
+        "scale": 8388600,
+        "epsilon": "1/4"
+      },
+      {
+        "sensitivity": 33554430,
+        "scale": 134217720,
+        "epsilon": "1/4"
+      }
+    ]
+  },
+  "all_checks_passed": true,
+  "actual_mechanism_invocations": 0,
+  "query_scores_computed": 0,
+  "real_records_read": 0,
+  "component_vetting_completed": false,
+  "private_release_approved": false
+}

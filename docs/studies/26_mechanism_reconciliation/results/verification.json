@@ -1,0 +1,45 @@
+{
+  "stage": "completed_public_mechanism_reconciliation_integrity_only",
+  "date": "2026-11-17",
+  "starting_commit": "4e8ab3951f7bee0603a373658ab6a3e97a4fb8b8",
+  "baseline_inventory_scope": "All prior 6228 preserved baseline files, all current tracked/nonignored files, complete closed integer-utility run and marker",
+  "baseline_files_checked": 8739,
+  "baseline_files_missing": 0,
+  "changed_existing_files": [
+    "README.md",
+    "docs/FILE_STRUCTURE.md",
+    "docs/README.md",
+    "docs/studies/README.md"
+  ],
+  "all_other_baseline_files_byte_identical": true,
+  "relevant_frozen_maps_entries_verified": {
+    "configs/evaluation/integer_utility_v1/freeze.json": 32,
+    "configs/evaluation/sum_mean_prototype_v1/freeze.json": 15,
+    "configs/evaluation/weighted_sum_review_v1/freeze.json": 12,
+    "configs/evaluation/ton_count_evaluation_v1/freeze.json": 23,
+    "configs/evaluation/point_comparison_v1/freeze.json": 19
+  },
+  "nonpersonal_local_branch_refs_unchanged": true,
+  "pinned_public_sources_verified": 19,
+  "previous_source_hashes_rechecked": 12,
+  "negative_normalizer_locations": [
+    "rust/src/traits/samplers/cks20/mod.rs",
+    "rust/src/measurements/noise/mod.rs",
+    "rust/src/measurements/noise/distribution/laplace/NoisePrivacyMap_for_ZExpFamily1.tex"
+  ],
+  "issue2957_fix_ancestor_verified": true,
+  "component_vetting_completed": false,
+  "exact_checker_output_repeatable": true,
+  "math_checks_sha256": "14b332bf8e0f00316fb6967145607bab82cd1773b3851f5ab2fe3089da241cb5",
+  "source_evidence_sha256": "4531d496faf7866893d36afca97721634574194f5dc89dded7c1fac11a3fef45",
+  "relative_documentation_links_checked": 138,
+  "whitespace_check_passed": true,
+  "actual_mechanism_invocations": 0,
+  "query_scores_computed": 0,
+  "real_records_parsed": 0,
+  "old_experiments_rerun": 0,
+  "package_or_native_binary_changed": false,
+  "upstream_messages_sent": 0,
+  "private_release_approved": false,
+  "scope": "Bounded local mathematical/source reconciliation, not independent full component or application privacy certification"
+}

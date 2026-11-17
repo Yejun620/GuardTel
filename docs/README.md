@@ -6,6 +6,13 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
+The [mechanism proof reconciliation](studies/26_mechanism_reconciliation/README.md)
+supplies the corrected positive normalization and privacy argument, and verifies
+that the known rounding fix is in the pinned source ancestry. It records three
+affected documentation locations and preserves incomplete `contrib` vetting as
+an open condition. This review made no mechanism calls or query scores; it does
+not approve real-data evaluation or private deployment.
+
 The [integer-noise utility experiment](studies/25_integer_noise_utility/README.md)
 completed once after a committed freeze, 1,230 stored native-vector invocations
 and sealed predictions before one invented reference batch. Projected midpoint

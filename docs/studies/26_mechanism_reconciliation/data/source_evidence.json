@@ -1,0 +1,322 @@
+{
+  "checked_date": "2026-11-17",
+  "scope": "Public source and issue review only; zero native mechanism calls, zero query scoring, no external messages",
+  "tag": "v0.16.0",
+  "source_commit": "813ce5fa6efbeeda93e775aa7880e1a91207cfc9",
+  "source_files": [
+    {
+      "path": "rust/src/measurements/noise/distribution/geometric/mod.rs",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/geometric/mod.rs",
+      "sha256": "6dab43e12d9408fbe305b57865579d532b98585790e43b5e036b331bad43b5a6",
+      "bytes": 5591,
+      "matches_prior_review_hash": true,
+      "line_locations": {
+        "bounds_none_dispatch": [
+          65
+        ]
+      }
+    },
+    {
+      "path": "rust/src/traits/samplers/cks20/mod.rs",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/traits/samplers/cks20/mod.rs",
+      "sha256": "a15da382ea644ee580c1e36009bbfa3909a6c3a62fac17958fea7a31e4b540e6",
+      "bytes": 7661,
+      "matches_prior_review_hash": true,
+      "line_locations": {
+        "sampler_zero_rejection": [
+          165
+        ],
+        "erroneous_negative_normalizer": [
+          147
+        ]
+      }
+    },
+    {
+      "path": "rust/src/measurements/noise/mod.rs",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/mod.rs",
+      "sha256": "1b233796662a0b9cad65ce6bdb4906ec8ef82eee623d0288ffbcaac86ede8aa1",
+      "bytes": 4604,
+      "matches_prior_review_hash": true,
+      "line_locations": {
+        "erroneous_negative_normalizer": [
+          61
+        ]
+      }
+    },
+    {
+      "path": "rust/src/measurements/noise/nature/integer/mod.rs",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/nature/integer/mod.rs",
+      "sha256": "6f976982ba19e44f2e6c2c93c1d66079d1034ae03c992c1df3af586de5607806",
+      "bytes": 3667,
+      "matches_prior_review_hash": true,
+      "line_locations": {
+        "saturation": [
+          103
+        ]
+      }
+    },
+    {
+      "path": "rust/src/traits/cast/mod.rs",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/traits/cast/mod.rs",
+      "sha256": "44bd25b18c3da98ca85b3a2c83a76b7d1e2009fd6947222b5ba7aed0ce31e177",
+      "bytes": 23846,
+      "matches_prior_review_hash": true,
+      "line_locations": {}
+    },
+    {
+      "path": "rust/src/measurements/noise/nature/float/utilities/mod.rs",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/nature/float/utilities/mod.rs",
+      "sha256": "706202ceb5a083315d8b427ccb9c26815506ce7aeccb95d914471ead7d755e5b",
+      "bytes": 4295,
+      "matches_prior_review_hash": true,
+      "line_locations": {}
+    },
+    {
+      "path": "rust/src/lib.sty",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/lib.sty",
+      "sha256": "43b791413012de224a3c8e5f38c6e22eaecaaed8db90fa77826e0f563bd8b71e",
+      "bytes": 13175,
+      "matches_prior_review_hash": null,
+      "line_locations": {
+        "contrib_proof": [
+          31
+        ],
+        "historical_proof_commit": [
+          35,
+          58,
+          66
+        ],
+        "incomplete_vetting_macro": [
+          31
+        ]
+      }
+    },
+    {
+      "path": "rust/src/measurements/noise/distribution/laplace/NoisePrivacyMap_for_ZExpFamily1.tex",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/laplace/NoisePrivacyMap_for_ZExpFamily1.tex",
+      "sha256": "494c38079735bc57a713f7a9d1ab5ae816dbc7690bc2e5f15fd818c503d1ba1b",
+      "bytes": 4432,
+      "matches_prior_review_hash": true,
+      "line_locations": {
+        "contrib_proof": [
+          12
+        ],
+        "historical_proof_commit": [
+          13
+        ],
+        "erroneous_negative_normalizer": [
+          67
+        ]
+      }
+    },
+    {
+      "path": "rust/src/measurements/noise/distribution/laplace/MakeNoise_for_DiscreteLaplace.tex",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/laplace/MakeNoise_for_DiscreteLaplace.tex",
+      "sha256": "a90719d0c2e81aedfacb61f3709e0aa88207715bab22bc81b0b1da091b3e090c",
+      "bytes": 2669,
+      "matches_prior_review_hash": true,
+      "line_locations": {
+        "contrib_proof": [
+          12
+        ],
+        "historical_proof_commit": [
+          14
+        ]
+      }
+    },
+    {
+      "path": "docs/source/api/user-guide/limitations.rst",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/docs/source/api/user-guide/limitations.rst",
+      "sha256": "b4f28dd2f2c3775cbff3ec6d96dbd44e7cea328f20bb1ff147c7c517797fa8ab",
+      "bytes": 2786,
+      "matches_prior_review_hash": null,
+      "line_locations": {}
+    },
+    {
+      "path": "rust/src/measurements/noise/nature/integer/MakeNoise_VectorDomain_for_IntExpFamily.tex",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/nature/integer/MakeNoise_VectorDomain_for_IntExpFamily.tex",
+      "sha256": "af94fcd1309cd4aaf5109da70f4cefc13e408ededa34ea6678139572ff74688f",
+      "bytes": 3151,
+      "matches_prior_review_hash": null,
+      "line_locations": {
+        "contrib_proof": [
+          12
+        ],
+        "historical_proof_commit": [
+          14
+        ]
+      }
+    },
+    {
+      "path": "rust/src/measurements/noise/nature/integer/then_saturating_cast.tex",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/nature/integer/then_saturating_cast.tex",
+      "sha256": "cff35076a30f8a1380894d59f933b22f406be94ee6a7ecee3ed0f3950d6917dc",
+      "bytes": 1070,
+      "matches_prior_review_hash": null,
+      "line_locations": {
+        "contrib_proof": [
+          12
+        ],
+        "historical_proof_commit": [
+          13
+        ]
+      }
+    },
+    {
+      "path": "rust/opendp_tooling/src/proven/mod.rs",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/opendp_tooling/src/proven/mod.rs",
+      "sha256": "f0ef69e50d6345e20f2822890a173e4f092b91bae00eaa76df73d2a4463ee81f",
+      "bytes": 2496,
+      "matches_prior_review_hash": null,
+      "line_locations": {}
+    },
+    {
+      "path": "rust/src/traits/samplers/cks20/sample_discrete_laplace.tex",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/traits/samplers/cks20/sample_discrete_laplace.tex",
+      "sha256": "b3bec97e23e27f6a436111695196e045b729900b84f83d94aa2b0830875502b2",
+      "bytes": 4978,
+      "matches_prior_review_hash": true,
+      "line_locations": {
+        "contrib_proof": [
+          9
+        ],
+        "historical_proof_commit": [
+          10
+        ]
+      }
+    },
+    {
+      "path": "rust/src/measurements/noise/distribution/laplace/mod.rs",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/laplace/mod.rs",
+      "sha256": "8343bd8e508128d5b358d4e03dc5ea22157b8d4f7811f0fe5b826bb0e0d971ca",
+      "bytes": 4072,
+      "matches_prior_review_hash": true,
+      "line_locations": {
+        "rational_map": [
+          111
+        ]
+      }
+    },
+    {
+      "path": "rust/Cargo.toml",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/Cargo.toml",
+      "sha256": "bfef6c5b6d9d4da91e282277abb032755d14d5ebb5e3b82a684aad5511a5dd4a",
+      "bytes": 6122,
+      "matches_prior_review_hash": true,
+      "line_locations": {
+        "dependency_version": [
+          42
+        ]
+      }
+    },
+    {
+      "path": "rust/src/measurements/noise/distribution/geometric/make_geometric.tex",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/geometric/make_geometric.tex",
+      "sha256": "1983a4bbec3e33379de31ff0387d155e0ea70830fe1c52bf8c7ece8f7ef672b6",
+      "bytes": 2517,
+      "matches_prior_review_hash": null,
+      "line_locations": {
+        "contrib_proof": [
+          12
+        ],
+        "historical_proof_commit": [
+          13
+        ]
+      }
+    },
+    {
+      "path": "rust/src/measurements/noise/nature/float/mod.rs",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/nature/float/mod.rs",
+      "sha256": "d44e7f7790692ba1c828be875596b0c9e2cbec6e99769f20d6da1a8c31690f06",
+      "bytes": 4541,
+      "matches_prior_review_hash": true,
+      "line_locations": {}
+    },
+    {
+      "path": "python/src/opendp/measurements.py",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/python/src/opendp/measurements.py",
+      "sha256": "570046e2a64e863fb705117228bc3ad6261ed63fc54bda6411716bf080eb997a",
+      "bytes": 89287,
+      "matches_prior_review_hash": null,
+      "line_locations": {
+        "contrib_binding": [
+          90,
+          166,
+          282,
+          403,
+          519,
+          650,
+          788,
+          904,
+          1018,
+          1128,
+          1253,
+          1365,
+          1658,
+          1768,
+          1884,
+          1994,
+          2097,
+          2162
+        ]
+      }
+    }
+  ],
+  "issues": [
+    {
+      "url": "https://github.com/opendp/opendp/issues/2957",
+      "title": "Robustness: directed-rounding arithmetic sometimes rounds to the wrong direction",
+      "issue_number": 2957,
+      "state": "closed",
+      "state_reason": "completed",
+      "created_at": "2026-09-24T14:07:38Z",
+      "updated_at": "2026-11-15T00:46:30Z",
+      "closed_at": "2026-11-15T00:46:30Z"
+    },
+    {
+      "url": "https://github.com/opendp/opendp/issues/2958",
+      "title": "The RoundCast float \u2192 conversion truncates its input towards zero, but claims to round it to nearest",
+      "issue_number": 2958,
+      "state": "open",
+      "state_reason": null,
+      "created_at": "2026-09-24T15:35:24Z",
+      "updated_at": "2026-09-24T15:35:24Z",
+      "closed_at": null
+    }
+  ],
+  "rounding_fix": {
+    "pull_request_url": "https://github.com/opendp/opendp/pull/2801",
+    "merged": true,
+    "merge_commit_sha": "16cfbd7fe6ff261b42c36b86716197e9db62c226",
+    "maintainer_fix_reference": {
+      "url": "https://github.com/opendp/opendp/issues/2957#issuecomment-6886818626",
+      "statement": "Fixed by #2801"
+    },
+    "compare": {
+      "url": "https://github.com/opendp/opendp/compare/16cfbd7fe6ff261b42c36b86716197e9db62c226...813ce5fa6efbeeda93e775aa7880e1a91207cfc9",
+      "status": "ahead",
+      "ahead_by": 18,
+      "behind_by": 0,
+      "total_commits": 18,
+      "base_commit": "16cfbd7fe6ff261b42c36b86716197e9db62c226",
+      "merge_base_commit": "16cfbd7fe6ff261b42c36b86716197e9db62c226",
+      "last_commit": "813ce5fa6efbeeda93e775aa7880e1a91207cfc9",
+      "base_commit_date": "2026-09-29T19:32:06Z"
+    },
+    "pinned_cargo_requirement": "dashu 0.6.1",
+    "source_fix_inclusion_verified": true,
+    "binary_build_attestation": false
+  },
+  "vetting": {
+    "selected_pinned_python_constructor_requires_contrib": true,
+    "selected_dispatch_sampler_and_privacy_map_proofs_marked_contrib": true,
+    "upstream_vetting_completed": false,
+    "positive_utility_is_not_vetting": true
+  },
+  "limits": [
+    "Ancestry and file inspection bind source, not the exact dependencies resolved into the existing wheel",
+    "No upstream normalization correction or independent component approval obtained",
+    "No end-to-end Rust, entropy, FFI, side-channel or deployment audit",
+    "No new release or real-data experiment approved by this review"
+  ]
+}

@@ -7,6 +7,11 @@ CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a
 Read the [study index](docs/studies/README.md),
 [documentation entry point](docs/README.md), and
 [file structure map](docs/FILE_STRUCTURE.md).
+The [mechanism proof reconciliation](docs/studies/26_mechanism_reconciliation/README.md)
+resolves the normalization-sign confusion and confirms the rounding fix in the
+pinned source. Component vetting remains incomplete; the next task is the
+trusted-boundary and complete cost/release-accounting specification.
+
 The [actual integer-noise utility experiment](docs/studies/25_integer_noise_utility/README.md)
 is completed and closed after exactly 1,230 stored native-vector invocations.
 Projected midpoint preserves all 28 adaptive answers per target while reducing
