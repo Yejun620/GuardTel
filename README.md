@@ -27,6 +27,12 @@ OpenDP API smoke on invented input. OpenDP remains a provisional candidate;
 component vetting and whole-pipeline release gates are still open. No new
 real-data evaluation or private deployment is claimed.
 
+The [full ToN V2 source admission](docs/studies/16_ton_v2_source_ingest/README.md)
+now verifies all 16,940,496 source records, archive/member integrity and the eight
+numeric query fields, and prepares a fixed local 20,000-row cohort. Raw data and
+selection details remain ignored. This completes acquisition/validation only;
+the new generator/summary and four-arm comparison have not run.
+
 The latest completed [simple/evidence comparison](docs/studies/12_simple_gate_and_evidence/README.md)
 tests the previously missing simpler combination on fresh queries. Simple fallback
 answers219/360 with4 serious errors, versus learned220/3, using about84% less

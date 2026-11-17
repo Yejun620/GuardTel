@@ -1,0 +1,80 @@
+{
+  "status": "source_validated_cohort_prepared_no_training_or_scoring",
+  "dataset": "NF-ToN-IoT-v2",
+  "source_uuid": "a4ad7080-ef9c-11ed-a964-b70596e96ad5",
+  "source_rows": 16940496,
+  "selected_rows": 20000,
+  "archive_sha256": "69dd3b8bd59e23f0718dfc69b2757cb6ca08fe2c4c1d4fd126b8bbd204bbbad2",
+  "archive_bytes": 168120179,
+  "data_member": "9bafce9d380588c2_MOHANAD_A4706/data/NF-ToN-IoT-v2.csv",
+  "data_sha256": "7751fb955ca50a2c113ec455eddd39ca23fcfa99eb1ab488c4526c43c2a20081",
+  "data_bytes": 2676491000,
+  "data_crc32": 4081502328,
+  "all_member_crc_verified": true,
+  "publisher_checksum_verifications": [
+    {
+      "sidecar": "9bafce9d380588c2_MOHANAD_A4706/manifest-sha1.txt",
+      "member": "9bafce9d380588c2_MOHANAD_A4706/data/NF-ToN-IoT-v2.csv",
+      "algorithm": "sha1"
+    },
+    {
+      "sidecar": "9bafce9d380588c2_MOHANAD_A4706/manifest-sha1.txt",
+      "member": "9bafce9d380588c2_MOHANAD_A4706/data/NetFlow_v2_Features.csv",
+      "algorithm": "sha1"
+    },
+    {
+      "sidecar": "9bafce9d380588c2_MOHANAD_A4706/tagmanifest-sha1.txt",
+      "member": "9bafce9d380588c2_MOHANAD_A4706/bag-info.txt",
+      "algorithm": "sha1"
+    },
+    {
+      "sidecar": "9bafce9d380588c2_MOHANAD_A4706/tagmanifest-sha1.txt",
+      "member": "9bafce9d380588c2_MOHANAD_A4706/bagit.txt",
+      "algorithm": "sha1"
+    },
+    {
+      "sidecar": "9bafce9d380588c2_MOHANAD_A4706/tagmanifest-sha1.txt",
+      "member": "9bafce9d380588c2_MOHANAD_A4706/manifest-sha1.txt",
+      "algorithm": "sha1"
+    }
+  ],
+  "full_header_verified": true,
+  "selected_numeric_fields_checked": [
+    "L4_SRC_PORT",
+    "L4_DST_PORT",
+    "PROTOCOL",
+    "IN_BYTES",
+    "OUT_BYTES",
+    "IN_PKTS",
+    "OUT_PKTS",
+    "FLOW_DURATION_MILLISECONDS"
+  ],
+  "selected_numeric_nonnegative_integer_schema": true,
+  "protocol_port_domains_valid": true,
+  "nonselected_fields_value_validation": false,
+  "encoding": "public_eight_field_floor_clip_invalid_zero_v1",
+  "encoding_caps": [
+    65535,
+    65535,
+    255,
+    1048575,
+    1048575,
+    65535,
+    65535,
+    16777215
+  ],
+  "model_training": false,
+  "query_scoring": false,
+  "dp_release_constructed": false,
+  "prior_evaluations_reopened": false,
+  "source_contract_sha256": "912f2b45e584b320697c20973d044285e59f127af144e1cea7ae2e0f0c3fefc6",
+  "validator_sha256": "076c2a70bbf15931b2e7ef903504a9abf318590b95d582ec978e031a0ad99f1d",
+  "encoder_sha256": "1358425fcb2a13818e53e3c3df8323eaf6aedc848e13d7d557d865f2951a0003",
+  "public_source_identity_only": true,
+  "selected_ids_seed_hashes_and_numeric_diagnostics_exported": false,
+  "publisher_full_sha256_attestation": false,
+  "serving_release_manifest": false,
+  "encoded_cohort_schema_validated": true,
+  "cohort_mapping_and_position_binding_verified": true,
+  "fixed_encoding_changes_source_values": true
+}

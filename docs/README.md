@@ -6,7 +6,10 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
-The latest [COUNT mechanism review](studies/15_count_mechanism_review/README.md)
+The latest [ToN V2 source admission](studies/16_ton_v2_source_ingest/README.md)
+fully validates the public archive and eight query fields and prepares a fixed
+20,000-row local cohort. No new model or query comparison has run. The preceding
+[COUNT mechanism review](studies/15_count_mechanism_review/README.md)
 selects a provisional sampler, tests total encoding/exact integer contracts and
 audits all planned retained dependencies. The review is complete; private
 release gates remain open. The preceding

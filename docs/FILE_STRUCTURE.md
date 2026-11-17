@@ -1,6 +1,6 @@
 # GuardTel file structure
 
-Updated November16,2026. Paths below are inside the GuardTel checkout, not the
+Updated November 17, 2026. Paths below are inside the GuardTel checkout, not the
 parent PrvTel workspace. The main reading route is topic-first; source, configs,
 test contracts and sealed evidence retain their reproducible paths.
 
@@ -26,7 +26,8 @@ GuardTel/
 │   │   ├── 12_simple_gate_and_evidence/ # Missing control on fresh queries
 │   │   ├── 13_private_transfer_feasibility/ # Public audit + draft, no new scoring
 │   │   ├── 14_synthetic_count_prototype/ # Invented-data uncertainty checks
-│   │   └── 15_count_mechanism_review/ # Encoding, sampler and retained-state review
+│   │   ├── 15_count_mechanism_review/ # Encoding, sampler and retained-state review
+│   │   └── 16_ton_v2_source_ingest/ # Full source admission; no training/scoring
 │   ├── results/<study>/            # Stable aggregate JSON/figures/seals
 │   ├── datasets/                   # Public provenance, schema and profiles
 │   └── *.md                       # Stable frozen reports/protocols/runbooks
@@ -47,6 +48,7 @@ GuardTel/
     ├── guardtel_final/             # Closed final and permanent guards
     ├── serving/                   # Original + explicit opt-in serving bundles
     ├── resource_audit/<study>/     # Private timing and memory records
+    ├── nf_ton_iot_v2_ingest_v1/    # Local ZIP, fixed cohort and private diagnostics
     └── submission/                # Preserved local package/archive/checksum
 ```
 
@@ -76,7 +78,7 @@ There are no duplicate copies, symlink overlays, modified experiment wrappers or
 rewritten seals. A file's location at the documentation root does not make its
 dated status statement current; consult the completion ledger and topic index.
 
-`docs/results/<study>` holds historical public evidence; topics 13 through 15 keep
+`docs/results/<study>` holds historical public evidence; topics 13 through 16 keep
 their public metadata, analytical scenarios, synthetic results and review evidence
 in their topic folders.
 `runs/...` holds private/local artifacts. Raw records, newly computed oracle labels, serving builds, environments

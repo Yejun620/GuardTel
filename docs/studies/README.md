@@ -1,6 +1,6 @@
 # Research studies by topic
 
-Updated November16,2026. This index describes the personal branch
+Updated November 17, 2026. This index describes the personal branch
 `codex/bilol-guardtel-calibration` in [GuardTel](https://github.com/Yejun620/GuardTel).
 The folders provide a reading order, with stable links to methods, code, configs
 and public evidence. A negative result remains part of its study.
@@ -22,8 +22,15 @@ and public evidence. A negative result remains part of its study.
 | [13_private_transfer_feasibility](13_private_transfer_feasibility/README.md) | Can the retained pipeline be privatized fairly, and is a second source compatible? Audit/draft only. |
 | [14_synthetic_count_prototype](14_synthetic_count_prototype/README.md) | Do noisy COUNT intervals support useful certified answers on invented archives? Synthetic engineering only. |
 | [15_count_mechanism_review](15_count_mechanism_review/README.md) | Which sampler, encoding and retained-state conditions are required? Review complete; private-release gate open. |
+| [16_ton_v2_source_ingest](16_ton_v2_source_ingest/README.md) | Does the full second source pass integrity/schema checks, and is its fixed local cohort prepared? Source admission only. |
 
-The latest [COUNT mechanism review](15_count_mechanism_review/README.md) adds
+The latest [ToN V2 source admission](16_ton_v2_source_ingest/README.md) verifies
+the full official archive, all 16,940,496 CSV records and eight numeric query
+fields, then prepares a fixed 20,000-row cohort in ignored storage. Protocol/port
+COUNT semantics are preserved; fixed engineering caps change some other numeric
+values. There is no new model, private release or query accuracy result.
+
+The preceding [COUNT mechanism review](15_count_mechanism_review/README.md) adds
 total recordwise encoding and exact integer COUNT contracts, tests a pinned
 OpenDP candidate on invented input, and inventories the full planned pipeline.
 No new accuracy result is claimed. Component vetting, process isolation and full
