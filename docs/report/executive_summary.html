@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A plain-language explanation of GuardTel: the problem, the findings, what they establish and what remains to be tested.">
+  <title>GuardTel — The results in simple words</title>
+  <style>
+    :root { color-scheme: light; --paper:#f5f3ed; --ink:#21333f; --muted:#596b75; --line:#d8dfdf; --green:#197a68; --blue:#335c89; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:17px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    main,header,footer { width:min(940px,calc(100% - 48px)); margin:auto; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:24px 0; border-bottom:1px solid var(--line); font-size:13px; }
+    header strong { font-size:17px; } header span { color:var(--muted); }
+    h1,h2,p { margin:0; } h1,h2 { font-family:Georgia,"Times New Roman",serif; font-weight:400; letter-spacing:-.035em; line-height:1.15; }
+    h1 { font-size:clamp(39px,7vw,66px); max-width:850px; margin:14px 0 23px; }
+    h2 { font-size:32px; margin-bottom:18px; }
+    h3 { font-size:19px; line-height:1.4; margin:10px 0; }
+    p+p { margin-top:13px; } a { color:var(--blue); text-underline-offset:3px; }
+    a:focus-visible,summary:focus-visible { outline:3px solid #b88b45; outline-offset:4px; }
+    .hero { padding:50px 0 33px; } .eyebrow { color:var(--muted); font-size:12px; letter-spacing:.12em; text-transform:uppercase; font-weight:650; }
+    .lead { font-size:22px; line-height:1.55; max-width:850px; }
+    .conclusion { margin:25px 0 0; padding:22px 25px; border-left:4px solid var(--green); background:#e5eeea; border-radius:0 9px 9px 0; }
+    section { padding:32px 0; border-top:1px solid var(--line); }
+    .muted,.note { color:var(--muted); } .note { font-size:14px; margin-top:17px; }
+    .cards { display:grid; grid-template-columns:1fr 1fr; gap:19px; }
+    article { background:#fff; border:1px solid var(--line); border-radius:12px; padding:24px; }
+    article p { font-size:16px; } .tag { font-size:11px; letter-spacing:.055em; text-transform:uppercase; color:var(--green); font-weight:700; }
+    .tag.lab { color:var(--blue); } .big { font-size:37px; font-weight:600; letter-spacing:-.04em; color:var(--green); line-height:1.2; margin:16px 0 9px; }
+    .bar-row { display:grid; grid-template-columns:73px 1fr 38px; gap:10px; align-items:center; margin-top:12px; font-size:13px; }
+    .bar-track { height:16px; background:#ecf0ee; border-radius:3px; overflow:hidden; } .bar { height:100%; background:var(--green); } .bar.old { background:#84969e; }
+    .chart { margin-top:17px; } .chart figcaption { font-size:12px; color:var(--muted); margin-top:9px; } figure { margin:0; }
+    .meaning { margin-top:17px; font-size:15px; border-top:1px solid var(--line); padding-top:14px; }
+    .scope { display:grid; grid-template-columns:1fr 1fr; gap:25px; } .scope h3 { margin-top:0; }
+    ul { margin:0; padding-left:21px; } li+li { margin-top:11px; }
+    .next { background:#fff; border:1px solid var(--line); border-radius:12px; padding:25px; }
+    details { font-size:14px; color:var(--muted); margin-top:22px; } summary { cursor:pointer; color:var(--blue); } details ul { margin-top:14px; }
+    footer { border-top:1px solid var(--line); padding:25px 0 40px; display:flex; justify-content:space-between; gap:25px; font-size:13px; color:var(--muted); }
+    @media(max-width:680px) { main,header,footer { width:calc(100% - 32px); } .cards,.scope { grid-template-columns:1fr; } header { align-items:flex-start; } header span { text-align:right; } .hero { padding-top:35px; } .lead { font-size:20px; } article { padding:21px; } footer { display:block; } footer p+p { margin-top:10px; } }
+    @media print { body { background:white; font-size:12px; } main,header,footer { width:100%; } h1 { font-size:36px; } h2 { font-size:25px; } .hero { padding:20px 0; } section { padding:20px 0; } article,.next { break-inside:avoid; } .lead { font-size:17px; } article p { font-size:12px; } a { color:inherit; } }
+  </style>
+</head>
+<body>
+<header><strong>GuardTel / PrvTel</strong><span>Executive summary · 18 November 2026<br>For readers new to the project</span></header>
+<main>
+  <div class="hero">
+    <p class="eyebrow">The results in simple words</p>
+    <h1>Smaller records are useful.<br>Knowing when to trust them matters.</h1>
+    <p class="lead">We improved some answers and found important limits. We have not established that our method is the best general solution.</p>
+    <div class="conclusion"><strong>What our work establishes:</strong> the rule for when to answer, and the information we keep, can matter as much as the AI model. A small statistical summary can help—and sometimes beats the more complicated approach.</div>
+  </div>
+
+  <section aria-labelledby="problem">
+    <h2 id="problem">What problem are we solving?</h2>
+    <p>Computer networks produce huge records of connections: how much data moved, how long a connection lasted, and which service was used. Keeping everything can be expensive and raises privacy concerns.</p>
+    <p>PrvTel keeps a smaller AI model that creates artificial records resembling the originals. People can ask questions using those records, such as “How many connections used this service?” or “What was their average duration?” But an artificial copy can give a misleading answer.</p>
+    <p>Our GuardTel research asks <strong>when the system should answer, when it should say “I don’t know,” and whether keeping a few counts and totals helps.</strong></p>
+  </section>
+
+  <section aria-labelledby="findings">
+    <h2 id="findings">The four clearest findings</h2>
+    <p class="muted" style="margin-bottom:20px">These are separate tests. Their numbers should not be combined into one overall score.</p>
+    <div class="cards">
+      <article>
+        <span class="tag">Real network records · study 07</span>
+        <h3>We learned to refuse fewer useful answers.</h3>
+        <div class="big">17 → 54 answers</div>
+        <p>On a test of 180 average-value questions, a better rule for deciding when to answer kept 37 more answers within the allowed error range. Neither rule produced an observed serious error.</p>
+        <figure class="chart" aria-label="Old rule: 17 answers. New rule: 54 answers. Both use the same 180-question test and have zero observed serious errors.">
+          <div class="bar-row"><span>Old rule</span><div class="bar-track"><div class="bar old" style="width:9.444444%"></div></div><strong>17</strong></div>
+          <div class="bar-row"><span>New rule</span><div class="bar-track"><div class="bar" style="width:30%"></div></div><strong>54</strong></div>
+          <figcaption>Bar widths use all 180 questions as the denominator.</figcaption>
+        </figure>
+        <p class="meaning"><strong>This establishes:</strong> better decisions about when to answer helped this test. The AI’s numerical estimates did not change.</p>
+      </article>
+      <article>
+        <span class="tag">Real network records · study 12</span>
+        <h3>A simpler method was much smaller, with a tradeoff.</h3>
+        <div class="big">About 84% less storage</div>
+        <p>A simple rule plus saved statistics answered 219 of 360 questions, with four serious errors. The learned rule plus statistics answered 220, with three.</p>
+        <p class="meaning"><strong>This establishes:</strong> the simpler option was competitive and stored much less model-and-summary data. The learned option did a little better on accuracy and some average-value questions. The storage saving excludes shared software.</p>
+      </article>
+      <article>
+        <span class="tag">Second real source · study 19</span>
+        <h3>The complicated method did not win the next test.</h3>
+        <div class="big">47 versus 39 answers</div>
+        <p>On 180 counting questions, a stronger statistical summary alone answered 47 with no observed serious errors. Combining a generator, a decision rule and a summary answered 39, also with no observed serious errors.</p>
+        <p class="meaning"><strong>This establishes:</strong> our combined method failed its main improvement test on this source. The simpler summary was the better choice in that comparison.</p>
+      </article>
+      <article>
+        <span class="tag lab">Invented records · study 25</span>
+        <h3>A new calculation greatly reduced numerical error.</h3>
+        <div class="big">98% lower error for totals</div>
+        <p>A different way of choosing the final answer reduced average error by 98.3–98.6% for totals and 81.4–83.6% for averages. It answered the same questions as the earlier calculation, across five trials.</p>
+        <p class="meaning"><strong>This establishes:</strong> a promising improvement on controlled, invented data. The earlier calculation has known weaknesses; we have yet to show a gain on real records against stronger alternatives.</p>
+      </article>
+    </div>
+    <p class="note"><strong>What does “serious error” mean here?</strong> These studies generally allow errors up to 50% under their stated calculation, with special handling for small values and undefined averages. “Within the allowed range” can still be quite rough. Zero observed serious errors in a test does not guarantee future accuracy.</p>
+  </section>
+
+  <section aria-labelledby="lesson">
+    <h2 id="lesson">The bigger lesson</h2>
+    <p><strong>Confidence cannot replace missing information.</strong> Repeated artificial samples, and even models that agree, can miss the same real group. Keeping selected statistics helped on one source, but did not make every combination better. Earlier retention experiments also showed that enforcing basic consistency in saved totals could improve accuracy substantially.</p>
+    <p>Our useful contribution so far is evidence about these tradeoffs, working software, and a clear record of what succeeded and failed. We have not established a new best AI generator or a universally superior compression method.</p>
+  </section>
+
+  <section aria-labelledby="limits">
+    <h2 id="limits">What remains unproven?</h2>
+    <div class="scope">
+      <div><h3>Accuracy outside these tests</h3><p>The original final test still had 20 serious errors among 51 answered questions. Later improvements used separate tests and do not erase that result. New traffic, rare groups and information absent from the saved data remain challenges.</p></div>
+      <div><h3>Complete privacy and deployment</h3><p>Adding random noise to one summary does not make the entire system private. Some model and calibration stages are not private. Full privacy review, complete software costs and peak memory measurements remain unfinished.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="next">
+    <h2 id="next">What happens next?</h2>
+    <div class="next"><p><strong>Test the promising calculation on real network records, against strong simple alternatives.</strong> We have already fixed the questions and success criteria before seeing the answers. The planned test covers totals and averages and requires at least 20% lower average error than both specified comparison methods, alongside enough useful answers and strict error limits.</p><p>The design is complete. The protected execution setup still needs to be built and checked; the real-data test has not run. If the stronger simple method removes the advantage, that is a result we will report.</p></div>
+    <details><summary>Evidence behind this summary</summary><ul>
+      <li><a href="https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/07_mean_cutoff_transfer/README.md" target="_blank" rel="noopener">Study 07: fewer unnecessary refusals</a></li>
+      <li><a href="https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/12_simple_gate_and_evidence/README.md" target="_blank" rel="noopener">Study 12: simple versus learned rules and storage</a></li>
+      <li><a href="https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/19_ton_count_evaluation/README.md" target="_blank" rel="noopener">Study 19: stronger summary wins the second-source comparison</a></li>
+      <li><a href="https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/25_integer_noise_utility/README.md" target="_blank" rel="noopener">Study 25: numerical improvements on invented records</a></li>
+      <li><a href="https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/03_frozen_final/README.md" target="_blank" rel="noopener">Study 03: original final result</a></li>
+      <li><a href="https://github.com/Yejun620/GuardTel/blob/ef8f4fbfec48096edc250f5edc163f6aed2afc7e/research/studies/02_consistency_postprocessing/results/CONSISTENCY_RESULTS.md" target="_blank" rel="noopener">Earlier retention study: consistent statistics</a></li>
+      <li><a href="https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/27_deployment_accounting/README.md" target="_blank" rel="noopener">Study 27: incomplete privacy and deployment conditions</a></li>
+      <li><a href="https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/28_ton_sum_mean_design/README.md" target="_blank" rel="noopener">Study 28: planned real-data test</a></li>
+    </ul></details>
+  </section>
+</main>
+<footer><p>Written from stored results. No new experiments were run.</p><p><a href="results_overview.html" target="_blank" rel="noopener">Open the full research report ↗</a></p></footer>
+</body>
+</html>

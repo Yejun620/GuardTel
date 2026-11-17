@@ -1,5 +1,9 @@
 # Complete research results report
 
+For readers new to the project, open the separate
+[plain-language executive summary](executive_summary.html). It explains the
+problem, the main findings, what they establish and what remains unproven.
+
 Open [results_overview.html](results_overview.html) in a browser. The single HTML
 file contains every chart and its data, works offline, and needs no server or
 external JavaScript library. Comparison selectors, aggregate filters and the
@@ -16,6 +20,7 @@ No new scientific experiment or final evaluation was executed to build it.
 ## Files
 
 - `results_overview.html`: standalone reader-facing report.
+- `executive_summary.html`: standalone plain-language summary for a new reader.
 - `page_template.html`: compatibility link that opens the completed report.
 - `page_template.html.in`: build input containing layout and browser interactions;
   placeholder tokens are replaced by the builder.
