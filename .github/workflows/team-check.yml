@@ -71,3 +71,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_count_comparison.py -v
       - name: Check construction-only ToN attempt on invented cohorts
         run: python3 -B -S -m unittest discover -s tests -p test_ton_count_construction.py -v
+      - name: Check frozen ToN COUNT definitions, metrics and oracle boundary
+        run: python3 -B -S -m unittest discover -s tests -p test_ton_count_evaluation.py -v

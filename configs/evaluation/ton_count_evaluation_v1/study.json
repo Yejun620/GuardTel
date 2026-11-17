@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "scope": "frozen_public_benchmark_ton_COUNT_v1",
+  "construction_seed": 2026111704,
+  "query_count": 180,
+  "queries_per_slice": 60,
+  "prior_canonical_count": 2264,
+  "excluded_catalogues": {
+    "configs/evaluation/calibration_v1/calibration.json": "b2a68c52f8a3f60dc817b315eed6fb3ace24134a2b8a26ba362089d7c5e70114",
+    "configs/evaluation/calibration_v1/validation.json": "d07b289f21ece191be5a8db920ad9f8b9a442abf74ca6a59d2a5f934e43208ca",
+    "configs/evaluation/reliability_unseen_v1/queries.json": "56281996357bfba1f7234482ec051c12f8bcfb4641f063f1d52239fb99f2bf9f",
+    "configs/evaluation/query_split_v1/development.json": "ecbdda787af252bdbbfc2ceba530e50cdf3b2e1c7a20153597f6a7295568288f",
+    "configs/evaluation/query_split_v1/final_queries.json": "5b61f84e8e708395482a04a1603590d7b645d306a7673fcf4ebc1628af8f8941",
+    "configs/evaluation/value_reliability_v1/queries.json": "17f58b811d0462816afd0d5982568b6bf92ea60f1f72a9d696a1e0050f2a6437",
+    "configs/evaluation/mean_design_v1/queries.json": "a20fe647e039f7d42bada522dd2c94172a4a998146913eea1875026f2eae75ab",
+    "configs/evaluation/mean_cutoff_v1/cutoff_calibration.json": "2aeae0aa64e9e5af2523f2853aeba1f82c301886a5db530d27694b95dbedffc7",
+    "configs/evaluation/mean_cutoff_v1/cutoff_test.json": "b1b4ac63564aea1aaab953b7fbada82b817474284c2c78281576e9987b956fa7",
+    "configs/evaluation/generator_challenge_v1/queries.json": "247996528149535f761ed848f07b17283f141454a266949b9976c726086889de",
+    "configs/evaluation/simple_evidence_v1/queries.json": "5c3a0b3db97b10af2a40fbf2dbfb75e72864ec66804a3f20addf0ae5e82418ae"
+  },
+  "method_plan_path": "configs/evaluation/count_comparison_v1/plan.json",
+  "method_plan_sha256": "aca8133fcadd0ceb8db0b644794c4c97da01f8de660d754ae8eb783779c93bb7",
+  "candidate_construction_receipt_sha256": "ad7ef07434f75d709548e6b4c086b1590e436e5d753292a418ee22293d334054",
+  "measurements": {
+    "generator_full": {
+      "sha256": "eb0edae10a02b21bc56ba2c5786855c381ff32dadae2aff0f30d2010ff2fec51",
+      "bytes": 276583,
+      "kind": "star",
+      "epsilon": 2
+    },
+    "summary_full": {
+      "sha256": "4bfba7183db82f7757750a4e57466ed8c476476ded94232921f428795e8ce74f",
+      "bytes": 34922,
+      "kind": "summary",
+      "epsilon": 2
+    },
+    "generator_hybrid": {
+      "sha256": "b1f769d92a9bedb9dcab0b44cd82b3109b0e91603698fc6881a251d0049ea848",
+      "bytes": 276583,
+      "kind": "star",
+      "epsilon": 1
+    },
+    "summary_hybrid": {
+      "sha256": "90bb44ffdb54afc77296fa80c2460c0510430eb5f4988fbd1ef91f1b81a930d6",
+      "bytes": 34922,
+      "kind": "summary",
+      "epsilon": 1
+    }
+  },
+  "runtime": {
+    "python": "3.12.16 (main, Oct 26 2026, 11:31:43) [Clang 21.1.8 ]",
+    "executable_sha256": "285f44b8e4f43727054c008a76aebf376235a037c56637b1c955ea6960357f57",
+    "no_site": true
+  },
+  "runtime_disk": {
+    "executable_bytes": 6830048,
+    "stdlib_disk_bytes": 22880377,
+    "stdlib_files": 915,
+    "scope": "Whole local stdlib except site-packages/bytecode; system dynamic libraries and deploy-image closure not attested",
+    "constructor_dependency_bytes": 237795523
+  },
+  "parallel_workers": 2,
+  "real_reference_access_after_seal_only": true,
+  "noise_reconstruction_allowed": false,
+  "target_calibration_allowed": false,
+  "role_order": [
+    "generator_only",
+    "summary_only",
+    "simple_summary",
+    "learned_summary",
+    "summary_hybrid_adaptive",
+    "summary_full_adaptive"
+  ],
+  "criteria": {
+    "descriptive_serious_rate_ceiling": 0.05,
+    "serious_error_definition": "abs(answer-truth)/max(truth,1) > 0.5",
+    "minimum_additional_within_tolerance_answers": 9,
+    "materiality": "5 percentage points of the fixed 180-query catalogue",
+    "hybrid_primary": "At least 9 more within-tolerance answers than the best eligible predeclared full-budget summary policy; positive answers, <=5% serious errors and all caps required",
+    "learned_additional": "At least 9 additional within-tolerance answers versus eligible simple hybrid, while meeting target/caps",
+    "reliability_tradeoff": "Eligible hybrid while generator-only is ineligible is reported as a tradeoff, not coverage/error dominance",
+    "adaptive_same_state": "Containment invariant; not an empirical novelty/success claim",
+    "inference": "Descriptive criteria only; no iid-query, significance, independent-network or future-risk claim"
+  },
+  "generator_scope": "Fixed full eight-field retention baseline, not optimized COUNT-only or SOTA; no optimality claim",
+  "interpretation_limits": [
+    "COUNT-only structured source-level diagnostic, not a representative deployment workload",
+    "All methods use the same source cohort used to construct the retained measurements; no held-out-record or independence claim",
+    "Fixed full eight-field generator uses budget on numeric tables irrelevant to this catalogue; no best-COUNT-generator claim",
+    "The two adaptive summary controls are predeclared pure postprocessing; same-state hybrid certificate coverage is contained algebraically",
+    "Exact public-benchmark utility outputs are a nonprivate release channel; the complete publication is not epsilon-2 or epsilon-6 private",
+    "OpenDP contrib, trusted-host/Python file-boundary assumptions and incomplete OS deployment closure remain unresolved",
+    "Historical learned-prior training compute is unknown; no full lifecycle efficiency claim",
+    "One fixed noisy construction and fixed postprocessing seeds; no model/noise/threshold retuning or rerolls"
+  ]
+}
