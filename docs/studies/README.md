@@ -27,12 +27,21 @@ and public evidence. A negative result remains part of its study.
 | [18_ton_count_candidates](18_ton_count_candidates/README.md) | Were the fixed ToN cohort's generator/summary candidates constructed once without inference or scoring? Construction-only receipt; later scoring in19. |
 | [19_ton_count_evaluation](19_ton_count_evaluation/README.md) | Does either hybrid beat stronger summary controls on 180 fresh COUNT queries? Completed once; neither improvement criterion passes. |
 | [20_sum_mean_feasibility](20_sum_mean_feasibility/README.md) | Are clipped SUM/MEAN, joint budgets and definedness specified before a new prototype? Specification and public arithmetic only; no samples or scoring. |
+| [21_sum_mean_prototype](21_sum_mean_prototype/README.md) | Can noisy summaries certify useful SUM/MEAN answers on invented archives? Full budget passes; split SUM fails; adaptive coverage has a large native-error cost. Completed and closed. |
 
-The new [SUM/MEAN feasibility specification](20_sum_mean_feasibility/README.md)
+The latest [invented SUM/MEAN prototype](21_sum_mean_prototype/README.md) answers
+18/84 SUM and18/72 defined MEAN cases for full adaptive summary in all five
+replicates, with zero observed serious errors. Split adaptive answers16/84 and
+16/72, failing the SUM hurdle. Adaptive points have much higher matched-query
+errors than midpoint controls. No generator, real source or private mechanism
+was evaluated. Next test summary point selection under a fresh invented-data
+freeze, retaining this completed prototype unchanged.
+
+The preceding [SUM/MEAN feasibility specification](20_sum_mean_feasibility/README.md)
 fixes native-unit count/sum accounting, denominator/certificate rules and strong
 summary controls. Low hypothetical normalized means have demanding conservative
-support bounds. Next build the separately frozen invented-data prototype; no
-real source, model, noise draw or new accuracy evaluation was used in this stage.
+support bounds. Study21 records the subsequent prototype; no real source, model,
+noise draw or new accuracy evaluation was used in the specification stage itself.
 
 The latest [ToN COUNT comparison](19_ton_count_evaluation/README.md) answers
 39/180 with zero observed serious errors for either hybrid, versus 47/180 with

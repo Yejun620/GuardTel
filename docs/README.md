@@ -6,12 +6,19 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
-The new [SUM/MEAN specification](studies/20_sum_mean_feasibility/README.md)
+The latest [invented SUM/MEAN prototype](studies/21_sum_mean_prototype/README.md)
+passes the full-budget summary hurdle in all five replicates; the split-budget
+summary fails SUM. The adaptive policy answers more cases but has much larger
+matched-query native errors. No generator, real-data utility or private sampler
+was tested. The next diagnostic should improve summary point selection under a
+separate freeze; the scored prototype remains closed.
+
+The preceding [SUM/MEAN specification](studies/20_sum_mean_feasibility/README.md)
 defines clipped targets, count-and-sum allocations, definedness, certificate
 controls and the next invented-data hurdle. Its arithmetic is public and
 deterministic; no prototype, real-data scoring or private mechanism was run.
 
-The latest completed accuracy [ToN COUNT comparison](studies/19_ton_count_evaluation/README.md)
+The latest completed real-data [ToN COUNT comparison](studies/19_ton_count_evaluation/README.md)
 completed once after a committed fresh-query/criteria freeze and six sealed
 prediction payloads. Simple and learned hybrids answer 39/180 with zero observed
 serious errors; adaptive summary answers 47/180 with zero. Neither improvement

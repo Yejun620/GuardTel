@@ -7,10 +7,16 @@ CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a
 Read the [study index](docs/studies/README.md),
 [documentation entry point](docs/README.md), and
 [file structure map](docs/FILE_STRUCTURE.md).
-The new [SUM/MEAN feasibility specification](docs/studies/20_sum_mean_feasibility/README.md)
+The latest [invented SUM/MEAN prototype](docs/studies/21_sum_mean_prototype/README.md)
+passes the full-summary feasibility hurdle: adaptive answers18/84 SUM and18/72
+defined MEAN cases in every replicate, with zero observed serious errors.
+The split-summary allocation fails SUM. Adaptive coverage comes with much larger
+matched-query errors than midpoint answers; no generator or real-data gain was tested.
+
+The preceding [SUM/MEAN feasibility specification](docs/studies/20_sum_mean_feasibility/README.md)
 fixes clipping, joint count/sum budgets, denominator checks and strong summary
-controls. Public arithmetic flags low-mean feasibility risk; the next stage is
-an invented-data prototype. No new records, noise draws or accuracy scores were used.
+controls. Public arithmetic flagged low-mean feasibility risk; study21 records
+the subsequent invented prototype. The specification itself used no records or draws.
 
 The latest [one-shot ToN COUNT comparison](docs/studies/19_ton_count_evaluation/README.md)
 is completed and closed: simple and learned hybrids each answer 39/180 queries
