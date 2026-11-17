@@ -6,7 +6,12 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
-The latest [ToN COUNT comparison](studies/19_ton_count_evaluation/README.md)
+The new [SUM/MEAN specification](studies/20_sum_mean_feasibility/README.md)
+defines clipped targets, count-and-sum allocations, definedness, certificate
+controls and the next invented-data hurdle. Its arithmetic is public and
+deterministic; no prototype, real-data scoring or private mechanism was run.
+
+The latest completed accuracy [ToN COUNT comparison](studies/19_ton_count_evaluation/README.md)
 completed once after a committed fresh-query/criteria freeze and six sealed
 prediction payloads. Simple and learned hybrids answer 39/180 with zero observed
 serious errors; adaptive summary answers 47/180 with zero. Neither improvement

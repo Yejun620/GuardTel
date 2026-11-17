@@ -26,6 +26,13 @@ and public evidence. A negative result remains part of its study.
 | [17_count_comparison_infrastructure](17_count_comparison_infrastructure/README.md) | Are four arms/budgets/boundaries implemented, and can an adaptive summary make the generator unnecessary? Invented-target implementation checks only. |
 | [18_ton_count_candidates](18_ton_count_candidates/README.md) | Were the fixed ToN cohort's generator/summary candidates constructed once without inference or scoring? Construction-only receipt; later scoring in19. |
 | [19_ton_count_evaluation](19_ton_count_evaluation/README.md) | Does either hybrid beat stronger summary controls on 180 fresh COUNT queries? Completed once; neither improvement criterion passes. |
+| [20_sum_mean_feasibility](20_sum_mean_feasibility/README.md) | Are clipped SUM/MEAN, joint budgets and definedness specified before a new prototype? Specification and public arithmetic only; no samples or scoring. |
+
+The new [SUM/MEAN feasibility specification](20_sum_mean_feasibility/README.md)
+fixes native-unit count/sum accounting, denominator/certificate rules and strong
+summary controls. Low hypothetical normalized means have demanding conservative
+support bounds. Next build the separately frozen invented-data prototype; no
+real source, model, noise draw or new accuracy evaluation was used in this stage.
 
 The latest [ToN COUNT comparison](19_ton_count_evaluation/README.md) answers
 39/180 with zero observed serious errors for either hybrid, versus 47/180 with
@@ -33,7 +40,7 @@ zero for the adaptive summary. Learned and simple acceptance/answer fields match
 both improvement criteria fail. Generator-alone makes 86 serious errors among
 180 answers. All six methods were sealed before one reference batch. The study
 is closed; native-error tradeoffs, sparse-count abstention and privacy limits
-are retained. A synthetic-only SUM/MEAN feasibility audit is the next direction.
+are retained. The subsequent SUM/MEAN specification is in study20.
 
 The preceding [ToN COUNT construction](18_ton_count_candidates/README.md) creates
 the preserved cohort's full-budget generator/summary and shared hybrid pair once.

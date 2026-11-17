@@ -1,0 +1,112 @@
+{
+  "scope": "public_specification_arithmetic_not_a_utility_or_privacy_experiment",
+  "real_records_read": 0,
+  "noisy_measurements_created": 0,
+  "reference_batches": 0,
+  "synthetic_samples": 0,
+  "dyadic_tail_exponent": 19,
+  "per_vector_failure_bound": "17/1024",
+  "per_summary_failure_bound": "51/1024",
+  "both_independent_summaries_failure_union_bound": "51/512",
+  "raw_summary_payload_bytes": 104448,
+  "maximum_true_sums": {
+    "sum_bytes": 20971500000,
+    "mean_duration": 335544300000
+  },
+  "axes": {
+    "summary_only": {
+      "sensitivity": {
+        "counts": 2,
+        "byte_sums": 2097150,
+        "duration_sums": 33554430
+      },
+      "scales": {
+        "counts": 2,
+        "byte_sums": 4194300,
+        "duration_sums": 67108860
+      },
+      "radii": {
+        "counts": 38,
+        "byte_sums": 79691700,
+        "duration_sums": 1275068340
+      },
+      "hypothetical_single_cell_ratio_point_scenarios": [
+        {
+          "normalized_mean": "1/1000",
+          "sufficient_support_for_ratio_point_half_relative_error": 152114,
+          "fits_public_N": false
+        },
+        {
+          "normalized_mean": "1/100",
+          "sufficient_support_for_ratio_point_half_relative_error": 15314,
+          "fits_public_N": true
+        },
+        {
+          "normalized_mean": "1/10",
+          "sufficient_support_for_ratio_point_half_relative_error": 1634,
+          "fits_public_N": true
+        },
+        {
+          "normalized_mean": "1/2",
+          "sufficient_support_for_ratio_point_half_relative_error": 418,
+          "fits_public_N": true
+        },
+        {
+          "normalized_mean": "1",
+          "sufficient_support_for_ratio_point_half_relative_error": 266,
+          "fits_public_N": true
+        }
+      ]
+    },
+    "simple_summary": {
+      "sensitivity": {
+        "counts": 2,
+        "byte_sums": 2097150,
+        "duration_sums": 33554430
+      },
+      "scales": {
+        "counts": 4,
+        "byte_sums": 8388600,
+        "duration_sums": 134217720
+      },
+      "radii": {
+        "counts": 76,
+        "byte_sums": 159383400,
+        "duration_sums": 2550136680
+      },
+      "hypothetical_single_cell_ratio_point_scenarios": [
+        {
+          "normalized_mean": "1/1000",
+          "sufficient_support_for_ratio_point_half_relative_error": 304228,
+          "fits_public_N": false
+        },
+        {
+          "normalized_mean": "1/100",
+          "sufficient_support_for_ratio_point_half_relative_error": 30628,
+          "fits_public_N": false
+        },
+        {
+          "normalized_mean": "1/10",
+          "sufficient_support_for_ratio_point_half_relative_error": 3268,
+          "fits_public_N": true
+        },
+        {
+          "normalized_mean": "1/2",
+          "sufficient_support_for_ratio_point_half_relative_error": 836,
+          "fits_public_N": true
+        },
+        {
+          "normalized_mean": "1",
+          "sufficient_support_for_ratio_point_half_relative_error": 532,
+          "fits_public_N": true
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Hypothetical true means are public planning inputs, not serving inputs",
+    "Sufficient ratio-point supports are not necessary conditions or certificate-coverage predictions",
+    "Cell unions widen bounds; clipped targets differ from original statistics",
+    "No sampler was invoked or certified; new integer weighted-sum review remains required"
+  ]
+}

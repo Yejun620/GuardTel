@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "status": "specification_v1_public_arithmetic_only",
+  "real_data_access_allowed": false,
+  "mechanism_invocation_allowed": false,
+  "synthetic_sampling_allowed": false,
+  "reference_scoring_allowed": false,
+  "prior_scored_studies_closed": true,
+  "public_rows": 20000,
+  "adjacency": "fixed_size_replace_one_selected_flow",
+  "sampling_amplification_claimed": false,
+  "encoding": "public_eight_field_floor_clip_invalid_zero_v1",
+  "grid": {
+    "protocols": 256,
+    "singleton_ports": [0, 20, 21, 22, 25, 53, 80, 110, 123, 443, 445, 1024, 3389, 8080, 49152, 65535],
+    "other_buckets": 1,
+    "cells": 4352
+  },
+  "targets": {
+    "sum_bytes": {"function": "sum", "column": "IN_BYTES", "cap": 1048575, "unit": "bytes"},
+    "mean_duration": {"function": "mean", "column": "FLOW_DURATION_MILLISECONDS", "cap": 16777215, "unit": "milliseconds"}
+  },
+  "predicates": {"fields": ["PROTOCOL", "L4_DST_PORT", "L4_SRC_PORT"], "numeric_target_predicates_allowed": false},
+  "retained_vectors": ["counts", "byte_sums", "duration_sums"],
+  "representation": "native_unit_signed_i64_measurements_exact_integer_aggregation_rational_answers",
+  "per_vector_confidence_beta": "1/60",
+  "per_summary_confidence_beta_ceiling": "1/20",
+  "tail_bound": "2*K/2**m <= beta; R = scale*m; scale = replace_one_l1_sensitivity/epsilon",
+  "arms": {
+    "generator_only": {"generator": "2"},
+    "summary_only": {"counts": "1", "byte_sums": "1/2", "duration_sums": "1/2"},
+    "simple_summary": {"generator": "1", "counts": "1/2", "byte_sums": "1/4", "duration_sums": "1/4"},
+    "learned_summary": {"generator": "1", "counts": "1/2", "byte_sums": "1/4", "duration_sums": "1/4"}
+  },
+  "epsilon_per_main_candidate": "2",
+  "epsilon_collection_of_new_independent_artifact_sets": "6",
+  "shared_hybrid_measurements": true,
+  "summary_controls": ["midpoint_then_certify", "acceptance_interval_midpoint"],
+  "adaptive_controls_at_both_summary_budgets": true,
+  "generator_pair_tables": 7,
+  "generator_replace_one_l1_sensitivity": 14,
+  "answer_tolerance": "1/2",
+  "serious_error": "abs(answer-truth)/max(truth,1) > 1/2; any answered undefined MEAN is serious",
+  "mean_definedness": "minimum feasible qualifying count >= 1 after valid count/sum coupling",
+  "hypothetical_normalized_means": ["1/1000", "1/100", "1/10", "1/2", "1"],
+  "invented_stage_design": {
+    "status": "proposed_next_stage_requires_own_code_and_definition_freeze_before_sampling",
+    "supports": [0, 1, 10, 100, 1000, 10000, 20000],
+    "normalized_means": ["0", "1/1000", "1/100", "1/10", "1/2", "1"],
+    "shapes": ["near_constant_exact_total", "cap_spikes_same_exact_total"],
+    "archives": 84,
+    "aligned_queries_per_target": 84,
+    "defined_aligned_sum_cases": 84,
+    "defined_aligned_mean_cases": 72,
+    "simulation_seeds": [2026111701, 2026111702, 2026111703, 2026111704, 2026111705],
+    "seed_scope": "invented_data_simulation_only_never_a_private_sampler_seed",
+    "required_additional_suites": ["partial_OTHER", "unretained_source_port", "public_domain_empty", "inconsistent_region", "encoding_and_clipping", "tiny_domain_exhaustive_interval_enclosure"]
+  },
+  "prototype_advancement_criteria": {
+    "soundness": "no falsely certified answer or missed feasible truth in exact exhaustive/adversarial bounded-noise checks; any failure blocks advancement",
+    "minimum_nonpublic_aligned_defined_coverage": "1/5",
+    "minimum_sum_answers_out_of_84": 17,
+    "minimum_mean_answers_out_of_72": 15,
+    "minimum_simulation_replicates_passing_each_target": 4,
+    "simulation_replicates": 5,
+    "full_summary_must_pass_both_targets": true,
+    "hybrid_work_requires_split_summary_to_pass_both_targets": true,
+    "all_abstaining_is_success": false,
+    "meaning": "engineering feasibility hurdle only; does not authorize real execution, prove hybrid value or establish deployment risk"
+  },
+  "cost_caps": {"retained_bytes": 2097152, "known_staged_disk_bytes": 314572800, "worker_peak_rss_bytes": 268435456},
+  "candidate_sampler": {
+    "family": "integer_vector_geometric_unbounded_then_saturating_i64",
+    "historical_review": "OpenDP 0.16.0 COUNT-only; weighted-sum path not reviewed or invoked here",
+    "new_weighted_sum_privacy_map_and_precision_review_required": true,
+    "dp_implementation_certified": false
+  },
+  "real_execution_authorized_by_this_plan": false,
+  "complete_publication_private": false
+}
