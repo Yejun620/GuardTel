@@ -67,3 +67,7 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_count_privacy_contract.py -v
       - name: Check ToN source integrity and fixed-cohort boundaries on invented ZIPs
         run: python3 -B -S -m unittest discover -s tests -p test_ton_v2_ingest.py -v
+      - name: Check COUNT comparison budgets, generator and retained-only lifecycle
+        run: python3 -B -S -m unittest discover -s tests -p test_count_comparison.py -v
+      - name: Check construction-only ToN attempt on invented cohorts
+        run: python3 -B -S -m unittest discover -s tests -p test_ton_count_construction.py -v
