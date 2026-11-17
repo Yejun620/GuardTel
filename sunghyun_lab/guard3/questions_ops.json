@@ -1,0 +1,3493 @@
+{
+ "seed": 20261118,
+ "status": "Approved by Sunghyun 2026-11-17 21:08",
+ "questions": [
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to AIM?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 5190
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0000",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to RDP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3389
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0001",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to MySQL?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3306
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0002",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to HTTP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 80
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0003",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to BitTorrent over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0004",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to SSH over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 22
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0005",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to Telnet over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 23
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0006",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to IMAP over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 143
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0007",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to NTP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 123
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0008",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to FTP over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 21
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0009",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to AIM over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 5190
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0010",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to IMAP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 143
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0011",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to DNS over UDP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 53
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0012",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to NTP over UDP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 123
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0013",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to FTP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 21
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0014",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to SNMP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 161
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0015",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to POP3?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 110
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0016",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to Telnet?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 23
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0017",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to SMB?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 445
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0018",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to SMTP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 25
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0019",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to DNS?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 53
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0020",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to SMB over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 445
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0021",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to NetBIOS over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 139
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0022",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to SNMP over UDP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 161
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0023",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to HTTPS?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 443
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0024",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to RDP over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3389
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0025",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to NetBIOS?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 139
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0026",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to MySQL over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3306
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0027",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to SSH?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 22
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0028",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to HTTPS over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 443
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0029",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic (bytes) went to BitTorrent?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0030",
+   "complexity": 1,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to HTTP over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 80
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0031",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to SMTP over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 25
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0032",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F1",
+   "text": "How much incoming traffic went to POP3 over TCP?",
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 110
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0033",
+   "complexity": 2,
+   "template": "F1"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows to SSH?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 22
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0034",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows that are NOT POP3?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 110
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0035",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many Telnet flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 23
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0036",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many IMAP flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 143
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0037",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows to MySQL?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3306
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0038",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows that are NOT IMAP?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 143
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0039",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many SNMP flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 161
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0040",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many MySQL flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3306
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0041",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows to Telnet?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 23
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0042",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0043",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows that are NOT NetBIOS?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 139
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0044",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many SMTP flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 25
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0045",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows to POP3?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 110
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0046",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many DNS flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 53
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0047",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many SMB flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 445
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0048",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many ICMP flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0049",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows to SMTP?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 25
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0050",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many POP3 flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 110
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0051",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows that are NOT BitTorrent?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 6881
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0052",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many HTTPS flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 443
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0053",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many RDP flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3389
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0054",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows that are NOT HTTPS?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 443
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0055",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many UDP flows to SNMP?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 161
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0056",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many BitTorrent flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0057",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many UDP flows to DNS?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 53
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0058",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many UDP flows that are NOT DNS?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 53
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0059",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many NetBIOS flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 139
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0060",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows to AIM?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 5190
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0061",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many UDP flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0062",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows to HTTP?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 80
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0063",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows to FTP?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 21
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0064",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows that are NOT SMB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 445
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0065",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows that are NOT AIM?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 5190
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0066",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many UDP flows that are NOT NTP?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 123
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0067",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many AIM flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 5190
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0068",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many SSH flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 22
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0069",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many FTP flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 21
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0070",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows to SMB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 445
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0071",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows to BitTorrent?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0072",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows that are NOT MySQL?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 3306
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0073",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many UDP flows that are NOT SNMP?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 161
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0074",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many HTTP flows?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 80
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0075",
+   "complexity": 1,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows that are NOT RDP?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 3389
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0076",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows to HTTPS?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 443
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0077",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F2",
+   "text": "How many TCP flows to NetBIOS?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 139
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0078",
+   "complexity": 2,
+   "template": "F2"
+  },
+  {
+   "type": "F3",
+   "text": "How many SMB flows are smaller than 128 B?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 445
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0079",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many NetBIOS flows are smaller than 8 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 139
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 8192
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0080",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many UDP flows are at least 128 B?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 128
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0081",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many HTTPS flows are at least 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 443
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 65536
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0082",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many Telnet flows are at least 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 23
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 65536
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0083",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many MySQL flows are smaller than 8 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3306
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 8192
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0084",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many NTP flows are smaller than 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 123
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 65536
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0085",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many flows are smaller than 1 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1024
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0086",
+   "complexity": 1,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many POP3 flows are smaller than 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 110
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 65536
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0087",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many TCP flows are smaller than 1 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1024
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0088",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many flows are at least 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 65536
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0089",
+   "complexity": 1,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many UDP flows are smaller than 128 B?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0090",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many IMAP flows are at least 8 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 143
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 8192
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0091",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many NetBIOS flows are at least 8 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 139
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 8192
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0092",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many NTP flows are smaller than 1 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 123
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1024
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0093",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many FTP flows are smaller than 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 21
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 65536
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0094",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many flows are at least 1 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1024
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0095",
+   "complexity": 1,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many BitTorrent flows are smaller than 1 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1024
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0096",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many RDP flows are at least 128 B?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3389
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 128
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0097",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many flows are at least 8 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 8192
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0098",
+   "complexity": 1,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many SMTP flows are smaller than 1 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 25
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1024
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0099",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many MySQL flows are smaller than 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3306
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 65536
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0100",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many TCP flows are at least 128 B?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 128
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0101",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many BitTorrent flows are smaller than 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 65536
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0102",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many NTP flows are smaller than 8 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 123
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 8192
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0103",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many HTTP flows are smaller than 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 80
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 65536
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0104",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many TCP flows are at least 8 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 8192
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0105",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many IMAP flows are smaller than 1 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 143
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1024
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0106",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many flows are smaller than 8 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 8192
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0107",
+   "complexity": 1,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many TCP flows are smaller than 8 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 8192
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0108",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many UDP flows are at least 8 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 8192
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0109",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many TCP flows are smaller than 128 B?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0110",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many UDP flows are smaller than 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 65536
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0111",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many TCP flows are at least 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 65536
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0112",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many AIM flows are at least 1 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 5190
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1024
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0113",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many flows are smaller than 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 65536
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0114",
+   "complexity": 1,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many TCP flows are at least 1 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1024
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0115",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many IMAP flows are at least 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 143
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 65536
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0116",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many TCP flows are smaller than 64 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 65536
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0117",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many HTTPS flows are smaller than 1 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 443
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1024
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0118",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many flows are smaller than 128 B?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0119",
+   "complexity": 1,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many BitTorrent flows are at least 128 B?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 128
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0120",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many UDP flows are at least 1 KB?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1024
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0121",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many BitTorrent flows are smaller than 128 B?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0122",
+   "complexity": 2,
+   "template": "F3"
+  },
+  {
+   "type": "F3",
+   "text": "How many flows are at least 128 B?",
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 128
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0123",
+   "complexity": 1,
+   "template": "F3"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to SMB?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 445
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0124",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of MySQL flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3306
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0125",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to FTP?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 21
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0126",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of BitTorrent flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0127",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of SSH flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 22
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0128",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of SMB flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 445
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0129",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to HTTP?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 80
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0130",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to AIM?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 5190
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0131",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of HTTP flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 80
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0132",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of IMAP flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 143
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0133",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of Telnet flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 23
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0134",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of UDP flows to NTP?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 123
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0135",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to SMTP?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 25
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0136",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of NTP flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 123
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0137",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to HTTPS?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 443
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0138",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of POP3 flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 110
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0139",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of UDP flows to DNS?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 53
+    }
+   ],
+   "pile": "practice",
+   "id": "ops_0140",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to SSH?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 22
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0141",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of NetBIOS flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 139
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0142",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to RDP?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3389
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0143",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of HTTPS flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 443
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0144",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to IMAP?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 143
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0145",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of UDP flows to SNMP?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 161
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0146",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of SMTP flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 25
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0147",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of SNMP flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 161
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0148",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of DNS flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 53
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0149",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of RDP flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3389
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0150",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to MySQL?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3306
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0151",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to POP3?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 110
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0152",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to NetBIOS?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 139
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0153",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of AIM flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 5190
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0154",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to BitTorrent?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0155",
+   "complexity": 2,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size (incoming bytes) of FTP flows?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 21
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0156",
+   "complexity": 1,
+   "template": "F6"
+  },
+  {
+   "type": "F6",
+   "text": "What is the average size of TCP flows to Telnet?",
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 23
+    }
+   ],
+   "pile": "test",
+   "id": "ops_0157",
+   "complexity": 2,
+   "template": "F6"
+  }
+ ]
+}

@@ -1,24 +1,27 @@
-# PrvTel Studio (Sunghyun)
+# studio/ — GuardTel-3 (Sunghyun)
 
-Three user-facing tools on top of a retained PrvTel model (English UI):
+GuardTel-3 checks every answer of the retained PrvTel model before a user sees it, and picks one of three:
 
-| Tab | What the user does | File |
-|---|---|---|
-| 💬 Ask | Types an English question ("How many DNS flows with no reply?"). A rule-based parser (no API key, works offline) shows what it understood, then answers with a trust badge. | `nlq.py` |
-| 🧱 Firewall what-if | Picks ports / services / categories / protocol to block; sees how many past flows and bytes the rule would have hit. | `whatif.py` |
-| 🗺️ Service map | Sees traffic per service category, top services, and which services the model can never produce. | `service_map.py` |
+| Decision | When |
+|---|---|
+| ✅ ANSWER | the model's fake tables agree and the model does not disagree with the cheat sheet |
+| 📋 SUMMARY | the model looks unreliable (or has a blind spot) and the noise-protected cheat sheet can answer |
+| 🚫 ABSTAIN | the model looks unreliable and the cheat sheet cannot answer; a simpler question is suggested |
 
-Shared: `engine.py` (batches + extended queries), `ports.py` (port groups), `trust.py` (badge).
+| File | Role |
+|---|---|
+| `guard3.py` | **GuardTel itself**: cheat-sheet reader, spread signal, blind-spot rule (R1), 3-way decision |
+| `engine.py` | generates fake tables from the retained model and runs queries on them |
+| `ports.py` | port → service / category names |
+| `nlq.py` | English question → query (rule-based, offline) |
+| `whatif.py`, `trust.py` | "what if we block port X" in the demo |
 
-## Run
+Serving-only: nothing in `studio/` reads raw data, answer keys or the sealed final suite.
+
+Experiments, rules, results and the demo: `sunghyun_lab/guard3/` (start with `RESULTS.md`).
+
 ```bash
-PYTHONPATH=src:. streamlit run studio/app.py
-PYTHONPATH=src:. python -m unittest tests/test_studio.py
+PYTHONPATH=src:. python sunghyun_lab/guard3/demo.py               # interactive demo
+PYTHONPATH=src:. python sunghyun_lab/guard3/show.py sheet ssh      # look at the cheat sheet
+PYTHONPATH=src:. python -m unittest tests/test_guard3.py tests/test_studio.py
 ```
-
-## Rules this code keeps
-- Serving-only: reads the retained model artifact; never raw data, truth files or the final suite
-  (checked by `test_serving_boundary`).
-- Lives in `studio/`, not `src/guardtel/`, so it never touches the team's frozen release files.
-- The trust badge is a simple heuristic (batch spread in tolerance units + rows per batch), **not**
-  the team's calibrated GuardTel gate. "Consistent" does not mean "correct".

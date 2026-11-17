@@ -6,7 +6,6 @@ from pathlib import Path
 
 from studio.engine import Studio, describe, evaluate
 from studio.nlq import EXAMPLES, parse
-from studio.service_map import category_table, coverage
 from studio.whatif import simulate
 
 COLS = ['L4_SRC_PORT', 'L4_DST_PORT', 'PROTOCOL', 'IN_BYTES', 'OUT_BYTES', 'IN_PKTS', 'OUT_PKTS',
@@ -56,11 +55,6 @@ class StudioTests(unittest.TestCase):
         two = simulate(s, [{'ports': [445], 'side': 'any'}, {'ports': [3389], 'side': 'any'}], seeds=(1, 2), rows=600)
         self.assertGreater(two['blocked_flows'], one['blocked_flows'])
         self.assertAlmostEqual(two['blocked_flows'], sum(two['per_rule_flows']), delta=1e-6)  # disjoint rules
-
-    def test_service_map_shares_sum_to_one(self):
-        t = category_table(studio(), 'DST', seeds=(1, 2), rows=500)
-        self.assertAlmostEqual(t['flow_share'].sum(), 1.0, places=6)
-        self.assertIn('Web', coverage(studio(), seeds=(1,), rows=200)['missing_categories'])
 
     def test_parser_examples(self):
         self.assertEqual(parse('How many DNS flows were there?')['query']['predicates'][0]['value'], 53)
