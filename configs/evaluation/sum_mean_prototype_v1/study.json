@@ -1,0 +1,62 @@
+{
+  "scope": "invented_sum_mean_v1",
+  "source_spec": "configs/evaluation/sum_mean_feasibility_v1/plan.json",
+  "source_spec_sha256": "6887cae5b3ba170e82920f39314dc49b0219df6ab2ca8e0a9eb0376bf7036970",
+  "real_records_allowed": false,
+  "private_sampler_allowed": false,
+  "simulation_seeds": [
+    2026111701,
+    2026111702,
+    2026111703,
+    2026111704,
+    2026111705
+  ],
+  "axes": {
+    "full": [
+      38,
+      79691700,
+      1275068340
+    ],
+    "split": [
+      76,
+      159383400,
+      2550136680
+    ]
+  },
+  "core_cases": 84,
+  "extra_cases": 8,
+  "policies": [
+    "midpoint",
+    "adaptive"
+  ],
+  "prototype_only": true,
+  "float_noise_is_private": false,
+  "historical_models_or_calibration_used": false,
+  "shape_noise_pairing": "same exact vector and same noise for both shapes; not independent replicates",
+  "criteria": {
+    "soundness": "no falsely certified answer or missed feasible truth in exact exhaustive/adversarial bounded-noise checks; any failure blocks advancement",
+    "minimum_nonpublic_aligned_defined_coverage": "1/5",
+    "minimum_sum_answers_out_of_84": 17,
+    "minimum_mean_answers_out_of_72": 15,
+    "minimum_simulation_replicates_passing_each_target": 4,
+    "simulation_replicates": 5,
+    "full_summary_must_pass_both_targets": true,
+    "hybrid_work_requires_split_summary_to_pass_both_targets": true,
+    "all_abstaining_is_success": false,
+    "meaning": "engineering feasibility hurdle only; does not authorize real execution, prove hybrid value or establish deployment risk"
+  },
+  "cost_caps": {
+    "retained_bytes": 2097152,
+    "known_staged_disk_bytes": 314572800,
+    "worker_peak_rss_bytes": 268435456
+  },
+  "runtime": {
+    "python": "3.12.16 (main, Oct 26 2026, 11:31:43) [Clang 21.1.8 ]",
+    "executable_sha256": "285f44b8e4f43727054c008a76aebf376235a037c56637b1c955ea6960357f57",
+    "executable_bytes": 6830048,
+    "stdlib_disk_bytes": 22880377,
+    "no_site": true,
+    "third_party_dependencies_invoked": false,
+    "complete_OS_image_closure": false
+  }
+}
