@@ -295,7 +295,7 @@ def ledger_rows():
 
 default=next(c for c in COMPARISONS if c['id']=='s12')
 payload=dict(date=DATE,source_commit=MAIN,retention_commit=RETENTION,comparisons=COMPARISONS,records=RECORDS,point_ranges=RANGES_DATA)
-template=(HERE/'page_template.html').read_text()
+template=(HERE/'page_template.html.in').read_text()
 replacements={
     '{{DATE}}':DATE,'{{DEFAULT_CHART}}':default['charts']['all'],'{{DEFAULT_ROWS}}':table_rows(default['rows']['all']),
     '{{LEDGER_ROWS}}':ledger_rows(),'{{EXPLORER_OPTIONS}}':''.join(f'<option value="{c["id"]}"'+(' selected' if c is default else '')+f'>{html.escape(c["title"])}</option>' for c in COMPARISONS),

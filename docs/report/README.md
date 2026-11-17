@@ -16,7 +16,9 @@ No new scientific experiment or final evaluation was executed to build it.
 ## Files
 
 - `results_overview.html`: standalone reader-facing report.
-- `page_template.html`: layout and browser interactions.
+- `page_template.html`: compatibility link that opens the completed report.
+- `page_template.html.in`: build input containing layout and browser interactions;
+  placeholder tokens are replaced by the builder.
 - `build_report.py`: curated results, committed-source readers and SVG charts.
 - `results_catalogue.json`: report records and stored comparison counters.
 - `source_manifest.json`: immutable source snapshots, source hashes and HTML hash.
