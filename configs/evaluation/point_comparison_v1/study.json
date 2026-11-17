@@ -1,0 +1,74 @@
+{
+  "scope": "fresh_invented_point_comparison_v1",
+  "real_records_allowed": false,
+  "private_sampler_allowed": false,
+  "case_count": 92,
+  "core_cases": 84,
+  "simulation_seeds": [
+    2026111711,
+    2026111712,
+    2026111713,
+    2026111714,
+    2026111715
+  ],
+  "policies": [
+    "midpoint",
+    "adaptive",
+    "projected"
+  ],
+  "old_definition_catalogue": "configs/evaluation/sum_mean_prototype_v1/catalogue.json",
+  "old_definition_sha256": "a0741980186138403a8885df86af4cf3f979824cfaacec1ca501b2400ffef37a",
+  "axes": {
+    "full": [
+      38,
+      79691700,
+      1275068340
+    ],
+    "split": [
+      76,
+      159383400,
+      2550136680
+    ]
+  },
+  "runtime": {
+    "python": "3.12.16 (main, Oct 26 2026, 11:31:43) [Clang 21.1.8 ]",
+    "executable_sha256": "285f44b8e4f43727054c008a76aebf376235a037c56637b1c955ea6960357f57",
+    "executable_bytes": 6830048,
+    "stdlib_disk_bytes": 22880377,
+    "no_site": true,
+    "third_party_dependencies_invoked": false,
+    "complete_OS_image_closure": false
+  },
+  "caps": {
+    "retained_bytes": 2097152,
+    "known_staged_disk_bytes": 314572800,
+    "worker_peak_rss_bytes": 268435456
+  },
+  "criteria": {
+    "primary_axis": "full",
+    "minimum_matched_mae_reduction": "1/5",
+    "minimum_additional_cases": 1,
+    "additional_subset_mae_must_not_increase": true,
+    "serious_must_not_increase": true,
+    "serious_rate_ceiling": "1/20",
+    "required_passing_replicates": 4,
+    "total_replicates": 5,
+    "targets": [
+      "sum_bytes",
+      "mean_duration"
+    ],
+    "invariants": [
+      "same adaptive/projected acceptance",
+      "all certified midpoints preserved",
+      "zero bounded-event false certificates or interval misses"
+    ],
+    "split_axis": "diagnostic only; cannot change the completed split-SUM result",
+    "practical_value": "all full-axis criteria for both targets in at least four of five replicates, with invariants and caps passed"
+  },
+  "limits": [
+    "New structured invented archives and seeded float noise, not real accuracy or secure DP",
+    "Paired shapes share exact state/noise; no iid or generalization inference",
+    "Coverage and midpoint preservation are algebraic invariants, not empirical novelty",
+    "No generator, learned gate or real execution is authorized"
+  ]
+}

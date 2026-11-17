@@ -79,3 +79,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_sum_mean_prototype.py -v
       - name: Check exact certified-point projection properties
         run: python3 -B -S -m unittest discover -s tests -p test_point_selection.py -v
+      - name: Check fresh invented point comparison and exact practical criteria
+        run: python3 -B -S -m unittest discover -s tests -p test_point_comparison.py -v
