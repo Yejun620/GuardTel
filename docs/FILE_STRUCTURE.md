@@ -1,6 +1,6 @@
 # GuardTel file structure
 
-Updated November 17, 2026. Paths below are inside the GuardTel checkout, not the
+Updated November 18, 2026. Paths below are inside the GuardTel checkout, not the
 parent PrvTel workspace. The main reading route is topic-first; source, configs,
 test contracts and sealed evidence retain their reproducible paths.
 
@@ -10,6 +10,7 @@ GuardTel/
 ├── docs/
 │   ├── README.md                   # Documentation entry point
 │   ├── FILE_STRUCTURE.md           # This map
+│   ├── report/                    # Complete offline HTML results report + build sources
 │   ├── studies/
 │   │   ├── README.md               # Topic index and study status
 │   │   ├── 01_gate_calibration/

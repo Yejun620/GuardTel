@@ -1,5 +1,10 @@
 # GuardTel documentation
 
+The [complete HTML results report](report/results_overview.html) brings together
+the GuardTel, earlier retention and foundation results with charts, comparison
+filters and pinned evidence links. Open the downloaded file locally to use it
+offline. See [report build notes](report/README.md) for provenance and rebuilding.
+
 Start with the [topic study index](studies/README.md) and
 [repository file map](FILE_STRUCTURE.md). Research reading guides are grouped by
 question under `studies/`; historical public evidence stays under

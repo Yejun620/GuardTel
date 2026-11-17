@@ -1,0 +1,44 @@
+# Complete research results report
+
+Open [results_overview.html](results_overview.html) in a browser. The single HTML
+file contains every chart and its data, works offline, and needs no server or
+external JavaScript library. Comparison selectors, aggregate filters and the
+searchable evidence ledger help navigate 39 records: 28 GuardTel topics, five
+earlier retention studies and six foundation records. Online evidence links point
+to immutable GitHub commits. GitHub's file view displays source; download/open the
+HTML file to view the report.
+
+The report separates real-archive evaluations, invented-data diagnostics,
+engineering audits and prospective designs. It preserves negative results,
+different denominators, storage scopes and outstanding privacy limitations.
+No new scientific experiment or final evaluation was executed to build it.
+
+## Files
+
+- `results_overview.html`: standalone reader-facing report.
+- `page_template.html`: layout and browser interactions.
+- `build_report.py`: curated results, committed-source readers and SVG charts.
+- `results_catalogue.json`: report records and stored comparison counters.
+- `source_manifest.json`: immutable source snapshots, source hashes and HTML hash.
+
+## Rebuild
+
+Use Python with Matplotlib installed, from the repository root:
+
+```sh
+python3 -B docs/report/build_report.py
+```
+
+The builder reads public committed blobs at
+`2efdbd681717e1a4417780bef1baeea20c1c60d8` (GuardTel) and
+`ef8f4fbfec48096edc250f5edc163f6aed2afc7e` (earlier retention). Both commits must
+exist locally; no branch checkout or network request is needed. It never opens
+source records, private run state, samplers or evaluation controllers. Generated
+SVG text uses local browser fonts, so rendering can vary slightly across systems.
+
+## Report checks
+
+The interactive comparison and ledger controls were checked in a browser. Static
+checks cover chart-counter consistency, unique record IDs, source hashes, inline
+JavaScript syntax and the absence of external page resources. Frozen scientific
+source and evaluation artifacts remain unchanged.

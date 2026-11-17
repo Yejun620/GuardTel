@@ -1,0 +1,4716 @@
+{
+  "date": "18 November 2026",
+  "source_commit": "2efdbd681717e1a4417780bef1baeea20c1c60d8",
+  "retention_commit": "ef8f4fbfec48096edc250f5edc163f6aed2afc7e",
+  "records": [
+    {
+      "id": "01",
+      "group": "GuardTel",
+      "title": "Synthetic-only gate calibration",
+      "kind": "real",
+      "result": "Variance filtering reduced errors, with less coverage.",
+      "detail": "Validation: answer-all 141/180 with 60 serious errors; variance/combined gate 107 with 34. At a 90-answer batch quota, variance has 25 errors versus support-only’s 49.",
+      "limit": "Calibration/validation development on one nonprivate checkpoint; support and low dispersion cannot certify absence or low bias.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/01_gate_calibration/README.md"
+    },
+    {
+      "id": "02",
+      "group": "GuardTel",
+      "title": "Zero-support rejection and consensus",
+      "kind": "real",
+      "result": "Consensus retained more useful answers than rejecting every synthetic zero.",
+      "detail": "Calibration: v1 104/28 answers/errors; reject-zero 34/6; consensus 94/20. Validation: v1 107/34, consensus 99/28. Fourteen serious zero answers survived agreement across saved outputs.",
+      "limit": "Agreement can share the same omission. Saved seed43/44 outputs are not independent fresh training/inference replications.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/02_zero_support_consensus/README.md"
+    },
+    {
+      "id": "03",
+      "group": "GuardTel",
+      "title": "Original frozen final",
+      "kind": "real",
+      "result": "Consensus removed three serious COUNT errors; residual risk remained high.",
+      "detail": "Final: v1 54/96 answers with 23 errors; consensus 51 with 20. Both have 31 within-tolerance answers.",
+      "limit": "This is the completed 96-query final. It stays closed; later development does not revise its result.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/03_frozen_final/README.md"
+    },
+    {
+      "id": "04",
+      "group": "GuardTel",
+      "title": "Learned reliability and family transfer",
+      "kind": "real",
+      "result": "Some ranking and coverage gains, with mixed aggregate behavior.",
+      "detail": "Matched validation: 99 answers, 25 errors versus 28. New families: learned 116/22 versus consensus 104/22; 94 versus 82 within tolerance.",
+      "limit": "Same source/model and correlated queries. Family-transfer MEAN still has 7/18 serious answers; gains are not uniform.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/04_reliability_scores/README.md"
+    },
+    {
+      "id": "05",
+      "group": "GuardTel",
+      "title": "Value-aware features",
+      "kind": "real",
+      "result": "Negative result: no improvement from the selected added features.",
+      "detail": "Selected candidate and baseline both answer 91/180 with 20 serious errors. Consensus answers 97 with 12. Calibration MEAN had 30 defined cases and a 30-answer quota.",
+      "limit": "No rejection-ranking headroom; this does not prove the feature families are generally useless. The scored test was not retuned.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/05_value_features/README.md"
+    },
+    {
+      "id": "06",
+      "group": "GuardTel",
+      "title": "MEAN calibration repair",
+      "kind": "real",
+      "result": "Fixed the objective; found a modest matched ranking gain.",
+      "detail": "At 15/30 defined calibration answers, OOF serious counts: baseline 3, disagreement 1, concentration 2, combined 0. Fresh matched test: 2/53 errors versus 3/53.",
+      "limit": "Fixed per-query cutoffs still answer only 17/180 with one error each. Calibration success is not a future guarantee.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/06_mean_calibration/README.md"
+    },
+    {
+      "id": "07",
+      "group": "GuardTel",
+      "title": "Separate MEAN cutoff calibration",
+      "kind": "real",
+      "result": "Reduced excessive abstention without changing model weights.",
+      "detail": "Calibration has 194 defined estimates instead of 30. Test: new cutoff 54/180 with zero serious errors versus old 17/180 with zero; 37 additional within-tolerance answers.",
+      "limit": "Cutoff changes answer selection, not the points. Different answered-set MAEs are not a matched estimator improvement.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/07_mean_cutoff_transfer/README.md"
+    },
+    {
+      "id": "08",
+      "group": "GuardTel",
+      "title": "Serving API and resources",
+      "kind": "engineering",
+      "result": "Built a preserved consensus API and explicit reliability opt-in.",
+      "detail": "Opt-in bundle: 44,510,787 bytes. Paired warm medians: 94.35 ms consensus and 94.48 ms reliability; 135 requests per mode over three processes.",
+      "limit": "Local development interface, no new accuracy evidence or production SLO. Sampled RSS is not unique memory; Python guards are not OS isolation.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/08_serving_and_resources/README.md"
+    },
+    {
+      "id": "09",
+      "group": "GuardTel",
+      "title": "Reproducibility and submission",
+      "kind": "engineering",
+      "result": "Verified a deterministic local submission archive.",
+      "detail": "320 files; 73,497,402-byte archive. Clean extraction passed 121 software checks with one skip, 99 dependency-free CI checks, a demo and localhost API verification.",
+      "limit": "Historical package snapshot excludes later research/opt-in changes. Dependencies remain external; no final was rerun.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/09_reproducibility_submission/README.md"
+    },
+    {
+      "id": "10",
+      "group": "GuardTel",
+      "title": "Fixed-policy record transfer",
+      "kind": "real",
+      "result": "The 54-answer cutoff result held on a different source sample.",
+      "detail": "20,000 source positions disjoint from training; frozen policy answers 54/180 with zero errors, old cutoff 17/0. Answer-all has 79/17.",
+      "limit": "Same source, cached decisions, previously profiled data; 363 rows share modeled tuples. Not independent-network or temporal transfer.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/10_record_transfer/README.md"
+    },
+    {
+      "id": "11",
+      "group": "GuardTel",
+      "title": "Generator replacement and evidence",
+      "kind": "real",
+      "result": "A simpler generator/gate challenged learned GuardTel; evidence added information.",
+      "detail": "Tree/simple 141/5 beats tree/learned 137/7. Learned evidence fallback reaches 202/2; summary alone 132/0. PrvTel answer-all has 304/134.",
+      "limit": "Structured query mix and nonprivate models/evidence. No state-of-the-art generator ranking or proof that learned gating is necessary.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/11_generator_and_evidence/README.md"
+    },
+    {
+      "id": "12",
+      "group": "GuardTel",
+      "title": "Simple versus learned evidence fallback",
+      "kind": "real",
+      "result": "A measured storage/quality tradeoff, not one universal winner.",
+      "detail": "Simple fallback 219 answers/4 errors versus learned 220/3. Component bytes 234,613 versus 1,458,909 (83.9% less). Summary alone 133/0.",
+      "limit": "Learned adds nine MEAN answers; simple adds seven SUM answers. Shared runtime excluded from that storage percentage.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/12_simple_gate_and_evidence/README.md"
+    },
+    {
+      "id": "13",
+      "group": "GuardTel",
+      "title": "Privacy and second-source feasibility",
+      "kind": "engineering",
+      "result": "Exposed unfunded dependencies and low-mean feasibility risk.",
+      "detail": "Identified a compatible eight-field ToN V2 schema using only 82,970 ranged archive bytes. Private summary noise does not privatize a raw-trained generator, decoder or calibration.",
+      "limit": "Analytical/header audit only. Conservative support bounds are not measured utility or impossibility theorems; full source admission follows in study 16.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/13_private_transfer_feasibility/README.md"
+    },
+    {
+      "id": "14",
+      "group": "GuardTel",
+      "title": "Invented COUNT certificate prototype",
+      "kind": "invented",
+      "result": "All-truth certification filtered errors while sacrificing coverage.",
+      "detail": "Excluding public-domain controls: epsilon-1 COUNT simulation certifies 488/1,760 instances with zero errors versus 523 serious ungated errors; epsilon-0.5 certifies 480/0.",
+      "limit": "320 correlated simulated synopses; seeded float research noise, not certified DP. No unretained source-port query is certified.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/14_synthetic_count_prototype/README.md"
+    },
+    {
+      "id": "15",
+      "group": "GuardTel",
+      "title": "COUNT mechanism review",
+      "kind": "engineering",
+      "result": "Established exact encoding/bounds and a provisional integer API path.",
+      "detail": "OpenDP 0.16.0 integer-vector smoke: 4,352 signed coordinates; map epsilon 1 and 0.5 at sensitivity 2. Conservative integer radii 38 and 76.",
+      "limit": "API/proof-source identity checks do not complete component vetting, entropy/build assurance or deployment privacy.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/15_count_mechanism_review/README.md"
+    },
+    {
+      "id": "16",
+      "group": "GuardTel",
+      "title": "Full ToN V2 source admission",
+      "kind": "engineering",
+      "result": "Acquired and validated the second source; prepared the original cohort.",
+      "detail": "168,120,179-byte ZIP; 2,676,491,000-byte member; 16,940,496 records; exact 45-column width and eight selected numeric fields validated.",
+      "limit": "Acquisition/encoding evidence, not query accuracy or private release. Source positions are not independent flows/users/timestamps.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/16_ton_v2_source_ingest/README.md"
+    },
+    {
+      "id": "17",
+      "group": "GuardTel",
+      "title": "COUNT comparison infrastructure",
+      "kind": "engineering",
+      "result": "Implemented matched arms and a stronger summary control.",
+      "detail": "Generator, summary, simple/learned hybrids, retained-only workers and caps tested on invented records. Adaptive-summary certificate containment exposed a weak-baseline risk.",
+      "limit": "A Python read guard is not OS isolation. No real accuracy was measured at this infrastructure stage.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/17_count_comparison_infrastructure/README.md"
+    },
+    {
+      "id": "18",
+      "group": "GuardTel",
+      "title": "ToN COUNT candidate construction",
+      "kind": "engineering",
+      "result": "Constructed the archive’s own four noisy measurement artifacts once.",
+      "detail": "Full/split fixed-star generators: 34,560 cells, 276,583 bytes each. Summaries: 4,352 cells, 34,922 bytes each. Conditional collection allocation totals epsilon 6.",
+      "limit": "Construction-only stage; actual accuracy is reported in study 19. Same hybrid pair is shared, not independently charged per gate.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/18_ton_count_candidates/README.md"
+    },
+    {
+      "id": "19",
+      "group": "GuardTel",
+      "title": "Second-source COUNT evaluation",
+      "kind": "real",
+      "result": "Negative primary result: hybrids did not beat stronger summaries.",
+      "detail": "Both hybrids answer 39/180 with zero errors; adaptive full summary 47/0. Generator-alone 180/86. Required nine-answer hybrid gain and learned-value criterion both fail.",
+      "limit": "One structured catalogue and one noisy snapshot. No certified method answers source-port questions; zero observed errors does not guarantee future risk.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/19_ton_count_evaluation/README.md"
+    },
+    {
+      "id": "20",
+      "group": "GuardTel",
+      "title": "SUM/MEAN feasibility specification",
+      "kind": "engineering",
+      "result": "Made clipping, denominator and support constraints explicit.",
+      "detail": "At mean/cap 0.01, a conservative sufficient support is 15,314 full versus 30,628 split; at 0.001 it is 152,114 versus 304,228, exceeding N=20,000.",
+      "limit": "Public hypothetical arithmetic, not measured acceptance or necessary support. No noise, records or predictions were used at this stage.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/20_sum_mean_feasibility/README.md"
+    },
+    {
+      "id": "21",
+      "group": "GuardTel",
+      "title": "Invented SUM/MEAN prototype",
+      "kind": "invented",
+      "result": "Full budget passed; split-budget SUM failed and remains failed.",
+      "detail": "Full adaptive answers 18/84 SUM and 18/72 defined MEAN in every replicate, with zero serious errors. Split answers 16 for each; SUM misses its 17-answer hurdle in all five.",
+      "limit": "Adaptive has much larger matched native errors than midpoint. Rare, low-mean, partial-OTHER and source-port cases remain difficult.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/21_sum_mean_prototype/README.md"
+    },
+    {
+      "id": "22",
+      "group": "GuardTel",
+      "title": "Certified point-selection geometry",
+      "kind": "engineering",
+      "result": "Proved coverage preservation and constrained minimax absolute error.",
+      "detail": "459 manual interval/domain cases; 336 feasible, 273 midpoint-preserved, 63 projected; 3,415 competitor checks. Individual-truth dominance has an explicit counterexample.",
+      "limit": "Standard one-dimensional constrained postprocessing, not a new mechanism. This proof is not a real-record MAE result.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/22_summary_point_selection/README.md"
+    },
+    {
+      "id": "23",
+      "group": "GuardTel",
+      "title": "Fresh floating-noise point comparison",
+      "kind": "invented",
+      "result": "Large matched native-error gains against the old adaptive rule.",
+      "detail": "Same 26 answers per target/replicate. SUM MAE reduction 97.9–98.3%; MEAN 75.0–77.6%; criteria pass 5/5, zero observed serious errors.",
+      "limit": "Structured invented cases and seeded float noise. Paired sufficient statistics are correlated; no optimized-external-estimator or real-traffic claim.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/23_point_comparison/README.md"
+    },
+    {
+      "id": "24",
+      "group": "GuardTel",
+      "title": "Weighted integer implementation review",
+      "kind": "engineering",
+      "result": "All six pinned native weighted API checks passed.",
+      "detail": "Verified grouped sensitivities 2, 2B, 2D; exact full/split scales/maps and i64 output. Flagged proof normalization and vetting/build/host questions.",
+      "limit": "Six library checks are not utility validation or independent security proof. Follow-up reconciliation is in study 26.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/24_weighted_sum_review/README.md"
+    },
+    {
+      "id": "25",
+      "group": "GuardTel",
+      "title": "Actual integer-noise utility",
+      "kind": "invented",
+      "result": "The precision gain survived actual pinned integer noise on invented data.",
+      "detail": "1,230 stored vector calls; five full-budget replicates pass for both targets. Same 28 answers: SUM MAE down 98.3–98.6%, MEAN down 81.4–83.6%; zero serious errors.",
+      "limit": "Different cases from study 23: 26→28 is not a coverage gain across studies. Still no real SUM/MEAN accuracy, new generator or private deployment claim.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/25_integer_noise_utility/README.md"
+    },
+    {
+      "id": "26",
+      "group": "GuardTel",
+      "title": "Mechanism proof reconciliation",
+      "kind": "engineering",
+      "result": "Reconciled the sign error locally and verified source-fix inclusion.",
+      "detail": "Correct positive normalizer matches the signed-geometric rejection argument. Three documentation locations identified. Pin is 18 commits after the identified rounding fix.",
+      "limit": "Component still requires contrib. Source ancestry is not wheel build attestation or completed independent vetting.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/26_mechanism_reconciliation/README.md"
+    },
+    {
+      "id": "27",
+      "group": "GuardTel",
+      "title": "Deployment and full cost accounting",
+      "kind": "engineering",
+      "result": "Expanded the cost inventory and defined the trusted boundary.",
+      "detail": "16 additional non-OS libraries add 13,083,488 bytes. Known candidate/runtime subtotal 281,199,569 bytes; whole review environment scope 292,332,081 bytes.",
+      "limit": "OS image and full process-tree memory remain unmeasured. The 62,128,128-byte worker snapshot preceded output serialization; deployment is incomplete.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/27_deployment_accounting/README.md"
+    },
+    {
+      "id": "28",
+      "group": "GuardTel",
+      "title": "Prospective real SUM/MEAN comparison",
+      "kind": "planned",
+      "result": "Design frozen; no real trial, measurements or scores yet.",
+      "detail": "Reserved 20,000 source positions disjoint from the old COUNT cohort. 360 fresh queries, four controls including exact constrained WLS, five future full/split pairs and fixed criteria.",
+      "limit": "Image/wheel, adapter, isolation, full resource supervision and execution freeze remain pending. New rows have not been extracted. Source was already globally profiled.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/28_ton_sum_mean_design/README.md"
+    },
+    {
+      "id": "R1",
+      "group": "Earlier retention",
+      "title": "Generator plus selected summaries",
+      "kind": "real",
+      "result": "No demonstrated hybrid advantage.",
+      "detail": "Final generator: COUNT MAE 497.54, SUM 0.998 MB. Summary: 224.27 and 2.965 MB. At 32 KiB hybrid equals generator; at 64 KiB it equals summary.",
+      "limit": "Final ranking reversed validation. Fixed validation choices were retained; these values are not directly comparable with later source blocks.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/ef8f4fbfec48096edc250f5edc163f6aed2afc7e/research/studies/01_generator_summary_hybrid/results/FINAL_RESULTS.md"
+    },
+    {
+      "id": "R2",
+      "group": "Earlier retention",
+      "title": "Consistency postprocessing",
+      "kind": "real",
+      "result": "Standard constraints sharply improved weak clamping.",
+      "detail": "On fresh week-4 first 50k: COUNT MAE 313.76→19.36 and SUM 84.877→0.627 MB using the same noisy release.",
+      "limit": "Joint WLS was worse than sequential on this query utility. No new algorithm or extra private measurement is established.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/ef8f4fbfec48096edc250f5edc163f6aed2afc7e/research/studies/02_consistency_postprocessing/results/CONSISTENCY_RESULTS.md"
+    },
+    {
+      "id": "R3",
+      "group": "Earlier retention",
+      "title": "Public-workload privacy allocation",
+      "kind": "real",
+      "result": "Fixed allocation heuristics did not beat corrected full grid.",
+      "detail": "On week-4 second 50k: full-grid 19.40 COUNT MAE / 0.687 MB SUM, versus uniform triple marginals 24.17 / 2.923 MB.",
+      "limit": "Not AIM or an optimized matrix mechanism; failure does not refute workload-aware measurements generally.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/ef8f4fbfec48096edc250f5edc163f6aed2afc7e/research/studies/03_workload_privacy_allocation/results/PRIVACY_ALLOCATION_RESULTS.md"
+    },
+    {
+      "id": "R4",
+      "group": "Earlier retention",
+      "title": "Adapted hierarchical baseline",
+      "kind": "real",
+      "result": "Flat was more accurate; hierarchy was smaller.",
+      "detail": "On week-4 third 50k: flat 18.11 COUNT / 0.483 MB SUM; hierarchy 76.09 / 1.270 MB. Hierarchy 5,469–6,093 bytes, flat 7,352–7,935. Exact table 86,787 bytes, zero error, NONPRIVATE.",
+      "limit": "Hay-inspired categorical/SUM adaptation, not a complete published-paper reproduction. Different source block from R2/R3.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/ef8f4fbfec48096edc250f5edc163f6aed2afc7e/research/studies/04_hierarchical_baseline/results/HIERARCHICAL_RESULTS.md"
+    },
+    {
+      "id": "R5",
+      "group": "Earlier retention",
+      "title": "Actual Private-PGM / ToN V1 final",
+      "kind": "real",
+      "result": "A larger marginal PGM trades more storage for lower error; no generator/hybrid beats flat.",
+      "detail": "Selected flat final MAE 8.8901 / 4.7849 at epsilon 1 / 2 (16/32/64 KiB caps); selected marginal PGM 7.1845 / 3.8332 at 128 KiB. Shared-grid PGM 9.0727 / 4.9587.",
+      "limit": "Actual pinned MBI used; AIM unexecuted. Different measurement strategies do not isolate inference. Disclosed recovery reused 158 terminal jobs and ran only 62 missing jobs.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/ef8f4fbfec48096edc250f5edc163f6aed2afc7e/research/COUNT_RECOVERY_RESULTS.md"
+    },
+    {
+      "id": "F1",
+      "group": "Foundations",
+      "title": "First CIDDS CPU pilot",
+      "kind": "real",
+      "result": "Direct synopsis outperformed the small VAE on the narrow COUNT workload.",
+      "detail": "50k flows, 20 epochs, 24 development queries. Median COUNT absolute error: histogram 3.87; sampled table 5.01; basic VAE 44.81. Retained sizes 2,674 / 45,601 / 17,953 bytes.",
+      "limit": "One seed, narrow public groups, partly emulated contiguous source; not full PrvTel or matched-byte comparison.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/ef8f4fbfec48096edc250f5edc163f6aed2afc7e/research/studies/01_generator_summary_hybrid/results/PILOT_RESULTS.md"
+    },
+    {
+      "id": "F2",
+      "group": "Foundations",
+      "title": "Reduced PrivBayes + correlation-VAE reproduction",
+      "kind": "real",
+      "result": "Made the reduced CPU path run; distortion predates the VAE.",
+      "detail": "50k flows, 20 epochs, 24 queries. COUNT median absolute errors: direct PrivBayes 5.0; intermediate table 5.5; correlation VAE 26.25.",
+      "limit": "Adapted inputs/network, not paper results. Privacy accounting/support dependence and original model limitations remain.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/ef8f4fbfec48096edc250f5edc163f6aed2afc7e/research/studies/01_generator_summary_hybrid/methods/REPRODUCTION.md"
+    },
+    {
+      "id": "F3",
+      "group": "Foundations",
+      "title": "Exact error attribution",
+      "kind": "real",
+      "result": "Uniform-bin reconstruction and noisy tables were substantial bottlenecks.",
+      "detail": "TCP/80 byte SUM: truth 414,520; bin expectation 19,917,701; noisy BN expectation 102,427,776; VAE estimate 16,146,689.",
+      "limit": "Signed control contrasts are not additive error shares. A closer VAE answer may be bias cancellation.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/ef8f4fbfec48096edc250f5edc163f6aed2afc7e/research/studies/01_generator_summary_hybrid/results/ATTRIBUTION.md"
+    },
+    {
+      "id": "F4",
+      "group": "Foundations",
+      "title": "Public log bins and bounded sums",
+      "kind": "real",
+      "result": "Log bins and compact group statistics improved supported-query fidelity.",
+      "detail": "Nonzero-group SUM MAE: uniform counts 44.95 MB; log counts 3.30 MB; bounded group-sum alternatives about 1.02–1.03 MB. Group-only about 1.4–1.5 KB.",
+      "limit": "Five seeds on one window. Compact group summary cannot answer arbitrary byte-range queries; comparisons are not fully optimized equal-used-size curves.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/ef8f4fbfec48096edc250f5edc163f6aed2afc7e/research/studies/01_generator_summary_hybrid/results/REPRESENTATION_RESULTS.md"
+    },
+    {
+      "id": "F5",
+      "group": "Foundations",
+      "title": "Broader four-field representation",
+      "kind": "real",
+      "result": "Log encoding helped SUM, but COUNT and full noisy moments remained difficult.",
+      "detail": "Six 20-epoch runs; 92 development queries. Log VAE SUM MAE 10.19 MB versus uniform 181.62 MB; COUNT MAE 2,047.9 versus 2,197.1.",
+      "limit": "Different cell counts/layouts and possible bias cancellation. This is development evidence; broad noisy sum cells were poor.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/ef8f4fbfec48096edc250f5edc163f6aed2afc7e/research/studies/01_generator_summary_hybrid/results/FOUR_FIELD_RESULTS.md"
+    },
+    {
+      "id": "F6",
+      "group": "Foundations",
+      "title": "NF-UNSW V2 CPU preprocessing review",
+      "kind": "engineering",
+      "result": "Selected a usable internal preprocessing profile, not a VAE accuracy win.",
+      "detail": "On five development queries, grouped_1m at 20k rows has mean relative error 2.32%, max common COUNT error 0.96%, SUM error 9.04%. Clipping alone removes 13.87% of original bytes.",
+      "limit": "One draw per profile/size; raw-oracle selection is optimistic. The dated report’s queued GPU jobs are not counted as completed results here.",
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/PRIVACY_V2_CPU_RESULTS_2026-10-31.md"
+    }
+  ],
+  "point_ranges": [
+    {
+      "study": 23,
+      "label": "Float diagnostic · study 23",
+      "target": "sum_bytes",
+      "minimum": 97.87755846391586,
+      "maximum": 98.26472528155284
+    },
+    {
+      "study": 23,
+      "label": "Float diagnostic · study 23",
+      "target": "mean_duration",
+      "minimum": 74.98705435055643,
+      "maximum": 77.63932896158694
+    },
+    {
+      "study": 25,
+      "label": "Native integer · study 25",
+      "target": "sum_bytes",
+      "minimum": 98.3028890186762,
+      "maximum": 98.6331154491773
+    },
+    {
+      "study": 25,
+      "label": "Native integer · study 25",
+      "target": "mean_duration",
+      "minimum": 81.44236754089009,
+      "maximum": 83.59713065497799
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "s03",
+      "title": "03 · Original frozen final",
+      "scope": "Real archive · 96 final queries",
+      "rows": {
+        "all": [
+          {
+            "name": "Answer all defined",
+            "n": 96,
+            "answers": 79,
+            "bad": 46,
+            "good": 33,
+            "coverage": 0.8229166666666666,
+            "risk": 0.5822784810126582,
+            "bytes": null,
+            "mae": {
+              "count": 1460.8009440104167,
+              "sum": 25441118.252278645,
+              "mean": 227546.5478475279
+            },
+            "strata": {
+              "arity1": {
+                "total": 32,
+                "answered": 28,
+                "serious": 13
+              },
+              "support_0": {
+                "total": 27,
+                "answered": 19,
+                "serious": 7
+              },
+              "count": {
+                "total": 48,
+                "answered": 48,
+                "serious": 22
+              },
+              "support_100+": {
+                "total": 50,
+                "answered": 49,
+                "serious": 28
+              },
+              "support_10-99": {
+                "total": 11,
+                "answered": 8,
+                "serious": 8
+              },
+              "support_1-9": {
+                "total": 8,
+                "answered": 3,
+                "serious": 3
+              },
+              "sum": {
+                "total": 24,
+                "answered": 24,
+                "serious": 19
+              },
+              "mean": {
+                "total": 24,
+                "answered": 7,
+                "serious": 5
+              },
+              "arity2": {
+                "total": 32,
+                "answered": 26,
+                "serious": 17
+              },
+              "arity3": {
+                "total": 32,
+                "answered": 25,
+                "serious": 16
+              }
+            }
+          },
+          {
+            "name": "Frozen v1 gate",
+            "n": 96,
+            "answers": 54,
+            "bad": 23,
+            "good": 31,
+            "coverage": 0.5625,
+            "risk": 0.42592592592592593,
+            "bytes": null,
+            "mae": {
+              "count": 1604.9401041666667,
+              "sum": 24029666.479910713,
+              "mean": 305081.37551995507
+            },
+            "strata": {
+              "arity1": {
+                "total": 32,
+                "answered": 21,
+                "serious": 8
+              },
+              "support_0": {
+                "total": 27,
+                "answered": 16,
+                "serious": 4
+              },
+              "count": {
+                "total": 48,
+                "answered": 39,
+                "serious": 14
+              },
+              "support_100+": {
+                "total": 50,
+                "answered": 28,
+                "serious": 9
+              },
+              "support_10-99": {
+                "total": 11,
+                "answered": 7,
+                "serious": 7
+              },
+              "support_1-9": {
+                "total": 8,
+                "answered": 3,
+                "serious": 3
+              },
+              "sum": {
+                "total": 24,
+                "answered": 14,
+                "serious": 9
+              },
+              "mean": {
+                "total": 24,
+                "answered": 1,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 32,
+                "answered": 14,
+                "serious": 5
+              },
+              "arity3": {
+                "total": 32,
+                "answered": 19,
+                "serious": 10
+              }
+            }
+          },
+          {
+            "name": "Reject primary zeros",
+            "n": 96,
+            "answers": 29,
+            "bad": 10,
+            "good": 19,
+            "coverage": 0.3020833333333333,
+            "risk": 0.3448275862068966,
+            "bytes": null,
+            "mae": {
+              "count": 2676.530184659091,
+              "sum": 47638108.453125,
+              "mean": 305081.37551995507
+            },
+            "strata": {
+              "arity1": {
+                "total": 32,
+                "answered": 16,
+                "serious": 4
+              },
+              "support_0": {
+                "total": 27,
+                "answered": 4,
+                "serious": 4
+              },
+              "count": {
+                "total": 48,
+                "answered": 22,
+                "serious": 5
+              },
+              "support_100+": {
+                "total": 50,
+                "answered": 25,
+                "serious": 6
+              },
+              "support_10-99": {
+                "total": 11,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_1-9": {
+                "total": 8,
+                "answered": 0,
+                "serious": 0
+              },
+              "sum": {
+                "total": 24,
+                "answered": 6,
+                "serious": 5
+              },
+              "mean": {
+                "total": 24,
+                "answered": 1,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 32,
+                "answered": 7,
+                "serious": 2
+              },
+              "arity3": {
+                "total": 32,
+                "answered": 6,
+                "serious": 4
+              }
+            }
+          },
+          {
+            "name": "Saved-output consensus",
+            "n": 96,
+            "answers": 51,
+            "bad": 20,
+            "good": 31,
+            "coverage": 0.53125,
+            "risk": 0.39215686274509803,
+            "bytes": null,
+            "mae": {
+              "count": 1638.4351128472222,
+              "sum": 24029666.479910713,
+              "mean": 305081.37551995507
+            },
+            "strata": {
+              "arity1": {
+                "total": 32,
+                "answered": 21,
+                "serious": 8
+              },
+              "support_0": {
+                "total": 27,
+                "answered": 16,
+                "serious": 4
+              },
+              "count": {
+                "total": 48,
+                "answered": 36,
+                "serious": 11
+              },
+              "support_100+": {
+                "total": 50,
+                "answered": 25,
+                "serious": 6
+              },
+              "support_10-99": {
+                "total": 11,
+                "answered": 7,
+                "serious": 7
+              },
+              "support_1-9": {
+                "total": 8,
+                "answered": 3,
+                "serious": 3
+              },
+              "sum": {
+                "total": 24,
+                "answered": 14,
+                "serious": 9
+              },
+              "mean": {
+                "total": 24,
+                "answered": 1,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 32,
+                "answered": 13,
+                "serious": 4
+              },
+              "arity3": {
+                "total": 32,
+                "answered": 17,
+                "serious": 8
+              }
+            }
+          }
+        ],
+        "count": [
+          {
+            "name": "Answer all defined",
+            "n": 48,
+            "answers": 48,
+            "bad": 22,
+            "good": 26,
+            "coverage": 1.0,
+            "risk": 0.4583333333333333,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Frozen v1 gate",
+            "n": 48,
+            "answers": 39,
+            "bad": 14,
+            "good": 25,
+            "coverage": 0.8125,
+            "risk": 0.358974358974359,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Reject primary zeros",
+            "n": 48,
+            "answers": 22,
+            "bad": 5,
+            "good": 17,
+            "coverage": 0.4583333333333333,
+            "risk": 0.22727272727272727,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Saved-output consensus",
+            "n": 48,
+            "answers": 36,
+            "bad": 11,
+            "good": 25,
+            "coverage": 0.75,
+            "risk": 0.3055555555555556,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "sum": [
+          {
+            "name": "Answer all defined",
+            "n": 24,
+            "answers": 24,
+            "bad": 19,
+            "good": 5,
+            "coverage": 1.0,
+            "risk": 0.7916666666666666,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Frozen v1 gate",
+            "n": 24,
+            "answers": 14,
+            "bad": 9,
+            "good": 5,
+            "coverage": 0.5833333333333334,
+            "risk": 0.6428571428571429,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Reject primary zeros",
+            "n": 24,
+            "answers": 6,
+            "bad": 5,
+            "good": 1,
+            "coverage": 0.25,
+            "risk": 0.8333333333333334,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Saved-output consensus",
+            "n": 24,
+            "answers": 14,
+            "bad": 9,
+            "good": 5,
+            "coverage": 0.5833333333333334,
+            "risk": 0.6428571428571429,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "mean": [
+          {
+            "name": "Answer all defined",
+            "n": 24,
+            "answers": 7,
+            "bad": 5,
+            "good": 2,
+            "coverage": 0.2916666666666667,
+            "risk": 0.7142857142857143,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Frozen v1 gate",
+            "n": 24,
+            "answers": 1,
+            "bad": 0,
+            "good": 1,
+            "coverage": 0.041666666666666664,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Reject primary zeros",
+            "n": 24,
+            "answers": 1,
+            "bad": 0,
+            "good": 1,
+            "coverage": 0.041666666666666664,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Saved-output consensus",
+            "n": 24,
+            "answers": 1,
+            "bad": 0,
+            "good": 1,
+            "coverage": 0.041666666666666664,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ]
+      },
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/03_frozen_final/README.md",
+      "note": "This final ran once. Later studies do not replace or improve its frozen scores.",
+      "takeaway": "Consensus removes three serious errors from v1 while preserving its 31 within-tolerance answers. Residual risk is 20/51, or 39.2%.",
+      "kind": "real"
+    },
+    {
+      "id": "s02",
+      "title": "02 · Consensus validation",
+      "scope": "Inspected development workload · 180 queries",
+      "rows": {
+        "all": [
+          {
+            "name": "Frozen v1",
+            "n": 180,
+            "answers": 107,
+            "bad": 34,
+            "good": 73,
+            "coverage": 0.5944444444444444,
+            "risk": 0.3177570093457944,
+            "bytes": null,
+            "mae": {
+              "count": 320.14953125,
+              "sum": 8814904.698660715,
+              "mean": 170737.40149181322
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 39,
+                "serious": 17
+              },
+              "support_100+": {
+                "total": 61,
+                "answered": 31,
+                "serious": 13
+              },
+              "count": {
+                "total": 60,
+                "answered": 50,
+                "serious": 16
+              },
+              "support_10-99": {
+                "total": 11,
+                "answered": 8,
+                "serious": 8
+              },
+              "support_0": {
+                "total": 83,
+                "answered": 57,
+                "serious": 2
+              },
+              "support_1-9": {
+                "total": 25,
+                "answered": 11,
+                "serious": 11
+              },
+              "sum": {
+                "total": 60,
+                "answered": 49,
+                "serious": 14
+              },
+              "mean": {
+                "total": 60,
+                "answered": 8,
+                "serious": 4
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 34,
+                "serious": 11
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 34,
+                "serious": 6
+              }
+            }
+          },
+          {
+            "name": "Consensus",
+            "n": 180,
+            "answers": 99,
+            "bad": 28,
+            "good": 71,
+            "coverage": 0.55,
+            "risk": 0.2828282828282828,
+            "bytes": null,
+            "mae": {
+              "count": 310.2994791666667,
+              "sum": 9307685.179008152,
+              "mean": 170737.40149181322
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 35,
+                "serious": 13
+              },
+              "support_100+": {
+                "total": 61,
+                "answered": 27,
+                "serious": 9
+              },
+              "count": {
+                "total": 60,
+                "answered": 45,
+                "serious": 12
+              },
+              "support_10-99": {
+                "total": 11,
+                "answered": 6,
+                "serious": 6
+              },
+              "support_0": {
+                "total": 83,
+                "answered": 55,
+                "serious": 2
+              },
+              "support_1-9": {
+                "total": 25,
+                "answered": 11,
+                "serious": 11
+              },
+              "sum": {
+                "total": 60,
+                "answered": 46,
+                "serious": 12
+              },
+              "mean": {
+                "total": 60,
+                "answered": 8,
+                "serious": 4
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 33,
+                "serious": 11
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 31,
+                "serious": 4
+              }
+            }
+          }
+        ],
+        "count": [
+          {
+            "name": "Frozen v1",
+            "n": 60,
+            "answers": 50,
+            "bad": 16,
+            "good": 34,
+            "coverage": 0.8333333333333334,
+            "risk": 0.32,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Consensus",
+            "n": 60,
+            "answers": 45,
+            "bad": 12,
+            "good": 33,
+            "coverage": 0.75,
+            "risk": 0.26666666666666666,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "sum": [
+          {
+            "name": "Frozen v1",
+            "n": 60,
+            "answers": 49,
+            "bad": 14,
+            "good": 35,
+            "coverage": 0.8166666666666667,
+            "risk": 0.2857142857142857,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Consensus",
+            "n": 60,
+            "answers": 46,
+            "bad": 12,
+            "good": 34,
+            "coverage": 0.7666666666666667,
+            "risk": 0.2608695652173913,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "mean": [
+          {
+            "name": "Frozen v1",
+            "n": 60,
+            "answers": 8,
+            "bad": 4,
+            "good": 4,
+            "coverage": 0.13333333333333333,
+            "risk": 0.5,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Consensus",
+            "n": 60,
+            "answers": 8,
+            "bad": 4,
+            "good": 4,
+            "coverage": 0.13333333333333333,
+            "risk": 0.5,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ]
+      },
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/02_zero_support_consensus/README.md",
+      "note": "Saved auxiliary outputs share model family and training data; agreement is not proof of a true zero.",
+      "takeaway": "Errors fall from 34 to 28, while within-tolerance answers fall from 73 to 71. Filtering has a coverage cost.",
+      "kind": "real"
+    },
+    {
+      "id": "s04matched",
+      "title": "04 · Learned score at matched coverage",
+      "scope": "Previously inspected validation · 99 answers each",
+      "rows": {
+        "all": [
+          {
+            "name": "Exact consensus",
+            "n": 180,
+            "answers": 99,
+            "bad": 28,
+            "good": 71,
+            "coverage": 0.55,
+            "risk": 0.2828282828282828,
+            "bytes": null,
+            "mae": {
+              "count": 310.2994791666667,
+              "sum": 9307685.179008152,
+              "mean": 170737.40149181322
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 35,
+                "serious": 13
+              },
+              "support_100+": {
+                "total": 61,
+                "answered": 27,
+                "serious": 9
+              },
+              "count": {
+                "total": 60,
+                "answered": 45,
+                "serious": 12
+              },
+              "support_10-99": {
+                "total": 11,
+                "answered": 6,
+                "serious": 6
+              },
+              "support_0": {
+                "total": 83,
+                "answered": 55,
+                "serious": 2
+              },
+              "support_1-9": {
+                "total": 25,
+                "answered": 11,
+                "serious": 11
+              },
+              "sum": {
+                "total": 60,
+                "answered": 46,
+                "serious": 12
+              },
+              "mean": {
+                "total": 60,
+                "answered": 8,
+                "serious": 4
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 33,
+                "serious": 11
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 31,
+                "serious": 4
+              }
+            }
+          },
+          {
+            "name": "Learned per aggregate",
+            "n": 180,
+            "answers": 99,
+            "bad": 25,
+            "good": 74,
+            "coverage": 0.55,
+            "risk": 0.25252525252525254,
+            "bytes": null,
+            "mae": {
+              "count": 215.50538194444445,
+              "sum": 6403476.316066576,
+              "mean": 514700.38664087007
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 29,
+                "serious": 8
+              },
+              "support_100+": {
+                "total": 61,
+                "answered": 27,
+                "serious": 6
+              },
+              "count": {
+                "total": 60,
+                "answered": 45,
+                "serious": 11
+              },
+              "support_10-99": {
+                "total": 11,
+                "answered": 7,
+                "serious": 7
+              },
+              "support_0": {
+                "total": 83,
+                "answered": 54,
+                "serious": 1
+              },
+              "support_1-9": {
+                "total": 25,
+                "answered": 11,
+                "serious": 11
+              },
+              "sum": {
+                "total": 60,
+                "answered": 46,
+                "serious": 10
+              },
+              "mean": {
+                "total": 60,
+                "answered": 8,
+                "serious": 4
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 35,
+                "serious": 12
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 35,
+                "serious": 5
+              }
+            }
+          },
+          {
+            "name": "Pooled score",
+            "n": 180,
+            "answers": 99,
+            "bad": 25,
+            "good": 74,
+            "coverage": 0.55,
+            "risk": 0.25252525252525254,
+            "bytes": null,
+            "mae": {
+              "count": 204.62239583333334,
+              "sum": 9328244.514775814,
+              "mean": 159399.30515475394
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 33,
+                "serious": 11
+              },
+              "support_100+": {
+                "total": 61,
+                "answered": 28,
+                "serious": 7
+              },
+              "count": {
+                "total": 60,
+                "answered": 45,
+                "serious": 11
+              },
+              "support_10-99": {
+                "total": 11,
+                "answered": 6,
+                "serious": 6
+              },
+              "support_0": {
+                "total": 83,
+                "answered": 54,
+                "serious": 1
+              },
+              "support_1-9": {
+                "total": 25,
+                "answered": 11,
+                "serious": 11
+              },
+              "sum": {
+                "total": 60,
+                "answered": 46,
+                "serious": 11
+              },
+              "mean": {
+                "total": 60,
+                "answered": 8,
+                "serious": 3
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 33,
+                "serious": 11
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 33,
+                "serious": 3
+              }
+            }
+          }
+        ],
+        "count": [
+          {
+            "name": "Exact consensus",
+            "n": 60,
+            "answers": 45,
+            "bad": 12,
+            "good": 33,
+            "coverage": 0.75,
+            "risk": 0.26666666666666666,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Learned per aggregate",
+            "n": 60,
+            "answers": 45,
+            "bad": 11,
+            "good": 34,
+            "coverage": 0.75,
+            "risk": 0.24444444444444444,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Pooled score",
+            "n": 60,
+            "answers": 45,
+            "bad": 11,
+            "good": 34,
+            "coverage": 0.75,
+            "risk": 0.24444444444444444,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "sum": [
+          {
+            "name": "Exact consensus",
+            "n": 60,
+            "answers": 46,
+            "bad": 12,
+            "good": 34,
+            "coverage": 0.7666666666666667,
+            "risk": 0.2608695652173913,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Learned per aggregate",
+            "n": 60,
+            "answers": 46,
+            "bad": 10,
+            "good": 36,
+            "coverage": 0.7666666666666667,
+            "risk": 0.21739130434782608,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Pooled score",
+            "n": 60,
+            "answers": 46,
+            "bad": 11,
+            "good": 35,
+            "coverage": 0.7666666666666667,
+            "risk": 0.2391304347826087,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "mean": [
+          {
+            "name": "Exact consensus",
+            "n": 60,
+            "answers": 8,
+            "bad": 4,
+            "good": 4,
+            "coverage": 0.13333333333333333,
+            "risk": 0.5,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Learned per aggregate",
+            "n": 60,
+            "answers": 8,
+            "bad": 4,
+            "good": 4,
+            "coverage": 0.13333333333333333,
+            "risk": 0.5,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Pooled score",
+            "n": 60,
+            "answers": 8,
+            "bad": 3,
+            "good": 5,
+            "coverage": 0.13333333333333333,
+            "risk": 0.375,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ]
+      },
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/RELIABILITY_SCORE_RESULTS.md",
+      "note": "Matched answer counts and aggregate composition; selected queries can differ. MEAN native error did not improve.",
+      "takeaway": "The learned ranking makes 25 serious errors versus 28 at the same 99-answer quota. This is development evidence.",
+      "kind": "real"
+    },
+    {
+      "id": "s04family",
+      "title": "04 · Frozen rule on new field families",
+      "scope": "Same archive/model · 180 new query definitions",
+      "rows": {
+        "all": [
+          {
+            "name": "Consensus",
+            "n": 180,
+            "answers": 104,
+            "bad": 22,
+            "good": 82,
+            "coverage": 0.5777777777777777,
+            "risk": 0.21153846153846154,
+            "bytes": null,
+            "mae": {
+              "count": 1188.5161637931035,
+              "sum": 8472437.204861112,
+              "mean": null
+            },
+            "strata": {
+              "arity2": {
+                "total": 60,
+                "answered": 35,
+                "serious": 5
+              },
+              "support_0": {
+                "total": 96,
+                "answered": 63,
+                "serious": 1
+              },
+              "count": {
+                "total": 60,
+                "answered": 58,
+                "serious": 11
+              },
+              "sum": {
+                "total": 60,
+                "answered": 45,
+                "serious": 10
+              },
+              "mean": {
+                "total": 60,
+                "answered": 1,
+                "serious": 1
+              },
+              "support_1-9": {
+                "total": 9,
+                "answered": 6,
+                "serious": 6
+              },
+              "support_100+": {
+                "total": 69,
+                "answered": 31,
+                "serious": 11
+              },
+              "arity3": {
+                "total": 120,
+                "answered": 69,
+                "serious": 17
+              },
+              "support_10-99": {
+                "total": 6,
+                "answered": 4,
+                "serious": 4
+              }
+            }
+          },
+          {
+            "name": "Frozen reliability score",
+            "n": 180,
+            "answers": 116,
+            "bad": 22,
+            "good": 94,
+            "coverage": 0.6444444444444445,
+            "risk": 0.1896551724137931,
+            "bytes": null,
+            "mae": {
+              "count": 956.1630497685185,
+              "sum": 6357713.017400568,
+              "mean": 171512.1843861081
+            },
+            "strata": {
+              "arity2": {
+                "total": 60,
+                "answered": 42,
+                "serious": 8
+              },
+              "support_0": {
+                "total": 96,
+                "answered": 63,
+                "serious": 1
+              },
+              "count": {
+                "total": 60,
+                "answered": 54,
+                "serious": 7
+              },
+              "sum": {
+                "total": 60,
+                "answered": 44,
+                "serious": 8
+              },
+              "mean": {
+                "total": 60,
+                "answered": 18,
+                "serious": 7
+              },
+              "support_1-9": {
+                "total": 9,
+                "answered": 6,
+                "serious": 6
+              },
+              "support_100+": {
+                "total": 69,
+                "answered": 42,
+                "serious": 10
+              },
+              "arity3": {
+                "total": 120,
+                "answered": 74,
+                "serious": 14
+              },
+              "support_10-99": {
+                "total": 6,
+                "answered": 5,
+                "serious": 5
+              }
+            }
+          }
+        ],
+        "count": [
+          {
+            "name": "Consensus",
+            "n": 60,
+            "answers": 58,
+            "bad": 11,
+            "good": 47,
+            "coverage": 0.9666666666666667,
+            "risk": 0.1896551724137931,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Frozen reliability score",
+            "n": 60,
+            "answers": 54,
+            "bad": 7,
+            "good": 47,
+            "coverage": 0.9,
+            "risk": 0.12962962962962962,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "sum": [
+          {
+            "name": "Consensus",
+            "n": 60,
+            "answers": 45,
+            "bad": 10,
+            "good": 35,
+            "coverage": 0.75,
+            "risk": 0.2222222222222222,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Frozen reliability score",
+            "n": 60,
+            "answers": 44,
+            "bad": 8,
+            "good": 36,
+            "coverage": 0.7333333333333333,
+            "risk": 0.18181818181818182,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "mean": [
+          {
+            "name": "Consensus",
+            "n": 60,
+            "answers": 1,
+            "bad": 1,
+            "good": 0,
+            "coverage": 0.016666666666666666,
+            "risk": 1.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Frozen reliability score",
+            "n": 60,
+            "answers": 18,
+            "bad": 7,
+            "good": 11,
+            "coverage": 0.3,
+            "risk": 0.3888888888888889,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ]
+      },
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/04_reliability_scores/family_transfer.md",
+      "note": "New predicate families, not independent records. Candidate MEAN still has 7 serious errors among 18 answers.",
+      "takeaway": "The frozen score supplies 12 more within-tolerance answers, with the same 22 serious errors.",
+      "kind": "real"
+    },
+    {
+      "id": "s05",
+      "title": "05 · Added value features",
+      "scope": "Same training/reference archive · 180 fresh queries",
+      "rows": {
+        "all": [
+          {
+            "name": "Frozen learned baseline",
+            "n": 180,
+            "answers": 91,
+            "bad": 20,
+            "good": 71,
+            "coverage": 0.5055555555555555,
+            "risk": 0.21978021978021978,
+            "bytes": null,
+            "mae": {
+              "count": 470.49765625,
+              "sum": 1054934.436607143,
+              "mean": 225322.08877405847
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 23,
+                "serious": 8
+              },
+              "support_100+": {
+                "total": 61,
+                "answered": 32,
+                "serious": 10
+              },
+              "count": {
+                "total": 60,
+                "answered": 40,
+                "serious": 2
+              },
+              "support_0": {
+                "total": 87,
+                "answered": 49,
+                "serious": 0
+              },
+              "support_1-9": {
+                "total": 24,
+                "answered": 8,
+                "serious": 8
+              },
+              "sum": {
+                "total": 60,
+                "answered": 35,
+                "serious": 6
+              },
+              "support_10-99": {
+                "total": 8,
+                "answered": 2,
+                "serious": 2
+              },
+              "mean": {
+                "total": 60,
+                "answered": 16,
+                "serious": 12
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 30,
+                "serious": 7
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 38,
+                "serious": 5
+              }
+            }
+          },
+          {
+            "name": "Selected value features",
+            "n": 180,
+            "answers": 91,
+            "bad": 20,
+            "good": 71,
+            "coverage": 0.5055555555555555,
+            "risk": 0.21978021978021978,
+            "bytes": null,
+            "mae": {
+              "count": 470.49765625,
+              "sum": 1054934.436607143,
+              "mean": 225322.08877405847
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 23,
+                "serious": 8
+              },
+              "support_100+": {
+                "total": 61,
+                "answered": 32,
+                "serious": 10
+              },
+              "count": {
+                "total": 60,
+                "answered": 40,
+                "serious": 2
+              },
+              "support_0": {
+                "total": 87,
+                "answered": 49,
+                "serious": 0
+              },
+              "support_1-9": {
+                "total": 24,
+                "answered": 8,
+                "serious": 8
+              },
+              "sum": {
+                "total": 60,
+                "answered": 35,
+                "serious": 6
+              },
+              "support_10-99": {
+                "total": 8,
+                "answered": 2,
+                "serious": 2
+              },
+              "mean": {
+                "total": 60,
+                "answered": 16,
+                "serious": 12
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 30,
+                "serious": 7
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 38,
+                "serious": 5
+              }
+            }
+          },
+          {
+            "name": "Unchanged consensus",
+            "n": 180,
+            "answers": 97,
+            "bad": 12,
+            "good": 85,
+            "coverage": 0.5388888888888889,
+            "risk": 0.12371134020618557,
+            "bytes": null,
+            "mae": {
+              "count": 466.32984375,
+              "sum": 5497479.629573171,
+              "mean": 214281.36716244282
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 32,
+                "serious": 3
+              },
+              "support_100+": {
+                "total": 61,
+                "answered": 32,
+                "serious": 5
+              },
+              "count": {
+                "total": 60,
+                "answered": 50,
+                "serious": 3
+              },
+              "support_0": {
+                "total": 87,
+                "answered": 58,
+                "serious": 0
+              },
+              "support_1-9": {
+                "total": 24,
+                "answered": 6,
+                "serious": 6
+              },
+              "sum": {
+                "total": 60,
+                "answered": 41,
+                "serious": 6
+              },
+              "support_10-99": {
+                "total": 8,
+                "answered": 1,
+                "serious": 1
+              },
+              "mean": {
+                "total": 60,
+                "answered": 6,
+                "serious": 3
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 30,
+                "serious": 6
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 35,
+                "serious": 3
+              }
+            }
+          }
+        ],
+        "count": [
+          {
+            "name": "Frozen learned baseline",
+            "n": 60,
+            "answers": 40,
+            "bad": 2,
+            "good": 38,
+            "coverage": 0.6666666666666666,
+            "risk": 0.05,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Selected value features",
+            "n": 60,
+            "answers": 40,
+            "bad": 2,
+            "good": 38,
+            "coverage": 0.6666666666666666,
+            "risk": 0.05,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Unchanged consensus",
+            "n": 60,
+            "answers": 50,
+            "bad": 3,
+            "good": 47,
+            "coverage": 0.8333333333333334,
+            "risk": 0.06,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "sum": [
+          {
+            "name": "Frozen learned baseline",
+            "n": 60,
+            "answers": 35,
+            "bad": 6,
+            "good": 29,
+            "coverage": 0.5833333333333334,
+            "risk": 0.17142857142857143,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Selected value features",
+            "n": 60,
+            "answers": 35,
+            "bad": 6,
+            "good": 29,
+            "coverage": 0.5833333333333334,
+            "risk": 0.17142857142857143,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Unchanged consensus",
+            "n": 60,
+            "answers": 41,
+            "bad": 6,
+            "good": 35,
+            "coverage": 0.6833333333333333,
+            "risk": 0.14634146341463414,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "mean": [
+          {
+            "name": "Frozen learned baseline",
+            "n": 60,
+            "answers": 16,
+            "bad": 12,
+            "good": 4,
+            "coverage": 0.26666666666666666,
+            "risk": 0.75,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Selected value features",
+            "n": 60,
+            "answers": 16,
+            "bad": 12,
+            "good": 4,
+            "coverage": 0.26666666666666666,
+            "risk": 0.75,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Unchanged consensus",
+            "n": 60,
+            "answers": 6,
+            "bad": 3,
+            "good": 3,
+            "coverage": 0.1,
+            "risk": 0.5,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ]
+      },
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/05_value_features/README.md",
+      "note": "Feature selection had no MEAN rejection headroom: 30 defined estimates and a quota of 30.",
+      "takeaway": "Added features did not change the 91 answers or 20 errors. Consensus performs better overall on this workload.",
+      "kind": "real"
+    },
+    {
+      "id": "s06",
+      "title": "06 · Repaired MEAN ranking",
+      "scope": "180 fresh MEAN questions · matched 53-answer quota",
+      "rows": {
+        "all": [
+          {
+            "name": "Original-feature control",
+            "n": 180,
+            "answers": 53,
+            "bad": 3,
+            "good": 50,
+            "coverage": 0.29444444444444445,
+            "risk": 0.05660377358490566,
+            "bytes": null,
+            "mae": {
+              "count": null,
+              "sum": null,
+              "mean": 139541.60797900902
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 31,
+                "serious": 1
+              },
+              "support_100+": {
+                "total": 99,
+                "answered": 50,
+                "serious": 2
+              },
+              "mean": {
+                "total": 180,
+                "answered": 53,
+                "serious": 3
+              },
+              "support_0": {
+                "total": 58,
+                "answered": 1,
+                "serious": 1
+              },
+              "support_10-99": {
+                "total": 10,
+                "answered": 2,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 13,
+                "serious": 1
+              },
+              "support_1-9": {
+                "total": 13,
+                "answered": 0,
+                "serious": 0
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 9,
+                "serious": 1
+              }
+            }
+          },
+          {
+            "name": "Selected combined features",
+            "n": 180,
+            "answers": 53,
+            "bad": 2,
+            "good": 51,
+            "coverage": 0.29444444444444445,
+            "risk": 0.03773584905660377,
+            "bytes": null,
+            "mae": {
+              "count": null,
+              "sum": null,
+              "mean": 132090.9678783322
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 31,
+                "serious": 0
+              },
+              "support_100+": {
+                "total": 99,
+                "answered": 50,
+                "serious": 1
+              },
+              "mean": {
+                "total": 180,
+                "answered": 53,
+                "serious": 2
+              },
+              "support_0": {
+                "total": 58,
+                "answered": 1,
+                "serious": 1
+              },
+              "support_10-99": {
+                "total": 10,
+                "answered": 2,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 12,
+                "serious": 1
+              },
+              "support_1-9": {
+                "total": 13,
+                "answered": 0,
+                "serious": 0
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 10,
+                "serious": 1
+              }
+            }
+          }
+        ],
+        "mean": [
+          {
+            "name": "Original-feature control",
+            "n": 180,
+            "answers": 53,
+            "bad": 3,
+            "good": 50,
+            "coverage": 0.29444444444444445,
+            "risk": 0.05660377358490566,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Selected combined features",
+            "n": 180,
+            "answers": 53,
+            "bad": 2,
+            "good": 51,
+            "coverage": 0.29444444444444445,
+            "risk": 0.03773584905660377,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ]
+      },
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/06_mean_calibration/README.md",
+      "note": "There are 105 defined synthetic estimates. Fixed per-query cutoffs still answer only 17/180 with one error each.",
+      "takeaway": "An informative calibration quota yields a small matched gain: two serious errors versus three, without solving excessive abstention.",
+      "kind": "real"
+    },
+    {
+      "id": "s07",
+      "title": "07 · Separate cutoff calibration",
+      "scope": "Same archive/model · 180 reserved test queries",
+      "rows": {
+        "all": [
+          {
+            "name": "Answer all defined",
+            "n": 180,
+            "answers": 79,
+            "bad": 18,
+            "good": 61,
+            "coverage": 0.4388888888888889,
+            "risk": 0.22784810126582278,
+            "bytes": null,
+            "mae": {
+              "count": null,
+              "sum": null,
+              "mean": 299213.7854180751
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 39,
+                "serious": 4
+              },
+              "support_100+": {
+                "total": 78,
+                "answered": 78,
+                "serious": 18
+              },
+              "mean": {
+                "total": 180,
+                "answered": 79,
+                "serious": 18
+              },
+              "support_1-9": {
+                "total": 17,
+                "answered": 1,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 82,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_10-99": {
+                "total": 3,
+                "answered": 0,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 23,
+                "serious": 7
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 17,
+                "serious": 7
+              }
+            }
+          },
+          {
+            "name": "Original cutoff",
+            "n": 180,
+            "answers": 17,
+            "bad": 0,
+            "good": 17,
+            "coverage": 0.09444444444444444,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {
+              "count": null,
+              "sum": null,
+              "mean": 221497.3986728422
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 8,
+                "serious": 0
+              },
+              "support_100+": {
+                "total": 78,
+                "answered": 17,
+                "serious": 0
+              },
+              "mean": {
+                "total": 180,
+                "answered": 17,
+                "serious": 0
+              },
+              "support_1-9": {
+                "total": 17,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 82,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_10-99": {
+                "total": 3,
+                "answered": 0,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 5,
+                "serious": 0
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 4,
+                "serious": 0
+              }
+            }
+          },
+          {
+            "name": "Separately calibrated cutoff",
+            "n": 180,
+            "answers": 54,
+            "bad": 0,
+            "good": 54,
+            "coverage": 0.3,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {
+              "count": null,
+              "sum": null,
+              "mean": 123176.85566752059
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 35,
+                "serious": 0
+              },
+              "support_100+": {
+                "total": 78,
+                "answered": 54,
+                "serious": 0
+              },
+              "mean": {
+                "total": 180,
+                "answered": 54,
+                "serious": 0
+              },
+              "support_1-9": {
+                "total": 17,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 82,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_10-99": {
+                "total": 3,
+                "answered": 0,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 13,
+                "serious": 0
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 6,
+                "serious": 0
+              }
+            }
+          },
+          {
+            "name": "Consensus context",
+            "n": 180,
+            "answers": 20,
+            "bad": 0,
+            "good": 20,
+            "coverage": 0.1111111111111111,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {
+              "count": null,
+              "sum": null,
+              "mean": 193570.54471911743
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 9,
+                "serious": 0
+              },
+              "support_100+": {
+                "total": 78,
+                "answered": 20,
+                "serious": 0
+              },
+              "mean": {
+                "total": 180,
+                "answered": 20,
+                "serious": 0
+              },
+              "support_1-9": {
+                "total": 17,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 82,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_10-99": {
+                "total": 3,
+                "answered": 0,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 5,
+                "serious": 0
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 6,
+                "serious": 0
+              }
+            }
+          }
+        ],
+        "mean": [
+          {
+            "name": "Answer all defined",
+            "n": 180,
+            "answers": 79,
+            "bad": 18,
+            "good": 61,
+            "coverage": 0.4388888888888889,
+            "risk": 0.22784810126582278,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Original cutoff",
+            "n": 180,
+            "answers": 17,
+            "bad": 0,
+            "good": 17,
+            "coverage": 0.09444444444444444,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Separately calibrated cutoff",
+            "n": 180,
+            "answers": 54,
+            "bad": 0,
+            "good": 54,
+            "coverage": 0.3,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Consensus context",
+            "n": 180,
+            "answers": 20,
+            "bad": 0,
+            "good": 20,
+            "coverage": 0.1111111111111111,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ]
+      },
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/07_mean_cutoff_transfer/README.md",
+      "note": "79/180 synthetic estimates are defined. Model, rankings and point estimates are unchanged; the cutoff changes which questions are answered.",
+      "takeaway": "The new cutoff keeps all 17 old answers and adds 37 within-tolerance answers, with zero observed serious errors.",
+      "kind": "real"
+    },
+    {
+      "id": "s10",
+      "title": "10 · Fixed decisions on nontraining source rows",
+      "scope": "Different 20k source sample · same 180 cached decisions",
+      "rows": {
+        "all": [
+          {
+            "name": "Answer all defined",
+            "n": 180,
+            "answers": 79,
+            "bad": 17,
+            "good": 62,
+            "coverage": 0.4388888888888889,
+            "risk": 0.21518987341772153,
+            "bytes": null,
+            "mae": {
+              "count": null,
+              "sum": null,
+              "mean": 298822.78937011416
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 39,
+                "serious": 4
+              },
+              "support_100+": {
+                "total": 78,
+                "answered": 78,
+                "serious": 17
+              },
+              "mean": {
+                "total": 180,
+                "answered": 79,
+                "serious": 17
+              },
+              "support_0": {
+                "total": 86,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_10-99": {
+                "total": 3,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_1-9": {
+                "total": 13,
+                "answered": 1,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 23,
+                "serious": 6
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 17,
+                "serious": 7
+              }
+            }
+          },
+          {
+            "name": "Original cutoff",
+            "n": 180,
+            "answers": 17,
+            "bad": 0,
+            "good": 17,
+            "coverage": 0.09444444444444444,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {
+              "count": null,
+              "sum": null,
+              "mean": 221497.5388680608
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 8,
+                "serious": 0
+              },
+              "support_100+": {
+                "total": 78,
+                "answered": 17,
+                "serious": 0
+              },
+              "mean": {
+                "total": 180,
+                "answered": 17,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 86,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_10-99": {
+                "total": 3,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_1-9": {
+                "total": 13,
+                "answered": 0,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 5,
+                "serious": 0
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 4,
+                "serious": 0
+              }
+            }
+          },
+          {
+            "name": "Latest cutoff",
+            "n": 180,
+            "answers": 54,
+            "bad": 0,
+            "good": 54,
+            "coverage": 0.3,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {
+              "count": null,
+              "sum": null,
+              "mean": 116588.47950145173
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 35,
+                "serious": 0
+              },
+              "support_100+": {
+                "total": 78,
+                "answered": 54,
+                "serious": 0
+              },
+              "mean": {
+                "total": 180,
+                "answered": 54,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 86,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_10-99": {
+                "total": 3,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_1-9": {
+                "total": 13,
+                "answered": 0,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 13,
+                "serious": 0
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 6,
+                "serious": 0
+              }
+            }
+          },
+          {
+            "name": "Consensus context",
+            "n": 180,
+            "answers": 20,
+            "bad": 0,
+            "good": 20,
+            "coverage": 0.1111111111111111,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {
+              "count": null,
+              "sum": null,
+              "mean": 194736.9590467803
+            },
+            "strata": {
+              "arity1": {
+                "total": 60,
+                "answered": 9,
+                "serious": 0
+              },
+              "support_100+": {
+                "total": 78,
+                "answered": 20,
+                "serious": 0
+              },
+              "mean": {
+                "total": 180,
+                "answered": 20,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 86,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_10-99": {
+                "total": 3,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_1-9": {
+                "total": 13,
+                "answered": 0,
+                "serious": 0
+              },
+              "arity2": {
+                "total": 60,
+                "answered": 5,
+                "serious": 0
+              },
+              "arity3": {
+                "total": 60,
+                "answered": 6,
+                "serious": 0
+              }
+            }
+          }
+        ],
+        "mean": [
+          {
+            "name": "Answer all defined",
+            "n": 180,
+            "answers": 79,
+            "bad": 17,
+            "good": 62,
+            "coverage": 0.4388888888888889,
+            "risk": 0.21518987341772153,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Original cutoff",
+            "n": 180,
+            "answers": 17,
+            "bad": 0,
+            "good": 17,
+            "coverage": 0.09444444444444444,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Latest cutoff",
+            "n": 180,
+            "answers": 54,
+            "bad": 0,
+            "good": 54,
+            "coverage": 0.3,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Consensus context",
+            "n": 180,
+            "answers": 20,
+            "bad": 0,
+            "good": 20,
+            "coverage": 0.1111111111111111,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          }
+        ]
+      },
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/10_record_transfer/README.md",
+      "note": "No new inference or cutoff fit. Source positions are disjoint, but 363 rows share modeled eight-field tuples with training.",
+      "takeaway": "The fixed 54-answer policy has zero observed serious errors on the new reference sample. This is same-source transfer, not a new network.",
+      "kind": "real"
+    },
+    {
+      "id": "s11",
+      "title": "11 · Alternative generator and retained evidence",
+      "scope": "Same inspected archive · 360 fresh queries",
+      "rows": {
+        "all": [
+          {
+            "name": "PrvTel, all defined",
+            "n": 360,
+            "answers": 304,
+            "bad": 134,
+            "good": 170,
+            "coverage": 0.8444444444444444,
+            "risk": 0.4407894736842105,
+            "bytes": 43056702,
+            "mae": {
+              "count": 1316.6134114583333,
+              "sum": 12998690.95859375,
+              "mean": 199250.39721217693
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 120,
+                "serious": 35
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 102,
+                "serious": 42
+              },
+              "truth_nonzero": {
+                "total": 224,
+                "answered": 215,
+                "serious": 133
+              },
+              "support_100_plus": {
+                "total": 194,
+                "answered": 185,
+                "serious": 102
+              },
+              "support_1_9": {
+                "total": 25,
+                "answered": 17,
+                "serious": 17
+              },
+              "truth_zero": {
+                "total": 100,
+                "answered": 88,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 122,
+                "answered": 87,
+                "serious": 1
+              },
+              "support_10_99": {
+                "total": 19,
+                "answered": 15,
+                "serious": 14
+              },
+              "sum": {
+                "total": 120,
+                "answered": 120,
+                "serious": 63
+              },
+              "mean": {
+                "total": 120,
+                "answered": 64,
+                "serious": 36
+              },
+              "truth_undefined": {
+                "total": 36,
+                "answered": 1,
+                "serious": 1
+              },
+              "partial": {
+                "total": 120,
+                "answered": 101,
+                "serious": 57
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 101,
+                "serious": 35
+              }
+            }
+          },
+          {
+            "name": "PrvTel + learned gate",
+            "n": 360,
+            "answers": 191,
+            "bad": 42,
+            "good": 149,
+            "coverage": 0.5305555555555556,
+            "risk": 0.2198952879581152,
+            "bytes": 44236505,
+            "mae": {
+              "count": 1219.3636225728155,
+              "sum": 7997066.1296875,
+              "mean": 106218.964916412
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 103,
+                "serious": 22
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 72,
+                "serious": 13
+              },
+              "truth_nonzero": {
+                "total": 224,
+                "answered": 106,
+                "serious": 42
+              },
+              "support_100_plus": {
+                "total": 194,
+                "answered": 81,
+                "serious": 16
+              },
+              "support_1_9": {
+                "total": 25,
+                "answered": 16,
+                "serious": 16
+              },
+              "truth_zero": {
+                "total": 100,
+                "answered": 85,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 122,
+                "answered": 83,
+                "serious": 0
+              },
+              "support_10_99": {
+                "total": 19,
+                "answered": 11,
+                "serious": 10
+              },
+              "sum": {
+                "total": 120,
+                "answered": 70,
+                "serious": 20
+              },
+              "mean": {
+                "total": 120,
+                "answered": 18,
+                "serious": 0
+              },
+              "truth_undefined": {
+                "total": 36,
+                "answered": 0,
+                "serious": 0
+              },
+              "partial": {
+                "total": 120,
+                "answered": 47,
+                "serious": 16
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 72,
+                "serious": 13
+              }
+            }
+          },
+          {
+            "name": "Tree, all defined",
+            "n": 360,
+            "answers": 334,
+            "bad": 84,
+            "good": 250,
+            "coverage": 0.9277777777777778,
+            "risk": 0.25149700598802394,
+            "bytes": 237205,
+            "mae": {
+              "count": 188.05618489583333,
+              "sum": 5428026.324674479,
+              "mean": 183248.08862818684
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 120,
+                "serious": 24
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 110,
+                "serious": 25
+              },
+              "truth_nonzero": {
+                "total": 224,
+                "answered": 224,
+                "serious": 49
+              },
+              "support_100_plus": {
+                "total": 194,
+                "answered": 194,
+                "serious": 26
+              },
+              "support_1_9": {
+                "total": 25,
+                "answered": 25,
+                "serious": 23
+              },
+              "truth_zero": {
+                "total": 100,
+                "answered": 100,
+                "serious": 25
+              },
+              "support_0": {
+                "total": 122,
+                "answered": 96,
+                "serious": 27
+              },
+              "support_10_99": {
+                "total": 19,
+                "answered": 19,
+                "serious": 8
+              },
+              "sum": {
+                "total": 120,
+                "answered": 120,
+                "serious": 31
+              },
+              "mean": {
+                "total": 120,
+                "answered": 94,
+                "serious": 29
+              },
+              "truth_undefined": {
+                "total": 36,
+                "answered": 10,
+                "serious": 10
+              },
+              "partial": {
+                "total": 120,
+                "answered": 115,
+                "serious": 42
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 109,
+                "serious": 17
+              }
+            }
+          },
+          {
+            "name": "Tree + simple gate",
+            "n": 360,
+            "answers": 141,
+            "bad": 5,
+            "good": 136,
+            "coverage": 0.39166666666666666,
+            "risk": 0.03546099290780142,
+            "bytes": 237205,
+            "mae": {
+              "count": 255.86332831325302,
+              "sum": 63704.825237771736,
+              "mean": 4.618100288117097
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 83,
+                "serious": 2
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 50,
+                "serious": 3
+              },
+              "truth_nonzero": {
+                "total": 224,
+                "answered": 62,
+                "serious": 1
+              },
+              "support_100_plus": {
+                "total": 194,
+                "answered": 63,
+                "serious": 1
+              },
+              "support_1_9": {
+                "total": 25,
+                "answered": 0,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 100,
+                "answered": 76,
+                "serious": 1
+              },
+              "support_0": {
+                "total": 122,
+                "answered": 73,
+                "serious": 4
+              },
+              "support_10_99": {
+                "total": 19,
+                "answered": 5,
+                "serious": 0
+              },
+              "sum": {
+                "total": 120,
+                "answered": 46,
+                "serious": 0
+              },
+              "mean": {
+                "total": 120,
+                "answered": 12,
+                "serious": 3
+              },
+              "truth_undefined": {
+                "total": 36,
+                "answered": 3,
+                "serious": 3
+              },
+              "partial": {
+                "total": 120,
+                "answered": 34,
+                "serious": 1
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 57,
+                "serious": 1
+              }
+            }
+          },
+          {
+            "name": "Tree + learned gate",
+            "n": 360,
+            "answers": 137,
+            "bad": 7,
+            "good": 130,
+            "coverage": 0.38055555555555554,
+            "risk": 0.051094890510948905,
+            "bytes": 1417008,
+            "mae": {
+              "count": 251.70703125,
+              "sum": 66610.8736328125,
+              "mean": 24211.726997138445
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 82,
+                "serious": 1
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 47,
+                "serious": 3
+              },
+              "truth_nonzero": {
+                "total": 224,
+                "answered": 57,
+                "serious": 2
+              },
+              "support_100_plus": {
+                "total": 194,
+                "answered": 59,
+                "serious": 2
+              },
+              "support_1_9": {
+                "total": 25,
+                "answered": 0,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 100,
+                "answered": 75,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 122,
+                "answered": 74,
+                "serious": 5
+              },
+              "support_10_99": {
+                "total": 19,
+                "answered": 4,
+                "serious": 0
+              },
+              "sum": {
+                "total": 120,
+                "answered": 40,
+                "serious": 0
+              },
+              "mean": {
+                "total": 120,
+                "answered": 15,
+                "serious": 6
+              },
+              "truth_undefined": {
+                "total": 36,
+                "answered": 5,
+                "serious": 5
+              },
+              "partial": {
+                "total": 120,
+                "answered": 35,
+                "serious": 4
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 55,
+                "serious": 0
+              }
+            }
+          },
+          {
+            "name": "Tree + learned + evidence",
+            "n": 360,
+            "answers": 202,
+            "bad": 2,
+            "good": 200,
+            "coverage": 0.5611111111111111,
+            "risk": 0.009900990099009901,
+            "bytes": 1556417,
+            "mae": {
+              "count": 210.3492268041237,
+              "sum": 38063.35636160714,
+              "mean": 6917.636284896698
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 97,
+                "serious": 1
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 107,
+                "serious": 0
+              },
+              "truth_nonzero": {
+                "total": 224,
+                "answered": 116,
+                "serious": 2
+              },
+              "support_100_plus": {
+                "total": 194,
+                "answered": 105,
+                "serious": 2
+              },
+              "support_1_9": {
+                "total": 25,
+                "answered": 9,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 100,
+                "answered": 86,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 122,
+                "answered": 78,
+                "serious": 0
+              },
+              "support_10_99": {
+                "total": 19,
+                "answered": 10,
+                "serious": 0
+              },
+              "sum": {
+                "total": 120,
+                "answered": 70,
+                "serious": 0
+              },
+              "mean": {
+                "total": 120,
+                "answered": 35,
+                "serious": 1
+              },
+              "truth_undefined": {
+                "total": 36,
+                "answered": 0,
+                "serious": 0
+              },
+              "partial": {
+                "total": 120,
+                "answered": 40,
+                "serious": 2
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 55,
+                "serious": 0
+              }
+            }
+          },
+          {
+            "name": "Summary alone",
+            "n": 360,
+            "answers": 132,
+            "bad": 0,
+            "good": 132,
+            "coverage": 0.36666666666666664,
+            "risk": 0.0,
+            "bytes": 337747,
+            "mae": {
+              "count": 0,
+              "sum": 0,
+              "mean": 0.0
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 52,
+                "serious": 0
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 107,
+                "serious": 0
+              },
+              "truth_nonzero": {
+                "total": 224,
+                "answered": 71,
+                "serious": 0
+              },
+              "support_100_plus": {
+                "total": 194,
+                "answered": 58,
+                "serious": 0
+              },
+              "support_1_9": {
+                "total": 25,
+                "answered": 9,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 100,
+                "answered": 61,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 122,
+                "answered": 57,
+                "serious": 0
+              },
+              "support_10_99": {
+                "total": 19,
+                "answered": 8,
+                "serious": 0
+              },
+              "sum": {
+                "total": 120,
+                "answered": 53,
+                "serious": 0
+              },
+              "mean": {
+                "total": 120,
+                "answered": 27,
+                "serious": 0
+              },
+              "truth_undefined": {
+                "total": 36,
+                "answered": 0,
+                "serious": 0
+              },
+              "partial": {
+                "total": 120,
+                "answered": 13,
+                "serious": 0
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 12,
+                "serious": 0
+              }
+            }
+          }
+        ],
+        "count": [
+          {
+            "name": "PrvTel, all defined",
+            "n": 120,
+            "answers": 120,
+            "bad": 35,
+            "good": 85,
+            "coverage": 1.0,
+            "risk": 0.2916666666666667,
+            "bytes": 43056702,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "PrvTel + learned gate",
+            "n": 120,
+            "answers": 103,
+            "bad": 22,
+            "good": 81,
+            "coverage": 0.8583333333333333,
+            "risk": 0.21359223300970873,
+            "bytes": 44236505,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree, all defined",
+            "n": 120,
+            "answers": 120,
+            "bad": 24,
+            "good": 96,
+            "coverage": 1.0,
+            "risk": 0.2,
+            "bytes": 237205,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + simple gate",
+            "n": 120,
+            "answers": 83,
+            "bad": 2,
+            "good": 81,
+            "coverage": 0.6916666666666667,
+            "risk": 0.024096385542168676,
+            "bytes": 237205,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + learned gate",
+            "n": 120,
+            "answers": 82,
+            "bad": 1,
+            "good": 81,
+            "coverage": 0.6833333333333333,
+            "risk": 0.012195121951219513,
+            "bytes": 1417008,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + learned + evidence",
+            "n": 120,
+            "answers": 97,
+            "bad": 1,
+            "good": 96,
+            "coverage": 0.8083333333333333,
+            "risk": 0.010309278350515464,
+            "bytes": 1556417,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Summary alone",
+            "n": 120,
+            "answers": 52,
+            "bad": 0,
+            "good": 52,
+            "coverage": 0.43333333333333335,
+            "risk": 0.0,
+            "bytes": 337747,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "sum": [
+          {
+            "name": "PrvTel, all defined",
+            "n": 120,
+            "answers": 120,
+            "bad": 63,
+            "good": 57,
+            "coverage": 1.0,
+            "risk": 0.525,
+            "bytes": 43056702,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "PrvTel + learned gate",
+            "n": 120,
+            "answers": 70,
+            "bad": 20,
+            "good": 50,
+            "coverage": 0.5833333333333334,
+            "risk": 0.2857142857142857,
+            "bytes": 44236505,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree, all defined",
+            "n": 120,
+            "answers": 120,
+            "bad": 31,
+            "good": 89,
+            "coverage": 1.0,
+            "risk": 0.25833333333333336,
+            "bytes": 237205,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + simple gate",
+            "n": 120,
+            "answers": 46,
+            "bad": 0,
+            "good": 46,
+            "coverage": 0.38333333333333336,
+            "risk": 0.0,
+            "bytes": 237205,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + learned gate",
+            "n": 120,
+            "answers": 40,
+            "bad": 0,
+            "good": 40,
+            "coverage": 0.3333333333333333,
+            "risk": 0.0,
+            "bytes": 1417008,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + learned + evidence",
+            "n": 120,
+            "answers": 70,
+            "bad": 0,
+            "good": 70,
+            "coverage": 0.5833333333333334,
+            "risk": 0.0,
+            "bytes": 1556417,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Summary alone",
+            "n": 120,
+            "answers": 53,
+            "bad": 0,
+            "good": 53,
+            "coverage": 0.44166666666666665,
+            "risk": 0.0,
+            "bytes": 337747,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "mean": [
+          {
+            "name": "PrvTel, all defined",
+            "n": 120,
+            "answers": 64,
+            "bad": 36,
+            "good": 28,
+            "coverage": 0.5333333333333333,
+            "risk": 0.5625,
+            "bytes": 43056702,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "PrvTel + learned gate",
+            "n": 120,
+            "answers": 18,
+            "bad": 0,
+            "good": 18,
+            "coverage": 0.15,
+            "risk": 0.0,
+            "bytes": 44236505,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree, all defined",
+            "n": 120,
+            "answers": 94,
+            "bad": 29,
+            "good": 65,
+            "coverage": 0.7833333333333333,
+            "risk": 0.30851063829787234,
+            "bytes": 237205,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + simple gate",
+            "n": 120,
+            "answers": 12,
+            "bad": 3,
+            "good": 9,
+            "coverage": 0.1,
+            "risk": 0.25,
+            "bytes": 237205,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + learned gate",
+            "n": 120,
+            "answers": 15,
+            "bad": 6,
+            "good": 9,
+            "coverage": 0.125,
+            "risk": 0.4,
+            "bytes": 1417008,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + learned + evidence",
+            "n": 120,
+            "answers": 35,
+            "bad": 1,
+            "good": 34,
+            "coverage": 0.2916666666666667,
+            "risk": 0.02857142857142857,
+            "bytes": 1556417,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Summary alone",
+            "n": 120,
+            "answers": 27,
+            "bad": 0,
+            "good": 27,
+            "coverage": 0.225,
+            "risk": 0.0,
+            "bytes": 337747,
+            "mae": {},
+            "strata": {}
+          }
+        ]
+      },
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/11_generator_and_evidence/README.md",
+      "note": "One third of the workload aligns with the fixed summary; tree thresholds align with its bins. The simple-gate/evidence combination was not tested until study 12.",
+      "takeaway": "A simple tree gate beats the frozen learned gate here. Retained evidence adds useful coverage, but a hybrid is not a universal winner.",
+      "kind": "real"
+    },
+    {
+      "id": "s12",
+      "title": "12 · Simple versus learned fallback",
+      "scope": "Same inspected archive · 360 new queries",
+      "rows": {
+        "all": [
+          {
+            "name": "Tree, all defined",
+            "n": 360,
+            "answers": 335,
+            "bad": 82,
+            "good": 253,
+            "coverage": 0.9305555555555556,
+            "risk": 0.24477611940298508,
+            "bytes": null,
+            "mae": {
+              "count": 187.13177083333332,
+              "sum": 3711180.3970703124,
+              "mean": 79894.4120216468
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 120,
+                "serious": 19
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 106,
+                "serious": 24
+              },
+              "truth_nonzero": {
+                "total": 227,
+                "answered": 227,
+                "serious": 57
+              },
+              "support_100_plus": {
+                "total": 193,
+                "answered": 193,
+                "serious": 37
+              },
+              "support_1_9": {
+                "total": 17,
+                "answered": 17,
+                "serious": 1
+              },
+              "truth_zero": {
+                "total": 99,
+                "answered": 98,
+                "serious": 15
+              },
+              "support_0": {
+                "total": 119,
+                "answered": 95,
+                "serious": 25
+              },
+              "support_10_99": {
+                "total": 31,
+                "answered": 30,
+                "serious": 19
+              },
+              "sum": {
+                "total": 120,
+                "answered": 120,
+                "serious": 30
+              },
+              "mean": {
+                "total": 120,
+                "answered": 95,
+                "serious": 33
+              },
+              "truth_undefined": {
+                "total": 34,
+                "answered": 10,
+                "serious": 10
+              },
+              "partial": {
+                "total": 120,
+                "answered": 116,
+                "serious": 39
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 113,
+                "serious": 19
+              }
+            }
+          },
+          {
+            "name": "Tree + simple gate",
+            "n": 360,
+            "answers": 160,
+            "bad": 8,
+            "good": 152,
+            "coverage": 0.4444444444444444,
+            "risk": 0.05,
+            "bytes": 95204,
+            "mae": {
+              "count": 246.97047601744185,
+              "sum": 130322.37899709302,
+              "mean": 56201.64521823332
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 86,
+                "serious": 5
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 52,
+                "serious": 0
+              },
+              "truth_nonzero": {
+                "total": 227,
+                "answered": 86,
+                "serious": 8
+              },
+              "support_100_plus": {
+                "total": 193,
+                "answered": 87,
+                "serious": 5
+              },
+              "support_1_9": {
+                "total": 17,
+                "answered": 0,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 99,
+                "answered": 74,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 119,
+                "answered": 70,
+                "serious": 0
+              },
+              "support_10_99": {
+                "total": 31,
+                "answered": 3,
+                "serious": 3
+              },
+              "sum": {
+                "total": 120,
+                "answered": 43,
+                "serious": 1
+              },
+              "mean": {
+                "total": 120,
+                "answered": 31,
+                "serious": 2
+              },
+              "truth_undefined": {
+                "total": 34,
+                "answered": 0,
+                "serious": 0
+              },
+              "partial": {
+                "total": 120,
+                "answered": 54,
+                "serious": 7
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 54,
+                "serious": 1
+              }
+            }
+          },
+          {
+            "name": "Tree + learned gate",
+            "n": 360,
+            "answers": 167,
+            "bad": 12,
+            "good": 155,
+            "coverage": 0.4638888888888889,
+            "risk": 0.0718562874251497,
+            "bytes": 1319500,
+            "mae": {
+              "count": 235.08147321428572,
+              "sum": 271493.9327651515,
+              "mean": 42713.715352897474
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 84,
+                "serious": 4
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 52,
+                "serious": 2
+              },
+              "truth_nonzero": {
+                "total": 227,
+                "answered": 79,
+                "serious": 7
+              },
+              "support_100_plus": {
+                "total": 193,
+                "answered": 80,
+                "serious": 4
+              },
+              "support_1_9": {
+                "total": 17,
+                "answered": 3,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 99,
+                "answered": 83,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 119,
+                "answered": 75,
+                "serious": 5
+              },
+              "support_10_99": {
+                "total": 31,
+                "answered": 9,
+                "serious": 3
+              },
+              "sum": {
+                "total": 120,
+                "answered": 33,
+                "serious": 1
+              },
+              "mean": {
+                "total": 120,
+                "answered": 50,
+                "serious": 7
+              },
+              "truth_undefined": {
+                "total": 34,
+                "answered": 5,
+                "serious": 5
+              },
+              "partial": {
+                "total": 120,
+                "answered": 55,
+                "serious": 9
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 60,
+                "serious": 1
+              }
+            }
+          },
+          {
+            "name": "Summary alone",
+            "n": 360,
+            "answers": 133,
+            "bad": 0,
+            "good": 133,
+            "coverage": 0.36944444444444446,
+            "risk": 0.0,
+            "bytes": 195746,
+            "mae": {
+              "count": 0,
+              "sum": 0,
+              "mean": 0.0
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 56,
+                "serious": 0
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 102,
+                "serious": 0
+              },
+              "truth_nonzero": {
+                "total": 227,
+                "answered": 72,
+                "serious": 0
+              },
+              "support_100_plus": {
+                "total": 193,
+                "answered": 52,
+                "serious": 0
+              },
+              "support_1_9": {
+                "total": 17,
+                "answered": 4,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 99,
+                "answered": 61,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 119,
+                "answered": 57,
+                "serious": 0
+              },
+              "support_10_99": {
+                "total": 31,
+                "answered": 20,
+                "serious": 0
+              },
+              "sum": {
+                "total": 120,
+                "answered": 51,
+                "serious": 0
+              },
+              "mean": {
+                "total": 120,
+                "answered": 26,
+                "serious": 0
+              },
+              "truth_undefined": {
+                "total": 34,
+                "answered": 0,
+                "serious": 0
+              },
+              "partial": {
+                "total": 120,
+                "answered": 22,
+                "serious": 0
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 9,
+                "serious": 0
+              }
+            }
+          },
+          {
+            "name": "Simple + summary fallback",
+            "n": 360,
+            "answers": 219,
+            "bad": 4,
+            "good": 215,
+            "coverage": 0.6083333333333333,
+            "risk": 0.0182648401826484,
+            "bytes": 234613,
+            "mae": {
+              "count": 196.29567307692307,
+              "sum": 80266.38586956522,
+              "mean": 25314.04501999036
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 104,
+                "serious": 4
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 102,
+                "serious": 0
+              },
+              "truth_nonzero": {
+                "total": 227,
+                "answered": 130,
+                "serious": 4
+              },
+              "support_100_plus": {
+                "total": 193,
+                "answered": 113,
+                "serious": 3
+              },
+              "support_1_9": {
+                "total": 17,
+                "answered": 4,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 99,
+                "answered": 89,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 119,
+                "answered": 81,
+                "serious": 0
+              },
+              "support_10_99": {
+                "total": 31,
+                "answered": 21,
+                "serious": 1
+              },
+              "sum": {
+                "total": 120,
+                "answered": 69,
+                "serious": 0
+              },
+              "mean": {
+                "total": 120,
+                "answered": 46,
+                "serious": 0
+              },
+              "truth_undefined": {
+                "total": 34,
+                "answered": 0,
+                "serious": 0
+              },
+              "partial": {
+                "total": 120,
+                "answered": 63,
+                "serious": 3
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 54,
+                "serious": 1
+              }
+            }
+          },
+          {
+            "name": "Learned + summary fallback",
+            "n": 360,
+            "answers": 220,
+            "bad": 3,
+            "good": 217,
+            "coverage": 0.6111111111111112,
+            "risk": 0.013636363636363636,
+            "bytes": 1458909,
+            "mae": {
+              "count": 183.77252730582524,
+              "sum": 144171.48034274194,
+              "mean": 23409.553617084573
+            },
+            "strata": {
+              "count": {
+                "total": 120,
+                "answered": 103,
+                "serious": 3
+              },
+              "aligned": {
+                "total": 120,
+                "answered": 102,
+                "serious": 0
+              },
+              "truth_nonzero": {
+                "total": 227,
+                "answered": 125,
+                "serious": 3
+              },
+              "support_100_plus": {
+                "total": 193,
+                "answered": 108,
+                "serious": 2
+              },
+              "support_1_9": {
+                "total": 17,
+                "answered": 7,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 99,
+                "answered": 95,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 119,
+                "answered": 81,
+                "serious": 0
+              },
+              "support_10_99": {
+                "total": 31,
+                "answered": 24,
+                "serious": 1
+              },
+              "sum": {
+                "total": 120,
+                "answered": 62,
+                "serious": 0
+              },
+              "mean": {
+                "total": 120,
+                "answered": 55,
+                "serious": 0
+              },
+              "truth_undefined": {
+                "total": 34,
+                "answered": 0,
+                "serious": 0
+              },
+              "partial": {
+                "total": 120,
+                "answered": 58,
+                "serious": 2
+              },
+              "unsupported": {
+                "total": 120,
+                "answered": 60,
+                "serious": 1
+              }
+            }
+          }
+        ],
+        "count": [
+          {
+            "name": "Tree, all defined",
+            "n": 120,
+            "answers": 120,
+            "bad": 19,
+            "good": 101,
+            "coverage": 1.0,
+            "risk": 0.15833333333333333,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + simple gate",
+            "n": 120,
+            "answers": 86,
+            "bad": 5,
+            "good": 81,
+            "coverage": 0.7166666666666667,
+            "risk": 0.05813953488372093,
+            "bytes": 95204,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + learned gate",
+            "n": 120,
+            "answers": 84,
+            "bad": 4,
+            "good": 80,
+            "coverage": 0.7,
+            "risk": 0.047619047619047616,
+            "bytes": 1319500,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Summary alone",
+            "n": 120,
+            "answers": 56,
+            "bad": 0,
+            "good": 56,
+            "coverage": 0.4666666666666667,
+            "risk": 0.0,
+            "bytes": 195746,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Simple + summary fallback",
+            "n": 120,
+            "answers": 104,
+            "bad": 4,
+            "good": 100,
+            "coverage": 0.8666666666666667,
+            "risk": 0.038461538461538464,
+            "bytes": 234613,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Learned + summary fallback",
+            "n": 120,
+            "answers": 103,
+            "bad": 3,
+            "good": 100,
+            "coverage": 0.8583333333333333,
+            "risk": 0.02912621359223301,
+            "bytes": 1458909,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "sum": [
+          {
+            "name": "Tree, all defined",
+            "n": 120,
+            "answers": 120,
+            "bad": 30,
+            "good": 90,
+            "coverage": 1.0,
+            "risk": 0.25,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + simple gate",
+            "n": 120,
+            "answers": 43,
+            "bad": 1,
+            "good": 42,
+            "coverage": 0.35833333333333334,
+            "risk": 0.023255813953488372,
+            "bytes": 95204,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + learned gate",
+            "n": 120,
+            "answers": 33,
+            "bad": 1,
+            "good": 32,
+            "coverage": 0.275,
+            "risk": 0.030303030303030304,
+            "bytes": 1319500,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Summary alone",
+            "n": 120,
+            "answers": 51,
+            "bad": 0,
+            "good": 51,
+            "coverage": 0.425,
+            "risk": 0.0,
+            "bytes": 195746,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Simple + summary fallback",
+            "n": 120,
+            "answers": 69,
+            "bad": 0,
+            "good": 69,
+            "coverage": 0.575,
+            "risk": 0.0,
+            "bytes": 234613,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Learned + summary fallback",
+            "n": 120,
+            "answers": 62,
+            "bad": 0,
+            "good": 62,
+            "coverage": 0.5166666666666667,
+            "risk": 0.0,
+            "bytes": 1458909,
+            "mae": {},
+            "strata": {}
+          }
+        ],
+        "mean": [
+          {
+            "name": "Tree, all defined",
+            "n": 120,
+            "answers": 95,
+            "bad": 33,
+            "good": 62,
+            "coverage": 0.7916666666666666,
+            "risk": 0.3473684210526316,
+            "bytes": null,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + simple gate",
+            "n": 120,
+            "answers": 31,
+            "bad": 2,
+            "good": 29,
+            "coverage": 0.25833333333333336,
+            "risk": 0.06451612903225806,
+            "bytes": 95204,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Tree + learned gate",
+            "n": 120,
+            "answers": 50,
+            "bad": 7,
+            "good": 43,
+            "coverage": 0.4166666666666667,
+            "risk": 0.14,
+            "bytes": 1319500,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Summary alone",
+            "n": 120,
+            "answers": 26,
+            "bad": 0,
+            "good": 26,
+            "coverage": 0.21666666666666667,
+            "risk": 0.0,
+            "bytes": 195746,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Simple + summary fallback",
+            "n": 120,
+            "answers": 46,
+            "bad": 0,
+            "good": 46,
+            "coverage": 0.38333333333333336,
+            "risk": 0.0,
+            "bytes": 234613,
+            "mae": {},
+            "strata": {}
+          },
+          {
+            "name": "Learned + summary fallback",
+            "n": 120,
+            "answers": 55,
+            "bad": 0,
+            "good": 55,
+            "coverage": 0.4583333333333333,
+            "risk": 0.0,
+            "bytes": 1458909,
+            "mae": {},
+            "strata": {}
+          }
+        ]
+      },
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/12_simple_gate_and_evidence/README.md",
+      "note": "Component bytes exclude shared Python/runtime costs. Same 48 MiB ceiling is not equal bytes. Exact-summary answers partly dilute overall error rates.",
+      "takeaway": "Simple fallback uses 83.9% less declared component state: 215 within-tolerance answers and four errors, versus 217 and three for learned fallback.",
+      "kind": "real"
+    },
+    {
+      "id": "s19",
+      "title": "19 · Second-source COUNT final",
+      "scope": "NF-ToN-IoT-v2 · 20k archive · 180 queries",
+      "rows": {
+        "all": [
+          {
+            "name": "Generator alone",
+            "n": 180,
+            "answers": 180,
+            "bad": 86,
+            "good": 94,
+            "coverage": 1.0,
+            "risk": 0.4777777777777778,
+            "bytes": null,
+            "mae": {},
+            "strata": {
+              "slice_aligned": {
+                "total": 60,
+                "answered": 60,
+                "serious": 28
+              },
+              "subgroup_protocol_eq": {
+                "total": 30,
+                "answered": 30,
+                "serious": 15
+              },
+              "truth_nonzero": {
+                "total": 113,
+                "answered": 113,
+                "serious": 45
+              },
+              "support_100_plus": {
+                "total": 82,
+                "answered": 82,
+                "serious": 19
+              },
+              "truth_zero": {
+                "total": 67,
+                "answered": 67,
+                "serious": 41
+              },
+              "support_0": {
+                "total": 67,
+                "answered": 67,
+                "serious": 41
+              },
+              "support_10_99": {
+                "total": 20,
+                "answered": 20,
+                "serious": 15
+              },
+              "support_1_9": {
+                "total": 11,
+                "answered": 11,
+                "serious": 11
+              },
+              "subgroup_protocol_ne": {
+                "total": 30,
+                "answered": 30,
+                "serious": 13
+              },
+              "slice_partial_other": {
+                "total": 60,
+                "answered": 60,
+                "serious": 25
+              },
+              "subgroup_other_equality": {
+                "total": 30,
+                "answered": 30,
+                "serious": 14
+              },
+              "subgroup_other_range": {
+                "total": 30,
+                "answered": 30,
+                "serious": 11
+              },
+              "slice_unretained_src": {
+                "total": 60,
+                "answered": 60,
+                "serious": 33
+              },
+              "subgroup_source_equality": {
+                "total": 30,
+                "answered": 30,
+                "serious": 15
+              },
+              "subgroup_source_range": {
+                "total": 30,
+                "answered": 30,
+                "serious": 18
+              }
+            }
+          },
+          {
+            "name": "Fixed-point summary",
+            "n": 180,
+            "answers": 37,
+            "bad": 0,
+            "good": 37,
+            "coverage": 0.20555555555555555,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {
+              "slice_aligned": {
+                "total": 60,
+                "answered": 24,
+                "serious": 0
+              },
+              "subgroup_protocol_eq": {
+                "total": 30,
+                "answered": 5,
+                "serious": 0
+              },
+              "truth_nonzero": {
+                "total": 113,
+                "answered": 37,
+                "serious": 0
+              },
+              "support_100_plus": {
+                "total": 82,
+                "answered": 37,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 67,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 67,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_10_99": {
+                "total": 20,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_1_9": {
+                "total": 11,
+                "answered": 0,
+                "serious": 0
+              },
+              "subgroup_protocol_ne": {
+                "total": 30,
+                "answered": 19,
+                "serious": 0
+              },
+              "slice_partial_other": {
+                "total": 60,
+                "answered": 13,
+                "serious": 0
+              },
+              "subgroup_other_equality": {
+                "total": 30,
+                "answered": 5,
+                "serious": 0
+              },
+              "subgroup_other_range": {
+                "total": 30,
+                "answered": 8,
+                "serious": 0
+              },
+              "slice_unretained_src": {
+                "total": 60,
+                "answered": 0,
+                "serious": 0
+              },
+              "subgroup_source_equality": {
+                "total": 30,
+                "answered": 0,
+                "serious": 0
+              },
+              "subgroup_source_range": {
+                "total": 30,
+                "answered": 0,
+                "serious": 0
+              }
+            }
+          },
+          {
+            "name": "Simple + summary",
+            "n": 180,
+            "answers": 39,
+            "bad": 0,
+            "good": 39,
+            "coverage": 0.21666666666666667,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {
+              "slice_aligned": {
+                "total": 60,
+                "answered": 24,
+                "serious": 0
+              },
+              "subgroup_protocol_eq": {
+                "total": 30,
+                "answered": 5,
+                "serious": 0
+              },
+              "truth_nonzero": {
+                "total": 113,
+                "answered": 39,
+                "serious": 0
+              },
+              "support_100_plus": {
+                "total": 82,
+                "answered": 39,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 67,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 67,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_10_99": {
+                "total": 20,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_1_9": {
+                "total": 11,
+                "answered": 0,
+                "serious": 0
+              },
+              "subgroup_protocol_ne": {
+                "total": 30,
+                "answered": 19,
+                "serious": 0
+              },
+              "slice_partial_other": {
+                "total": 60,
+                "answered": 15,
+                "serious": 0
+              },
+              "subgroup_other_equality": {
+                "total": 30,
+                "answered": 5,
+                "serious": 0
+              },
+              "subgroup_other_range": {
+                "total": 30,
+                "answered": 10,
+                "serious": 0
+              },
+              "slice_unretained_src": {
+                "total": 60,
+                "answered": 0,
+                "serious": 0
+              },
+              "subgroup_source_equality": {
+                "total": 30,
+                "answered": 0,
+                "serious": 0
+              },
+              "subgroup_source_range": {
+                "total": 30,
+                "answered": 0,
+                "serious": 0
+              }
+            }
+          },
+          {
+            "name": "Learned + summary",
+            "n": 180,
+            "answers": 39,
+            "bad": 0,
+            "good": 39,
+            "coverage": 0.21666666666666667,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {
+              "slice_aligned": {
+                "total": 60,
+                "answered": 24,
+                "serious": 0
+              },
+              "subgroup_protocol_eq": {
+                "total": 30,
+                "answered": 5,
+                "serious": 0
+              },
+              "truth_nonzero": {
+                "total": 113,
+                "answered": 39,
+                "serious": 0
+              },
+              "support_100_plus": {
+                "total": 82,
+                "answered": 39,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 67,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 67,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_10_99": {
+                "total": 20,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_1_9": {
+                "total": 11,
+                "answered": 0,
+                "serious": 0
+              },
+              "subgroup_protocol_ne": {
+                "total": 30,
+                "answered": 19,
+                "serious": 0
+              },
+              "slice_partial_other": {
+                "total": 60,
+                "answered": 15,
+                "serious": 0
+              },
+              "subgroup_other_equality": {
+                "total": 30,
+                "answered": 5,
+                "serious": 0
+              },
+              "subgroup_other_range": {
+                "total": 30,
+                "answered": 10,
+                "serious": 0
+              },
+              "slice_unretained_src": {
+                "total": 60,
+                "answered": 0,
+                "serious": 0
+              },
+              "subgroup_source_equality": {
+                "total": 30,
+                "answered": 0,
+                "serious": 0
+              },
+              "subgroup_source_range": {
+                "total": 30,
+                "answered": 0,
+                "serious": 0
+              }
+            }
+          },
+          {
+            "name": "Adaptive summary, epsilon 2",
+            "n": 180,
+            "answers": 47,
+            "bad": 0,
+            "good": 47,
+            "coverage": 0.2611111111111111,
+            "risk": 0.0,
+            "bytes": null,
+            "mae": {},
+            "strata": {
+              "slice_aligned": {
+                "total": 60,
+                "answered": 24,
+                "serious": 0
+              },
+              "subgroup_protocol_eq": {
+                "total": 30,
+                "answered": 5,
+                "serious": 0
+              },
+              "truth_nonzero": {
+                "total": 113,
+                "answered": 47,
+                "serious": 0
+              },
+              "support_100_plus": {
+                "total": 82,
+                "answered": 47,
+                "serious": 0
+              },
+              "truth_zero": {
+                "total": 67,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_0": {
+                "total": 67,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_10_99": {
+                "total": 20,
+                "answered": 0,
+                "serious": 0
+              },
+              "support_1_9": {
+                "total": 11,
+                "answered": 0,
+                "serious": 0
+              },
+              "subgroup_protocol_ne": {
+                "total": 30,
+                "answered": 19,
+                "serious": 0
+              },
+              "slice_partial_other": {
+                "total": 60,
+                "answered": 23,
+                "serious": 0
+              },
+              "subgroup_other_equality": {
+                "total": 30,
+                "answered": 11,
+                "serious": 0
+              },
+              "subgroup_other_range": {
+                "total": 30,
+                "answered": 12,
+                "serious": 0
+              },
+              "slice_unretained_src": {
+                "total": 60,
+                "answered": 0,
+                "serious": 0
+              },
+              "subgroup_source_equality": {
+                "total": 30,
+                "answered": 0,
+                "serious": 0
+              },
+              "subgroup_source_range": {
+                "total": 30,
+                "answered": 0,
+                "serious": 0
+              }
+            }
+          }
+        ]
+      },
+      "source": "https://github.com/Yejun620/GuardTel/blob/2efdbd681717e1a4417780bef1baeea20c1c60d8/docs/studies/19_ton_count_evaluation/README.md",
+      "note": "One noisy snapshot. Adaptive summary has more answers but higher answered-set MAE. No certified method answers the 60 source-port questions.",
+      "takeaway": "Neither hybrid passes the improvement criterion: 39 answers versus the stronger summary’s 47, all with zero observed serious errors. Learned gating adds no answers.",
+      "kind": "real"
+    }
+  ]
+}
