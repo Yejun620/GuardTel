@@ -7,6 +7,11 @@ CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a
 Read the [study index](docs/studies/README.md),
 [documentation entry point](docs/README.md), and
 [file structure map](docs/FILE_STRUCTURE.md).
+The [actual integer-noise utility experiment](docs/studies/25_integer_noise_utility/README.md)
+is now prepared and frozen, with 92 invented case descriptors and exactly 1,230
+future unseeded vector invocations. It has not run: current mechanism calls and
+query scores are zero. The setup retains every draw and closes on interruption.
+
 The fresh [point-rule comparison](docs/studies/23_point_comparison/README.md)
 passes its precision criterion in all five invented-data replicates. Projected
 midpoint keeps the adaptive rule's 26 answers per target while reducing matched

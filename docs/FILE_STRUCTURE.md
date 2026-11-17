@@ -35,7 +35,8 @@ GuardTel/
 │   │   ├── 21_sum_mean_prototype/  # Closed invented SUM/MEAN diagnostic
 │   │   ├── 22_summary_point_selection/ # Point-rule proof + exact geometry checks
 │   │   ├── 23_point_comparison/    # Closed fresh invented point-quality comparison
-│   │   └── 24_weighted_sum_review/# Pinned API/source review; release gate open
+│   │   ├── 24_weighted_sum_review/# Pinned API/source review; release gate open
+│   │   └── 25_integer_noise_utility/ # Frozen setup, not executed
 │   ├── results/<study>/            # Stable aggregate JSON/figures/seals
 │   ├── datasets/                   # Public provenance, schema and profiles
 │   └── *.md                       # Stable frozen reports/protocols/runbooks
@@ -96,7 +97,7 @@ There are no duplicate copies, symlink overlays, modified experiment wrappers or
 rewritten seals. A file's location at the documentation root does not make its
 dated status statement current; consult the completion ledger and topic index.
 
-`docs/results/<study>` holds historical public evidence; topics 13 through 24 keep
+`docs/results/<study>` holds historical public evidence; topics 13 through 25 keep
 their public metadata, analytical scenarios, synthetic results and review evidence
 in their topic folders.
 `runs/...` holds private/local artifacts. Raw records, newly computed oracle labels, serving builds, environments

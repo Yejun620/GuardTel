@@ -6,7 +6,13 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
-The latest [fresh invented point comparison](studies/23_point_comparison/README.md)
+The new [integer-noise utility setup](studies/25_integer_noise_utility/README.md)
+freezes fresh invented cases, exact draw order, environment, criteria and
+one-attempt safeguards. It has not sampled noise or scored queries. The next
+bounded action is its separate actual-integer-mechanism run; earlier studies
+remain closed and private-release gates remain unresolved.
+
+The latest completed [fresh invented point comparison](studies/23_point_comparison/README.md)
 preserves adaptive coverage and passes the predeclared numerical-error criterion
 in every replicate for both targets. The same 26 answered cases have much lower
 projected-point MAE. This supports a weighted-sum implementation review, not

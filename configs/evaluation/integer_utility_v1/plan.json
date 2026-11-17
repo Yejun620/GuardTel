@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "scope": "invented_integer_noise_utility_v1",
+  "status": "prepared_for_one_run_not_executed",
+  "real_records_allowed": false,
+  "private_release_approved": false,
+  "noise_seed_allowed": false,
+  "fallback_float_sampler_allowed": false,
+  "replicate_ids": [1, 2, 3, 4, 5],
+  "policies": ["midpoint", "adaptive", "projected"],
+  "core_case_count": 84,
+  "case_count": 92,
+  "query_count_per_batch": 186,
+  "unique_states": 41,
+  "planned_vector_invocations": 1230,
+  "planned_constructor_count": 6,
+  "per_archive_replication_collection_epsilon": "15",
+  "review_parameter_plan": "configs/evaluation/weighted_sum_review_v1/plan.json",
+  "review_receipt": "docs/studies/24_weighted_sum_review/results/api_smoke.json",
+  "source_binding": "docs/studies/24_weighted_sum_review/data/source_binding.json",
+  "previous_definition_catalogues": [
+    "configs/evaluation/sum_mean_prototype_v1/catalogue.json",
+    "configs/evaluation/point_comparison_v1/catalogue.json"
+  ],
+  "criteria": {
+    "primary_axis": "full",
+    "minimum_matched_mae_reduction": "1/5",
+    "minimum_additional_defined_cases": 1,
+    "minimum_defined_coverage": "1/5",
+    "minimum_sum_answers": 17,
+    "minimum_mean_answers": 15,
+    "additional_subset_must_not_worsen": true,
+    "serious_must_not_increase": true,
+    "serious_rate_ceiling": "1/20",
+    "required_passing_replicates": 4,
+    "total_replicates": 5,
+    "split_axis_diagnostic_only": true
+  },
+  "caps": {
+    "retained_bytes": 2097152,
+    "known_staged_disk_bytes": 314572800,
+    "worker_peak_rss_bytes": 268435456
+  },
+  "interrupt_policy": "Permanent attempt plus pre-call records; interruption or failure closes the whole attempt, without replacements or resume",
+  "reporting": "All draws, replicates, controls, targets and strata; same-state comparisons only; no pooled comparison to earlier studies",
+  "promotion": "Invented utility only; proof/vetting, host, full deployment and private-release gates remain unresolved"
+}
