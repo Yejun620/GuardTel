@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "status": "infrastructure_only_not_scientific_freeze",
+  "real_cohort_access_allowed": false,
+  "real_scoring_allowed": false,
+  "public_rows": 20000,
+  "rows_per_seed": 4096,
+  "sampling_seeds": [
+    17104729,
+    17130363,
+    17155921,
+    17181081,
+    17206369
+  ],
+  "count_only_revision": "Uses full epsilon=2 per candidate; no unused SUM/MEAN reservations; prior scored work unchanged",
+  "arms": {
+    "generator_only": {
+      "generator_full": 2
+    },
+    "summary_only": {
+      "summary_full": 2
+    },
+    "simple_summary": {
+      "generator_hybrid": 1,
+      "summary_hybrid": 1
+    },
+    "learned_summary": {
+      "generator_hybrid": 1,
+      "summary_hybrid": 1
+    }
+  },
+  "diagnostic": {
+    "summary_hybrid_adaptive": {
+      "summary_hybrid": 1
+    }
+  },
+  "measurements": {
+    "generator_full": {
+      "kind": "star",
+      "epsilon": 2,
+      "sensitivity": 14,
+      "scale": 7
+    },
+    "summary_full": {
+      "kind": "summary",
+      "epsilon": 2,
+      "sensitivity": 2,
+      "scale": 1
+    },
+    "generator_hybrid": {
+      "kind": "star",
+      "epsilon": 1,
+      "sensitivity": 14,
+      "scale": 14
+    },
+    "summary_hybrid": {
+      "kind": "summary",
+      "epsilon": 1,
+      "sensitivity": 2,
+      "scale": 2
+    }
+  },
+  "release_composition_epsilon": 6,
+  "summary_confidence_beta": "1/20",
+  "simple_threshold": 0.02,
+  "retained_cap_bytes": 2097152,
+  "worker_peak_rss_cap_bytes": 268435456,
+  "cost_scope": "Common 2 MiB retained-file cap includes per-arm state, priors, manifests and conservative source closure. A separate 300 MiB cap includes the measured interpreter/stdlib and constructor packages. System-library/deploy-image closure and historical prior training remain unresolved; no equal-byte or full-lifecycle efficiency claim.",
+  "public_prior": {
+    "rule": {
+      "path": "configs/evaluation/reliability_unseen_v1/operating_rule.json",
+      "sha256": "3e5f262f731dcfad12f1e59c3b812c2a8768279616f1b9aec65a1885bb594d80"
+    },
+    "auxiliary": {
+      "43": {
+        "path": "examples/development_evaluation/native_nonprivate_seed43.csv",
+        "sha256": "f6fa3813673a6d0c6e10bf54c1f0a699368a8493542221715f63fab5048a7529"
+      },
+      "44": {
+        "path": "examples/development_evaluation/native_nonprivate_seed44.csv",
+        "sha256": "e87e71dde695f1a2ff7784ad19b28b70d19331ddf77c4d6b2fff262cc6721d06"
+      }
+    },
+    "scope": "Fixed historical NF-UNSW public-development prior; no target calibration. Historical training compute is unknown, never charged as zero."
+  },
+  "future_query_catalogue": "Not reserved in this infrastructure step; exclude all 2264 prior canonical definitions before future freeze",
+  "future_success_criteria": "Not frozen: require fresh catalogue, per-arm coverage/errors, same-input interval diagnostic and complete cost limits before real execution",
+  "known_staged_disk_cap_bytes": 314572800
+}
