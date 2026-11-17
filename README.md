@@ -7,10 +7,15 @@ CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a
 Read the [study index](docs/studies/README.md),
 [documentation entry point](docs/README.md), and
 [file structure map](docs/FILE_STRUCTURE.md).
+The [deployment and cost audit](docs/studies/27_deployment_accounting/README.md)
+defines the trusted ingest/serving boundary and adds missing native dependency
+costs. The expanded known subtotal is 281,199,569 bytes; full image and complete
+process-memory costs remain unresolved, and private deployment is unapproved.
+
 The [mechanism proof reconciliation](docs/studies/26_mechanism_reconciliation/README.md)
 resolves the normalization-sign confusion and confirms the rounding fix in the
-pinned source. Component vetting remains incomplete; the next task is the
-trusted-boundary and complete cost/release-accounting specification.
+pinned source. Component vetting remains incomplete; the subsequent boundary
+and accounting specification is recorded in study27.
 
 The [actual integer-noise utility experiment](docs/studies/25_integer_noise_utility/README.md)
 is completed and closed after exactly 1,230 stored native-vector invocations.

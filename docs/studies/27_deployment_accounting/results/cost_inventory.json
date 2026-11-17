@@ -1,0 +1,116 @@
+{
+  "scope": "Static accounting of existing closed invented run, current installed runtime and prospective summary-only boundary; no new utility experiment",
+  "completion_sha256": "8d61038c632ffafbb17ab61636822c190442c85eb3dee3062a2227e57c48c644",
+  "runtime_inventory_sha256": "85b764a3af38d21cb4cc13c63b4ba3f73fe257e1980cd256a0e1a279c2031159",
+  "candidate": {
+    "recorded_max_conservative_component_bytes": 610133,
+    "fixed_source_closure_bytes": 153201,
+    "metadata_allowance_bytes_in_recorded_max": 100000,
+    "three_vector_raw_i64_payload_bytes_only": 104448,
+    "payload_size_is_theoretical_not_materialized_bundle": true,
+    "observed_raw_plus_precharge_bytes_min": 155908,
+    "observed_raw_plus_precharge_bytes_max": 159858,
+    "distinct_state_allocation_replica_groups": 410,
+    "future_release_bundle_bytes": null,
+    "model_generator_calibration_auxiliary_payloads_used": false
+  },
+  "disk": {
+    "previous_known_staged_bytes": 268116081,
+    "additional_non_OS_native_dependency_bytes": 13083488,
+    "expanded_known_candidate_plus_runtime_bytes": 281199569,
+    "previous_known_disk_cap_bytes": 314572800,
+    "expanded_known_subtotal_below_previous_cap": true,
+    "complete_image_bytes": null,
+    "complete_image_cap_established": false,
+    "all_experimental_files": 2507,
+    "all_experimental_bytes": 164330030,
+    "experimental_file_categories": {
+      "top_level_metadata_and_seals": {
+        "files": 7,
+        "bytes": 1387064
+      },
+      "draws": {
+        "files": 1230,
+        "bytes": 64147877
+      },
+      "spent": {
+        "files": 1230,
+        "bytes": 583553
+      },
+      "batch_input.json": {
+        "files": 10,
+        "bytes": 97071059
+      },
+      "batch_worker.log": {
+        "files": 10,
+        "bytes": 0
+      },
+      "batch_manifest.json": {
+        "files": 10,
+        "bytes": 23220
+      },
+      "batch_predictions.json": {
+        "files": 10,
+        "bytes": 1117257
+      }
+    },
+    "double_counting_rule": "Do not add whole experiment to a single-candidate subtotal, whole venv to its package subtotals, or shared identical release payloads once per policy; do count physically retained copies",
+    "whole_installed_review_venv_extra_bytes_over_package_records": 11132512,
+    "whole_review_venv_plus_expanded_base_runtime_and_candidate_bytes": 292332081,
+    "retained_review_wheel_cache_files": 3,
+    "retained_review_wheel_cache_bytes": 43346119,
+    "wheel_cache_scope": "Separate installation/archive cache outside runtime subtotals; count if retained in operational/deployment storage",
+    "future_raw_ingest_stage_bytes": null,
+    "future_private_audit_archive_bytes": null,
+    "future_serving_logs_and_cache_bytes": null
+  },
+  "memory": {
+    "observed_worker_high_watermark_before_output_serialization_max_bytes": 62128128,
+    "worker_count": 10,
+    "maximum_workers_concurrent": 2,
+    "two_worker_sum_bound_through_recorded_snapshots_bytes": 123551744,
+    "constructor_peak_bytes": null,
+    "controller_peak_bytes": null,
+    "complete_worker_lifetime_peak_bytes": null,
+    "whole_pipeline_concurrent_peak_bytes": null,
+    "whole_pipeline_memory_cap_established": false,
+    "missing_stages": [
+      "Constructor/controller native and Python working memory",
+      "Worker result serialization after its stored RSS snapshot",
+      "Joint process-tree/OS memory and real-ingest buffering"
+    ]
+  },
+  "compute": {
+    "recorded_construction_seconds": 24.47759850008879,
+    "recorded_worker_collection_wall_seconds": 2.8419858750421554,
+    "recorded_experiment_elapsed_seconds": 32.482415666105226,
+    "sum_recorded_worker_calculation_seconds": 4.353760123136453,
+    "complete_job_cpu_seconds": null,
+    "timing_scope": "Stored historical observations with different timer boundaries; no normalized per-query or production benchmark"
+  },
+  "privacy": {
+    "actual_protected_measurements_this_audit": 0,
+    "actual_new_privacy_spend_this_audit": "0",
+    "closed_integer_study_inputs_invented": true,
+    "historical_global_privacy_budget": "not_established; existing nonprivate artifacts and unbudgeted exact scores are not repaired",
+    "single_full_summary_conditional_epsilon": "2",
+    "single_split_summary_conditional_epsilon": "1",
+    "five_full_plus_split_pairs_same_archive_conditional_epsilon": "15",
+    "all_41_states_if_one_protected_unit_can_affect_every_state_conditional_epsilon_upper_bound": "615",
+    "postprocessing_controls_consume_no_additional_measurement_budget": true,
+    "conditional_component_DP_delta": "0",
+    "confidence_beta_for_one_joint_summary": "1/20",
+    "beta_is_not_DP_delta": true
+  },
+  "boundary_status": {
+    "existing_Python_file_hook_is_OS_isolation": false,
+    "real_ingest_and_isolated_serving_implemented": false,
+    "complete_dependency_build_provenance": false,
+    "component_vetting_completed": false,
+    "private_release_approved": false,
+    "real_data_comparison_admitted_by_this_audit": false
+  },
+  "actual_mechanism_invocations": 0,
+  "query_scores_computed": 0,
+  "real_records_parsed": 0
+}

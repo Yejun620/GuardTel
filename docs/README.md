@@ -6,6 +6,13 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
+The [deployment/cost accounting audit](studies/27_deployment_accounting/README.md)
+defines trusted ingest, sanitized release and serving roles, retained-state
+allowlists, resource scopes and composition. Read-only inventory finds 13,083,488
+additional native-dependency bytes. Full-image and full-process memory remain
+explicit unknowns; the current Python guard is not OS isolation. No deployment,
+new scoring or real-data comparison was admitted.
+
 The [mechanism proof reconciliation](studies/26_mechanism_reconciliation/README.md)
 supplies the corrected positive normalization and privacy argument, and verifies
 that the known rounding fix is in the pinned source ancestry. It records three

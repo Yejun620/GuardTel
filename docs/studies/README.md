@@ -33,13 +33,22 @@ and public evidence. A negative result remains part of its study.
 | [24_weighted_sum_review](24_weighted_sum_review/README.md) | Does the pinned native weighted API match grouped sensitivities and scales? Six checks pass; proof/vetting/host/accounting findings keep the release gate open. |
 | [25_integer_noise_utility](25_integer_noise_utility/README.md) | Do point-rule gains survive actual integer noise? Frozen criteria pass 5/5 for SUM and MEAN; same adaptive coverage, lower error on invented data. Completed and closed; release gates open. |
 | [26_mechanism_reconciliation](26_mechanism_reconciliation/README.md) | Are the sign discrepancy and known-issue scope resolved? Positive normalization reconciled; rounding fix verified in pinned source. Component vetting remains incomplete; no new sampling/scoring. |
+| [27_deployment_accounting](27_deployment_accounting/README.md) | What crosses the trusted boundary, and what does the whole path cost? Specification and static inventory complete; missing native bytes added, image/full-memory and release gates unresolved. No new sampling/scoring. |
+
+The [deployment/accounting audit](27_deployment_accounting/README.md) defines
+ingest/serving roles, release allowlists, resource scopes and privacy composition.
+It adds 16 native dependency files totaling 13,083,488 bytes to the known runtime
+inventory and identifies missing full-lifetime memory measurements. The full
+image, OS boundary, build/vetting and output channels still need verification.
+Next validate a separated lifecycle with full resource instrumentation on manual
+invented fixtures; all scored studies remain closed.
 
 The [mechanism reconciliation](26_mechanism_reconciliation/README.md) checks the
 pinned proof/source chain and current issue metadata. It derives the positive
 normalization and standard Delta/s argument, identifies a third sign-error
 location, and verifies the rounding fix's ancestry. The review does not complete
-component vetting or attest the wheel build. Next specify the trusted boundary
-and complete dependency/release accounting; all completed experiments stay closed.
+component vetting or attest the wheel build. Study27 records the subsequent
+trusted-boundary and dependency/release accounting audit.
 
 The new [integer-noise utility experiment](25_integer_noise_utility/README.md)
 completed its 1,230 scheduled native-vector invocations on 41 shared invented

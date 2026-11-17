@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "status": "accounting_specification_not_an_implemented_deployment",
+  "scope": "Prospective fixed-grid count/byte-sum/duration-sum synopsis and three public point policies",
+  "privacy_unit": "one selected logical flow position under fixed-size replacement; not a person, IP or device",
+  "public_rows": 20000,
+  "public_grid_cells": 4352,
+  "byte_cap": 1048575,
+  "duration_cap_ms": 16777215,
+  "statistics": ["counts", "byte_sums", "duration_sums"],
+  "full_component_epsilon": ["1", "1/2", "1/2"],
+  "split_component_epsilon": ["1/2", "1/4", "1/4"],
+  "conditional_component_DP_delta": "0",
+  "joint_summary_confidence_beta": "1/20",
+  "confidence_beta_is_privacy_delta": false,
+  "generator_fitted_or_loaded": false,
+  "learned_gate_or_target_calibration_used": false,
+  "excluded_dependencies_are_free_if_added_later": false,
+  "roles": {
+    "trusted_ingest": {
+      "can_read": ["fixed admitted source and selection binding", "public schema/caps", "pinned constructor runtime"],
+      "private_state": ["raw/encoded records", "exact accumulators", "source identity", "diagnostics", "pre-call spend ledger", "constructor logs"],
+      "may_export": ["reviewed noisy vectors with allowlisted public metadata"],
+      "network_to_untrusted_clients": false
+    },
+    "serving": {
+      "can_read": ["approved noisy release", "fixed public definitions and point-rule code", "declared interpreter/runtime"],
+      "cannot_read": ["source mounts", "private ingest ledger", "raw/exact vectors", "labels or exact scores", "old models", "RNG state", "ingest home directory"],
+      "constructor_dependency_needed": false,
+      "additional_mechanism_calls_allowed": false
+    },
+    "offline_reference": {
+      "status": "separate research role; not part of private serving release",
+      "requires": ["fresh prospective freeze", "sealed predictions before labels", "separate decision on exact-score publication"]
+    }
+  },
+  "future_release_allowlist": ["opaque_release_id", "encoding_version", "public_N", "public_grid", "public_caps", "mechanism_version", "component_epsilon", "confidence_beta", "integer_radii", "noisy_counts", "noisy_byte_sums", "noisy_duration_sums", "public_policy_version", "sanitized_artifact_digest"],
+  "forbidden_release_state": ["source hashes/paths/positions", "raw or encoded records", "exact aggregates/zero masks/maxima", "raw-dependent schema/topology/caps", "seeds or entropy state", "exact labels/errors/calibration statistics", "unfunded model or auxiliary state", "raw-dependent logs/status/timing"],
+  "retained_state_storage_rule": "Charge every retained physical copy and metadata file; separately show a shared runtime and the complete replicated experiment",
+  "privacy_ledger_rule": "One immutable release identity per actual measurement set; shared policies reference it, fresh noise has a fresh charge. Lost/failed calls remain conservatively charged",
+  "overlap_rule": "Use sequential composition unless a reviewed fixed record-disjoint partition supports parallel composition; row separation within a source is not statistical independence",
+  "admission_requirements": ["record_framing_and_total_encoder_validated", "independent_component_vetting", "binary_dependency_build_provenance", "OS_role_and_mount_isolation", "failure_and_timing_channel_review", "complete_image_inventory", "full_lifetime_process_tree_memory", "durable_composition_and_release_ledger", "fresh_scientific_protocol"],
+  "observed_current_gates": {
+    "record_framing_and_total_encoder_validated": false,
+    "independent_component_vetting": false,
+    "binary_dependency_build_provenance": false,
+    "OS_role_and_mount_isolation": false,
+    "failure_and_timing_channel_review": false,
+    "complete_image_inventory": false,
+    "full_lifetime_process_tree_memory": false,
+    "durable_composition_and_release_ledger": false,
+    "fresh_scientific_protocol": false
+  },
+  "future_complete_image_cap_bytes": null,
+  "future_whole_job_memory_cap_bytes": null,
+  "caps_must_be_fixed_before_future_measurement": true,
+  "component_vetting_completed": false,
+  "private_release_approved": false,
+  "real_data_comparison_admitted": false
+}

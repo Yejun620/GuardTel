@@ -1,0 +1,1321 @@
+{
+  "scope": "Read-only installed file inventory and declared Mach-O load-command closure, not a deployable image or reproducible-build attestation",
+  "python": "3.12.16 (main, Oct 26 2026, 11:31:43) [Clang 21.1.8 ]",
+  "platform": "darwin",
+  "no_site": true,
+  "python_executable_bytes": 6830048,
+  "python_executable_sha256": "285f44b8e4f43727054c008a76aebf376235a037c56637b1c955ea6960357f57",
+  "stdlib_no_site_no_bytecode_files": 915,
+  "stdlib_no_site_no_bytecode_bytes": 22880377,
+  "constructor_packages": {
+    "opendp": {
+      "version": "0.16.0",
+      "record_files": 97,
+      "record_file_bytes": 236964419
+    },
+    "deprecated": {
+      "version": "3.0.1",
+      "record_files": 19,
+      "record_file_bytes": 144500
+    },
+    "wrapt": {
+      "version": "2.5.2",
+      "record_files": 38,
+      "record_file_bytes": 686604
+    }
+  },
+  "opendp_binary_sha256": "b44e8ee7c965558fe7b810cb9ad1bcebbad41df09bc105c158ff8322567e4cf3",
+  "old_scope_unique_resolved_files": 1070,
+  "old_scope_unique_resolved_file_bytes": 267505948,
+  "additional_non_OS_native_files": 16,
+  "additional_non_OS_native_bytes": 13083488,
+  "expanded_known_runtime_file_bytes": 280589436,
+  "native_load_command_roots": 80,
+  "native_files_inspected": [
+    {
+      "path": "review_venv/lib/python3.12/site-packages/opendp/lib/opendp.abi3.so",
+      "bytes": 235074592,
+      "sha256": "b44e8ee7c965558fe7b810cb9ad1bcebbad41df09bc105c158ff8322567e4cf3",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "review_venv/lib/python3.12/site-packages/wrapt/_wrappers.cpython-312-darwin.so",
+      "bytes": 123216,
+      "sha256": "b91ab3aac031cf9338f9b7148ad89b0a733f997bd48c0ecfd1bace9ff2b80625",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/bin/python3.12",
+      "bytes": 6830048,
+      "sha256": "285f44b8e4f43727054c008a76aebf376235a037c56637b1c955ea6960357f57",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/libbz2.1.0.8.dylib",
+      "bytes": 108304,
+      "sha256": "2bf4d65c31ce1290d272dc6e84556d1decae7bdc90785caea83487677dfc65ac",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libcrypto.3.dylib",
+      "bytes": 5056688,
+      "sha256": "9b10582dcb9f91ee3885b12423521aa57375f705af1461d6fc982a3644c3d5c8",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libexpat.1.13.0.dylib",
+      "bytes": 200720,
+      "sha256": "c059e03d299d55d7a11ea26a2a2fb80490ec09c405051e0ab2b42ec1ff49cf2e",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libffi.8.dylib",
+      "bytes": 121488,
+      "sha256": "c98788ece1f44cbf62e79dca94d1e2a58fe99e0df8bc928eec3555ff56cc50c9",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/liblzma.5.dylib",
+      "bytes": 201152,
+      "sha256": "bec041a8e5a3a8a5b83fb1c0b9ea6d9d5c8575ea046ce2489f2ef266b834e247",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libncurses.6.dylib",
+      "bytes": 176864,
+      "sha256": "6a0b537f750f0ed1df4c0175cca5f10d3b3d94e4629ef3c278842b76861b60dd",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libncursesw.6.dylib",
+      "bytes": 233632,
+      "sha256": "78771e66ebfe8ae3ed9d1d14a4500c039fab912551b642fdc5a87f7b51322659",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libpanelw.6.dylib",
+      "bytes": 52304,
+      "sha256": "04f39d0602b0634791fa31f20205ea01086880575781c26b1273cc08c498a89e",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libreadline.8.3.dylib",
+      "bytes": 331024,
+      "sha256": "e89cd4a053ca5b64e06649a141c0ac8086f5a3f5ef2a7964d39b901c731c8b43",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libsqlite3.3.54.1.dylib",
+      "bytes": 1797984,
+      "sha256": "d353633b708e684b4222dd2cd73663fbbbff9d4c17e436e2ca15d3ea2e776016",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libssl.3.dylib",
+      "bytes": 984496,
+      "sha256": "186ccda1086e78d7098a2182fd6f9c6aafe67f86d5e5ee12b9563aae8ede59e3",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libtcl8.6.dylib",
+      "bytes": 1619104,
+      "sha256": "5788fa407be2001dcd74f8636608fcb330529210c1eb96719ed32f1759f037a8",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libtinfo.6.dylib",
+      "bytes": 237184,
+      "sha256": "4e06956924cf61b10920d6c42dd8556bc3fe56cfef8ce3ee9e925de5d2e6b566",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libtinfow.6.dylib",
+      "bytes": 237520,
+      "sha256": "d0ba5a83f27ad46b237957e7f73a12d5902355921c688eddff9fdb7e4a7363d4",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libtk8.6.dylib",
+      "bytes": 1600720,
+      "sha256": "bf598482c681e65c4becaa0aaa3e8f508ba6586dee2df7c3fa899521b1681078",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/libz.1.3.2.dylib",
+      "bytes": 124304,
+      "sha256": "8020844faf07e3a0a3058cf2eb8cc859ee3981297cdb3f3620db0714e2813b77",
+      "additional_to_old_file_scope": true
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_asyncio.cpython-312-darwin.so",
+      "bytes": 101408,
+      "sha256": "0376d521ff39c474670a7f09340463cd8f3d81469db67579e2190eb3cc65c64d",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_bisect.cpython-312-darwin.so",
+      "bytes": 54016,
+      "sha256": "a00fff5be100fbae8569dc7b8c877de94fee7ece885eb51281d55dde1dab5b94",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_blake2.cpython-312-darwin.so",
+      "bytes": 72720,
+      "sha256": "d06993e242e517334c95f8b63b4424fc8ed9b1e47560a91612ad63c9e36fd43e",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_bz2.cpython-312-darwin.so",
+      "bytes": 56192,
+      "sha256": "35c40251ed99222c624ec421380f8c4d99a278b262cc9cc83b0c21a6dcf8a632",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_codecs_cn.cpython-312-darwin.so",
+      "bytes": 169248,
+      "sha256": "c0a7d35c2b9c846a749f7240abf4087ef332578cf5e57ce7992e72e31d643057",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_codecs_hk.cpython-312-darwin.so",
+      "bytes": 185872,
+      "sha256": "b9b3c29067c668c14eff12b310c4ab39cd0ce30282effcbb4a34871120554392",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_codecs_iso2022.cpython-312-darwin.so",
+      "bytes": 55392,
+      "sha256": "ed2d5bf10d6934d59c8eb8fe3657412e0082c9519205d7e7a3e465174fc5f599",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_codecs_jp.cpython-312-darwin.so",
+      "bytes": 285776,
+      "sha256": "dbc14a2f7a446947cfc18628b2787567cb86ef50393aa33317cadda3adf9f98d",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_codecs_kr.cpython-312-darwin.so",
+      "bytes": 152816,
+      "sha256": "86f3278cee3398779cb75721d307d4c4fecae1ac8c0448c487021a24c4d20359",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_codecs_tw.cpython-312-darwin.so",
+      "bytes": 152320,
+      "sha256": "c60e9d5251fa8078ee3d3e23e861c9f949dd83cfe2e431cd7b9b47169f2991eb",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_contextvars.cpython-312-darwin.so",
+      "bytes": 51696,
+      "sha256": "6a0d025447d86310c2d7a38eb4d513b5dda5d555d135effe07f86750c4ade52b",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_crypt.cpython-312-darwin.so",
+      "bytes": 51984,
+      "sha256": "92fc58f2d63c2e729fecc71f728bc06176bae1a380db8beab619c02777ebce63",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_csv.cpython-312-darwin.so",
+      "bytes": 74496,
+      "sha256": "ddf23c4dc66743cc1e9fcdb7b43c75818c77089e771569df29a191b387eea38a",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_ctypes.cpython-312-darwin.so",
+      "bytes": 142192,
+      "sha256": "e59270aaa0209a7fdc682d8b742212cc9bda28d4576450e7c4aa7cf25c9bb3ba",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_ctypes_test.cpython-312-darwin.so",
+      "bytes": 57376,
+      "sha256": "1a52f7f91674bc4acb3cf6083e9d7a21d1a7613866097cf5d8ea080789aaea74",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_curses.cpython-312-darwin.so",
+      "bytes": 159472,
+      "sha256": "612d3fd56970b5a501ffab44e36f7254f26652ea01448f36ba0a2701dabf7557",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_curses_panel.cpython-312-darwin.so",
+      "bytes": 56352,
+      "sha256": "6303b64490f4d584fea8160ff0a526653401e18b798edf7092f127f7d692b290",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_datetime.cpython-312-darwin.so",
+      "bytes": 133808,
+      "sha256": "5129e7beafc44546032ed7b0abc81cd662ab8c432793299a5114df329127813a",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_dbm.cpython-312-darwin.so",
+      "bytes": 55216,
+      "sha256": "14703954042b2466dc6eaf91ef0710e27b0f6cbc546e12d9f6649fda0853eb84",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_decimal.cpython-312-darwin.so",
+      "bytes": 328000,
+      "sha256": "83f772b6e32cf87383c9d9a632c2bf50e16f0991dcd57351f0e7fa25e5c0f4e1",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_elementtree.cpython-312-darwin.so",
+      "bytes": 101552,
+      "sha256": "8da27794adfd63b40fea91bbbd9a56b4fc556fed972bc5239f17732470529519",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_hashlib.cpython-312-darwin.so",
+      "bytes": 81536,
+      "sha256": "fc8827cf2f4640bb1b0d62a7fb4f5a1b14024b4016fd63c6a488061998fbf74d",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_heapq.cpython-312-darwin.so",
+      "bytes": 52864,
+      "sha256": "d1534ece6a3af0a8debe31f0d12c8c072419acbc66d906111d29d1b30a46108c",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_json.cpython-312-darwin.so",
+      "bytes": 73664,
+      "sha256": "584b4edde09a9f838c94d2af892ebd09c38f570319337d5fad7cb6148e8a8a9d",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_lsprof.cpython-312-darwin.so",
+      "bytes": 56000,
+      "sha256": "d44156c2c3d8ef0a23b8bc8f8809b8b4990b9c98d39cc51f4b4fd68184d02ddf",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_lzma.cpython-312-darwin.so",
+      "bytes": 75968,
+      "sha256": "e1e29bc752c04310b80886c09ae8284aac4d504e59a669a5db0db1c0b53c1d83",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_md5.cpython-312-darwin.so",
+      "bytes": 54736,
+      "sha256": "51b53910f0fcb4b35a8bcba80125c362dd9f181b2201f5aeb1414b8807853bed",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_multibytecodec.cpython-312-darwin.so",
+      "bytes": 79952,
+      "sha256": "6cb87877bffea16091bd99c50431e81a44c8ca4527c87867a5c9ed6b8942abf3",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_multiprocessing.cpython-312-darwin.so",
+      "bytes": 56784,
+      "sha256": "7ceaeed1c219680f98d304449cf4d735428b9729684b236e0b9fd64540288aa9",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_opcode.cpython-312-darwin.so",
+      "bytes": 52352,
+      "sha256": "7bbb5abfd560ccfe861bdf03a61dd960d4790b3d62ea423980605c66fb516cfd",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_pickle.cpython-312-darwin.so",
+      "bytes": 152048,
+      "sha256": "70bf78a21b51c6b8902c4c65e25e1209e7b05db79cfcdb73414fc7cdafda8f0b",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_posixshmem.cpython-312-darwin.so",
+      "bytes": 52960,
+      "sha256": "a3ba057b35a1c15a961590e3cd8226d8e4a9faeb4be661bb73778b2f053c23b9",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_posixsubprocess.cpython-312-darwin.so",
+      "bytes": 55520,
+      "sha256": "5b7c6a2665f843aa010456beb824a3dc6a1b1c110b6fc42c955a424c6737d965",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_queue.cpython-312-darwin.so",
+      "bytes": 55584,
+      "sha256": "7ad07aac1fcbd013319e61252856c358f3fe960c014a09aca39876ae66032db3",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_random.cpython-312-darwin.so",
+      "bytes": 54912,
+      "sha256": "7582a21d769259913dc4f9a432c4291bc30bbe4dbf9f6eb66fa5a478744eb6ee",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_scproxy.cpython-312-darwin.so",
+      "bytes": 54448,
+      "sha256": "752e47a719c1512a3207f2263af2456ab814abc2ecb83e94bbf4ded7903aee05",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_sha1.cpython-312-darwin.so",
+      "bytes": 54768,
+      "sha256": "7b98e9f084978ea5da1c789850cd5253999dc0b985f270dc35e24207e3cc5d2a",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_sha2.cpython-312-darwin.so",
+      "bytes": 72672,
+      "sha256": "bd1e22e673f71978f56fb701ea89d68dfe0b77291575ad853ed7324441321e5d",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_sha3.cpython-312-darwin.so",
+      "bytes": 72816,
+      "sha256": "34cdb9d229cc42fc368577e6c8fa29a2b92de8c52a17a5005e24e3a8014c40fd",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_socket.cpython-312-darwin.so",
+      "bytes": 115712,
+      "sha256": "764d081408435807deac2603d68dce5addc1584be5ac778c916d734841b86abd",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_sqlite3.cpython-312-darwin.so",
+      "bytes": 146000,
+      "sha256": "c0a5e4286e6dcea8add0c46f6458deef7c6dd2722113b96d04282424740264d3",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_ssl.cpython-312-darwin.so",
+      "bytes": 203824,
+      "sha256": "78f308e3dbaa6b266537e7d9061ce3a76a087911188cc90528bdb6a5f7213317",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_statistics.cpython-312-darwin.so",
+      "bytes": 51904,
+      "sha256": "b6e77878629f30ec6b5decc3cadbafb13167d2cd88695f80721b2b15198c7fa7",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_struct.cpython-312-darwin.so",
+      "bytes": 78064,
+      "sha256": "1b8da1da55a7e9f1e108b36827e4286d4c68da84dbcf3dc8b7c97259796e8ab9",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_testbuffer.cpython-312-darwin.so",
+      "bytes": 75520,
+      "sha256": "86787c3b4178031d80f3098d5ea1f571b691553d748d8bed4f6aa38269729474",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_testcapi.cpython-312-darwin.so",
+      "bytes": 386432,
+      "sha256": "2f0c58e12e5afaf0b95b7b42620c0a21a3b2102ae82bf3f370efe53ed7ab2133",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_testclinic.cpython-312-darwin.so",
+      "bytes": 96096,
+      "sha256": "e6b252f9a64d9969d3e0760f5572779cac69ab2fc930e080103d6951025995d0",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_testimportmultiple.cpython-312-darwin.so",
+      "bytes": 51344,
+      "sha256": "83b3a637cbcb3097697c526255acf18605b57ca16fc7afbae2730fb04de65d66",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_testinternalcapi.cpython-312-darwin.so",
+      "bytes": 77584,
+      "sha256": "3413a134854c492394548cf98cc502cc2b6edf7375ff8e9568ad674634e298b3",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_testmultiphase.cpython-312-darwin.so",
+      "bytes": 60304,
+      "sha256": "907e2c7a867d7541663b9b724f58ef91fd4aa159a68e22da78a3b81c68ae2382",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_testsinglephase.cpython-312-darwin.so",
+      "bytes": 53456,
+      "sha256": "a56b0788ae377d6a65ddfa782573fc24d95169b2a330a98a67369d043ae3457a",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_tkinter.cpython-312-darwin.so",
+      "bytes": 102272,
+      "sha256": "0d0b95641f3323e152eae147f0df0183b027e729aac0ee436b98e65e3182255c",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_uuid.cpython-312-darwin.so",
+      "bytes": 51648,
+      "sha256": "863271ffe3de88bcbd3bae08e0e12bd23acd0aabb69da439e783adec4b8c0dff",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_xxinterpchannels.cpython-312-darwin.so",
+      "bytes": 74224,
+      "sha256": "59eae91d7ae104cd12aa5e776f7405eae791b347c3c02a711cc72b37611b4226",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_xxsubinterpreters.cpython-312-darwin.so",
+      "bytes": 56960,
+      "sha256": "6f8148621828b5e935c0e863f6af9f321b7391f1c70a184f86987063dbbb2e81",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_xxtestfuzz.cpython-312-darwin.so",
+      "bytes": 54384,
+      "sha256": "914ee8971340d2974621e2d66de8c3e2c7d90264d513b039f9f04b95a1a81208",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/_zoneinfo.cpython-312-darwin.so",
+      "bytes": 74688,
+      "sha256": "523fb5ae97bb57d5c6c185fc5fa00af1aeb399a3c9c2b0790215cd99b1ebb39a",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/array.cpython-312-darwin.so",
+      "bytes": 96928,
+      "sha256": "9c289fc0c686d456b8833ec35d98326cc06ff1c23500acbe482e035b92799655",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/audioop.cpython-312-darwin.so",
+      "bytes": 89248,
+      "sha256": "1452a0f6b95b873441b357bd8c6eac83274984ef3288a74dc05ac459f803ebe4",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/binascii.cpython-312-darwin.so",
+      "bytes": 72128,
+      "sha256": "7cc2682f1802242684d857fa513000727cb2afd77484f6dc19a452e859908a12",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/cmath.cpython-312-darwin.so",
+      "bytes": 72096,
+      "sha256": "b0c562773d5f4649b4d1da6256dd05530622e2cdd9354d1d64b70f304f35c26d",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/fcntl.cpython-312-darwin.so",
+      "bytes": 53584,
+      "sha256": "98f2afde24dbdd09dc765551ba4074ca8955c922c47f5161b60835dd3ae4bb48",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/grp.cpython-312-darwin.so",
+      "bytes": 53856,
+      "sha256": "2c2c3ece9a74c7e6b1010b170db7cb3085db9b8430cd0751f425b214ff575c0f",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/math.cpython-312-darwin.so",
+      "bytes": 94768,
+      "sha256": "c593a56e5df2e28a38d3da2a19f59d4c1bb501b8bc04044cc251bf3abac55149",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/mmap.cpython-312-darwin.so",
+      "bytes": 56640,
+      "sha256": "c47cae9129a7ece435815aa576278917a49e386e3049e69dea0e7a07908dfd55",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/nis.cpython-312-darwin.so",
+      "bytes": 54176,
+      "sha256": "770c270726e1c97efb249adf0f5c639444cb56c910c772c173dfae0084e46a1d",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/pyexpat.cpython-312-darwin.so",
+      "bytes": 102768,
+      "sha256": "518b2c4a5ed1a762f9019747ad8b43f31ade787e40b71a105ece7f4d1f008a96",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/readline.cpython-312-darwin.so",
+      "bytes": 79280,
+      "sha256": "23063174d558f59359d543011b2e3fb1d0426b8c48890b53f4e18fa9db040f5a",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/resource.cpython-312-darwin.so",
+      "bytes": 53712,
+      "sha256": "045aff50078f4713b692970c46ddd696f9476fd35f772ef25e0e3c659dda4e04",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/select.cpython-312-darwin.so",
+      "bytes": 75984,
+      "sha256": "e670749e8e7584c8f119fecb37a582fd87be33fd017dfb30773a2cd444ed50c2",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/syslog.cpython-312-darwin.so",
+      "bytes": 53664,
+      "sha256": "a9f1fe278579b5bf2f914ba41116ffd8d8f5fff4a01f15dbbf5671a2c91aae31",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/termios.cpython-312-darwin.so",
+      "bytes": 54816,
+      "sha256": "833997807b9ae77bb9bd8486eafd4147f4de5f97716ed0424a87d4b8c0ff43d7",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/unicodedata.cpython-312-darwin.so",
+      "bytes": 1164272,
+      "sha256": "b85c641c329b4266c6bf4a4b276609f08b1cc3576e45bd7276c8d2cd66e17804",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/xxlimited.cpython-312-darwin.so",
+      "bytes": 53936,
+      "sha256": "f4d7a310f30a8ab6cf42c5adfe34ad34163e874271846041d78b408383bb857e",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/xxlimited_35.cpython-312-darwin.so",
+      "bytes": 53520,
+      "sha256": "a4caf25a34ce5025484e6190fc3fe83a83749d1508d26d7e90682ea4a741372c",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/xxsubtype.cpython-312-darwin.so",
+      "bytes": 52656,
+      "sha256": "b1add5f5f3b8082ae173f369bb63897d8b9dad505da64f631710768af1c33021",
+      "additional_to_old_file_scope": false
+    },
+    {
+      "path": "python_base/lib/python3.12/lib-dynload/zlib.cpython-312-darwin.so",
+      "bytes": 77152,
+      "sha256": "c1f19f1520e9ec1d04a9057fc1f9c11aaa5d99a41de8aa03ce49894641a65d84",
+      "additional_to_old_file_scope": false
+    }
+  ],
+  "native_dependency_edges": [
+    {
+      "from": "python_base/bin/python3.12",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libbz2.1.0.8.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libcrypto.3.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libexpat.1.13.0.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libffi.8.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/liblzma.5.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libncurses.6.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libncurses.6.dylib",
+      "to": "python_base/lib/libtinfo.6.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/libncursesw.6.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libncursesw.6.dylib",
+      "to": "python_base/lib/libtinfow.6.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/libpanelw.6.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libpanelw.6.dylib",
+      "to": "python_base/lib/libncursesw.6.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/libreadline.8.3.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libreadline.8.3.dylib",
+      "to": "python_base/lib/libncurses.6.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/libsqlite3.3.54.1.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libssl.3.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libssl.3.dylib",
+      "to": "python_base/lib/libcrypto.3.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/libtcl8.6.dylib",
+      "to": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtcl8.6.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtcl8.6.dylib",
+      "to": "python_base/lib/libz.1.3.2.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/libtinfo.6.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtinfow.6.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/System/Library/Frameworks/Carbon.framework/Versions/A/Carbon",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libtk8.6.dylib",
+      "to": "/usr/lib/libobjc.A.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/libz.1.3.2.dylib",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_asyncio.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_bisect.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_blake2.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_bz2.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_bz2.cpython-312-darwin.so",
+      "to": "python_base/lib/libbz2.1.0.8.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_codecs_cn.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_codecs_hk.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_codecs_iso2022.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_codecs_jp.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_codecs_kr.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_codecs_tw.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_contextvars.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_crypt.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_csv.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_ctypes.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_ctypes.cpython-312-darwin.so",
+      "to": "python_base/lib/libffi.8.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_ctypes_test.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_curses.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_curses.cpython-312-darwin.so",
+      "to": "python_base/lib/libncursesw.6.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_curses_panel.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_curses_panel.cpython-312-darwin.so",
+      "to": "python_base/lib/libpanelw.6.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_datetime.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_dbm.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_decimal.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_elementtree.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_hashlib.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_hashlib.cpython-312-darwin.so",
+      "to": "python_base/lib/libcrypto.3.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_heapq.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_json.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_lsprof.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_lzma.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_lzma.cpython-312-darwin.so",
+      "to": "python_base/lib/liblzma.5.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_md5.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_multibytecodec.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_multiprocessing.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_opcode.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_pickle.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_posixshmem.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_posixsubprocess.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_queue.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_random.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_scproxy.cpython-312-darwin.so",
+      "to": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_scproxy.cpython-312-darwin.so",
+      "to": "/System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_scproxy.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_sha1.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_sha2.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_sha3.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_socket.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_sqlite3.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_sqlite3.cpython-312-darwin.so",
+      "to": "python_base/lib/libsqlite3.3.54.1.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_ssl.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_ssl.cpython-312-darwin.so",
+      "to": "python_base/lib/libcrypto.3.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_ssl.cpython-312-darwin.so",
+      "to": "python_base/lib/libssl.3.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_statistics.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_struct.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_testbuffer.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_testcapi.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_testclinic.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_testimportmultiple.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_testinternalcapi.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_testmultiphase.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_testsinglephase.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_tkinter.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_tkinter.cpython-312-darwin.so",
+      "to": "python_base/lib/libtcl8.6.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_tkinter.cpython-312-darwin.so",
+      "to": "python_base/lib/libtk8.6.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_uuid.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_xxinterpchannels.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_xxsubinterpreters.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_xxtestfuzz.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/_zoneinfo.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/array.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/audioop.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/binascii.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/binascii.cpython-312-darwin.so",
+      "to": "python_base/lib/libz.1.3.2.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/cmath.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/fcntl.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/grp.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/math.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/mmap.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/nis.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/pyexpat.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/pyexpat.cpython-312-darwin.so",
+      "to": "python_base/lib/libexpat.1.13.0.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/readline.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/readline.cpython-312-darwin.so",
+      "to": "python_base/lib/libreadline.8.3.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/resource.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/select.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/syslog.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/termios.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/unicodedata.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/xxlimited.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/xxlimited_35.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/xxsubtype.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/zlib.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "python_base/lib/python3.12/lib-dynload/zlib.cpython-312-darwin.so",
+      "to": "python_base/lib/libz.1.3.2.dylib",
+      "kind": "resolved_file"
+    },
+    {
+      "from": "review_venv/lib/python3.12/site-packages/opendp/lib/opendp.abi3.so",
+      "to": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "review_venv/lib/python3.12/site-packages/opendp/lib/opendp.abi3.so",
+      "to": "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "review_venv/lib/python3.12/site-packages/opendp/lib/opendp.abi3.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "review_venv/lib/python3.12/site-packages/opendp/lib/opendp.abi3.so",
+      "to": "/usr/lib/libiconv.2.dylib",
+      "kind": "OS_shared_library_not_sized"
+    },
+    {
+      "from": "review_venv/lib/python3.12/site-packages/wrapt/_wrappers.cpython-312-darwin.so",
+      "to": "/usr/lib/libSystem.B.dylib",
+      "kind": "OS_shared_library_not_sized"
+    }
+  ],
+  "OS_shared_load_names_not_sized": [
+    "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+    "/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices",
+    "/System/Library/Frameworks/Carbon.framework/Versions/A/Carbon",
+    "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+    "/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics",
+    "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices",
+    "/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText",
+    "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+    "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+    "/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore",
+    "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+    "/System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration",
+    "/System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers",
+    "/usr/lib/libSystem.B.dylib",
+    "/usr/lib/libiconv.2.dylib",
+    "/usr/lib/libobjc.A.dylib"
+  ],
+  "unresolved_non_OS_load_names": [],
+  "complete_OS_image_closure": false,
+  "whole_review_venv_regular_files": 1013,
+  "whole_review_venv_symlink_files": 3,
+  "whole_review_venv_symlink_bytes": 65,
+  "whole_review_venv_regular_file_bytes": 248927970,
+  "whole_venv_scope": "Includes pip/metadata/bytecode, excludes symlink targets and the separate base interpreter/runtime; do not add to package subtotals",
+  "file_bytes_scope": "Logical sizes of unique resolved file paths, not compressed image size, allocated APFS blocks, RAM or unique physical pages",
+  "constructor_peak_memory_bytes": null,
+  "controller_peak_memory_bytes": null,
+  "actual_mechanism_invocations": 0,
+  "query_scores_computed": 0,
+  "real_records_parsed": 0,
+  "private_release_approved": false
+}
