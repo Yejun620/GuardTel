@@ -1,0 +1,107 @@
+{
+  "checked_date": "2026-11-17",
+  "tag": "v0.16.0",
+  "commit": "813ce5fa6efbeeda93e775aa7880e1a91207cfc9",
+  "source_files": [
+    {
+      "path": "rust/src/measurements/noise/distribution/geometric/mod.rs",
+      "sha256": "6dab43e12d9408fbe305b57865579d532b98585790e43b5e036b331bad43b5a6",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/geometric/mod.rs"
+    },
+    {
+      "path": "rust/src/measurements/noise/distribution/laplace/mod.rs",
+      "sha256": "8343bd8e508128d5b358d4e03dc5ea22157b8d4f7811f0fe5b826bb0e0d971ca",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/laplace/mod.rs"
+    },
+    {
+      "path": "rust/src/measurements/noise/mod.rs",
+      "sha256": "1b233796662a0b9cad65ce6bdb4906ec8ef82eee623d0288ffbcaac86ede8aa1",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/mod.rs"
+    },
+    {
+      "path": "rust/src/measurements/noise/nature/integer/mod.rs",
+      "sha256": "6f976982ba19e44f2e6c2c93c1d66079d1034ae03c992c1df3af586de5607806",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/nature/integer/mod.rs"
+    },
+    {
+      "path": "rust/src/traits/samplers/cks20/mod.rs",
+      "sha256": "a15da382ea644ee580c1e36009bbfa3909a6c3a62fac17958fea7a31e4b540e6",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/traits/samplers/cks20/mod.rs"
+    },
+    {
+      "path": "rust/src/traits/samplers/mod.rs",
+      "sha256": "9b3b73a7a255aba380dd78025c9254995b15864fd2e1de6b33ebc23bf22bafa4",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/traits/samplers/mod.rs"
+    },
+    {
+      "path": "rust/Cargo.toml",
+      "sha256": "bfef6c5b6d9d4da91e282277abb032755d14d5ebb5e3b82a684aad5511a5dd4a",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/Cargo.toml"
+    },
+    {
+      "path": ".github/workflows/.build.yml",
+      "sha256": "e9c0f9a7ab322de33c1fb692c7fed03f0ea564ba4aa241c9ec08bfc35b39cf95",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/.github/workflows/.build.yml"
+    },
+    {
+      "path": "rust/src/measurements/noise/distribution/laplace/MakeNoise_for_DiscreteLaplace.tex",
+      "sha256": "a90719d0c2e81aedfacb61f3709e0aa88207715bab22bc81b0b1da091b3e090c",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/laplace/MakeNoise_for_DiscreteLaplace.tex"
+    },
+    {
+      "path": "rust/src/measurements/noise/distribution/laplace/NoisePrivacyMap_for_ZExpFamily1.tex",
+      "sha256": "494c38079735bc57a713f7a9d1ab5ae816dbc7690bc2e5f15fd818c503d1ba1b",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/distribution/laplace/NoisePrivacyMap_for_ZExpFamily1.tex"
+    },
+    {
+      "path": "rust/src/traits/samplers/cks20/sample_discrete_laplace.tex",
+      "sha256": "b3bec97e23e27f6a436111695196e045b729900b84f83d94aa2b0830875502b2",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/traits/samplers/cks20/sample_discrete_laplace.tex"
+    }
+  ],
+  "cached_files_match_prior_pin": true,
+  "integer_vector_source_rechecked_via_live_GitHub_API": true,
+  "issues": [
+    {
+      "closed_at": "2026-11-15T00:46:30Z",
+      "html_url": "https://github.com/opendp/opendp/issues/2957",
+      "number": 2957,
+      "state": "closed",
+      "title": "Robustness: directed-rounding arithmetic sometimes rounds to the wrong direction",
+      "updated_at": "2026-11-15T00:46:30Z"
+    },
+    {
+      "closed_at": null,
+      "html_url": "https://github.com/opendp/opendp/issues/2958",
+      "number": 2958,
+      "state": "open",
+      "title": "The RoundCast float \u2192 conversion truncates its input towards zero, but claims to round it to nearest",
+      "updated_at": "2026-09-24T15:35:24Z"
+    }
+  ],
+  "limits": [
+    "Source hashes and matching binary fingerprint are not reproducible-build attestation or an independent security audit",
+    "Issue closure does not prove a fix is included in this pinned binary",
+    "Live API status is used rather than cached web snippets"
+  ],
+  "additional_scale_and_cast_paths": [
+    {
+      "path": "rust/src/measurements/noise/nature/float/mod.rs",
+      "sha256": "d44e7f7790692ba1c828be875596b0c9e2cbec6e99769f20d6da1a8c31690f06",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/nature/float/mod.rs",
+      "retrieved_via_live_GitHub_API": true
+    },
+    {
+      "path": "rust/src/measurements/noise/nature/float/utilities/mod.rs",
+      "sha256": "706202ceb5a083315d8b427ccb9c26815506ce7aeccb95d914471ead7d755e5b",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/measurements/noise/nature/float/utilities/mod.rs",
+      "retrieved_via_live_GitHub_API": true
+    },
+    {
+      "path": "rust/src/traits/cast/mod.rs",
+      "sha256": "44bd25b18c3da98ca85b3a2c83a76b7d1e2009fd6947222b5ba7aed0ce31e177",
+      "url": "https://github.com/opendp/opendp/blob/813ce5fa6efbeeda93e775aa7880e1a91207cfc9/rust/src/traits/cast/mod.rs",
+      "retrieved_via_live_GitHub_API": true
+    }
+  ]
+}

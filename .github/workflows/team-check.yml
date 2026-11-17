@@ -81,3 +81,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_point_selection.py -v
       - name: Check fresh invented point comparison and exact practical criteria
         run: python3 -B -S -m unittest discover -s tests -p test_point_comparison.py -v
+      - name: Check weighted native-integer review contracts without the library
+        run: python3 -B -S -m unittest discover -s tests -p test_weighted_sum_review.py -v

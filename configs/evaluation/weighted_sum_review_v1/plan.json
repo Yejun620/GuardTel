@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "scope": "weighted_integer_API_review_invented_input_only",
+  "real_records_allowed": false,
+  "utility_scoring_allowed": false,
+  "private_release_approved": false,
+  "public_rows": 20000,
+  "cells": 4352,
+  "byte_cap": 1048575,
+  "duration_cap": 16777215,
+  "adjacency": "fixed_size_replace_one_selected_flow",
+  "allocations": {
+    "full": {"counts": "1", "byte_sums": "1/2", "duration_sums": "1/2"},
+    "split": {"counts": "1/2", "byte_sums": "1/4", "duration_sums": "1/4"}
+  },
+  "sampler": "OpenDP 0.16.0 make_geometric vector i64 L1 bounds=None",
+  "required_feature": "contrib",
+  "idealized_numerics_enabled": false,
+  "noise_seed_option": false,
+  "API_invocations": 6,
+  "inputs": "fixed invented 10000 cap-valued protocol6/port80 flows plus 10000 protocol17/port53 zero-byte one-ms flows",
+  "source_binding": "docs/studies/24_weighted_sum_review/data/source_binding.json",
+  "previous_binary_receipt": "docs/studies/15_count_mechanism_review/results/opendp_public_smoke.json",
+  "practical_value_prerequisite": "docs/studies/23_point_comparison/results/summary.json",
+  "promotion": "No real-data construction, pipeline certification or private deployment follows from API checks"
+}
