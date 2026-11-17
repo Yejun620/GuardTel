@@ -85,3 +85,5 @@ jobs:
         run: python3 -B -S -m unittest discover -s tests -p test_weighted_sum_review.py -v
       - name: Check integer utility schedule and interruption safeguards without sampling
         run: python3 -B -S -m unittest discover -s tests -p test_integer_utility.py -v
+      - name: Check prospective SUM and MEAN design and exact consistency control
+        run: python3 -B -S -m unittest discover -s tests -p test_ton_sum_mean_design.py -v

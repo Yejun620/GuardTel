@@ -34,6 +34,16 @@ and public evidence. A negative result remains part of its study.
 | [25_integer_noise_utility](25_integer_noise_utility/README.md) | Do point-rule gains survive actual integer noise? Frozen criteria pass 5/5 for SUM and MEAN; same adaptive coverage, lower error on invented data. Completed and closed; release gates open. |
 | [26_mechanism_reconciliation](26_mechanism_reconciliation/README.md) | Are the sign discrepancy and known-issue scope resolved? Positive normalization reconciled; rounding fix verified in pinned source. Component vetting remains incomplete; no new sampling/scoring. |
 | [27_deployment_accounting](27_deployment_accounting/README.md) | What crosses the trusted boundary, and what does the whole path cost? Specification and static inventory complete; missing native bytes added, image/full-memory and release gates unresolved. No new sampling/scoring. |
+| [28_ton_sum_mean_design](28_ton_sum_mean_design/README.md) | How will real SUM/MEAN precision be compared against stronger summaries? Disjoint source-position reservation, 360 fresh queries, exact consistency control and criteria frozen. No record extraction or real execution. |
+
+The [real-data SUM/MEAN design](28_ton_sum_mean_design/README.md) fixes a new
+source-row-disjoint reservation, 180 predicate patterns paired across targets,
+and a constrained weighted-least-squares control alongside midpoint/adaptive
+and projected points. Candidate precision must beat both adaptive and consistency
+controls under the same noisy release. The source was already globally profiled;
+this is not independent-network or unprofiled-data transfer. No trial has run.
+Next implement/validate the lifecycle and bind its image in a separate execution
+freeze without changing this prospective cohort/workload/method/criteria design.
 
 The [deployment/accounting audit](27_deployment_accounting/README.md) defines
 ingest/serving roles, release allowlists, resource scopes and privacy composition.

@@ -6,6 +6,13 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
+The [prospective ToN SUM/MEAN design](studies/28_ton_sum_mean_design/README.md)
+reserves 20,000 source positions disjoint from the COUNT cohort and freezes
+360 queries, four fixed summary policies, equal release budgets and practical
+success criteria. Its exact constrained-consistency control is software-tested.
+The records are not extracted; implementation/image admission and a separate
+execution freeze remain prerequisites to any real trial.
+
 The [deployment/cost accounting audit](studies/27_deployment_accounting/README.md)
 defines trusted ingest, sanitized release and serving roles, retained-state
 allowlists, resource scopes and composition. Read-only inventory finds 13,083,488

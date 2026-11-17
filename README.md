@@ -7,6 +7,11 @@ CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a
 Read the [study index](docs/studies/README.md),
 [documentation entry point](docs/README.md), and
 [file structure map](docs/FILE_STRUCTURE.md).
+The [real-data SUM/MEAN design](docs/studies/28_ton_sum_mean_design/README.md)
+freezes a disjoint source-position reservation, 360 fresh queries, four summary
+policies and preset criteria. A joint consistency-based control provides a
+stronger comparison. This is a design freeze only; no real trial has run.
+
 The [deployment and cost audit](docs/studies/27_deployment_accounting/README.md)
 defines the trusted ingest/serving boundary and adds missing native dependency
 costs. The expanded known subtotal is 281,199,569 bytes; full image and complete

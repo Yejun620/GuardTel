@@ -38,7 +38,8 @@ GuardTel/
 │   │   ├── 24_weighted_sum_review/# Pinned API/source review; release gate open
 │   │   ├── 25_integer_noise_utility/ # Closed actual-noise invented utility + audit
 │   │   ├── 26_mechanism_reconciliation/ # Sign/fix review; exact public algebra checks
-│   │   └── 27_deployment_accounting/ # Trusted boundary + runtime/resource/privacy ledger
+│   │   ├── 27_deployment_accounting/ # Trusted boundary + runtime/resource/privacy ledger
+│   │   └── 28_ton_sum_mean_design/ # Frozen real-comparison design; execution not admitted
 │   ├── results/<study>/            # Stable aggregate JSON/figures/seals
 │   ├── datasets/                   # Public provenance, schema and profiles
 │   └── *.md                       # Stable frozen reports/protocols/runbooks
@@ -72,6 +73,7 @@ GuardTel/
     ├── weighted_sum_review_v1.attempt.json # Permanent spent API-review marker
     ├── integer_utility_v1/        # Closed actual draws, charges, predictions and labels
     ├── integer_utility_v1.attempt.json # Permanent spent actual-utility marker
+    ├── ton_sum_mean_v1_design/    # Private reserved positions + commitment salt; no rows
     └── submission/                # Preserved local package/archive/checksum
 ```
 
@@ -101,7 +103,7 @@ There are no duplicate copies, symlink overlays, modified experiment wrappers or
 rewritten seals. A file's location at the documentation root does not make its
 dated status statement current; consult the completion ledger and topic index.
 
-`docs/results/<study>` holds historical public evidence; topics 13 through 27 keep
+`docs/results/<study>` holds historical public evidence; topics 13 through 28 keep
 their public metadata, analytical scenarios, synthetic results and review evidence
 in their topic folders.
 `runs/...` holds private/local artifacts. Raw records, newly computed oracle labels, serving builds, environments
