@@ -57,6 +57,7 @@ def svg(fig, label):
     text=re.sub(r'id="([^"]+)"',lambda m:f'id="{prefix}{m[1]}"',text)
     text=re.sub(r'url\(#([^)]+)\)',lambda m:f'url(#{prefix}{m[1]})',text)
     text=re.sub(r'((?:xlink:)?href=")#([^"]+)"',lambda m:f'{m[1]}#{prefix}{m[2]}"',text)
+    text='\n'.join(line.rstrip() for line in text.splitlines())+'\n'
     return text.replace('<svg ',f'<svg role="img" aria-label="{html.escape(label,quote=True)}" ',1)
 
 
