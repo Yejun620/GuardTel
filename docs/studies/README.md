@@ -23,8 +23,24 @@ and public evidence. A negative result remains part of its study.
 | [14_synthetic_count_prototype](14_synthetic_count_prototype/README.md) | Do noisy COUNT intervals support useful certified answers on invented archives? Synthetic engineering only. |
 | [15_count_mechanism_review](15_count_mechanism_review/README.md) | Which sampler, encoding and retained-state conditions are required? Review complete; private-release gate open. |
 | [16_ton_v2_source_ingest](16_ton_v2_source_ingest/README.md) | Does the full second source pass integrity/schema checks, and is its fixed local cohort prepared? Source admission only. |
+| [17_count_comparison_infrastructure](17_count_comparison_infrastructure/README.md) | Are four arms/budgets/boundaries implemented, and can an adaptive summary make the generator unnecessary? Invented-target implementation checks only. |
+| [18_ton_count_candidates](18_ton_count_candidates/README.md) | Were the fixed ToN cohort's generator/summary candidates constructed once without inference or scoring? Unscored internal research state. |
 
-The latest [ToN V2 source admission](16_ton_v2_source_ingest/README.md) verifies
+The latest [ToN COUNT construction](18_ton_count_candidates/README.md) creates
+the preserved cohort's full-budget generator/summary and shared hybrid pair once.
+No query catalogue, predictions or labels were opened. Internal candidates are
+ignored and unapproved for private release; scientific freeze/scoring remain next.
+
+The [COUNT comparison infrastructure](17_count_comparison_infrastructure/README.md)
+builds a fixed-star generator, count summary, four policies and a stronger
+same-state interval diagnostic. Candidate budgets each use epsilon=2; hybrid
+policies share measurements. Retained, known staged-disk and worker RSS caps are
+enforced. The adaptive summary can answer whenever any point could pass the
+same interval certificate; this is an algebraic design limit, not a ToN accuracy
+result. Study17 performed no real model construction, fresh query freeze or scoring;
+the construction-only real-cohort step is separately recorded in study18.
+
+The preceding [ToN V2 source admission](16_ton_v2_source_ingest/README.md) verifies
 the full official archive, all 16,940,496 CSV records and eight numeric query
 fields, then prepares a fixed 20,000-row cohort in ignored storage. Protocol/port
 COUNT semantics are preserved; fixed engineering caps change some other numeric

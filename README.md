@@ -31,7 +31,19 @@ The [full ToN V2 source admission](docs/studies/16_ton_v2_source_ingest/README.m
 now verifies all 16,940,496 source records, archive/member integrity and the eight
 numeric query fields, and prepares a fixed local 20,000-row cohort. Raw data and
 selection details remain ignored. This completes acquisition/validation only;
-the new generator/summary and four-arm comparison have not run.
+subsequent candidate construction is recorded below.
+
+The [COUNT comparison infrastructure](docs/studies/17_count_comparison_infrastructure/README.md)
+now implements the generator, summary, four arms, resource caps and retained-only
+workers, tested on invented target rows. A stronger same-summary interval diagnostic can match every hybrid
+certificate answer; the future comparison must include it before claiming that
+the generator adds useful coverage.
+
+The [ToN COUNT candidates](docs/studies/18_ton_count_candidates/README.md) have
+now been constructed once on the fixed 20,000-row cohort, with full-budget
+generator/summary artifacts and a shared split-budget hybrid pair. They remain
+ignored, unscored and unapproved for private release. No query predictions or
+labels were produced; fresh query/criteria freeze and evaluation remain next.
 
 The latest completed [simple/evidence comparison](docs/studies/12_simple_gate_and_evidence/README.md)
 tests the previously missing simpler combination on fresh queries. Simple fallback

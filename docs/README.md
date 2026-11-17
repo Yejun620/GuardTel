@@ -6,7 +6,13 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
-The latest [ToN V2 source admission](studies/16_ton_v2_source_ingest/README.md)
+The latest [ToN COUNT candidate construction](studies/18_ton_count_candidates/README.md)
+builds the fixed cohort's generator/summary states once, without query inference
+or scoring. The [COUNT comparison infrastructure](studies/17_count_comparison_infrastructure/README.md)
+implements matched candidate privacy allocations, resource caps and retained-only
+workers on invented target data. Scientific query/criteria freeze and scoring remain
+pending; an adaptive summary diagnostic tests whether the generator is needed.
+The preceding [ToN V2 source admission](studies/16_ton_v2_source_ingest/README.md)
 fully validates the public archive and eight query fields and prepares a fixed
 20,000-row local cohort. No new model or query comparison has run. The preceding
 [COUNT mechanism review](studies/15_count_mechanism_review/README.md)

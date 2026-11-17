@@ -1,0 +1,154 @@
+{
+  "status": "ToN_unscored_candidates_constructed_once_not_private_release_approved",
+  "dataset": "NF-ToN-IoT-v2",
+  "cohort_rows": 20000,
+  "real_cohort_accessed": true,
+  "real_query_predictions": 0,
+  "real_oracle_batches": 0,
+  "target_calibration_performed": false,
+  "scientific_evaluation_frozen": false,
+  "noise_seed_supplied_or_retained": false,
+  "dp_implementation_certified": false,
+  "private_release_approved": false,
+  "composed_nominal_epsilon": 6,
+  "measurements": [
+    {
+      "identifier": "generator_full",
+      "kind": "star",
+      "epsilon": 2,
+      "sensitivity": 14,
+      "scale": 7,
+      "coordinates": 34560,
+      "bytes": 276583,
+      "sha256": "eb0edae10a02b21bc56ba2c5786855c381ff32dadae2aff0f30d2010ff2fec51",
+      "seconds": 0.13474524999037385
+    },
+    {
+      "identifier": "summary_full",
+      "kind": "summary",
+      "epsilon": 2,
+      "sensitivity": 2,
+      "scale": 1,
+      "coordinates": 4352,
+      "bytes": 34922,
+      "sha256": "4bfba7183db82f7757750a4e57466ed8c476476ded94232921f428795e8ce74f",
+      "seconds": 0.018221042002551258
+    },
+    {
+      "identifier": "generator_hybrid",
+      "kind": "star",
+      "epsilon": 1,
+      "sensitivity": 14,
+      "scale": 14,
+      "coordinates": 34560,
+      "bytes": 276583,
+      "sha256": "b1f769d92a9bedb9dcab0b44cd82b3109b0e91603698fc6881a251d0049ea848",
+      "seconds": 0.1346307919593528
+    },
+    {
+      "identifier": "summary_hybrid",
+      "kind": "summary",
+      "epsilon": 1,
+      "sensitivity": 2,
+      "scale": 2,
+      "coordinates": 4352,
+      "bytes": 34922,
+      "sha256": "90bb44ffdb54afc77296fa80c2460c0510430eb5f4988fbd1ef91f1b81a930d6",
+      "seconds": 0.018298709066584706
+    }
+  ],
+  "role_costs": {
+    "generator_only": {
+      "candidate_epsilon": 2,
+      "payload_bytes": 276583,
+      "public_prior_bytes": 0,
+      "source_bytes": 85885,
+      "reserved_manifest_query_bytes": 32768,
+      "conservative_retained_bytes": 395236,
+      "known_staged_disk_bytes": 267901184,
+      "retained_cap_passed": true,
+      "known_staged_disk_cap_passed": true
+    },
+    "summary_only": {
+      "candidate_epsilon": 2,
+      "payload_bytes": 34922,
+      "public_prior_bytes": 0,
+      "source_bytes": 85885,
+      "reserved_manifest_query_bytes": 32768,
+      "conservative_retained_bytes": 153575,
+      "known_staged_disk_bytes": 267659523,
+      "retained_cap_passed": true,
+      "known_staged_disk_cap_passed": true
+    },
+    "simple_summary": {
+      "candidate_epsilon": 2,
+      "payload_bytes": 311505,
+      "public_prior_bytes": 0,
+      "source_bytes": 85885,
+      "reserved_manifest_query_bytes": 32768,
+      "conservative_retained_bytes": 430158,
+      "known_staged_disk_bytes": 267936106,
+      "retained_cap_passed": true,
+      "known_staged_disk_cap_passed": true
+    },
+    "learned_summary": {
+      "candidate_epsilon": 2,
+      "payload_bytes": 311505,
+      "public_prior_bytes": 1174167,
+      "source_bytes": 85885,
+      "reserved_manifest_query_bytes": 32768,
+      "conservative_retained_bytes": 1604325,
+      "known_staged_disk_bytes": 269110273,
+      "retained_cap_passed": true,
+      "known_staged_disk_cap_passed": true
+    },
+    "summary_hybrid_adaptive": {
+      "candidate_epsilon": 1,
+      "payload_bytes": 34922,
+      "public_prior_bytes": 0,
+      "source_bytes": 85885,
+      "reserved_manifest_query_bytes": 32768,
+      "conservative_retained_bytes": 153575,
+      "known_staged_disk_bytes": 267659523,
+      "retained_cap_passed": true,
+      "known_staged_disk_cap_passed": true
+    }
+  },
+  "source_hashes": {
+    "scripts/run_count_comparison_smoke.py": "fc51fe49ebbeb7e7fb94d691cb35386219a782640cdab4a62498217d5b80958a",
+    "src/guardtel/__init__.py": "2b0a57753eba82ce5f6af256bb7c5d1e0e9edd266ee20f7ef8f764af35825186",
+    "src/guardtel/count_comparison.py": "6c9360e2e0add3718f92edd32e9d89e85285d1deacc1dbedb950b6d07720e7a4",
+    "src/guardtel/count_comparison_worker.py": "b83fc28f1294d4b0c1f0671ddb9159c3581c562f579cd8a01d1990cb3c899942",
+    "src/guardtel/count_privacy_contract.py": "1358425fcb2a13818e53e3c3df8323eaf6aedc848e13d7d557d865f2951a0003",
+    "src/guardtel/query_spec.py": "92e0acda3b0a568358588ff20ce8cd5fbb24ea9953a591435bc44dcb8f0409c8",
+    "src/guardtel/retained_evidence.py": "4073f10d7b96aa3806e0db9ebe5caa0b4f3372e708f5ce1bc6e7fed5d5949f53",
+    "src/guardtel/gate_features.py": "1f4a3d8820d8aede63ff3eabc0f7099af40ee11142420cd47dc3c7edac977bb9",
+    "src/guardtel/reliability_score.py": "9dbab0713244d5d358fea99e295337f3713034708ff72dabfec9362446c6e326",
+    "src/guardtel/saved_zero_consensus.py": "ecddd0db14dd96ac92665431a797b7df9c3e163a9bd8db244b5c1ca79cb2383f",
+    "src/guardtel/calibration_workload.py": "1c26a7544b9374f3f733ec5df180290bb1516beb88ffd19f2d15372564eb3953",
+    "src/guardtel/gating.py": "01e2af2ce9b0dfcf9e2d108c250702c951dca8180277a2b8197f9917f60921db",
+    "src/guardtel/zero_support_gate.py": "65fd927a215eb14c3281c4ca56e16994b7b6ff45e9136ad1ff54c2355bbaf360",
+    "src/guardtel/gate_policy.py": "18b13f4f33259c610bb09468e8f0cf86a3d0b194b9c387b64b6d59559af6c25a",
+    "scripts/construct_ton_count_artifacts.py": "9bb81940a91c6c03220590c47795cb79cca1898d39a745f4e0fa58e82e603546"
+  },
+  "method_plan_sha256": "aca8133fcadd0ceb8db0b644794c4c97da01f8de660d754ae8eb783779c93bb7",
+  "binary_sha256": "b44e8ee7c965558fe7b810cb9ad1bcebbad41df09bc105c158ff8322567e4cf3",
+  "cohort_identity_bound_privately": true,
+  "cohort_hash_or_ids_exported": false,
+  "elapsed_construction_seconds": 0.39089808298740536,
+  "constructor_peak_rss_bytes": 278102016,
+  "runtime_disk": {
+    "executable_bytes": 6830048,
+    "stdlib_disk_bytes": 22880377,
+    "stdlib_files": 915,
+    "scope": "Whole local stdlib except site-packages/bytecode; system dynamic libraries and deploy-image closure not attested",
+    "constructor_dependency_bytes": 237795523
+  },
+  "limits": [
+    "Internal unapproved candidates on a public benchmark, not a protected-data publication",
+    "No catalogue, model inference on queries, error calculation, noise reroll or target tuning",
+    "Full eight-field generator is not COUNT-specialized; no superiority claim",
+    "Storage accounting reserves query/manifest space; actual evaluation bundles must be checked again",
+    "Historical learned-prior training compute and full OS deployment closure remain unresolved"
+  ]
+}

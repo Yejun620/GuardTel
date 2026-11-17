@@ -1,0 +1,193 @@
+{
+  "scope": "invented_COUNT_comparison_infrastructure_not_accuracy_result",
+  "real_cohort_accessed": false,
+  "real_oracle_batches": 0,
+  "real_models_constructed": false,
+  "scientific_query_catalogue_reserved": false,
+  "scientific_freeze": false,
+  "dp_implementation_certified": false,
+  "roles": [
+    "generator_only",
+    "summary_only",
+    "simple_summary",
+    "learned_summary",
+    "summary_hybrid_adaptive"
+  ],
+  "software_queries": 8,
+  "generator_cells": 34560,
+  "summary_cells": 4352,
+  "construction": [
+    {
+      "identifier": "generator_full",
+      "epsilon": 2,
+      "sensitivity": 14,
+      "scale": 7,
+      "coordinates": 34560,
+      "seconds": 0.12975424993783236,
+      "release_bytes": 276583
+    },
+    {
+      "identifier": "summary_full",
+      "epsilon": 2,
+      "sensitivity": 2,
+      "scale": 1,
+      "coordinates": 4352,
+      "seconds": 0.017362582962960005,
+      "release_bytes": 34922
+    },
+    {
+      "identifier": "generator_hybrid",
+      "epsilon": 1,
+      "sensitivity": 14,
+      "scale": 14,
+      "coordinates": 34560,
+      "seconds": 0.12610174994915724,
+      "release_bytes": 276583
+    },
+    {
+      "identifier": "summary_hybrid",
+      "epsilon": 1,
+      "sensitivity": 2,
+      "scale": 2,
+      "coordinates": 4352,
+      "seconds": 0.0175312920473516,
+      "release_bytes": 34922
+    }
+  ],
+  "costs": {
+    "generator_only": {
+      "retained_file_bytes": 359364,
+      "bundle_bytes": 283815,
+      "conservative_source_bytes": 75549,
+      "public_prior_bytes": 0,
+      "common_cap_bytes": 2097152,
+      "cap_passed": true,
+      "known_staged_disk_bytes": 267865312,
+      "known_staged_disk_cap_bytes": 314572800,
+      "measurement_epsilon": 2,
+      "historical_public_prior_training_compute": "not_required"
+    },
+    "summary_only": {
+      "retained_file_bytes": 117699,
+      "bundle_bytes": 42150,
+      "conservative_source_bytes": 75549,
+      "public_prior_bytes": 0,
+      "common_cap_bytes": 2097152,
+      "cap_passed": true,
+      "known_staged_disk_bytes": 267623647,
+      "known_staged_disk_cap_bytes": 314572800,
+      "measurement_epsilon": 2,
+      "historical_public_prior_training_compute": "not_required"
+    },
+    "simple_summary": {
+      "retained_file_bytes": 394373,
+      "bundle_bytes": 318824,
+      "conservative_source_bytes": 75549,
+      "public_prior_bytes": 0,
+      "common_cap_bytes": 2097152,
+      "cap_passed": true,
+      "known_staged_disk_bytes": 267900321,
+      "known_staged_disk_cap_bytes": 314572800,
+      "measurement_epsilon": 2,
+      "historical_public_prior_training_compute": "not_required"
+    },
+    "learned_summary": {
+      "retained_file_bytes": 1568819,
+      "bundle_bytes": 1493270,
+      "conservative_source_bytes": 75549,
+      "public_prior_bytes": 1174167,
+      "common_cap_bytes": 2097152,
+      "cap_passed": true,
+      "known_staged_disk_bytes": 269074767,
+      "known_staged_disk_cap_bytes": 314572800,
+      "measurement_epsilon": 2,
+      "historical_public_prior_training_compute": "unknown"
+    },
+    "summary_hybrid_adaptive": {
+      "retained_file_bytes": 117710,
+      "bundle_bytes": 42161,
+      "conservative_source_bytes": 75549,
+      "public_prior_bytes": 0,
+      "common_cap_bytes": 2097152,
+      "cap_passed": true,
+      "known_staged_disk_bytes": 267623658,
+      "known_staged_disk_cap_bytes": 314572800,
+      "measurement_epsilon": 1,
+      "historical_public_prior_training_compute": "not_required"
+    }
+  },
+  "nominal_composed_epsilon": 6,
+  "summary_integer_radii": {
+    "epsilon_2": 18,
+    "epsilon_1": 36
+  },
+  "worker_resources": {
+    "generator_only": {
+      "worker_seconds": 0.32451708300504833,
+      "peak_rss_bytes": 41074688
+    },
+    "summary_only": {
+      "worker_seconds": 0.08574691601097584,
+      "peak_rss_bytes": 36962304
+    },
+    "simple_summary": {
+      "worker_seconds": 0.41344199993181974,
+      "peak_rss_bytes": 44941312
+    },
+    "learned_summary": {
+      "worker_seconds": 0.6246479999972507,
+      "peak_rss_bytes": 54886400
+    },
+    "summary_hybrid_adaptive": {
+      "worker_seconds": 0.08309670898597687,
+      "peak_rss_bytes": 28065792
+    }
+  },
+  "identical_hybrid_samples": true,
+  "adaptive_diagnostic_contains_hybrid_answers": true,
+  "decisions_sealed_before_labels": true,
+  "source_hashes": {
+    "scripts/run_count_comparison_smoke.py": "fc51fe49ebbeb7e7fb94d691cb35386219a782640cdab4a62498217d5b80958a",
+    "src/guardtel/__init__.py": "2b0a57753eba82ce5f6af256bb7c5d1e0e9edd266ee20f7ef8f764af35825186",
+    "src/guardtel/count_comparison.py": "6c9360e2e0add3718f92edd32e9d89e85285d1deacc1dbedb950b6d07720e7a4",
+    "src/guardtel/count_comparison_worker.py": "b83fc28f1294d4b0c1f0671ddb9159c3581c562f579cd8a01d1990cb3c899942",
+    "src/guardtel/count_privacy_contract.py": "1358425fcb2a13818e53e3c3df8323eaf6aedc848e13d7d557d865f2951a0003",
+    "src/guardtel/query_spec.py": "92e0acda3b0a568358588ff20ce8cd5fbb24ea9953a591435bc44dcb8f0409c8",
+    "src/guardtel/retained_evidence.py": "4073f10d7b96aa3806e0db9ebe5caa0b4f3372e708f5ce1bc6e7fed5d5949f53",
+    "src/guardtel/gate_features.py": "1f4a3d8820d8aede63ff3eabc0f7099af40ee11142420cd47dc3c7edac977bb9",
+    "src/guardtel/reliability_score.py": "9dbab0713244d5d358fea99e295337f3713034708ff72dabfec9362446c6e326",
+    "src/guardtel/saved_zero_consensus.py": "ecddd0db14dd96ac92665431a797b7df9c3e163a9bd8db244b5c1ca79cb2383f",
+    "src/guardtel/calibration_workload.py": "1c26a7544b9374f3f733ec5df180290bb1516beb88ffd19f2d15372564eb3953",
+    "src/guardtel/gating.py": "01e2af2ce9b0dfcf9e2d108c250702c951dca8180277a2b8197f9917f60921db",
+    "src/guardtel/zero_support_gate.py": "65fd927a215eb14c3281c4ca56e16994b7b6ff45e9136ad1ff54c2355bbaf360",
+    "src/guardtel/gate_policy.py": "18b13f4f33259c610bb09468e8f0cf86a3d0b194b9c387b64b6d59559af6c25a"
+  },
+  "total_seconds": 2.5571327499346808,
+  "runtime_disk": {
+    "executable_bytes": 6830048,
+    "stdlib_disk_bytes": 22880377,
+    "stdlib_files": 915,
+    "scope": "Whole local stdlib except site-packages/bytecode; system dynamic libraries and deploy-image closure not attested",
+    "constructor_dependency_bytes": 237795523
+  },
+  "aggregation_seconds": 0.05077741702552885,
+  "constructor_peak_rss_bytes": 277315584,
+  "backend": {
+    "version": "opendp-0.16.0",
+    "binary_sha256": "b44e8ee7c965558fe7b810cb9ad1bcebbad41df09bc105c158ff8322567e4cf3",
+    "dependency_install_bytes": {
+      "Deprecated": 144500,
+      "opendp": 236964419,
+      "wrapt": 686604
+    },
+    "feature_opt_in": "contrib"
+  },
+  "limits": [
+    "All real source/measurement/scoring integration remains unavailable in this CLI",
+    "Common retained cap is not equal bytes or an attested whole deployment image",
+    "Historical learned-prior training compute is unknown, not zero",
+    "Python file audit is not an OS security sandbox",
+    "No target calibration, parameter tuning or score-based seed selection performed",
+    "Adaptive interval diagnostic can dominate certificate coverage on identical summary state"
+  ]
+}
