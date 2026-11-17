@@ -8,9 +8,11 @@ Read the [study index](docs/studies/README.md),
 [documentation entry point](docs/README.md), and
 [file structure map](docs/FILE_STRUCTURE.md).
 The [actual integer-noise utility experiment](docs/studies/25_integer_noise_utility/README.md)
-is now prepared and frozen, with 92 invented case descriptors and exactly 1,230
-future unseeded vector invocations. It has not run: current mechanism calls and
-query scores are zero. The setup retains every draw and closes on interruption.
+is completed and closed after exactly 1,230 stored native-vector invocations.
+Projected midpoint preserves all 28 adaptive answers per target while reducing
+matched SUM MAE by 98.3–98.6% and MEAN MAE by 81.4–83.6% across five unseeded
+replicates. Both targets pass the frozen criteria 5/5, with zero observed serious
+errors. These are invented-data results; private-release gates remain open.
 
 The fresh [point-rule comparison](docs/studies/23_point_comparison/README.md)
 passes its precision criterion in all five invented-data replicates. Projected

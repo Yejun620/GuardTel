@@ -1,0 +1,83 @@
+{
+  "stage": "post_completion_integrity_audit_no_rerun",
+  "date": "2026-11-17",
+  "frozen_commit": "b28c89d2b4fbf1e3411b73d5fcabe38cc639b27a",
+  "baseline_files_checked": 6228,
+  "baseline_missing": 0,
+  "changed_existing_files": [
+    "README.md",
+    "docs/FILE_STRUCTURE.md",
+    "docs/README.md",
+    "docs/studies/25_integer_noise_utility/README.md",
+    "docs/studies/README.md"
+  ],
+  "all_other_baseline_files_byte_identical": true,
+  "frozen_maps_entries_verified": {
+    "configs/evaluation/integer_utility_v1/freeze.json": 32,
+    "configs/evaluation/point_comparison_v1/freeze.json": 19,
+    "configs/evaluation/sum_mean_prototype_v1/freeze.json": 15,
+    "configs/evaluation/ton_count_evaluation_v1/freeze.json": 23,
+    "configs/evaluation/weighted_sum_review_v1/freeze.json": 12
+  },
+  "new_freeze_matches_committed_bytes": true,
+  "nonpersonal_local_branch_refs_unchanged": true,
+  "seal_entries_verified": {
+    "draw_seal.json": 2461,
+    "decision_seal.json": 32,
+    "completion_seal.json": 5
+  },
+  "local_mtime_chronology_ns": {
+    "draw_seal.json": 1794915750684229826,
+    "decision_seal.json": 1794915758393086340,
+    "labels_started.json": 1794915758523202754,
+    "invented_labels.json": 1794915758594510731,
+    "completion.json": 1794915758712977908,
+    "completion_seal.json": 1794915758714478475
+  },
+  "local_chronology_is_not_external_attestation": true,
+  "scheduled_native_vector_invocations": 1230,
+  "matching_pre_call_spent_records": 1230,
+  "matching_raw_draws": 1230,
+  "all_vectors_length_4352_and_signed_i64": true,
+  "stored_reference_batches": 1,
+  "stored_predictions_sealed_before_labels": true,
+  "all_stored_metrics_serious_and_interval_misses": 0,
+  "criteria": {
+    "invariants_passed": true,
+    "bounded_event_false_certificates": 0,
+    "bounded_event_interval_misses": 0,
+    "passing_replicates": {
+      "full": {
+        "sum_bytes": 5,
+        "mean_duration": 5
+      },
+      "split": {
+        "sum_bytes": 5,
+        "mean_duration": 5
+      }
+    },
+    "cost_caps_passed": true,
+    "primary_full_criterion_passed": true,
+    "split_axis_diagnostic_only": true,
+    "prior_split_failure_unchanged": true,
+    "private_release_approved": false
+  },
+  "summary_sha256": "8d61038c632ffafbb17ab61636822c190442c85eb3dee3062a2227e57c48c644",
+  "summary_byte_identical_to_completion": true,
+  "completed_run_files": 2507,
+  "completed_run_bytes": 164330030,
+  "checked_relative_documentation_links": 134,
+  "raw_run_and_attempt_markers_ignored": true,
+  "real_records_parsed": 0,
+  "prior_experiment_reruns": 0,
+  "new_noise_calls_during_reporting": 0,
+  "decisions_or_truths_recomputed_during_reporting": false,
+  "private_release_approved": false,
+  "software_checks_before_run": {
+    "run": 355,
+    "passed": 354,
+    "optional_skips": 1,
+    "freeze_ci_run": 44074897473
+  },
+  "scope": "Integrity verification of stored invented-data results; no privacy certification or real-data utility claim"
+}

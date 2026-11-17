@@ -6,11 +6,13 @@ question under `studies/`; historical public evidence stays under
 `results/<study>/`. The new feasibility audit keeps its public metadata and
 analytical scenarios together in its topic folder.
 
-The new [integer-noise utility setup](studies/25_integer_noise_utility/README.md)
-freezes fresh invented cases, exact draw order, environment, criteria and
-one-attempt safeguards. It has not sampled noise or scored queries. The next
-bounded action is its separate actual-integer-mechanism run; earlier studies
-remain closed and private-release gates remain unresolved.
+The [integer-noise utility experiment](studies/25_integer_noise_utility/README.md)
+completed once after a committed freeze, 1,230 stored native-vector invocations
+and sealed predictions before one invented reference batch. Projected midpoint
+keeps all 28 adaptive answers per target, with 98.3–98.6% lower matched SUM MAE
+and 81.4–83.6% lower MEAN MAE. Both targets pass the frozen criteria in all five
+replicates, with zero observed serious errors. This structured invented-data
+result is closed; real-data utility and private-release gates remain unresolved.
 
 The latest completed [fresh invented point comparison](studies/23_point_comparison/README.md)
 preserves adaptive coverage and passes the predeclared numerical-error criterion
@@ -20,7 +22,8 @@ real construction, private approval or a new generator claim.
 The subsequent [weighted-sum implementation review](studies/24_weighted_sum_review/README.md)
 has completed its six pinned native-integer API checks on invented input. It
 records a proof-documentation discrepancy and open vetting/host/accounting gates.
-Actual discrete-noise utility and any real release require separate work.
+Study25 subsequently measures actual discrete-noise utility on invented input;
+real-data utility and any private release still require separate work.
 
 The preceding [point-selection specification](studies/22_summary_point_selection/README.md)
 proves and checks a projected midpoint rule. It preserves certified midpoint

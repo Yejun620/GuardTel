@@ -1,89 +1,130 @@
-# Integer-noise utility — prepared and frozen, not executed
+# Actual integer-noise utility — completed and closed
 
 November 17, 2026. Personal branch `codex/bilol-guardtel-calibration`.
 
-**The next experiment is concrete and ready for its separate run step.** This
-stage freezes new invented cases, the exact invocation order, pinned environment,
-three controls, criteria, costs and one-attempt safeguards. It produces no new
-accuracy result: no OpenDP import/invocation, query scoring or real-record
-analysis occurred during preparation.
+**The precision benefit survived the actual pinned integer mechanism on fresh
+invented archives.** Projected midpoint passed the frozen full-budget criteria
+for both SUM and MEAN in all five unseeded replicates, with unchanged adaptive
+coverage and zero observed serious errors. This is a positive engineering result
+against the original adaptive point, not a real-traffic result, new generator,
+novel algorithm or certified private release.
 
-Read the [protocol](PROTOCOL.md), [public plan](../../../configs/evaluation/integer_utility_v1/plan.json),
-[case/query catalogue](../../../configs/evaluation/integer_utility_v1/catalogue.json),
-[state manifest](../../../configs/evaluation/integer_utility_v1/state_manifest.json),
-[invocation schedule](../../../configs/evaluation/integer_utility_v1/schedule.json),
-[environment binding](../../../configs/evaluation/integer_utility_v1/environment.json),
-[zero-execution record](../../../configs/evaluation/integer_utility_v1/preparation.json)
-and [verification](verification.md).
+Read the immutable [protocol](PROTOCOL.md), byte-identical stored
+[completion](results/summary.json) and [completion verification](completion_verification.md).
+The code, [cases](../../../configs/evaluation/integer_utility_v1/catalogue.json),
+[criteria](../../../configs/evaluation/integer_utility_v1/plan.json), environment
+and exact call schedule were committed at
+`b28c89d2b4fbf1e3411b73d5fcabe38cc639b27a` before measurement. Frozen setup files
+and the [preparation verification](verification.md) describe the earlier zero-call
+state; the completion record is authoritative for the finished run.
 
-## What is frozen
+## Primary full-summary outcome
 
-| Item | Prospective design |
-| --- | --- |
-| Source | Internally invented 20,000-row archives; no dataset input path |
-| Targets | Clipped incoming-byte SUM and duration MEAN; unchanged native caps |
-| Cases | 84 aligned plus 8 partial/source-port descriptors; 186 queries |
-| Shared exact states | 41 after pairing/deduplication |
-| Replicates | Five unseeded replicate IDs, not five chosen seeds |
-| Allocations | Full count/sums1,1/2,1/2; split1/2,1/4,1/4 |
-| Controls | Midpoint, original adaptive and projected midpoint on identical draws |
-| Backend | Pinned reviewed OpenDP0.16.0 integer-vector geometric path |
-| Mechanism objects | Six cached constructors |
-| Future vector invocations | **1,230**, in a fixed public order |
-| Current actual invocations/query scores | **0 / 0** |
+All five replicates produced the same coverage: adaptive and projected answered
+28/84 SUM cases (33.3%) and 28/72 defined MEAN cases (38.9%). Midpoint alone
+answered 26 per target. Projected preserves each of those 26 answers exactly and
+adds the same two cases as adaptive. The additional cases are a paired-shape
+group, not two independent observations.
 
-Every case has a different exact state from studies21/23 through its distinct
-positive protocol17/destination123 background. Query definitions are also
-canonically disjoint from those two studies. This is a structured analytical
-test design, not a new independent network or representative traffic sample.
+| Matched-query MAE across five replicates, same 28-case answer sets | Original adaptive | Projected midpoint | Reduction |
+| --- | ---: | ---: | ---: |
+| SUM | 704.13–705.85 million bytes | 9.63–11.98 million bytes | **98.3–98.6%** |
+| MEAN | 2,143,248–2,184,096 ms | 354,269–405,317 ms | **81.4–83.6%** |
 
-The planned call count is `41 states * 5 replicates * 2 allocations * 3 vectors`.
-One raw draw is shared across all three point rules and paired shapes. Every
-call gets a durable spent record before invocation, and every returned vector
-is retained. No seed, float fallback, favorable-draw replacement, retry or resume
-option exists. The independent attempt marker survives output-directory moves.
+The frozen criterion required at least 20% lower matched MAE, at least 20% defined
+coverage, a nonempty additional-answer subset whose MAE did not increase,
+no serious-error increase and an observed serious fraction ≤5%. Both targets
+passed all conditions 5/5, exceeding the required 4/5. Exact rational error sums,
+not rounded table values, decided the comparison. Errors on the additional pair
+also decreased in every replicate for each target; every paired value is retained
+in the JSON rather than inferred from separately rounded ranges.
 
-## Criteria before seeing outcomes
+All three controls had zero observed serious errors. Serious means greater
+than 50% stabilized relative error, so zero serious errors does not mean exact
+or uniformly precise answers. Projected mean-duration MAE still corresponds to
+roughly six to seven minutes on this deliberately large-cap toy mix. The old
+adaptive rule has an analytically known point-selection/boundary weakness;
+these gains are not a comparison against an optimized external estimator.
 
-For the primary full allocation, both targets must pass in at least four of five
-replicates: at least20% defined coverage (17 SUM and15 MEAN answers), at least20%
-lower matched native MAE than original adaptive, a nonempty additional-answer
-subset that does not worsen, and no increase in serious errors with observed
-serious fraction<=5%. Exact rational error sums decide the comparison.
+Compared with midpoint, projected answers two additional harder cases. Its
+own answered-set MAE is therefore higher than midpoint's 26-case MAE; the shared
+26 point values remain identical. Coverage and midpoint preservation are proven
+properties and integrity checks, not empirical novelty. No universal or
+individual-truth error dominance follows, as study 22's counterexample shows.
 
-Adaptive/projected answer sets must match, all certified midpoint values must
-remain unchanged, caps must pass, and no false certificate or interval miss
-is permitted on bounded-noise states. All tail events and failed criteria are
-reported. Split results are diagnostic and cannot rewrite the earlier failed
-split-SUM study. No guarantee of empirical success is implied by the setup.
+## Actual mechanism and draw ledger
 
-## Boundaries and accounting
+The fixed schedule completed **1,230 vector invocations**, from six cached
+OpenDP 0.16.0 geometric mechanism objects on 410 state/allocation/replicate
+combinations. Every call had a durable pre-call record and every 4,352-coordinate
+signed-i64 draw was stored. No seed, replacement draw, retry or float fallback
+was used. The library/scales/binary/package identities matched the frozen review.
 
-Before scoring, verify all1,230 stored draws/pre-call markers against the frozen
-schedule, each worker's vectors against its raw draws, all policies/identities
-and all ten complete prediction batches. Only then open one invented reference
-batch. The sampler uses actual library entropy with no noise seed; software
-tests use manual fixtures/fake callbacks and do not exercise it.
+Ten retained-only point workers shared those stored vectors across all three
+controls. All inputs, draws, pre-call records, query IDs, replayed rules,
+paired-shape decisions, source hashes and caps were validated before the
+measurement and prediction seals. One invented 186-query reference batch followed.
+All draws, decisions and query truths are now closed to reruns or retuning.
 
-The per-candidate2MiB limit charges raw and serving copies plus source/metadata;
-300MiB known staged disk also includes constructor dependencies and runtime.
-Worker-batch RSS is capped at256MiB. Report complete experimental storage
-separately. If all five full+split sets on one protected archive were released,
-their hypothetical composition would be epsilon15, not2. Here all inputs are
-invented; this is not a private-data release or a project-wide historical budget.
+There were no observed outside-envelope states, bounded-event false certificates
+or interval misses. This does not validate entropy or distribution security,
+prove DP, or supply an iid confidence guarantee across these correlated cases.
+All support/mean/shape/zero/public-empty/partial/unretained strata are reported.
 
-Study24's proof-documentation/vetting, entropy/build, host/side-channel and full
-deployment/accounting findings remain open. Preparation does not resolve them
-or approve real ingest, production integration or a private release.
+## Remaining information and workload limits
 
-## Safe current verification and next step
+No policy answered the nonpublic zero cases, supports 0, 3 or 40, or the
+normalized-mean 1/4000 cases. All tested partial-OTHER and unretained-source-port
+queries were declined. The same interval information limit remains; a better
+point cannot supply missing predicates or make wide bounds informative.
 
-```bash
-python3 -B -S -m unittest discover -s tests -p test_integer_utility.py -v
-```
+The 92 descriptors share 41 exact states. Shapes intentionally share sufficient
+statistics and noise, and cases were chosen publicly around certificate regimes.
+This is not a representative telemetry workload, independent network, training
+replication or held-out-record accuracy test. The caps and error tolerance are
+large. Different cases from the earlier float experiments prevent a pooled
+comparison or a claim that 28 answers here improve on 26 there.
 
-The separate run phase is implemented but has **not been invoked**. It requires
-the exact committed freeze and pinned environment, spends the permanent attempt
-before construction and closes on interruption/failure. The next bounded action
-is that one invented-data run, followed by reporting from its stored outputs.
-Do not invoke any earlier closed runner to reproduce this setup.
+The split axis is diagnostic. Adaptive/projected answer 26 per target in all
+five replicates; midpoint answers 22–24 SUM and 22 MEAN cases. Its point-quality
+conditions pass on this grid, but study 21's different failed split-SUM experiment
+remains failed and closed. No generator, learned gate or calibration was tested.
+
+## Measured components and complete stored experiment
+
+| Measurement | Observation |
+| --- | ---: |
+| Maximum per-candidate/archive/replicate retained components | 610,133 bytes |
+| Known staged disk including constructor dependencies/runtime | 268,116,081 bytes |
+| Maximum full-batch point-worker RSS | 62,128,128 bytes |
+| All stored raw draws | 64,147,877 bytes |
+| All point-worker batch input copies | 97,071,059 bytes |
+| Whole completed local run, including metadata/predictions/seals | 164,330,030 bytes across 2,507 files |
+| Native construction time | 24.48 s |
+| Worker collection wall time | 2.84 s |
+| Total experiment time | 32.48 s |
+
+All common caps passed. Candidate accounting includes raw and serving copies,
+pre-call metadata and conservative source closure; entire replicated experimental
+storage is shown separately. These local measurements are not production latency
+or a complete deployable OS/API-image footprint. System-library closure remains
+incomplete. No historical learned-model prior was consumed or hidden as free cost.
+
+Full and split summaries would compose to nominal epsilon 3 per protected archive
+per replicate; all five pairs would compose to 15, not 2. Here all records are
+invented, so no actual private-record budget or real-data utility channel was
+used. This bookkeeping does not cover historical outputs or exact real scores.
+
+## Decision after this run
+
+The actual integer path now has bounded invented-data utility evidence supporting
+the projected point rule. Keep this result, caps, criteria, code, draws and labels
+fixed. Stored artifacts and repeatable software checks support audit; fresh
+unseeded noise cannot reproduce this particular realization and must not replace it.
+
+Before considering real SUM/MEAN research, address study 24's proof/documentation
+and component-vetting questions, define the trusted host/isolated ingest boundary,
+and complete retained-state, dependency and release-channel accounting under a
+separate prospective protocol. These findings were not waived by a positive
+utility result. **Private release remains unapproved**, and no real-data run,
+production policy change or new generator claim is made here.

@@ -36,7 +36,7 @@ GuardTel/
 │   │   ├── 22_summary_point_selection/ # Point-rule proof + exact geometry checks
 │   │   ├── 23_point_comparison/    # Closed fresh invented point-quality comparison
 │   │   ├── 24_weighted_sum_review/# Pinned API/source review; release gate open
-│   │   └── 25_integer_noise_utility/ # Frozen setup, not executed
+│   │   └── 25_integer_noise_utility/ # Closed actual-noise invented utility + audit
 │   ├── results/<study>/            # Stable aggregate JSON/figures/seals
 │   ├── datasets/                   # Public provenance, schema and profiles
 │   └── *.md                       # Stable frozen reports/protocols/runbooks
@@ -68,6 +68,8 @@ GuardTel/
     ├── point_comparison_v1.attempt.json # Permanent spent fresh-comparison marker
     ├── weighted_sum_review_v1/    # Closed invented API receipts and pre-call markers
     ├── weighted_sum_review_v1.attempt.json # Permanent spent API-review marker
+    ├── integer_utility_v1/        # Closed actual draws, charges, predictions and labels
+    ├── integer_utility_v1.attempt.json # Permanent spent actual-utility marker
     └── submission/                # Preserved local package/archive/checksum
 ```
 

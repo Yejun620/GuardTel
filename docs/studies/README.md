@@ -31,13 +31,16 @@ and public evidence. A negative result remains part of its study.
 | [22_summary_point_selection](22_summary_point_selection/README.md) | Can a point rule preserve certified midpoint answers and adaptive acceptance? Rule proved and checked; no new records, draws or query scores. |
 | [23_point_comparison](23_point_comparison/README.md) | Does projected midpoint improve native error on fresh invented archives? Practical criterion passes 5/5 for both targets; same adaptive coverage, no real-data claim. |
 | [24_weighted_sum_review](24_weighted_sum_review/README.md) | Does the pinned native weighted API match grouped sensitivities and scales? Six checks pass; proof/vetting/host/accounting findings keep the release gate open. |
-| [25_integer_noise_utility](25_integer_noise_utility/README.md) | Do point-rule gains survive actual integer noise? Protocol/code prepared and frozen; zero draws or query scores so far. |
+| [25_integer_noise_utility](25_integer_noise_utility/README.md) | Do point-rule gains survive actual integer noise? Frozen criteria pass 5/5 for SUM and MEAN; same adaptive coverage, lower error on invented data. Completed and closed; release gates open. |
 
 The new [integer-noise utility experiment](25_integer_noise_utility/README.md)
-is prepared, not executed. It binds 92 fresh invented cases, 41 shared states,
-five unseeded replicates and exactly 1,230 future vector invocations. Every draw
-will be retained before three-rule comparison and one labels-last reference
-batch. No accuracy result or private-release approval is claimed by preparation.
+completed its 1,230 scheduled native-vector invocations on 41 shared invented
+states. All draws and predictions were sealed before one reference batch.
+Projected midpoint keeps 28 adaptive answers per target while reducing matched
+SUM MAE by 98.3–98.6% and MEAN MAE by 81.4–83.6%. Both targets pass the frozen
+criteria in all five unseeded replicates, with zero observed serious errors.
+This is a bounded point-rule result on structured invented cases, not real-data
+accuracy, a new generator or private-release approval. Earlier studies stay closed.
 
 The subsequent [weighted-sum review](24_weighted_sum_review/README.md) completes
 source/binary inspection and six invented-input API checks. Native maps/types
