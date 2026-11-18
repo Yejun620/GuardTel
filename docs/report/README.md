@@ -1,16 +1,22 @@
 # Complete research results report
 
-Open [the offline mini demo](mini_demo.html) for invented Answer/Decline examples,
-stored research comparisons, and live arithmetic showing how point selection
-works. It explicitly labels simulations and stored results and does not run model
-inference, new noise or evaluation controllers.
+Open [the research demonstrator](mini_demo.html) for a guided walkthrough,
+invented Answer/Decline examples, stored comparisons with aggregate filters, and
+interactive point-selection geometry. It works offline as a single HTML file.
+The local launcher additionally connects the existing frozen CPU model API for
+genuine inference on 360 approved development questions:
 
-Two-minute walkthrough: run the web-connection example, then the rare-service
-example and reveal its invented reference. Open “Research results” to show the
-stored comparisons. In “Improve the answer,” move the true value to 105 to show
-that the old point can be closer, then widen the upper bound above 300 to show
-why both rules decline. The UI explicitly distinguishes this toy geometry from
-the real studies. No server or installation is needed to open the HTML file.
+```sh
+python3 -B scripts/serve_research_demo.py --runtime /path/to/inference/python
+```
+
+Open the printed localhost address and click **Start the 3-minute walkthrough**.
+**Present** hides the sidebar and adds a compact view selector. Live inference,
+historical results and invented arithmetic are explicitly distinguished. No
+oracle, raw record, new noise or final scoring is part of the demo. The live API
+is the earlier consensus policy, not the later research findings promoted into
+serving. See the [launch and presentation guide](DEMO_RUNBOOK.md) for the verified
+local runtime, dependency requirements, limitations and troubleshooting.
 
 For the mid-point checkup, open [the five-slide HTML presentation](midpoint_checkup.html):
 three findings with charts, exact comparison tables and speaker notes. Use arrow
@@ -40,7 +46,10 @@ No new scientific experiment or final evaluation was executed to build it.
 - `results_overview.html`: standalone reader-facing report.
 - `executive_summary.html`: standalone plain-language summary for a new reader.
 - `midpoint_checkup.html`: presentation of three findings, with notes and navigation.
-- `mini_demo.html`: interactive offline simulation and stored-results explorer.
+- `mini_demo.html`: standalone demonstrator with optional live development API.
+- `demo_template.html.in`, `demo_app.js`, `build_demo.py`: editable demo sources and
+  standard-library build from committed public aggregates.
+- `DEMO_RUNBOOK.md`: live launch, presentation script and scientific boundaries.
 - `build_midpoint.py`: standard-library builder for that presentation.
 - `page_template.html`: compatibility link that opens the completed report.
 - `page_template.html.in`: build input containing layout and browser interactions;

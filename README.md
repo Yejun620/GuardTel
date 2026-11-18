@@ -4,6 +4,11 @@ CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a
 
 ## Start here: studies organized by topic
 
+Try the [interactive research demo](docs/report/mini_demo.html), with a guided
+walkthrough, stored comparisons and numerical controls. The
+[local demo launcher](docs/report/DEMO_RUNBOOK.md) also supports genuine inference
+from the existing frozen development API on approved questions.
+
 Open the [complete HTML results report](docs/report/results_overview.html) for
 interactive comparisons, charts, costs and a searchable ledger of all 28 GuardTel
 topics plus the earlier retention and foundation studies. Download/open the HTML
