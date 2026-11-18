@@ -8,8 +8,10 @@ import argparse
 import hashlib
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
+import os
 from pathlib import Path
 import queue
+import signal
 import subprocess
 import sys
 import threading
@@ -20,6 +22,8 @@ import urllib.request
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / 'docs/report'
 DEFAULT_BUNDLE = ROOT / 'runs/serving/reliability_optin_v1'
+SERVICE = 'guardtel_research_demo_v1'
+WORKSPACE_ID = hashlib.sha256(str(ROOT).encode()).hexdigest()[:16]
 STATIC = {f'/{name}': REPORT / name for name in (
     'mini_demo.html', 'midpoint_checkup.html', 'executive_summary.html',
     'results_overview.html')}
@@ -167,16 +171,17 @@ def make_handler(backend=None, startup_error=None):
                 self.json_response(403, {'error': 'Use the local demo address'})
                 return
             if self.path == '/api/status':
+                identity = {'service': SERVICE, 'workspace_id': WORKSPACE_ID, 'pid': os.getpid()}
                 if backend is None:
-                    self.json_response(200, {'available': False,
+                    self.json_response(200, {**identity, 'available': False,
                         'reason': startup_error or 'Live inference was not requested. Offline examples remain available.'})
                     return
                 try:
                     health = backend.health()
-                    self.json_response(200, {'available': True, 'health': health,
+                    self.json_response(200, {**identity, 'available': True, 'health': health,
                                              'approved_queries': len(backend.catalogue)})
                 except Exception:
-                    self.json_response(200, {'available': False,
+                    self.json_response(200, {**identity, 'available': False,
                                              'reason': 'Live API unavailable; inspect the launch terminal.'})
                 return
             if self.path == '/api/catalogue':
@@ -237,6 +242,9 @@ def make_handler(backend=None, startup_error=None):
 
 
 def main():
+    def stop(_signum, _frame):
+        raise KeyboardInterrupt
+    signal.signal(signal.SIGTERM, stop)
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--port', type=int, default=8870)
     parser.add_argument('--bundle', type=Path, default=DEFAULT_BUNDLE)

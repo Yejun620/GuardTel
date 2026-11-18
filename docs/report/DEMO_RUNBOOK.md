@@ -7,6 +7,23 @@ final scoring are involved.
 
 ## Launch with live inference
 
+On macOS, double-click **Start GuardTel Demo.command** in the repository folder.
+It detects an existing compatible runtime, starts a detached server with logs,
+and opens the browser. Closing its terminal window does not stop the demo.
+
+The equivalent restartable command is:
+
+```sh
+python3 -B scripts/start_research_demo.py
+```
+
+It reuses a matching running instance. Use `--no-open` to avoid opening a browser,
+`--restart` to restart, and `--stop` to stop the owned instance and its API.
+State and logs stay ignored under `runs/demo_app/`. A missing compatible runtime
+is explicitly shown as offline mode; dependencies are never installed automatically.
+
+For a foreground server managed by your own terminal, use:
+
 Use a compatible CPU inference Python and the existing, ignored verified bundle:
 
 ```sh
@@ -86,6 +103,7 @@ a compact view selector at the top, so all sections remain reachable.
 ```sh
 python3 -B docs/report/build_demo.py
 python3 -B -m unittest discover -s tests -p test_research_demo.py -v
+python3 -B -m unittest discover -s tests -p test_research_demo_launcher.py -v
 ```
 
 The standard-library builder reads three public JSON blobs at the immutable

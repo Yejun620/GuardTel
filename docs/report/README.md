@@ -7,8 +7,11 @@ The local launcher additionally connects the existing frozen CPU model API for
 genuine inference on 360 approved development questions:
 
 ```sh
-python3 -B scripts/serve_research_demo.py --runtime /path/to/inference/python
+python3 -B scripts/start_research_demo.py
 ```
+
+On macOS, you can also double-click **Start GuardTel Demo.command** in the repo
+folder. It starts or reuses a persistent local instance and opens the browser.
 
 Open the printed localhost address and click **Start the 3-minute walkthrough**.
 **Present** hides the sidebar and adds a compact view selector. Live inference,
