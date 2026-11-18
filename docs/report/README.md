@@ -1,5 +1,11 @@
 # Complete research results report
 
+For the mid-point checkup, open [the five-slide HTML presentation](midpoint_checkup.html):
+three findings with charts, exact comparison tables and speaker notes. Use arrow
+keys or the buttons to navigate. “Show all” displays a continuous version;
+“Print / PDF” prints all five slides. It works offline. Rebuild from committed
+public aggregates with `python3 -B docs/report/build_midpoint.py`.
+
 For readers new to the project, open the separate
 [plain-language executive summary](executive_summary.html). It explains the
 problem, the main findings, what they establish and what remains unproven.
@@ -21,6 +27,8 @@ No new scientific experiment or final evaluation was executed to build it.
 
 - `results_overview.html`: standalone reader-facing report.
 - `executive_summary.html`: standalone plain-language summary for a new reader.
+- `midpoint_checkup.html`: presentation of three findings, with notes and navigation.
+- `build_midpoint.py`: standard-library builder for that presentation.
 - `page_template.html`: compatibility link that opens the completed report.
 - `page_template.html.in`: build input containing layout and browser interactions;
   placeholder tokens are replaced by the builder.
