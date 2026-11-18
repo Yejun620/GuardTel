@@ -1,5 +1,17 @@
 # Complete research results report
 
+Open [the offline mini demo](mini_demo.html) for invented Answer/Decline examples,
+stored research comparisons, and live arithmetic showing how point selection
+works. It explicitly labels simulations and stored results and does not run model
+inference, new noise or evaluation controllers.
+
+Two-minute walkthrough: run the web-connection example, then the rare-service
+example and reveal its invented reference. Open “Research results” to show the
+stored comparisons. In “Improve the answer,” move the true value to 105 to show
+that the old point can be closer, then widen the upper bound above 300 to show
+why both rules decline. The UI explicitly distinguishes this toy geometry from
+the real studies. No server or installation is needed to open the HTML file.
+
 For the mid-point checkup, open [the five-slide HTML presentation](midpoint_checkup.html):
 three findings with charts, exact comparison tables and speaker notes. Use arrow
 keys or the buttons to navigate. “Show all” displays a continuous version;
@@ -28,6 +40,7 @@ No new scientific experiment or final evaluation was executed to build it.
 - `results_overview.html`: standalone reader-facing report.
 - `executive_summary.html`: standalone plain-language summary for a new reader.
 - `midpoint_checkup.html`: presentation of three findings, with notes and navigation.
+- `mini_demo.html`: interactive offline simulation and stored-results explorer.
 - `build_midpoint.py`: standard-library builder for that presentation.
 - `page_template.html`: compatibility link that opens the completed report.
 - `page_template.html.in`: build input containing layout and browser interactions;
