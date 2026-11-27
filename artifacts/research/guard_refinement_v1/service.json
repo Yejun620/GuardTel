@@ -1,0 +1,30 @@
+{
+  "version": "guard-refinement-service-v1",
+  "method": "summary",
+  "selected_synopsis": "public_fine",
+  "synopsis": {
+    "kind": "grid",
+    "path": "synopsis"
+  },
+  "contract": {
+    "archive_rows": 100000,
+    "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+    "serious_error": {
+      "tau_rel": 0.5,
+      "tau_abs": {
+        "count": 10,
+        "sum:IN_BYTES": 49368.737,
+        "mean:FLOW_DURATION_MILLISECONDS": 10
+      },
+      "tau_abs_sum_derivation": "10 * 98737474 / 20000 (development answer sum_in_bytes / archive rows)",
+      "sensitivity_tau_rel": [
+        0.25,
+        1.0
+      ]
+    }
+  },
+  "cutoffs": {},
+  "runtime": null,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false
+}

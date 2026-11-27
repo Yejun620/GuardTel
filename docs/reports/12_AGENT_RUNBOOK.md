@@ -41,6 +41,12 @@
 
 ## 3. 현재 상태와 다음 작업 (갱신 대상)
 
+최신4단계 보강 완료(2026-11-27): `runs/guard_refinement_2026-11-27/state.json`은 completed다. 구간 projection/veto, 집계별 위험 보정, cost-matched adaptive boxes/global grids, 새 최종576개를 모두 완료했다. 개발576·보정2048·최종576,1600predicate groups,두 모델구성×3seeds로19,200회 모델질의 실행이다. 모델·요약·집계별72개 임계값 그룹은 empirical5%/multiplicity-adjusted binomial10% 기준을 통과한 것이0개다. Fine synopsis의 보류 표본 COUNT61/SUM52는0오류라도 필요한91개보다 작다. CP는교환가능그룹 가정의 screening diagnostic이며 배포보장 아님. Group disjointness도 의미·통계 독립성 보장 아님.
+
+선택은 개발에만 기반했고 primary=public_fine, primary_model_extension=None이다. Fine이 새 public288/288,midpoint257/288에 응답해 심각 오류0. 일부 근삿값이며 원래τ50%와 절대하한을 유지한다. 중간요약+backoff의 projection은 pooledcoverage87.27% 고정에서risk6.03→4.38%,veto는acceptable1417건을 유지하고bad91→54로 감소했다. 사전 지정 비교군이며 시험후 승격 없음. Adaptive484boxes9014B는 저장예산 내이나 coverage38.89%/46.88%로 낮아 선택하지 않았다. 두 adaptive budget은동일물이다. Export는 artifacts/research/guard_refinement_v1.zip(32281B), 기존Python/NumPy·고립 소스트리 공개6예시 재현 통과. 새dependency설치는검증안함. 새CLI scripts/refined_backend.py, 기존demo유지.178tests=171pass+7skip. 독립768metrics/576000decisions/115200bounds통과. 새92claims prefix refine2026. HTML docs/results/guard_refinement_2026-11-27/overview.html.
+
+`final/consumed.json`이 있으므로 이번 새576개를 다시 실행하거나 consumed를 지우지 않는다. `run_guard_refinement.py`는 기존실행/정의폴더를 거부하며 `package_guard_refinement.py`는 기존export를 보존한다. `verify_guard_refinement.py`는 저장 예측·정답만 검사하고 추론을 재실행하지 않는다. 실험코드도 manifest로해시고정했으므로 후속 구현은 이전소스를 보존한 새버전/경로로 한다. 원래47동결파일·과거final은유지,사전누락3파일은그대로다. 이번GPU학습0. 아래는 이전 상태 기록이다.
+
 팀 공유(2026-11-27): 사용자가 commit/push를 명시 지시했다. 공유 브랜치는 `yejun/team-integration-2026-11-21`이며 원래 main과 동결 파일은 유지한다. 공통 백엔드와 기존 통합 의존 코드, 공개 서빙/요약 보관 데이터, 실험 근거, 중간점검 자료를 포함한다. raw·학습 runs·별도 poster 작업은 로컬에 보존한다. 아래 commit/push 없음 기록은 당시 이력이다.
 
 최신 CPU 보강 완료(2026-11-27): 사용자 요청3작업 전부 완료. 공통 인터페이스 `app/backend_api.py`, 감사훅 worker `scripts/backend_worker.py`를 추가했다. `python -B scripts/backend_worker.py --mode summary --text 'count where PROTOCOL = 6'` 또는 JSON-lines로 사용한다. 기존 hybrid, 선택된 medium 요약, 실험용 summary_then_g2를 지원한다. 모델 답변에 요약 보증을 전이하지 않는다. 기존 live demo는 유지한다. 새 추가 실험은 `runs/team_strengthening_2026-11-27/`의 manifest/state/report/verification에 있다. 기존 가중치로 어휘 밖 행만 보정한2후보와 원래3비교군을3seeds·개발/보정/스트레스 각144개에서6,480회 평가했다. GPU학습0·최종실행0. 새 보정은 알려진 조건과 비바이트 필드를 보존하고 두 후보의OOV표본이 동일함을 검증했다. 기존context/unconditional의 예측·판단을 재현했다. 모든 예측 commitment 후에만 raw 평가를 했다. 완료 폴더를 덮어쓰거나 실행기를 다시 돌리지 않는다.

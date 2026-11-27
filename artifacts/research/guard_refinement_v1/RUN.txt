@@ -1,0 +1,5 @@
+Use Python 3.10+ and the pinned NumPy. Run: python -B run.py --self-check
+For queries: python -B run.py --text "count where PROTOCOL = 6"
+Without --text, send one {"text":"..."} JSON object per line.
+No raw records, model weights or GPU are needed. Public replay expectations are serving outputs, not oracle labels.
+Non-private fixed-archive summaries; not a PrvTel paper numerical reproduction.

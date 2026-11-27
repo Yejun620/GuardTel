@@ -2,6 +2,23 @@
 
 CSE310 team project by **Jungu Kang, Yejun, Bilol and Sunghyun**. GuardTel studies per-query **Answer / Summary / Abstain** decisions when serving cannot read the original network flow records.
 
+## Interval refinement and fresh validation — November 27, 2026
+
+Four CPU studies are complete: interval projection/veto, COUNT/SUM-specific risk screening, storage-matched adaptive summaries, and a new one-shot final test. [Bilingual results and figures](docs/results/guard_refinement_2026-11-27/overview.html) and [full numerical evidence](docs/results/guard_refinement_2026-11-27/evidence.json) include unsuccessful candidates.
+
+On the fresh 576-query test with three fixed backoff models, projecting answers into the medium synopsis bounds kept pooled coverage at **87.27%** and reduced serious-error rate among answers from **6.03% to 4.38%**. Vetoing provably unacceptable points preserved all acceptable answers while reducing coverage. These are preregistered comparisons; no model policy was promoted after testing.
+
+None of the 72 model/synopsis/aggregate calibration groups passed both the empirical5% target and the multiplicity-adjusted10% binomial screening bound. The small fine-summary fallback region had only61 COUNT and52 SUM calibration groups, below the91 zero-error groups needed by this screen. This is limited evidence under a conservative diagnostic, not proof that every model prediction is wrong or a deployment guarantee. Adaptive boxes fitted the budget at9,014B but had lower coverage than the original public-grid summaries.
+
+The **fine public synopsis**, selected on development before the new final test, answered **288/288 public-grid** and **257/288 midpoint** queries with zero serious errors under the unchanged tolerance. Some midpoint answers remain approximate. Its retained components are17,337B with common DEFLATE6 accounting; the [source/data ZIP](artifacts/research/guard_refinement_v1.zip) is32,281B. It passed six public replays in an isolated source tree using existing Python/NumPy, with no raw records, weights or GPU. No fresh dependency installation was tested.
+
+```bash
+python -B scripts/refined_backend.py --text 'count where PROTOCOL = 6'
+python -B artifacts/research/guard_refinement_v1/run.py --self-check
+```
+
+The new worker exports `guardtel-refinement-v1` JSON; the existing demo and `scripts/backend_worker.py` retain their previous interface. All178 tests completed:171 passed, seven skipped. Independent checks covered768 metric records,576,000 decisions and115,200 synopsis intervals without final reexecution. Validate the92 new scoped metrics with `python -B scripts/v6_claims_check.py --id-prefix refine2026.`. The new final576 queries are consumed; do not rerun `scripts/run_guard_refinement.py` against these outputs.
+
 ## Shared backend interface — November 27, 2026
 
 These additions are maintained on `yejun/team-integration-2026-11-21`. After cloning, run `git fetch origin` and `git switch yejun/team-integration-2026-11-21` to use this integration. Raw archives and local training runs are not included; the retained serving and summary bundles are included.
