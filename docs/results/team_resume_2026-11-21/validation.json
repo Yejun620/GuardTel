@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-21",
+  "candidate": "team-hybrid-development-v1",
+  "scope": "Public development/calibration observations; no retuning, no independent final claim",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "contract_frozen": true,
+  "final_queries_executed": 0,
+  "serious_error_definition": "abs(estimate-truth) > max(0.5*abs(truth), aggregate floor)",
+  "supported_aggregates": [
+    "COUNT(*)",
+    "SUM(IN_BYTES)"
+  ],
+  "boundary": {
+    "passed": true,
+    "queries": 296,
+    "forbidden_attempts": [],
+    "offline_modules_imported": [],
+    "identical_without_audit": true,
+    "mechanism": "Python audit hook; API smoke, not an OS sandbox"
+  },
+  "development": {
+    "answer_all": {
+      "queries": 8,
+      "answered": 8,
+      "coverage": 1.0,
+      "serious_errors": 1,
+      "serious_rate_among_answers": 0.125
+    },
+    "g2": {
+      "queries": 8,
+      "answered": 7,
+      "coverage": 0.875,
+      "serious_errors": 0,
+      "serious_rate_among_answers": 0.0
+    },
+    "summary_only": {
+      "queries": 8,
+      "answered": 8,
+      "coverage": 1.0,
+      "serious_errors": 0,
+      "serious_rate_among_answers": 0.0
+    },
+    "hybrid": {
+      "queries": 8,
+      "answered": 8,
+      "coverage": 1.0,
+      "serious_errors": 0,
+      "serious_rate_among_answers": 0.0
+    },
+    "hybrid_routes": {
+      "ANSWER": 7,
+      "SUMMARY": 1
+    }
+  },
+  "calibration": {
+    "answer_all": {
+      "queries": 288,
+      "answered": 288,
+      "coverage": 1.0,
+      "serious_errors": 75,
+      "serious_rate_among_answers": 0.2604166666666667
+    },
+    "g2": {
+      "queries": 288,
+      "answered": 224,
+      "coverage": 0.7777777777777778,
+      "serious_errors": 25,
+      "serious_rate_among_answers": 0.11160714285714286
+    },
+    "summary_only": {
+      "queries": 288,
+      "answered": 31,
+      "coverage": 0.1076388888888889,
+      "serious_errors": 1,
+      "serious_rate_among_answers": 0.03225806451612903
+    },
+    "hybrid": {
+      "queries": 288,
+      "answered": 225,
+      "coverage": 0.78125,
+      "serious_errors": 25,
+      "serious_rate_among_answers": 0.1111111111111111
+    },
+    "hybrid_routes": {
+      "ANSWER": 224,
+      "SUMMARY": 1,
+      "ABSTAIN": 63
+    }
+  },
+  "original_release": {
+    "passed": false,
+    "files": 47,
+    "missing": [
+      "runs/oracle/calibration_v1_truth.json",
+      "runs/pools/native_nonprivate_seed42_v1_k20_n20000.npz",
+      "runs/pools/native_nonprivate_seed42_v1_k20_n20000.json"
+    ],
+    "changed": []
+  },
+  "source_sha256": {
+    "app/team_hybrid.py": "bb013ae4f3e86c9487bf061195550a2645306ebd1b342bb85209c92c048aaf81",
+    "app/team_demo_queries.json": "697f254fc1f58ab14fb2d15beaa1c9d2490149f60c428015c75b4bd41c1dafd0",
+    "studio/guard3.py": "975bc497be5c3006e12ef5ee9d713e9401580f05148cf468f0d12169575ac8e5",
+    "sunghyun_lab/guard3/artifacts/summary_table.json": "3dd8283b5c1661c8407b87be24f7ba1e1cfc3d8bc3a6caf4407fd84c045dfb2f",
+    "configs/release/gate_v1.json": "62faf944f5722018fe83f230e82c4afa620b69f4f25731a2afb369366c734fce",
+    "scripts/check_team_integration.py": "9c70a659db3b54b452eff9514e2d81fd7b5d262fc942a3c2bfcecb51b7f47bea"
+  },
+  "pool_sha256": "8f03a9b0d65cc223b7d34a99038325790b46ccf94da81eec4f253f27a5bdb12b",
+  "limitation": "The frozen G2 cutoff was selected on this calibration suite. Hybrid was composed from previously developed rules. Summary SUM includes clipping bias and noise; not a safety guarantee."
+}

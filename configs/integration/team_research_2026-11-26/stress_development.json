@@ -1,0 +1,3533 @@
+{
+  "queries": [
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 5120
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 1433
+        }
+      ],
+      "group": "6bacf9398c13eb96b7105e1b8d9393829df9f53e228e992b2b6cc3d2bf4872e9",
+      "id": "stress_development_6bacf9398c13eb96_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 5120
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 1433
+        }
+      ],
+      "group": "6bacf9398c13eb96b7105e1b8d9393829df9f53e228e992b2b6cc3d2bf4872e9",
+      "id": "stress_development_6bacf9398c13eb96_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 12288
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "group": "855e081a8f172bd4ac82b7d3c9090d8f761302035d3a10cc0695e477ca208fac",
+      "id": "stress_development_855e081a8f172bd4_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 12288
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "group": "855e081a8f172bd4ac82b7d3c9090d8f761302035d3a10cc0695e477ca208fac",
+      "id": "stress_development_855e081a8f172bd4_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 81920
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 995
+        }
+      ],
+      "group": "7283d00dc1821ae996d121519d84bcd6971e23226d164d22dca11179c41a4512",
+      "id": "stress_development_7283d00dc1821ae9_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 81920
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 995
+        }
+      ],
+      "group": "7283d00dc1821ae996d121519d84bcd6971e23226d164d22dca11179c41a4512",
+      "id": "stress_development_7283d00dc1821ae9_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 589824
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 23
+        }
+      ],
+      "group": "99bef129d74785969560f9992186cc205af24e418c2aeac6ef49a5ec46a90b50",
+      "id": "stress_development_99bef129d7478596_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 589824
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 23
+        }
+      ],
+      "group": "99bef129d74785969560f9992186cc205af24e418c2aeac6ef49a5ec46a90b50",
+      "id": "stress_development_99bef129d7478596_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1536
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "10616bb4e54fd10799934d0bb1e3533ddae9c94a8233e2ec7f93f52a52a93aeb",
+      "id": "stress_development_10616bb4e54fd107_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1536
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "10616bb4e54fd10799934d0bb1e3533ddae9c94a8233e2ec7f93f52a52a93aeb",
+      "id": "stress_development_10616bb4e54fd107_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 24576
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 6881
+        }
+      ],
+      "group": "c2be8a3d68b7084f841b8bcc3055a969e37a612316f5d3282d2c040e22d63d95",
+      "id": "stress_development_c2be8a3d68b7084f_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 24576
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 6881
+        }
+      ],
+      "group": "c2be8a3d68b7084f841b8bcc3055a969e37a612316f5d3282d2c040e22d63d95",
+      "id": "stress_development_c2be8a3d68b7084f_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 640
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "2a71ed3a3e90b123b8e26a853de1dfd1c6d3153575e39dbf8b659d2370641fe1",
+      "id": "stress_development_2a71ed3a3e90b123_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 640
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "2a71ed3a3e90b123b8e26a853de1dfd1c6d3153575e39dbf8b659d2370641fe1",
+      "id": "stress_development_2a71ed3a3e90b123_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 1536
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "e6b917625f7c72b4ba082840a71269058a2db91834b82a5fd1e6737d49e9c9d7",
+      "id": "stress_development_e6b917625f7c72b4_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 1536
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "e6b917625f7c72b4ba082840a71269058a2db91834b82a5fd1e6737d49e9c9d7",
+      "id": "stress_development_e6b917625f7c72b4_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "e5c9e9ec47d1172246ab93d7cfd9cff62b7d7b1f50ee84496be939d5dddd25bd",
+      "id": "stress_development_e5c9e9ec47d11722_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "e5c9e9ec47d1172246ab93d7cfd9cff62b7d7b1f50ee84496be939d5dddd25bd",
+      "id": "stress_development_e5c9e9ec47d11722_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 81920
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "25d3a4717c00213aee5ee455db38bd3a16700da0b66d0d54c60d2eacba0acf85",
+      "id": "stress_development_25d3a4717c00213a_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 81920
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "25d3a4717c00213aee5ee455db38bd3a16700da0b66d0d54c60d2eacba0acf85",
+      "id": "stress_development_25d3a4717c00213a_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 640
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 5190
+        }
+      ],
+      "group": "b43619f5906e626fb4ba8f278afaee6e43448bfa5975559c1e5b3dc672de02d4",
+      "id": "stress_development_b43619f5906e626f_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 640
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 5190
+        }
+      ],
+      "group": "b43619f5906e626fb4ba8f278afaee6e43448bfa5975559c1e5b3dc672de02d4",
+      "id": "stress_development_b43619f5906e626f_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 81920
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 67
+        }
+      ],
+      "group": "c33b5cc311332241c716868306b19273ce4aba5e6da83ff6d5d3f78ae75ab119",
+      "id": "stress_development_c33b5cc311332241_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 81920
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 67
+        }
+      ],
+      "group": "c33b5cc311332241c716868306b19273ce4aba5e6da83ff6d5d3f78ae75ab119",
+      "id": "stress_development_c33b5cc311332241_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 24576
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "group": "35a61a2d3685f88b1716b214d088c05bc8167ebf38bf6f7dbc7027d3504f2799",
+      "id": "stress_development_35a61a2d3685f88b_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 24576
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "group": "35a61a2d3685f88b1716b214d088c05bc8167ebf38bf6f7dbc7027d3504f2799",
+      "id": "stress_development_35a61a2d3685f88b_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 5120
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 995
+        }
+      ],
+      "group": "f3dbd1ffce2142a599919b9cf7b74dcd24fb7480d4c7f9991c740053d836043c",
+      "id": "stress_development_f3dbd1ffce2142a5_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 5120
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 995
+        }
+      ],
+      "group": "f3dbd1ffce2142a599919b9cf7b74dcd24fb7480d4c7f9991c740053d836043c",
+      "id": "stress_development_f3dbd1ffce2142a5_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 445
+        }
+      ],
+      "group": "8df85c02c82b4da28a1f4e1fd676f5b30a362a33dbb5e72f91aa42c1662dd507",
+      "id": "stress_development_8df85c02c82b4da2_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 445
+        }
+      ],
+      "group": "8df85c02c82b4da28a1f4e1fd676f5b30a362a33dbb5e72f91aa42c1662dd507",
+      "id": "stress_development_8df85c02c82b4da2_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 12288
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 2049
+        }
+      ],
+      "group": "aeb2bbc46d5b0d0b0cc9dfe9a44d88fce17191aef355fc6db82c9b79fbe78920",
+      "id": "stress_development_aeb2bbc46d5b0d0b_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 12288
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 2049
+        }
+      ],
+      "group": "aeb2bbc46d5b0d0b0cc9dfe9a44d88fce17191aef355fc6db82c9b79fbe78920",
+      "id": "stress_development_aeb2bbc46d5b0d0b_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 24576
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "7b08fea39b271a81c450d316e0d0376c1a556af7a7878460d820e56aa700f2b9",
+      "id": "stress_development_7b08fea39b271a81_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 24576
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "7b08fea39b271a81c450d316e0d0376c1a556af7a7878460d820e56aa700f2b9",
+      "id": "stress_development_7b08fea39b271a81_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 24576
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 853
+        }
+      ],
+      "group": "05da77c87941e7ae842addc193cea96070d5f819635408ea8f9bf9a1e6812785",
+      "id": "stress_development_05da77c87941e7ae_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 24576
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 853
+        }
+      ],
+      "group": "05da77c87941e7ae842addc193cea96070d5f819635408ea8f9bf9a1e6812785",
+      "id": "stress_development_05da77c87941e7ae_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 589824
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 5900
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "56f01eb8df4c1a2557e1aea6540774344649d4c60b955ad797861323f6010c32",
+      "id": "stress_development_56f01eb8df4c1a25_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 589824
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 5900
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "56f01eb8df4c1a2557e1aea6540774344649d4c60b955ad797861323f6010c32",
+      "id": "stress_development_56f01eb8df4c1a25_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 589824
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 161
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "group": "7a895496129026429adc809dbb1c2e0f8aeb97892c4e7c0e869d14a2f10f06cf",
+      "id": "stress_development_7a89549612902642_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 589824
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 161
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "group": "7a895496129026429adc809dbb1c2e0f8aeb97892c4e7c0e869d14a2f10f06cf",
+      "id": "stress_development_7a89549612902642_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 81920
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 162
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "group": "feb2f258da3caa786739df553e5ae4c3b44becf909348ccc41ec6f1eb12e6ca0",
+      "id": "stress_development_feb2f258da3caa78_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 81920
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 162
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "group": "feb2f258da3caa786739df553e5ae4c3b44becf909348ccc41ec6f1eb12e6ca0",
+      "id": "stress_development_feb2f258da3caa78_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 24576
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "44de92f697b17c2713183a307cb1810f0e50cb5ee95a2496460b5c633614d77d",
+      "id": "stress_development_44de92f697b17c27_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 24576
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "44de92f697b17c2713183a307cb1810f0e50cb5ee95a2496460b5c633614d77d",
+      "id": "stress_development_44de92f697b17c27_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 24576
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 514
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "group": "deab45ac0415fa193695a396cdc0cd5e0e02f84077876071008c91eca9ae3510",
+      "id": "stress_development_deab45ac0415fa19_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 24576
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 514
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "group": "deab45ac0415fa193695a396cdc0cd5e0e02f84077876071008c91eca9ae3510",
+      "id": "stress_development_deab45ac0415fa19_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 80
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 1812
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "e057c3cce6ed74f9ccdc827f1eb6a0156f94b8b4d37c9a5e1aa793c9889f3d73",
+      "id": "stress_development_e057c3cce6ed74f9_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 80
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 1812
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "e057c3cce6ed74f9ccdc827f1eb6a0156f94b8b4d37c9a5e1aa793c9889f3d73",
+      "id": "stress_development_e057c3cce6ed74f9_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "e4f329c3329063da4d52a6632034b245eca12259ec0839cd40d704b48d5ed89c",
+      "id": "stress_development_e4f329c3329063da_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "e4f329c3329063da4d52a6632034b245eca12259ec0839cd40d704b48d5ed89c",
+      "id": "stress_development_e4f329c3329063da_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 640
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 1900
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "6e3b1adb5930ddb156dc5256b4bfb50fc3c05dddcd2b47c8494042ee1fc1bcba",
+      "id": "stress_development_6e3b1adb5930ddb1_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 640
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 1900
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "6e3b1adb5930ddb156dc5256b4bfb50fc3c05dddcd2b47c8494042ee1fc1bcba",
+      "id": "stress_development_6e3b1adb5930ddb1_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 80
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 143
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "be6e425351af7a0df206368acb0a7ca7922090dd77cbeb7e3d5f2f2038248f7c",
+      "id": "stress_development_be6e425351af7a0d_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 80
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 143
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "be6e425351af7a0df206368acb0a7ca7922090dd77cbeb7e3d5f2f2038248f7c",
+      "id": "stress_development_be6e425351af7a0d_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 640
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 11211
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "00a5b6971b10af8cfb6131ad115486a25e754dfa9a8cfe80a7acbdeccb1f0347",
+      "id": "stress_development_00a5b6971b10af8c_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 640
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 11211
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "00a5b6971b10af8cfb6131ad115486a25e754dfa9a8cfe80a7acbdeccb1f0347",
+      "id": "stress_development_00a5b6971b10af8c_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 4500
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "eeef69eb80294a1074f60ec1262eec5034f1cb25730c9cdd00204da6d4e22c46",
+      "id": "stress_development_eeef69eb80294a10_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 4500
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "eeef69eb80294a1074f60ec1262eec5034f1cb25730c9cdd00204da6d4e22c46",
+      "id": "stress_development_eeef69eb80294a10_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 1536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 53
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "group": "25312d700c156683fb7fdcc60521163fd4bc631b808c9e0be577a50e7ddb7a59",
+      "id": "stress_development_25312d700c156683_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 1536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 53
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "group": "25312d700c156683fb7fdcc60521163fd4bc631b808c9e0be577a50e7ddb7a59",
+      "id": "stress_development_25312d700c156683_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 640
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 2055
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "a5dbba2995786b0428ff9341894a3a9156eb2a54df5a1ab03b32b558f2de71ee",
+      "id": "stress_development_a5dbba2995786b04_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 640
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 2055
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "a5dbba2995786b0428ff9341894a3a9156eb2a54df5a1ab03b32b558f2de71ee",
+      "id": "stress_development_a5dbba2995786b04_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 589824
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 3306
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "7e63b48c1cdbd89b64901de3b74a7c0a9f5f10e6f189a5b0b3d22723aa5abdb3",
+      "id": "stress_development_7e63b48c1cdbd89b_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 589824
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 3306
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "7e63b48c1cdbd89b64901de3b74a7c0a9f5f10e6f189a5b0b3d22723aa5abdb3",
+      "id": "stress_development_7e63b48c1cdbd89b_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 80
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 162
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "b0215a324017e1a0e41e96fa3b723c8f1dba9767e850a8c32dda3d1aefe77af6",
+      "id": "stress_development_b0215a324017e1a0_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 80
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 162
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "b0215a324017e1a0e41e96fa3b723c8f1dba9767e850a8c32dda3d1aefe77af6",
+      "id": "stress_development_b0215a324017e1a0_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 162
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "96e626a581babb4a0886db6e1d6ab73f83525ef1bab1a70798cf6cafcec1f5c0",
+      "id": "stress_development_96e626a581babb4a_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 162
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "96e626a581babb4a0886db6e1d6ab73f83525ef1bab1a70798cf6cafcec1f5c0",
+      "id": "stress_development_96e626a581babb4a_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 640
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 5061
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "group": "c58eabf910b68bb5598a1dfe381b1bb83b92203699d6763c1929283396a829a4",
+      "id": "stress_development_c58eabf910b68bb5_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 640
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 5061
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "group": "c58eabf910b68bb5598a1dfe381b1bb83b92203699d6763c1929283396a829a4",
+      "id": "stress_development_c58eabf910b68bb5_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 5120
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 138
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "cf5184af95cfb0403560e175ff41064a4178182baa7713d8e1d1c78214c8c362",
+      "id": "stress_development_cf5184af95cfb040_count",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 5120
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 138
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "cf5184af95cfb0403560e175ff41064a4178182baa7713d8e1d1c78214c8c362",
+      "id": "stress_development_cf5184af95cfb040_sum",
+      "partition": "stress_development",
+      "stratum": "operator"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 256
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 192
+        }
+      ],
+      "group": "73ef47b4c9afd85a7c90d7d02d8028faa3f728db25e84f2aa9da39661a082aa8",
+      "id": "stress_development_73ef47b4c9afd85a_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 256
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 192
+        }
+      ],
+      "group": "73ef47b4c9afd85a7c90d7d02d8028faa3f728db25e84f2aa9da39661a082aa8",
+      "id": "stress_development_73ef47b4c9afd85a_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 1024
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 192
+        }
+      ],
+      "group": "10a06835b3e7e517ce017cbd8bdbb8e009694c8a5658c99cea3dd71638f824b2",
+      "id": "stress_development_10a06835b3e7e517_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 1024
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 192
+        }
+      ],
+      "group": "10a06835b3e7e517ce017cbd8bdbb8e009694c8a5658c99cea3dd71638f824b2",
+      "id": "stress_development_10a06835b3e7e517_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 1900
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 20480
+        }
+      ],
+      "group": "5eaedff68e3009fd87fcdea58724e4605c1874ff337c47dc4330a15dcc6687ec",
+      "id": "stress_development_5eaedff68e3009fd_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 1900
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 20480
+        }
+      ],
+      "group": "5eaedff68e3009fd87fcdea58724e4605c1874ff337c47dc4330a15dcc6687ec",
+      "id": "stress_development_5eaedff68e3009fd_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 96
+        }
+      ],
+      "group": "f4a64ec0a6245ddf4f350d7ca8ac8d0b88d26f3b77eda0aa89794f2b795e0561",
+      "id": "stress_development_f4a64ec0a6245ddf_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 96
+        }
+      ],
+      "group": "f4a64ec0a6245ddf4f350d7ca8ac8d0b88d26f3b77eda0aa89794f2b795e0561",
+      "id": "stress_development_f4a64ec0a6245ddf_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 96
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "group": "f54a959718b62f075f8da9c98ee60992f3c225224be2071a170f653b8913107a",
+      "id": "stress_development_f54a959718b62f07_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 96
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "group": "f54a959718b62f075f8da9c98ee60992f3c225224be2071a170f653b8913107a",
+      "id": "stress_development_f54a959718b62f07_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 80
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 80
+        }
+      ],
+      "group": "20ebbcefd73be62da2c41d2c7eab480626ddc154eefe016edb7ff7dfceb4d716",
+      "id": "stress_development_20ebbcefd73be62d_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 80
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 80
+        }
+      ],
+      "group": "20ebbcefd73be62da2c41d2c7eab480626ddc154eefe016edb7ff7dfceb4d716",
+      "id": "stress_development_20ebbcefd73be62d_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 131072
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 48
+        }
+      ],
+      "group": "174a7d63c5dee28406212ad7312edaa4ffcb255744aceab288005b19cbb45cc9",
+      "id": "stress_development_174a7d63c5dee284_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 131072
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 48
+        }
+      ],
+      "group": "174a7d63c5dee28406212ad7312edaa4ffcb255744aceab288005b19cbb45cc9",
+      "id": "stress_development_174a7d63c5dee284_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 192
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 67
+        }
+      ],
+      "group": "9cfb6a952fbde25c4e2ba7026cc4ddd06d5fe138b0e8682d0d43ac44578dbfc0",
+      "id": "stress_development_9cfb6a952fbde25c_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 192
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 67
+        }
+      ],
+      "group": "9cfb6a952fbde25c4e2ba7026cc4ddd06d5fe138b0e8682d0d43ac44578dbfc0",
+      "id": "stress_development_9cfb6a952fbde25c_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 0
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 96
+        }
+      ],
+      "group": "46ef806a7d2f0d055a87f8bea11f2c5bfb8cacb7db34211baf43f5dc3ebcc35b",
+      "id": "stress_development_46ef806a7d2f0d05_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 0
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 96
+        }
+      ],
+      "group": "46ef806a7d2f0d055a87f8bea11f2c5bfb8cacb7db34211baf43f5dc3ebcc35b",
+      "id": "stress_development_46ef806a7d2f0d05_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 50
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 81920
+        }
+      ],
+      "group": "0c933c12dd7b0527c8efdc4269601be706a6f65fe1c183a5ebe71434721a7b26",
+      "id": "stress_development_0c933c12dd7b0527_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 50
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 81920
+        }
+      ],
+      "group": "0c933c12dd7b0527c8efdc4269601be706a6f65fe1c183a5ebe71434721a7b26",
+      "id": "stress_development_0c933c12dd7b0527_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 12288
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 4
+        }
+      ],
+      "group": "1f887dc9ef074a2f704c5aa8d1033c4d8ff14028bacdaebc2aadc97dde74ed25",
+      "id": "stress_development_1f887dc9ef074a2f_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 12288
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 4
+        }
+      ],
+      "group": "1f887dc9ef074a2f704c5aa8d1033c4d8ff14028bacdaebc2aadc97dde74ed25",
+      "id": "stress_development_1f887dc9ef074a2f_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 75000
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "d389a484f93d14b5335552f177fae4a77341d1961e7b1a199e859bebfe062450",
+      "id": "stress_development_d389a484f93d14b5_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 75000
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "d389a484f93d14b5335552f177fae4a77341d1961e7b1a199e859bebfe062450",
+      "id": "stress_development_d389a484f93d14b5_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 12
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "group": "db14685c174989d735b3cf511b1da00aadd31095e9b96a9aff90e234c018a1ba",
+      "id": "stress_development_db14685c174989d7_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 12
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "group": "db14685c174989d735b3cf511b1da00aadd31095e9b96a9aff90e234c018a1ba",
+      "id": "stress_development_db14685c174989d7_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 360000
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 80
+        }
+      ],
+      "group": "78ee8e92abd58cbcdfcfe5ce48ee8fb177f4549db91d327f94bdd65e7ec303b8",
+      "id": "stress_development_78ee8e92abd58cbc_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 360000
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 80
+        }
+      ],
+      "group": "78ee8e92abd58cbcdfcfe5ce48ee8fb177f4549db91d327f94bdd65e7ec303b8",
+      "id": "stress_development_78ee8e92abd58cbc_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 1250
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 0
+        }
+      ],
+      "group": "ee0d3bcc03f09cf270f51a922ece51f2cd6eb71e98ea47f6a5ecae3781e86a72",
+      "id": "stress_development_ee0d3bcc03f09cf2_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 1250
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 0
+        }
+      ],
+      "group": "ee0d3bcc03f09cf270f51a922ece51f2cd6eb71e98ea47f6a5ecae3781e86a72",
+      "id": "stress_development_ee0d3bcc03f09cf2_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 16
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 48
+        }
+      ],
+      "group": "298ed1829c1513506034384e278c708a0ee314aae1c7a0bb4c300346ddff95c2",
+      "id": "stress_development_298ed1829c151350_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 16
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 48
+        }
+      ],
+      "group": "298ed1829c1513506034384e278c708a0ee314aae1c7a0bb4c300346ddff95c2",
+      "id": "stress_development_298ed1829c151350_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 192
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "group": "469346ce028e84c28b64b4c16f0d467aa8ae4bc6b972d99a99990ad0bfe5ac0e",
+      "id": "stress_development_469346ce028e84c2_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 192
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "group": "469346ce028e84c28b64b4c16f0d467aa8ae4bc6b972d99a99990ad0bfe5ac0e",
+      "id": "stress_development_469346ce028e84c2_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 64
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 589824
+        }
+      ],
+      "group": "a88204614dcc11959821c7f4dd4785175b4cfa38641d237743cdd7f240969cbb",
+      "id": "stress_development_a88204614dcc1195_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 64
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 589824
+        }
+      ],
+      "group": "a88204614dcc11959821c7f4dd4785175b4cfa38641d237743cdd7f240969cbb",
+      "id": "stress_development_a88204614dcc1195_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 32768
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 16
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 20
+        }
+      ],
+      "group": "022a9e858cd0e0bd6748df84327f8ae4aa94e99ac63abeb1deed47b51c4524ba",
+      "id": "stress_development_022a9e858cd0e0bd_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 32768
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 16
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 20
+        }
+      ],
+      "group": "022a9e858cd0e0bd6748df84327f8ae4aa94e99ac63abeb1deed47b51c4524ba",
+      "id": "stress_development_022a9e858cd0e0bd_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 67
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "ebd0517786b3b9e7af147272fef13a214be1489a66e2f8d218b191b7bca0f9be",
+      "id": "stress_development_ebd0517786b3b9e7_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 67
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "ebd0517786b3b9e7af147272fef13a214be1489a66e2f8d218b191b7bca0f9be",
+      "id": "stress_development_ebd0517786b3b9e7_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 120000
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 192
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "48213cb318d4cd15f27c063305b2c4b34c46db7b79e49a74939b586730b91c54",
+      "id": "stress_development_48213cb318d4cd15_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 120000
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 192
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "group": "48213cb318d4cd15f27c063305b2c4b34c46db7b79e49a74939b586730b91c54",
+      "id": "stress_development_48213cb318d4cd15_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 139
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 192
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "0721ef7e14f5b6df97b760d27cff1661276bf8aa6205ba0fa31740f6d5c2bef6",
+      "id": "stress_development_0721ef7e14f5b6df_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 139
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 192
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "0721ef7e14f5b6df97b760d27cff1661276bf8aa6205ba0fa31740f6d5c2bef6",
+      "id": "stress_development_0721ef7e14f5b6df_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 500
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 20480
+        }
+      ],
+      "group": "12924e7436c4cbba3a5d0e93e4340e05e2766483872aee2ce1cb2dba39de4925",
+      "id": "stress_development_12924e7436c4cbba_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 500
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 20480
+        }
+      ],
+      "group": "12924e7436c4cbba3a5d0e93e4340e05e2766483872aee2ce1cb2dba39de4925",
+      "id": "stress_development_12924e7436c4cbba_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 7500
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 1
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "135e8fba93aa9b816428289b61e94cc6cb4536d00e1b4ff0f1ea6206ae0da2b8",
+      "id": "stress_development_135e8fba93aa9b81_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 7500
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 1
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "group": "135e8fba93aa9b816428289b61e94cc6cb4536d00e1b4ff0f1ea6206ae0da2b8",
+      "id": "stress_development_135e8fba93aa9b81_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 96
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 993
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 67
+        }
+      ],
+      "group": "7b94fde37ece082be498ddf906581bc2a89f2e5afd6f38d9cbe14fbd7e1e5c87",
+      "id": "stress_development_7b94fde37ece082b_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 96
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 993
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 67
+        }
+      ],
+      "group": "7b94fde37ece082be498ddf906581bc2a89f2e5afd6f38d9cbe14fbd7e1e5c87",
+      "id": "stress_development_7b94fde37ece082b_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 360000
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "group": "d969bac4f71ee68e33cde8525e5cfe7070abe48c963af734577f82312cfc5c4f",
+      "id": "stress_development_d969bac4f71ee68e_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 360000
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "group": "d969bac4f71ee68e33cde8525e5cfe7070abe48c963af734577f82312cfc5c4f",
+      "id": "stress_development_d969bac4f71ee68e_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 80
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 123
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 64
+        }
+      ],
+      "group": "6d78b247ea8e8e1a5cba0197fcf8fbe2e08f045b757e17dcc3154e724f12f727",
+      "id": "stress_development_6d78b247ea8e8e1a_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 80
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 123
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 64
+        }
+      ],
+      "group": "6d78b247ea8e8e1a5cba0197fcf8fbe2e08f045b757e17dcc3154e724f12f727",
+      "id": "stress_development_6d78b247ea8e8e1a_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 1
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 5120
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "b662406e091fa62384c7090e27622f71550eabf3563848b5c67738308b96e3bb",
+      "id": "stress_development_b662406e091fa623_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 1
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 5120
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "group": "b662406e091fa62384c7090e27622f71550eabf3563848b5c67738308b96e3bb",
+      "id": "stress_development_b662406e091fa623_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 192
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 5353
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "group": "7f9252f1cc0c5d4a7283220866226f1bdac847474554f0fcef1900cc976d1bf7",
+      "id": "stress_development_7f9252f1cc0c5d4a_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 192
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 5353
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "group": "7f9252f1cc0c5d4a7283220866226f1bdac847474554f0fcef1900cc976d1bf7",
+      "id": "stress_development_7f9252f1cc0c5d4a_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 32
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 10
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 8443
+        }
+      ],
+      "group": "916763101debfc6bdc97a00690b9442738363e3078e52e1b6a10fa0c2a9413da",
+      "id": "stress_development_916763101debfc6b_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 32
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 10
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 8443
+        }
+      ],
+      "group": "916763101debfc6bdc97a00690b9442738363e3078e52e1b6a10fa0c2a9413da",
+      "id": "stress_development_916763101debfc6b_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 600000
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 81920
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 32
+        }
+      ],
+      "group": "417a6eec927db0b9453a93d5964193ce17d4cf82f2ce15e684fca93c9463a522",
+      "id": "stress_development_417a6eec927db0b9_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 600000
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 81920
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 32
+        }
+      ],
+      "group": "417a6eec927db0b9453a93d5964193ce17d4cf82f2ce15e684fca93c9463a522",
+      "id": "stress_development_417a6eec927db0b9_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 131072
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 192
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 64
+        }
+      ],
+      "group": "9ecf8957e07307ee5ec726039425c422d598b8ecc7597da8e89eb4deb8cd7190",
+      "id": "stress_development_9ecf8957e07307ee_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 131072
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 192
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 64
+        }
+      ],
+      "group": "9ecf8957e07307ee5ec726039425c422d598b8ecc7597da8e89eb4deb8cd7190",
+      "id": "stress_development_9ecf8957e07307ee_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 75000
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 131072
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "group": "92f49884affe75c4db6348dd733173adc7e714daa5a349c86ccd559d93d74f4c",
+      "id": "stress_development_92f49884affe75c4_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 75000
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 131072
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "group": "92f49884affe75c4db6348dd733173adc7e714daa5a349c86ccd559d93d74f4c",
+      "id": "stress_development_92f49884affe75c4_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 192
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 67
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 32768
+        }
+      ],
+      "group": "09446e90f285866155320dcb0f2415eb07911b5e7b889b7c9101e838435c3aed",
+      "id": "stress_development_09446e90f2858661_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 192
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 67
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 32768
+        }
+      ],
+      "group": "09446e90f285866155320dcb0f2415eb07911b5e7b889b7c9101e838435c3aed",
+      "id": "stress_development_09446e90f2858661_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 96
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 1900
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 67
+        }
+      ],
+      "group": "c7700ded3290fe5c7de63b990ec6f641f60a3e293cf281a0b14fda7cf5c2c9a3",
+      "id": "stress_development_c7700ded3290fe5c_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 96
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 1900
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 67
+        }
+      ],
+      "group": "c7700ded3290fe5c7de63b990ec6f641f60a3e293cf281a0b14fda7cf5c2c9a3",
+      "id": "stress_development_c7700ded3290fe5c_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 50
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 192
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 131072
+        }
+      ],
+      "group": "435b30011394fc0aa108ac33712270ab93695ea43e6f54a767392cc0de92ba24",
+      "id": "stress_development_435b30011394fc0a_count",
+      "partition": "stress_development",
+      "stratum": "general"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 50
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 192
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 131072
+        }
+      ],
+      "group": "435b30011394fc0aa108ac33712270ab93695ea43e6f54a767392cc0de92ba24",
+      "id": "stress_development_435b30011394fc0a_sum",
+      "partition": "stress_development",
+      "stratum": "general"
+    }
+  ],
+  "oracle_answers_computed": false
+}

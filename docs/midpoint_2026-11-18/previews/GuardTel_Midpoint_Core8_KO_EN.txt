@@ -1,0 +1,376 @@
+GUARDTEL / CSE310                                                                                                                                                MIDPOINT · 18 NOV 2026              01
+
+
+무엇을 했고, 무엇이 남았는가                                                                                   What we built. What the evidence says.
+GuardTel 개인 실험 진행 보고 · Yejun · 팀 방향 선택을 위한 중간 점검                                                   Yejun’s GuardTel experiment track · Evidence for the team’s midpoint decision
+
+
+
+
+23.7%                                                         92–93%                                                                    144
+개발 SUM 오차 감소                                                  고정 표본 보관 시 저장량 절감                                                         아직 채점하지 않은 FINAL 질문
+Lower development SUM error                                   Less storage with retained draws                                          FINAL queries still unscored
+이전 분포 head 대비 · 3개 학습 seed 평균                                 같은 고정 표본의 답·위험 신호·정책 결정 재현                                                방법을 고정한 뒤 평가 예정
+Versus prior distribution head · Mean over 3 training seeds   Same fixed-draw answers, risk evidence and policy decisions               To evaluate after the method is frozen
+
+
+
+
+구축한 시스템                                                                                            Implemented system
+모델·생성 표·요약 통계의 질의 실행, 정보원 선택·보류, 분리된 정답 평가, 보관 비용 측정을 구현했다.                                        Implemented queries over models, generated tables and summaries; source selection
+                                                                                                   and abstention; separate reference evaluation; full retained-state accounting.
+
+
+현재 가장 중요한 판단                                                                                       Most important decision
+생성 품질과 저장 비교에는 분명한 개발 결과가 있다. Gate의 유용성은 아직 입증되지 않았으므로 팀 최종                                        Generator quality and storage controls yield concrete development findings. Useful Gate
+안으로 자동 채택하지 않는다.                                                                                   reliability remains unproven, so this is a candidate for discussion, not an automatic team
+                                                                                                   choice.
+
+
+   범위: Yejun이 수행한 실험만 정리했다. 다른 팀원의 결과와 비교한 순위는 아니다. 자료 기준 11월 17일 · 교수님 중간                          Scope: Yejun’s experiments only. This does not rank teammates’ alternatives. Prepared November
+   발표 11월 18일.                                                                                      17 for the November 18 midpoint review.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                          S07 · S08 · S09                                                                              01 / 15
+GUARDTEL / CSE310                                                                                                                                              PROGRESS REVIEW    02
+
+
+주제: 원본 없이 무엇을 남기고 답할까?                                                                      Research question: what should we
+                                                                                            retain?
+제한된 저장 공간에서 COUNT와 SUM을 덜 손상시키고, 위험한 답은 구분할 수 있는가?                                          Under a storage budget, can we preserve COUNT and SUM and identify risky
+                                                                                            answers?
+
+
+오프라인                         원본 archive + 개발 정답                     모델·표·요약 생성 / 정책 학습                                           보관물과 정책 고정
+OFFLINE                      Raw archive + development labels
+                                                                →   Build models, tables, summaries / fit policy
+                                                                                                                           →     Freeze artifacts and policy
+
+
+
+
+온라인                          질문 + 보관한 정보                            정보원별 답·지원·위험 계산                                              답변(정보원) 또는 보류
+ONLINE                                                          →                                                          →
+                             Query + retained information           Estimate, support and risk per source                        Answer(source) or abstain
+
+
+
+COUNT와 SUM은 다른 목표                                                                           COUNT and SUM can fail differently
+COUNT는 통신 기록 수, SUM(IN_BYTES)는 수신 데이터 총량이다. 드문 큰 기록이 사라지면 건수 오차는                            COUNT measures flows; SUM(IN_BYTES) measures total incoming bytes. Missing a few
+작아도 byte 합계 오차는 커질 수 있다.                                                                    large flows can preserve counts while severely distorting traffic volume.
+
+
+온라인에서는 원본 정답을 읽지 않는다                                                                        No raw-reference feedback online
+모델·고정 표·요약 중 지원 가능한 답을 선택한다. 원본 참값은 별도 평가기가 읽으며, 위험 특징이나 라우                                 Select among supported model, table and summary answers. A separate evaluator reads
+팅에 되돌려 넣지 않는다.                                                                              reference truth; truth never feeds back into risk features or routing.
+
+
+   실제 초기 사례: UDP / 목적지 포트 53의 byte 합계는 모델 약 15.49M, 원본 기준 0.431M이었다. 저                      Observed early example: UDP / destination port 53 had a model estimate of about
+   장된 요약은 430,535를 반환했다.                                                                    15.49M bytes versus a 0.431M reference. The retained summary returned 430,535.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                    S00 · S01                                                                          02 / 15
+GUARDTEL / CSE310                                                                                                                                                                                           PROGRESS REVIEW        06
+
+
+어디서 정보가 사라졌는가?                                                                                                                  Where did the support disappear?
+Codec 범주는 보존됐지만 모델을 지난 후 조건이 사라졌다. 명시적 범주 출력이 개발 support                                                                        Codec categories survived; conditions disappeared after the model. Explicit
+를 개선했다.                                                                                                                         categorical outputs improved development support.
+
+                                                                                    Missing positive groups /25     Serious COUNT errors /49          Serious SUM errors /49
+                                 Number of groups / queries
+
+
+
+
+                                                                        21     22
+                                                              20   18                                                                                                                           17
+                                                                                                        15
+                                                                                              13                          13     13
+                                                                                                                                                                                         11
+                                                              10                                                                                           8      9
+
+                                                                                                                    4
+                                                                                      2                                                           2                               2
+                                                              0
+                                                                    Native dense          Categorical             Unconditioned byte             Conditioned byte               Frequency sampling
+
+11월 15일 동일 seed42 backbone · 각 모드 생성 3×20k행 · 낮을수록 좋음                                                                           November 15, same seed42 backbone · 3×20k rows per mode · Lower is better
+
+
+
+단계별 진단                                                                                                                          Stage diagnosis
+세 학습 seed에서 codec roundtrip의 양수 조건 누락은 0/25였다. 새 생성에서는 18/25, 14/25,                                                            Codec roundtrip missed 0/25 positive groups for all three seeds. Fresh generation
+14/25가 누락됐고 대부분 protocol/port context 자체가 없었다.                                                                                  missed 18/25, 14/25 and 14/25, mostly from missing protocol/port contexts.
+
+
+개선과 남은 상충                                                                                                                       Improvement and remaining tradeoff
+seed42의 조건부 byte 방식은 누락 18→2, COUNT 큰 오답 21→8, SUM 22→9로 줄었다. 그러나 SUM                                                           For seed42, conditioned bytes reduced missing groups 18→2, serious COUNT errors
+평균 정규화 절대오차는 약 20.8% 악화됐다.                                                                                                      21→8 and SUM errors 22→9. Mean normalized absolute SUM error still worsened by
+                                                                                                                                about 20.8%.
+
+
+   단일 학습 seed의 개발 절제 실험이다. 제한된 destination 어휘만 쓰는 대조군은 누락을 줄이지 못했다. 범주형/조건부                                                     This is a single-training-seed development ablation. Restricting destination vocabulary alone did not
+   head 자체를 새로운 알고리즘이라고 주장하지 않는다.                                                                                               recover support. Categorical and conditional heads are standard tools, not claimed as new
+                                                                                                                                algorithms.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                                         S03 · S04                                                                                      06 / 15
+GUARDTEL / CSE310                                                                                                                                                                            PROGRESS REVIEW      08
+
+
+Context-only byte head의 개선                                                                                       Context-only bytes improve SUM error
+같은 학습량에서 byte head의 latent 의존성을 제거하자 세 seed 모두 raw SUM 평균오차가                                                     At matched training effort, removing latent dependence reduced raw mean
+줄었다.                                                                                                             SUM error in all three seeds.
+                                Raw mean normalized SUM error
+
+                                                                .03                                                                           Prior distribution head          Context-only head
+                                                                      0.025971
+
+                                                                                     0.020171
+                                                                .02
+
+                                                                                                0.012681
+                                                                                                                                                            0.010995
+                                                                .01                                              0.008895                                                     0.008820
+
+
+
+
+                                                                 0
+                                                                          Training seed 42         Training seed 43                                              Training seed 44
+
+보정·요약 라우팅 전 모델 출력만 비교 · 낮을수록 좋음                                                                                  Model outputs before correction or summary routing · Lower is better
+
+
+  학습 seed                                                             이전 → 새 SUM NAE                       큰 SUM 오답 /49                                                            전체 채택 기준
+  Training seed                                                       Prior → new SUM NAE                  Serious SUM errors /49                                                  Full admission
+
+
+                                                                                                                                                                                   실패
+  42                                                                  0.025971 → 0.020171                  11 → 10
+                                                                                                                                                                                   Fail
+
+
+                                                                                                                                                                                   통과
+  43                                                                  0.012681 → 0.008895                  12 → 10
+                                                                                                                                                                                   Pass
+
+
+                                                                                                                                                                                   실패
+  44                                                                  0.010995 → 0.008820                  7→8
+                                                                                                                                                                                   Fail
+
+
+
+   초기값·30 epoch·순서·optimizer·likelihood를 맞췄다. 학습/생성 모두 latent=0,                                                  Matched initialization, 30 epochs, order, optimizer and likelihood. Training and
+   destination/protocol 조건만 사용했다. 평균 raw SUM NAE 0.016549→0.012629 (−23.7%).                                      generation both use latent=0 and destination/protocol context only. Mean raw SUM
+                                                                                                                  NAE: 0.016549→0.012629 (−23.7%).
+
+
+   범주 head는 그대로라 건수 붕괴는 남는다. 이 비교만으로 prior/posterior shift의 인과적 증명이나 최종 성능을 주장하                                   The categorical head is unchanged, so count collapse remains. This comparison does not establish a
+   지 않는다.                                                                                                         causal prior/posterior-shift explanation or final-test performance.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                            S07                                                                                        08 / 15
+GUARDTEL / CSE310                                                                                                                                            PROGRESS REVIEW     10
+
+
+새 Gate의 응답률과 오답률                                                                        The revised Gate: coverage and risk
+답변 수가 늘어난 경우도 있지만, 안전하고 유용한 답변을 일관되게 제공하지는 못했다.                                         Some configurations answered more, but useful safe coverage was still
+                                                                                        inconsistent.
+
+  Seed                                  구성 · context + KL        응답 /48          응답률                             큰 오답                            응답 중 위험률
+  Seed                                  Profile · context + KL   Answered /48    Coverage                        Serious errors                  Risk among answers
+
+
+                                        모델 + 표
+  42                                                             4               8.3%                            1                               25.0%
+                                        Model + table
+
+                                        표 전용
+  42                                                             2               4.2%                            0                               0.0%
+                                        Table only
+
+
+                                        모델 + 표
+  43                                                             0               0.0%                            0                               N/A
+                                        Model + table
+
+                                        표 전용
+  43                                                             0               0.0%                            0                               N/A
+                                        Table only
+
+                                        모델 + 표
+  44                                                             17              35.4%                           3                               17.6%
+                                        Model + table
+
+
+                                        표 전용
+  44                                                             18              37.5%                           3                               16.7%
+                                        Table only
+
+
+
+실제로 바꾼 것                                                                                What changed
+정보원×COUNT/SUM별 위험 모델에 질의 값·불일치·ESS·보정 전 편향을 추가했다. DEV96/CAL144, 목                       Source×COUNT/SUM risk models add query values, disagreement, ESS and raw bias.
+표 10%·최소 8개는 유지했다.                                                                      DEV96/CAL144 and the 10% / minimum-8 rule are unchanged.
+
+
+결과의 해석                                                                                  Interpretation
+0개 응답은 성공이 아니다. 48문항은 이미 본 개발 질문이며 적은 응답의 0오답도 안전 보장이 아니다.                              Zero answers is not success. These 48 questions were already inspected; a few error-
+CAL 10%는 새 family의 위험 보증이 아니다.                                                          free answers do not guarantee safety. CAL 10% does not guarantee new-family risk.
+
+
+   별도 순위 진단: 12/48 응답에서 KL 모델+표 큰 오답은 2/5/1개(seed42/43/44). 실제 cutoff 성과가 아니다.          Separate ranking diagnostic at 12/48 answers: KL model+table had 2/5/1 serious errors
+                                                                                        (seeds42/43/44). This is not actual-cutoff performance.
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                S07 · S10                                                                             10 / 15
+GUARDTEL / CSE310                                                                                                                                                                                                                PROGRESS REVIEW    11
+
+
+가장 강한 비용 결과: 같은 표본을 저장하기                                                                                                                   Strongest cost result: retain the same
+                                                                                                                                           draws
+현재 고정된 표본으로 답하는 서비스에서는 생성모델 없이 같은 결과를 훨씬 작게 보관했다.                                                                                          For the current fixed-draw service, the same results fit in much less storage
+                                                                                                                                           without the generator.
+
+
+                                                                                          Model + table + summary + policy          Matched draw bank + table + summary + policy
+                              Retained ﬁles (decimal MB)
+
+
+
+
+                                                           20
+                                                                17.263 MB                                            17.299 MB                                                       17.306 MB
+
+                                                           15
+
+                                                           10
+
+                                                           5
+                                                                               1.234 MB                                                  1.377 MB                                                        1.362 MB    2 MiB budget
+                                                           0
+                                                                    Training seed 42                                     Training seed 43                                                 Training seed 44
+
+context + KL 프로필 · MB = 1,000,000 bytes · 전체 persistent 파일 계수                                                                              Context + KL profiles · MB = 1,000,000 bytes · All persistent profile files counted
+
+
+  Seed                                                            모델 포함 bytes                                                동일 draw bank bytes                                                                   절감
+  Seed                                                            Model-profile bytes                                        Matched draw-bank bytes                                                              Reduction
+
+
+  42                                                              17,262,861                                                 1,233,535                                                                            92.9%
+
+  43                                                              17,298,918                                                 1,376,573                                                                            92.0%
+
+  44                                                              17,306,159                                                 1,362,229                                                                            92.1%
+
+
+
+   세 draw를 합치지 않고 각각 보관하고, 독립 표·요약·같은 정책을 포함했다. 6개 bank에서 48개 질문 ×                                                                          Retained all three draws separately plus the independent table, summary and
+   5개 mode의 답·source evidence·위험 특징·정책 결정이 동일했다. 모두 2 MiB에 들어갔다.                                                                            unchanged policy. Across 6 banks, answers, source evidence, risk features and
+                                                                                                                                            decisions matched for 48 queries × 5 modes. Every bank fit within 2 MiB.
+
+
+   Bank는 새 seed·다른 행 수·다른 mode의 독립 데이터를 생성하지 않는다. 이 결과는 임의 생성 API 대체나 더 큰                                                                   The bank cannot generate new independent data for other seeds, row counts or modes. This does
+   archive에서의 보편적 우월성을 입증하지 않는다. 학습·공통 런타임·임시 RAM은 디스크 예산과 별도다.                                                                             not replace arbitrary generation APIs or establish dominance at larger archive sizes. Training,
+                                                                                                                                            common runtime and temporary RAM are separate from disk budget.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                                                    S07 · S08                                                                                            11 / 15
+GUARDTEL / CSE310                                                                                                                                                                          PROGRESS REVIEW             13
+
+
+팀에서 어떤 방향을 선택할까?                                                                                                 Which direction should the team
+                                                                                                                 consider?
+개인 실험에서 가장 근거가 있는 결과와, 팀 최종안으로 삼기 위한 미해결 조건을 분리한다.                                                               Separate the strongest evidence in this track from the conditions for a team-
+                                                                                                                 level choice.
+
+
+  후보 방향                                      현재 가장 좋은 근거                                                                팀 채택 전 확인
+  Candidate direction                        Best current evidence                                                      Before team adoption
+
+
+  A · 보관 방식 비교                               같은 고정 draw의 답·위험·정책 동일, 저장 92–93% 절감                                       20k 범위를 명시하고 100k·새 생성 요구의 가치를 확인
+  A · Retention tradeoffs                    Identical fixed-draw answers/risk/policy with 92–93% less storage          State the 20k scope; test 100k and the value of fresh-generation requirements
+
+  B · 생성 출력 개선                               context-only head: 세 seed 모두 raw SUM 평균오차 감소                               전체 기준은 1/3 seed만 통과; protocol·TCP tail 해결 필요
+  B · Generator output repair                Context-only head: lower raw mean SUM error in all three seeds             Only 1/3 seeds passed full admission; protocol and TCP-tail issues remain
+
+  C · 신뢰성 Gate                               동작하는 선택/보류 시스템과 실패 진단 확보                                                   같은 응답률에서 강한 단순 정책보다 이득을 입증해야 함
+  C · Reliability Gate                       Working source selection/abstention and failure diagnosis                  Must beat strong simple policies at matched coverage
+
+
+
+   제안: 오늘은 A를 가장 명확한 실증 결과로 설명하고, B를 제한된 개선 후보로 연결하자. C는 구현과 열                                                   Suggested framing: lead with A as the clearest empirical result, connect B as a
+   린 연구 질문으로 보고하자. 이는 Yejun 실험만으로 한 판단이며 팀 최종 선택은 다른 팀원 결과와 비교                                                   bounded improvement candidate, and report C as implemented but unresolved. This
+   해 정한다.                                                                                                        judgment covers Yejun’s track only; the team should compare it with teammates’
+                                                                                                                 results before choosing.
+
+
+   Contribution 후보는 조건부 통계 손실의 재현, 통제된 출력 변경의 효과·상충, 전체 비용을 센 보관 의사결정이다. 기존                                      Potential contributions are reproducible conditional-statistic failure analysis, controlled output
+   head·KL·UI 자체의 novelty는 주장하지 않는다.                                                                             changes and their tradeoffs, and retention decisions with full-state costs. Standard heads, KL
+                                                                                                                 correction and the UI are not claimed as novel algorithms.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                       S04 · S07 · S08                                                                                      13 / 15
+GUARDTEL / CSE310                                                                                                                                                                  PROGRESS REVIEW               14
+
+
+내일 설명할 내용과 이후 실행 계획                                                                                            What to say tomorrow, and what comes
+                                                                                                               next
+중간 발표의 목표는 최종 성공 선언보다, 완료한 일과 다음 판단을 근거로 설명하는 것이다.                                                             The midpoint should explain completed work and evidence-based next
+                                                                                                               decisions, not declare final success.
+
+
+지금 보고할 수 있는 것                                                                                                  Ready to report
+실행 가능한 비교·선택 시스템, 단계별 실패 진단, seed 반복 결과, 고정 표본 저장 대조군, 아직 열지 않은                                                A working comparison/selection system, stagewise failure diagnosis, seed repetitions, a
+FINAL 평가를 확보했다.                                                                                                matched-draw storage control and an unscored FINAL evaluation set.
+
+
+교수님께 확인할 질문                                                                                                    Question for the professor
+생성모델 자체 개선과, 같은 비용에서 모델·표·요약을 비교하는 실증 연구 중 어느 범위를 과목 프로젝트의                                                     For this course, should the project center on improving the generator itself or on an
+중심으로 삼는 것이 적절한가?                                                                                               empirical model/table/summary comparison under matched retention costs?
+
+
+  시점                                         다음 완료 기준 · 계획
+  When                                       Next exit criterion · planned
+
+
+  11월 17일 · 팀 논의                             각 팀원의 결과를 같은 데이터·지표·비용·재현성 기준으로 비교해 주 방향 선택
+  Nov 17 · Team discussion                   Compare teammates’ outputs on data, metrics, costs and reproducibility; choose a main direction
+
+  11월 18일 · 중간 발표                            연구 질문, 완료 실험, 좋은 결과와 한계, 다음 계획 보고
+  Nov 18 · Midpoint                          Report the question, completed experiments, strongest findings, limitations and next steps
+
+  11월 19–24일                                 선택한 방향의 20k/100k·3 seed·비용 비교, 데모 연결
+  Nov 19–24                                  Complete the chosen 20k/100k, 3-seed and cost comparisons; connect the demo
+
+  11월 25일 이후                                 방법·정책·지표 동결 → FINAL 144 평가 → 12월 7일 발표·데모 준비
+  From Nov 25                                Freeze method/policy/metrics → evaluate FINAL144 → prepare the Dec 7 presentation and demo
+
+
+
+   계획 항목은 아직 완료 결과가 아니다. 과목 일정은 11월 18일 midpoint라는 사용자 안내와 기존 proposal의 12월 7일                                 Planned items are not completed results. Dates follow the user’s November 18 midpoint date and
+   최종 발표를 기준으로 했다.                                                                                             the existing proposal’s December 7 final presentation date.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                     S00 · S07 · S09                                                                                  14 / 15
+

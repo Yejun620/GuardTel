@@ -1,6 +1,71 @@
 # GuardTel
 
-CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a lightweight **Answer / Abstain** gate can reduce serious query errors from a retained PrvTel telemetry generator when serving cannot read raw records.
+CSE310 team project by **Jungu Kang, Yejun, Bilol and Sunghyun**. GuardTel studies per-query **Answer / Summary / Abstain** decisions when serving cannot read the original network flow records.
+
+## Shared backend interface — November 27, 2026
+
+These additions are maintained on `yejun/team-integration-2026-11-21`. After cloning, run `git fetch origin` and `git switch yejun/team-integration-2026-11-21` to use this integration. Raw archives and local training runs are not included; the retained serving and summary bundles are included.
+
+A clean source snapshot with the pinned upstream source, no raw archive and no local experiment runs passed all 168 tests (seven skipped), all 90 current scoped claims and a retained-only backend replay. This used the existing Python environment; a fresh dependency installation was not tested.
+
+Demo and website integrations can use the same retained-only JSON backend:
+
+```bash
+conda activate cse310
+python -B scripts/backend_worker.py --mode summary --text 'count where PROTOCOL = 6'
+python -B scripts/backend_worker.py --mode hybrid --text 'sum IN_BYTES where L4_DST_PORT = 443'
+```
+
+Omit `--text` to keep the worker open and send one JSON request per line, such as `{"text":"count where PROTOCOL = 6"}` or `{"query":{"id":"example","aggregate":{"function":"count","column":null},"predicates":[]}}`. Each line returns an `ok` result; successful results contain `record` and `scored: false`. Malformed requests return an error and the worker accepts the next line. This is a subprocess interface; the website supplies its own HTTP transport.
+
+Modes are `summary` (the development-selected medium synopsis), `hybrid` (the existing demo's retained generated samples and legacy summary), and `summary_then_g2` (an explicitly experimental comparison). `--runtime` and `--synopsis` select other verified retained inputs. The existing demo is unchanged.
+
+The `guardtel-response-v1` record contains `decision`, `estimate`, `source`, a stable `reason` code, `versions` with artifact hashes, `tolerance`, and `uncertainty`. `uncertainty.exact` distinguishes an exact synopsis answer from an approximate answer within tolerance. Model answers have no certified interval; an available synopsis interval appears separately in `evidence` and is never presented as a certificate for a model fallback. All modes support COUNT and SUM(IN_BYTES) with nonnegative int64 conditions. The text parser supports up to three conditions. These are non-private results, not a PrvTel paper reproduction.
+
+The worker installs a Python audit-hook boundary against raw archives, answer keys, final artifacts and offline imports. This is an application boundary, not an OS sandbox. Use the existing project environment; no GPU is required. The adapter is also importable as `app.backend_api.UnifiedBackend`; integrations needing the read boundary should keep it in the supplied worker process.
+
+The completed CPU backoff study compares five methods across three seeds on development, calibration and stress-development, with 6,480 case/query executions and no final queries or new training. Preserving known-context bytes and applying the existing unconditional head only to unknown contexts reduced development mean normalized SUM error from 0.410920 to 0.113223 versus the previous conditional correction. The improvement is dominated by seed42. Mean hybrid coverage/risk changed from 80.56%/11.87% to 80.79%/10.25%; stress-development risk remains 35.59%. Model answers added beyond the medium synopsis still have pooled serious-error rates of 17.19% on development and 28.79% on stress-development. The fine synopsis already answers every development question. These are development observations, and the existing candidate is preserved. [Results and verification](docs/results/team_strengthening_2026-11-27.json) record all methods. All 168 tests completed: 161 passed, seven skipped. Validate the 50 new scoped metrics with `python -B scripts/v6_claims_check.py --id-prefix strength2026.`.
+
+## Research extension completed — November 26, 2026
+
+The stronger-control experiment changes the interpretation of the generator's role: a small, non-private joint-grid synopsis is effective on this public threshold workload. We completed simple-rule controls, four generated-bank sizes, general-query summaries, teammate evidence reconciliation, two new one-shot test suites, and a portable candidate export. [Bilingual results and figures](docs/results/team_research_2026-11-26/overview.html) and [machine-readable evidence](docs/results/team_research_2026-11-26/evidence.json) record the conditions and limits.
+
+| Method | New in-grid144: coverage / serious-error rate | New off-grid144: coverage / serious-error rate |
+| --- | ---: | ---: |
+| Original hybrid, mean of three seeds | 74.3% / 16.5% | 73.6% / 35.2% |
+| Medium synopsis, selected on development | 84.0% / 0% | 63.9% / 0% |
+| Fine synopsis, predeclared comparison | 100.0% / 0% | 86.1% / 0% |
+
+Serious-error rates use answered queries as the denominator. Zero serious errors means answers stayed within the fixed tolerance; some answers are approximate. Medium was selected before the new tests by coverage, risk and storage criteria. Fine remains a predeclared comparison, not a replacement selected after testing. The queries share a structured public threshold family; these results do not establish performance on arbitrary traffic or privacy guarantees.
+
+With the same ZIP DEFLATE6 accounting, the original hybrid's retained components average **2,416,995 B** per seed, versus **10,433 B** for medium and **17,337 B** for fine; shared runtime packages are excluded. The medium [source/data export](artifacts/research/general_summary_v1.zip) is **19,053 B** and passed six public replay checks after unpacking into an isolated source tree with the existing Python/NumPy installation. It contains no raw archive or model weights. A fresh dependency installation was not tested.
+
+All **161 tests** finished: 154 passed, seven skipped, no failures. The 20 new research claims pass `python -B scripts/v6_claims_check.py --id-prefix research2026.`; the original 20 presentation claims remain separately checkable. Existing final results and the live demo are preserved. The two new final suites are now consumed and must not be rerun. No new GPU training was needed.
+
+## Integrated live demo — November 26, 2026
+
+The presentation demo connects the final-evaluated **100k Gate + summary** service to one English/Korean interface. Public examples exercise **ANSWER / SUMMARY / ABSTAIN**, with editable COUNT and SUM(IN_BYTES) queries and decision evidence. The retained bundle is **13.3 MiB**; no original archive, model weights or GPU is needed for serving. A separate worker denies raw records, answer keys and evaluation reports through Python audit hooks. This is an application boundary, not an OS sandbox.
+
+Using the existing project environment:
+
+```bash
+conda activate cse310
+python -B scripts/start_final_demo.py --no-open
+```
+
+Open **http://127.0.0.1:8880/**. The launcher persists after the calling terminal finishes, reuses an existing owned instance, and supports `--restart` and `--stop`. Use `?lang=ko` for Korean or `?view=results` for results. The live example uses the original seed42 candidate; the results view reports the three-seed average separately. MEAN is outside this integrated demo. Serving uses NumPy and pandas from the existing environment and computes from retained tables per question.
+
+When the demo runs on a remote SSH server, first run `ssh -N -o ExitOnForwardFailure=yes -L 127.0.0.1:8880:127.0.0.1:8880 YOUR_NORMAL_SSH_TARGET` in a terminal on the computer where your browser runs. Keep that terminal open, then visit the same localhost URL. Use your existing SSH alias/options for campus-network or jump-host access. The launcher detects an SSH session and prints a concrete forwarding command; it does not open a browser on the remote server.
+
+After entering the SSH password, `ssh -N` normally stays silent with no shell prompt. Leave it running and open the URL in a browser on that same computer. To check the tunnel, open `http://127.0.0.1:8880/api/status`; a working connection returns JSON with `available: true`.
+
+Final144 was scored once: across seeds42/43/44, Gate-only answered **72.0%** with **29.2%** serious errors among answers; the hybrid answered **80.8%** with **18.3%** serious errors. Summary-only answered 50.0% with 16.7% errors. These are fixed-policy tradeoffs on the declared benchmark, not an error guarantee. Improvement came from summary-supported questions. This final set is now closed.
+
+All scheduled followups completed: three more training seeds, a disjoint 100k sample from the same dataset, and a log-standard preprocessing intervention, each with three 200-epoch runs and CPU evaluation. Six-seed development coverage/risk was 81.4%/11.8%; the new archive gave 81.3%/11.7%. Log-standard reached 90.0%/24.9% and was not adopted. These are development results and do not replace the final evaluation. [Aggregate presentation evidence](docs/results/final_demo_2026-11-26.json) keeps the scopes separate.
+
+Validate the 20 current presentation metrics with `python -B scripts/v6_claims_check.py --id-prefix team2026.`. The default all-history check remains strict: some original P2/V3 reports are absent in this checkout, so 14 preserved historical claims cannot currently be revalidated. The separate portable demo and current presentation evidence do not depend on those missing reports.
+
+Remote fetch and `git pull --ff-only origin main` completed on November26; main was already current and teammate refs had no new commits at that check. Jungu's readiness base and Sunghyun's 28-file addition are included in this integration. Bilol's research branch remains in the local `team_workspaces/bilol-calibration`; its restartable launcher was adapted for this demo. The shared integration branch is `yejun/team-integration-2026-11-21`. See [current project status](docs/PROJECT_STATUS.md).
 
 ## Run the trained model
 
@@ -9,23 +74,23 @@ or WSL2 with Miniforge/conda, setup installs both the CPU runtime and the verifi
 model; no release download or training is needed:
 
 ```bash
-git clone --recurse-submodules --branch yejun/prvtel-pilot https://github.com/Yejun620/GuardTel.git
+git clone --recurse-submodules https://github.com/Yejun620/GuardTel.git
 cd GuardTel
 bash scripts/setup_inference.sh
 conda activate "$PWD/.conda-inference"
 python scripts/sample_model.py --rows 2000 --out runs/demo/fresh.csv
 ```
 
-After the handoff PR is merged, the default `main` clone supports these commands.
+The default `main` clone includes this model handoff.
 See [MODEL_INFERENCE.md](docs/MODEL_INFERENCE.md) for the serving API and
 [validation](docs/INFERENCE_VALIDATION.md) for tested scope.
 
 ## Clone and run your first experiments
 
-Until this handoff is merged into `main`, use the sharing branch `yejun/prvtel-pilot` shown below. The default `main` checkout does not yet contain these examples.
+The default `main` checkout includes the original CPU examples below. The newer team integration above is on `yejun/team-integration-2026-11-21`.
 
 ```bash
-git clone --recurse-submodules --branch yejun/prvtel-pilot https://github.com/Yejun620/GuardTel.git
+git clone --recurse-submodules https://github.com/Yejun620/GuardTel.git
 cd GuardTel
 python3 scripts/team_demo.py
 python3 scripts/evaluate_saved_outputs.py
@@ -61,7 +126,7 @@ Each group also passed its two-epoch smoke. Checkpoint reload, finite decoded ou
 
 The native-core reference is an **NF-UNSW-NB15-v2 eight-field adaptation**, not the paper's identical NF-IoT dataset/schema or published numerical reproduction. **The native DP path remains unresolved; no certified DP guarantee is claimed.** The detached school-server queue has completed four of twelve reservations and is waiting for reviewed native-DP input. Later conditional jobs have not run. Queue snapshots in this repository are historical; they do not auto-start on a new clone.
 
-The learned-generator adapter and its pinned model bundle are included. The Answer/Abstain gate and final query evaluation remain future work. Final queries are frozen and unscored.
+This October 31 snapshot predates the teammate Gate implementations and Bilol's completed final evaluation. See the November 21 status above for current evaluation history.
 
 ## Full PrvTel environment and training
 

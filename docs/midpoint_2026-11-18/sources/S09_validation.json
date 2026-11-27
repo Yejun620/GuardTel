@@ -1,0 +1,66 @@
+{
+  "actual_fresh_profile_boundary_checks": 12,
+  "bank_neural_model_present": false,
+  "bank_queries_per_profile": 48,
+  "bank_report_sha256": "8cd94bf2e3fd256186ab45af0f844e5eb5d47b9e93cfe23d4ae0db83ffa17e59",
+  "bank_routing_modes_compared": 5,
+  "bank_serving_boundary_checks": 6,
+  "bank_source_and_risk_feature_equivalence": true,
+  "client_date": "2026-11-16",
+  "final_definitions_sha256": "42db004cc4817e19918c8c30a35528de0299be6cf8167aed25f3caba48df7cf3",
+  "final_labels_computed": false,
+  "frozen_cpu_code_checksums_unchanged": true,
+  "generator_csv_checksums_verified": 48,
+  "independent_bank_cli": {
+    "estimate": 1925.26180662992,
+    "fresh_model_inference": false,
+    "neural_model_present": false,
+    "selection": "first public query order accepted by frozen route; no truth used",
+    "source": "frozen_draw_bank"
+  },
+  "independent_cli_estimates": {
+    "model": 430535.0,
+    "table": 430535.0
+  },
+  "native_source_archives_unchanged": {
+    "42": {
+      "model.pth": true,
+      "model_init_params.pkl": true,
+      "preprocessors.pkl": true,
+      "reference_input.csv": true,
+      "resolved_config.json": true,
+      "training.parquet": true
+    },
+    "43": {
+      "model.pth": true,
+      "model_init_params.pkl": true,
+      "preprocessors.pkl": true,
+      "reference_input.csv": true,
+      "resolved_config.json": true,
+      "training.parquet": true
+    },
+    "44": {
+      "model.pth": true,
+      "model_init_params.pkl": true,
+      "preprocessors.pkl": true,
+      "reference_input.csv": true,
+      "resolved_config.json": true,
+      "training.parquet": true
+    }
+  },
+  "neural_profile_boundary_checks": 12,
+  "numeric_fix": {
+    "ess": "scale-invariant selected/pool computation; intended mathematics unchanged",
+    "gpu_retraining": false,
+    "prior_results_preserved": true,
+    "risk_fit_and_cutoff": "recomputed on all3 CPU seeds under unchanged model architecture, fit rule,10% riskgoal andmin8"
+  },
+  "regression_tests_passed": 59,
+  "representative_queries_per_profile": 2,
+  "source_complete_sha256": {
+    "42": "6a9db5d791c20ae8bd590117af9404f198dfd7a60a7c7ed3fc8c59deaff878d6",
+    "43": "e0987eb484d672141aeeccbb5272efecd6ea9100e35d2d8242ab3d71672f0622",
+    "44": "9bf4f4568d6ba42c212b85d76bcc8f470629aff24f2d99c497842e65a55bb914"
+  },
+  "status": "completed"
+}

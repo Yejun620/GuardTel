@@ -1,0 +1,160 @@
+{
+  "scope": "Stored aggregate research results, separate from the online worker",
+  "demo": {
+    "archive_rows": 100000,
+    "primary_training_seed": 42,
+    "retained_MiB": 13.3
+  },
+  "final": {
+    "unique_queries": 144,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "metrics": {
+      "answer_all": {
+        "answered": 144.0,
+        "serious_errors": 62.333333333333336,
+        "coverage": 1.0,
+        "serious_rate_among_answers": 0.4328703703703704,
+        "acceptable_answer_rate": 0.5671296296296297
+      },
+      "g2": {
+        "answered": 103.66666666666667,
+        "serious_errors": 30.333333333333332,
+        "coverage": 0.7199074074074074,
+        "serious_rate_among_answers": 0.29155874989208325,
+        "acceptable_answer_rate": 0.5092592592592592
+      },
+      "summary_only": {
+        "answered": 72.0,
+        "serious_errors": 12.0,
+        "coverage": 0.5,
+        "serious_rate_among_answers": 0.16666666666666666,
+        "acceptable_answer_rate": 0.4166666666666667
+      },
+      "hybrid": {
+        "answered": 116.33333333333333,
+        "serious_errors": 21.333333333333332,
+        "coverage": 0.8078703703703703,
+        "serious_rate_among_answers": 0.1833431574810885,
+        "acceptable_answer_rate": 0.6597222222222222
+      }
+    },
+    "source_sha256": "f155b66e2cf62898f8abcf5fcf71465ac9f79cc42c8b079461d7085a0c9db865",
+    "holdout_exhausted": true
+  },
+  "followups": [
+    {
+      "stage": "stage1_seed_extension",
+      "scope": "development_only",
+      "metrics": {
+        "answer_all": {
+          "answered": 144.0,
+          "serious_errors": 46.333333333333336,
+          "coverage": 1.0,
+          "serious_rate_among_answers": 0.32175925925925924
+        },
+        "g2": {
+          "answered": 107.33333333333333,
+          "serious_errors": 20.333333333333332,
+          "coverage": 0.7453703703703702,
+          "serious_rate_among_answers": 0.18606142432425063
+        },
+        "summary_only": {
+          "answered": 72.0,
+          "serious_errors": 7.0,
+          "coverage": 0.5,
+          "serious_rate_among_answers": 0.09722222222222222
+        },
+        "hybrid": {
+          "answered": 120.0,
+          "serious_errors": 15.666666666666666,
+          "coverage": 0.8333333333333334,
+          "serious_rate_among_answers": 0.12916375820187073
+        }
+      },
+      "adopted": false,
+      "source_sha256": "3752ba19794a5fcf77c507557f7ca4e61ba95c2ad630d3878e5eeefe77273c9d",
+      "combined_six_seed": {
+        "answered": 117.16666666666667,
+        "serious_errors": 14.0,
+        "coverage": 0.8136574074074074,
+        "serious_rate_among_answers": 0.11812910521453317
+      }
+    },
+    {
+      "stage": "stage2_disjoint_archive",
+      "scope": "development_only",
+      "metrics": {
+        "answer_all": {
+          "answered": 144.0,
+          "serious_errors": 54.0,
+          "coverage": 1.0,
+          "serious_rate_among_answers": 0.375
+        },
+        "g2": {
+          "answered": 107.33333333333333,
+          "serious_errors": 25.333333333333332,
+          "coverage": 0.7453703703703703,
+          "serious_rate_among_answers": 0.23738050719182793
+        },
+        "summary_only": {
+          "answered": 72.0,
+          "serious_errors": 7.0,
+          "coverage": 0.5,
+          "serious_rate_among_answers": 0.09722222222222222
+        },
+        "hybrid": {
+          "answered": 117.0,
+          "serious_errors": 13.666666666666666,
+          "coverage": 0.8125,
+          "serious_rate_among_answers": 0.11698603472419955
+        }
+      },
+      "adopted": false,
+      "source_sha256": "46f306b0d206428620435f8c3bd1c211bf532a71ec49989612cc1da5eb9e8d55"
+    },
+    {
+      "stage": "stage3_log_standard",
+      "scope": "development_only",
+      "metrics": {
+        "answer_all": {
+          "answered": 144.0,
+          "serious_errors": 60.666666666666664,
+          "coverage": 1.0,
+          "serious_rate_among_answers": 0.4212962962962963
+        },
+        "g2": {
+          "answered": 116.33333333333333,
+          "serious_errors": 39.333333333333336,
+          "coverage": 0.8078703703703703,
+          "serious_rate_among_answers": 0.3398318042813456
+        },
+        "summary_only": {
+          "answered": 72.0,
+          "serious_errors": 7.0,
+          "coverage": 0.5,
+          "serious_rate_among_answers": 0.09722222222222222
+        },
+        "hybrid": {
+          "answered": 129.66666666666666,
+          "serious_errors": 32.333333333333336,
+          "coverage": 0.9004629629629629,
+          "serious_rate_among_answers": 0.2494537825406146
+        }
+      },
+      "adopted": false,
+      "source_sha256": "bb16f439d411d6e01ff2b40a2cf20e24c36370fdff6fab251b64ed095b7cec0a"
+    }
+  ],
+  "limitations": [
+    "Serious-error rate is measured among answered questions.",
+    "The final comparison improves on G2 at their own fixed coverages; it is not a universal error guarantee.",
+    "Summary-supported queries account for the observed improvement; general queries retain G2 behavior.",
+    "Followup results are development evidence and do not replace the original final evaluation."
+  ],
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false
+}

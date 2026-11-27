@@ -1,0 +1,3534 @@
+{
+  "partition": "development",
+  "oracle_answers_computed": false,
+  "queries": [
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 88
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_7c31f92fc48b1e91_count",
+      "group": "7c31f92fc48b1e9121c00e24c9ee6321edd7e4fd336934a17232baac8b00abcb",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 88
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_7c31f92fc48b1e91_sum",
+      "group": "7c31f92fc48b1e9121c00e24c9ee6321edd7e4fd336934a17232baac8b00abcb",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 636
+        }
+      ],
+      "id": "development_operator_d7dd0364681a4d88_count",
+      "group": "d7dd0364681a4d88ad8c4979a5cb4c8aefb18b526571592ed07312cdb18dc438",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 636
+        }
+      ],
+      "id": "development_operator_d7dd0364681a4d88_sum",
+      "group": "d7dd0364681a4d88ad8c4979a5cb4c8aefb18b526571592ed07312cdb18dc438",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 27017
+        }
+      ],
+      "id": "development_operator_fd3d5481e16cb840_count",
+      "group": "fd3d5481e16cb8403c8fcc6f589dd553226da8817b27a37cb6542260d4f49e03",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 27017
+        }
+      ],
+      "id": "development_operator_fd3d5481e16cb840_sum",
+      "group": "fd3d5481e16cb8403c8fcc6f589dd553226da8817b27a37cb6542260d4f49e03",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 68
+        }
+      ],
+      "id": "development_operator_e42c7332e7647c76_count",
+      "group": "e42c7332e7647c76f67caade4886be97989d261f13edb26bdefc7db74ab160fc",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 68
+        }
+      ],
+      "id": "development_operator_e42c7332e7647c76_sum",
+      "group": "e42c7332e7647c76f67caade4886be97989d261f13edb26bdefc7db74ab160fc",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 162
+        }
+      ],
+      "id": "development_operator_fdf8fd6e7f9f6139_count",
+      "group": "fdf8fd6e7f9f6139532ec90c7bd4caad2c18bd6902e2063bbf23682dd4208eb1",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 162
+        }
+      ],
+      "id": "development_operator_fdf8fd6e7f9f6139_sum",
+      "group": "fdf8fd6e7f9f6139532ec90c7bd4caad2c18bd6902e2063bbf23682dd4208eb1",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 2049
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_53a1d066b889664f_count",
+      "group": "53a1d066b889664f6d35d3ee3398c9da90358bfcefeaf2b1fb6bfb660f972795",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 2049
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_53a1d066b889664f_sum",
+      "group": "53a1d066b889664f6d35d3ee3398c9da90358bfcefeaf2b1fb6bfb660f972795",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 995
+        }
+      ],
+      "id": "development_operator_bf9a7622f1dc6532_count",
+      "group": "bf9a7622f1dc6532cf81c24c408ba523d103d783f2b683f7c5c5944bdb65cd6d",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 995
+        }
+      ],
+      "id": "development_operator_bf9a7622f1dc6532_sum",
+      "group": "bf9a7622f1dc6532cf81c24c408ba523d103d783f2b683f7c5c5944bdb65cd6d",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 1812
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_47d5da69ad0109eb_count",
+      "group": "47d5da69ad0109eb437679b3ee42d47d3737832ea795a742e1711939e14afe52",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 1812
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_47d5da69ad0109eb_sum",
+      "group": "47d5da69ad0109eb437679b3ee42d47d3737832ea795a742e1711939e14afe52",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 3306
+        }
+      ],
+      "id": "development_operator_2cc90dc0606c2757_count",
+      "group": "2cc90dc0606c2757b643bcea281b91b5825f799743cb101cef794a827f67b631",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 3306
+        }
+      ],
+      "id": "development_operator_2cc90dc0606c2757_sum",
+      "group": "2cc90dc0606c2757b643bcea281b91b5825f799743cb101cef794a827f67b631",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 4500
+        }
+      ],
+      "id": "development_operator_6042a597b9b822ec_count",
+      "group": "6042a597b9b822ec3059dd1d5e7f362624280bd352449cc166aee0dda0068382",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 4500
+        }
+      ],
+      "id": "development_operator_6042a597b9b822ec_sum",
+      "group": "6042a597b9b822ec3059dd1d5e7f362624280bd352449cc166aee0dda0068382",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 5900
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_e94cc42a83a47a08_count",
+      "group": "e94cc42a83a47a08ab394746f0e22a186001d8078b2a006be2c646809483c807",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 5900
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_e94cc42a83a47a08_sum",
+      "group": "e94cc42a83a47a08ab394746f0e22a186001d8078b2a006be2c646809483c807",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 4500
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_809dc0f671b02125_count",
+      "group": "809dc0f671b021251c90857e8981c527d93a58979f1f08f19eac28a94f18cf02",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 4500
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_809dc0f671b02125_sum",
+      "group": "809dc0f671b021251c90857e8981c527d93a58979f1f08f19eac28a94f18cf02",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 2049
+        }
+      ],
+      "id": "development_operator_aafa3c099e549a2b_count",
+      "group": "aafa3c099e549a2b176dddc3d56c50f860daadce9fe73217759b21a34e95e8af",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 2049
+        }
+      ],
+      "id": "development_operator_aafa3c099e549a2b_sum",
+      "group": "aafa3c099e549a2b176dddc3d56c50f860daadce9fe73217759b21a34e95e8af",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 65536
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "id": "development_operator_e043c446a42fa379_count",
+      "group": "e043c446a42fa37973e6c1bd1863076aa44b7cfbb03aa07e4beae70bdd41b670",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 65536
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "id": "development_operator_e043c446a42fa379_sum",
+      "group": "e043c446a42fa37973e6c1bd1863076aa44b7cfbb03aa07e4beae70bdd41b670",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 1900
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_d3361e997d46c888_count",
+      "group": "d3361e997d46c8884777b07f9cc351d224643ac4204ce3fa4debe234922116cb",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 1900
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_d3361e997d46c888_sum",
+      "group": "d3361e997d46c8884777b07f9cc351d224643ac4204ce3fa4debe234922116cb",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 1813
+        }
+      ],
+      "id": "development_operator_0e00c15d09c3f881_count",
+      "group": "0e00c15d09c3f881a1a9c0a8c55e9eea680d47eb1550acc6add5238fcd638aae",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 1813
+        }
+      ],
+      "id": "development_operator_0e00c15d09c3f881_sum",
+      "group": "0e00c15d09c3f881a1a9c0a8c55e9eea680d47eb1550acc6add5238fcd638aae",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 993
+        }
+      ],
+      "id": "development_operator_ce9b8193fc0b05c2_count",
+      "group": "ce9b8193fc0b05c201744f99007cef3558541537d2db9bfdaeeaeb9237b5967e",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 993
+        }
+      ],
+      "id": "development_operator_ce9b8193fc0b05c2_sum",
+      "group": "ce9b8193fc0b05c201744f99007cef3558541537d2db9bfdaeeaeb9237b5967e",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1024
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 1194
+        }
+      ],
+      "id": "development_operator_6f4666671b6260c3_count",
+      "group": "6f4666671b6260c38f661c3f54ad88ac1f857a58170dc5b2867059295fb3d41e",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1024
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 1194
+        }
+      ],
+      "id": "development_operator_6f4666671b6260c3_sum",
+      "group": "6f4666671b6260c38f661c3f54ad88ac1f857a58170dc5b2867059295fb3d41e",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 51820
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_0aba622d2f117d92_count",
+      "group": "0aba622d2f117d9270fa11428c4f9e3486303a280ae02edaa59ec2acb394aa84",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 51820
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_0aba622d2f117d92_sum",
+      "group": "0aba622d2f117d9270fa11428c4f9e3486303a280ae02edaa59ec2acb394aa84",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 8080
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_3a2aadddb2c5b992_count",
+      "group": "3a2aadddb2c5b992c3b62a650807a2b8bd341a568e38bff37be6f9fad51f8f34",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 8080
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_3a2aadddb2c5b992_sum",
+      "group": "3a2aadddb2c5b992c3b62a650807a2b8bd341a568e38bff37be6f9fad51f8f34",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 161
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "id": "development_operator_3f43c6db8d27d6e9_count",
+      "group": "3f43c6db8d27d6e9abc76e6df70cf31d6f560556d63663413ded6152c6b8690d",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 161
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "id": "development_operator_3f43c6db8d27d6e9_sum",
+      "group": "3f43c6db8d27d6e9abc76e6df70cf31d6f560556d63663413ded6152c6b8690d",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 1024
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 5060
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_e01cd4649195673f_count",
+      "group": "e01cd4649195673ff5fbd3e52e382291e5221af283c282ed7ac437682b23cd43",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 1024
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 5060
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_e01cd4649195673f_sum",
+      "group": "e01cd4649195673ff5fbd3e52e382291e5221af283c282ed7ac437682b23cd43",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 5353
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_91d3b6195b79c869_count",
+      "group": "91d3b6195b79c8696cee5358c44870276017127a23a68cae2968bf3265f5dac0",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 5353
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_91d3b6195b79c869_sum",
+      "group": "91d3b6195b79c8696cee5358c44870276017127a23a68cae2968bf3265f5dac0",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 1024
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 5190
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_4e7500d6f7653b77_count",
+      "group": "4e7500d6f7653b77aabddf39ea99181c2b44d8ce3367fe83f8febe9436509849",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 1024
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 5190
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_4e7500d6f7653b77_sum",
+      "group": "4e7500d6f7653b77aabddf39ea99181c2b44d8ce3367fe83f8febe9436509849",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_3ff9710f9557050f_count",
+      "group": "3ff9710f9557050fff4de8ea7c0feb2cdea349207589003181bb79de102029fd",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_3ff9710f9557050f_sum",
+      "group": "3ff9710f9557050fff4de8ea7c0feb2cdea349207589003181bb79de102029fd",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 138
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_53ed31f9373550d7_count",
+      "group": "53ed31f9373550d71e7c2de04776731ad4117eb6a5d35be144ff2849a1415f5f",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 8192
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 138
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_53ed31f9373550d7_sum",
+      "group": "53ed31f9373550d71e7c2de04776731ad4117eb6a5d35be144ff2849a1415f5f",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 1024
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 20
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_1f03936dcec27976_count",
+      "group": "1f03936dcec2797605501418995ebabe79ae2d62cb781da5448226929506a9c5",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 1024
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 20
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_1f03936dcec27976_sum",
+      "group": "1f03936dcec2797605501418995ebabe79ae2d62cb781da5448226929506a9c5",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 23
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "id": "development_operator_250922324796688a_count",
+      "group": "250922324796688abc695e6d244a2e26a47c236eb8275b5fbb60a9e031ef32c7",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 23
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "id": "development_operator_250922324796688a_sum",
+      "group": "250922324796688abc695e6d244a2e26a47c236eb8275b5fbb60a9e031ef32c7",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 6379
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_b8f97d760012fb83_count",
+      "group": "b8f97d760012fb830f58b3d58164ca5ce348d26b1c79418478e8a8b3fc93514e",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 6379
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_b8f97d760012fb83_sum",
+      "group": "b8f97d760012fb830f58b3d58164ca5ce348d26b1c79418478e8a8b3fc93514e",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 5060
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_4603eb95f1ac9108_count",
+      "group": "4603eb95f1ac910889d99807a6f53a6bdecaafe2bae15041d26b267c3d9f9ec3",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 5060
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_4603eb95f1ac9108_sum",
+      "group": "4603eb95f1ac910889d99807a6f53a6bdecaafe2bae15041d26b267c3d9f9ec3",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 389
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_8fc8a6bfc2ceacf4_count",
+      "group": "8fc8a6bfc2ceacf415290779eba0213a68d17635d2632a4404a9a1e017e2ada6",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 389
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_8fc8a6bfc2ceacf4_sum",
+      "group": "8fc8a6bfc2ceacf415290779eba0213a68d17635d2632a4404a9a1e017e2ada6",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 20
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_bdb6d73b67db1c1a_count",
+      "group": "bdb6d73b67db1c1a0e063000b0eea5e38f9309a12cdf3092b9e5c68692f57cfa",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 20
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "id": "development_operator_bdb6d73b67db1c1a_sum",
+      "group": "bdb6d73b67db1c1a0e063000b0eea5e38f9309a12cdf3092b9e5c68692f57cfa",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 138
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "id": "development_operator_75156b9c21bab895_count",
+      "group": "75156b9c21bab8955ecc08832cff52e94d85fb73767c287fcc76334988abcef6",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 138
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "id": "development_operator_75156b9c21bab895_sum",
+      "group": "75156b9c21bab8955ecc08832cff52e94d85fb73767c287fcc76334988abcef6",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1024
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 995
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "id": "development_operator_d31d89e182956919_count",
+      "group": "d31d89e182956919522247bd006d367228b271dfa017d8a28aea09cc49c34eb2",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1024
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 995
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "id": "development_operator_d31d89e182956919_sum",
+      "group": "d31d89e182956919522247bd006d367228b271dfa017d8a28aea09cc49c34eb2",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 137
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "id": "development_operator_a080a7037380b14e_count",
+      "group": "a080a7037380b14ea3b49f66caddf72f4c092d7d9d1fd35e5d32c735761a2f5d",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 65536
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 137
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "id": "development_operator_a080a7037380b14e_sum",
+      "group": "a080a7037380b14ea3b49f66caddf72f4c092d7d9d1fd35e5d32c735761a2f5d",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 88
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_c903e3ac43f002f7_count",
+      "group": "c903e3ac43f002f7539f43dbdec9f23e382e91ff7c0ad625eb8a19c455965108",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 88
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "id": "development_operator_c903e3ac43f002f7_sum",
+      "group": "c903e3ac43f002f7539f43dbdec9f23e382e91ff7c0ad625eb8a19c455965108",
+      "stratum": "operator",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 256
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 256
+        }
+      ],
+      "id": "development_general_d54a1b513cc24fb8_count",
+      "group": "d54a1b513cc24fb8cfa9ec0e381195d69d39afed12761d02d3cdc19fb14a88c8",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 256
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 256
+        }
+      ],
+      "id": "development_general_d54a1b513cc24fb8_sum",
+      "group": "d54a1b513cc24fb8cfa9ec0e381195d69d39afed12761d02d3cdc19fb14a88c8",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 500
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "id": "development_general_7fbce69260279303_count",
+      "group": "7fbce6926027930341c399dd6656ef4ea95122f539a894d005a7440d0db3fd78",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 500
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 6
+        }
+      ],
+      "id": "development_general_7fbce69260279303_sum",
+      "group": "7fbce6926027930341c399dd6656ef4ea95122f539a894d005a7440d0db3fd78",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 50
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 64
+        }
+      ],
+      "id": "development_general_ab506369f300e616_count",
+      "group": "ab506369f300e616af3ede4792e3edff1759807fda43b542a44bcfdfb7487c15",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 50
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 64
+        }
+      ],
+      "id": "development_general_ab506369f300e616_sum",
+      "group": "ab506369f300e616af3ede4792e3edff1759807fda43b542a44bcfdfb7487c15",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 16
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 8080
+        }
+      ],
+      "id": "development_general_f38cec6f22facbff_count",
+      "group": "f38cec6f22facbff675fadcde3b1c9e3f9d438db5af2469bf0e899f31ce87f1b",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 16
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 8080
+        }
+      ],
+      "id": "development_general_f38cec6f22facbff_sum",
+      "group": "f38cec6f22facbff675fadcde3b1c9e3f9d438db5af2469bf0e899f31ce87f1b",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 1900
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 256
+        }
+      ],
+      "id": "development_general_2c96c911bc99f8de_count",
+      "group": "2c96c911bc99f8de86dac7ad69c13df6dbfe4666cdb9c716f298191c4850716e",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 1900
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 256
+        }
+      ],
+      "id": "development_general_2c96c911bc99f8de_sum",
+      "group": "2c96c911bc99f8de86dac7ad69c13df6dbfe4666cdb9c716f298191c4850716e",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 23
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 123
+        }
+      ],
+      "id": "development_general_c2a47fe92c3af61d_count",
+      "group": "c2a47fe92c3af61d995b49d8859078ccb42f818fa48e202d1910aaf26e49a0eb",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 23
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 123
+        }
+      ],
+      "id": "development_general_c2a47fe92c3af61d_sum",
+      "group": "c2a47fe92c3af61d995b49d8859078ccb42f818fa48e202d1910aaf26e49a0eb",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 10000
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 2
+        }
+      ],
+      "id": "development_general_62cde0c9d2f98917_count",
+      "group": "62cde0c9d2f98917597d873e05f4f6ec85a6f880ca092ea174822e81736a18fd",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 10000
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 2
+        }
+      ],
+      "id": "development_general_62cde0c9d2f98917_sum",
+      "group": "62cde0c9d2f98917597d873e05f4f6ec85a6f880ca092ea174822e81736a18fd",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 100
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 64
+        }
+      ],
+      "id": "development_general_1ede50dd1c14fff0_count",
+      "group": "1ede50dd1c14fff0a114ef900ffc924f734fbfce6c3499675b5f1fddafb705af",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 100
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 64
+        }
+      ],
+      "id": "development_general_1ede50dd1c14fff0_sum",
+      "group": "1ede50dd1c14fff0a114ef900ffc924f734fbfce6c3499675b5f1fddafb705af",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 8080
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 32
+        }
+      ],
+      "id": "development_general_45a50b1ead61fe60_count",
+      "group": "45a50b1ead61fe6051ce83e0e5490a39bcf7b1cc684494aba9a5a198ad9cb034",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 8080
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 32
+        }
+      ],
+      "id": "development_general_45a50b1ead61fe60_sum",
+      "group": "45a50b1ead61fe6051ce83e0e5490a39bcf7b1cc684494aba9a5a198ad9cb034",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 5353
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 1900
+        }
+      ],
+      "id": "development_general_94576367cd8c9041_count",
+      "group": "94576367cd8c90415bd1fd5ea3d79709fce68fb6b71b9630fae70a63face8fa7",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 5353
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 1900
+        }
+      ],
+      "id": "development_general_94576367cd8c9041_sum",
+      "group": "94576367cd8c90415bd1fd5ea3d79709fce68fb6b71b9630fae70a63face8fa7",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 139
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 64
+        }
+      ],
+      "id": "development_general_b8a1ff987046e95a_count",
+      "group": "b8a1ff987046e95aeb525835c68f22fd5e8649d8f5a3727e7630b63ccac59998",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 139
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 64
+        }
+      ],
+      "id": "development_general_b8a1ff987046e95a_sum",
+      "group": "b8a1ff987046e95aeb525835c68f22fd5e8649d8f5a3727e7630b63ccac59998",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 2048
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 20
+        }
+      ],
+      "id": "development_general_71c619f592ca777f_count",
+      "group": "71c619f592ca777f3908ed954a02986d0c9ba1c8d1d767a0c0fbd97c49dbdf4a",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 2048
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 20
+        }
+      ],
+      "id": "development_general_71c619f592ca777f_sum",
+      "group": "71c619f592ca777f3908ed954a02986d0c9ba1c8d1d767a0c0fbd97c49dbdf4a",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 67
+        }
+      ],
+      "id": "development_general_5bee6df667e72119_count",
+      "group": "5bee6df667e72119741d0e4bf44917b01705055731ea0e59cc233fb545da5efb",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 67
+        }
+      ],
+      "id": "development_general_5bee6df667e72119_sum",
+      "group": "5bee6df667e72119741d0e4bf44917b01705055731ea0e59cc233fb545da5efb",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 600000
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "id": "development_general_32a8f74bf4ecea29_count",
+      "group": "32a8f74bf4ecea29eff60f5e222f24f248025f01828d9bbc6ba1542e0cc17f51",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 600000
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 17
+        }
+      ],
+      "id": "development_general_32a8f74bf4ecea29_sum",
+      "group": "32a8f74bf4ecea29eff60f5e222f24f248025f01828d9bbc6ba1542e0cc17f51",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "id": "development_general_a9f2bf54bbd5a664_count",
+      "group": "a9f2bf54bbd5a6646df24636b752851395a4945a30027191df0b0e625adb6e47",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 1
+        }
+      ],
+      "id": "development_general_a9f2bf54bbd5a664_sum",
+      "group": "a9f2bf54bbd5a6646df24636b752851395a4945a30027191df0b0e625adb6e47",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 200
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 16
+        }
+      ],
+      "id": "development_general_fb3dc6e889a2d2e7_count",
+      "group": "fb3dc6e889a2d2e780ddddef6f6f9182eedcd5cb9c97cb301cc27ca2eb52b067",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 200
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 16
+        }
+      ],
+      "id": "development_general_fb3dc6e889a2d2e7_sum",
+      "group": "fb3dc6e889a2d2e780ddddef6f6f9182eedcd5cb9c97cb301cc27ca2eb52b067",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 5
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "id": "development_general_4b98d2037219e73f_count",
+      "group": "4b98d2037219e73f9f84d6838d684aecc4c352810c347f68cd5bd7a374eb8e84",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 5
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "ne",
+          "value": 17
+        }
+      ],
+      "id": "development_general_4b98d2037219e73f_sum",
+      "group": "4b98d2037219e73f9f84d6838d684aecc4c352810c347f68cd5bd7a374eb8e84",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 64
+        }
+      ],
+      "id": "development_general_bca76d29fe19ef45_count",
+      "group": "bca76d29fe19ef452c2e324d7df7b42c8ddb493c30d00c57e3c3e885163f87b0",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 64
+        }
+      ],
+      "id": "development_general_bca76d29fe19ef45_sum",
+      "group": "bca76d29fe19ef452c2e324d7df7b42c8ddb493c30d00c57e3c3e885163f87b0",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1048576
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 995
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 1900
+        }
+      ],
+      "id": "development_general_7e6728603dc60bad_count",
+      "group": "7e6728603dc60bad7a5e29b44ed97fec3a3809b53ed0ff498ef1e7b21f7cf052",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 1048576
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 995
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 1900
+        }
+      ],
+      "id": "development_general_7e6728603dc60bad_sum",
+      "group": "7e6728603dc60bad7a5e29b44ed97fec3a3809b53ed0ff498ef1e7b21f7cf052",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 100
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 64
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "id": "development_general_914d9b4ff70777c1_count",
+      "group": "914d9b4ff70777c1331e675d9db94ad5ed7a9b38ea34907176197ccf6ee98a1e",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 100
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 64
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "id": "development_general_914d9b4ff70777c1_sum",
+      "group": "914d9b4ff70777c1331e675d9db94ad5ed7a9b38ea34907176197ccf6ee98a1e",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 23
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 8080
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 8
+        }
+      ],
+      "id": "development_general_529f9787ca63b815_count",
+      "group": "529f9787ca63b815aee8dc7455eeafbde2f1ac60ba5598d72a787fe28e0d36ed",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 23
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 8080
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 8
+        }
+      ],
+      "id": "development_general_529f9787ca63b815_sum",
+      "group": "529f9787ca63b815aee8dc7455eeafbde2f1ac60ba5598d72a787fe28e0d36ed",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 200
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 5060
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 1024
+        }
+      ],
+      "id": "development_general_ee7b437b20cdb8f1_count",
+      "group": "ee7b437b20cdb8f1cee9a3327501e8ba54b75723a1a2fb0d350524f18feba66c",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 200
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 5060
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 1024
+        }
+      ],
+      "id": "development_general_ee7b437b20cdb8f1_sum",
+      "group": "ee7b437b20cdb8f1cee9a3327501e8ba54b75723a1a2fb0d350524f18feba66c",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 1
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 32768
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 256
+        }
+      ],
+      "id": "development_general_fbba6982fbfe5fca_count",
+      "group": "fbba6982fbfe5fca0132e2163c6c8ff267745b479c40828b6770d72ac8786d06",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 1
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 32768
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 256
+        }
+      ],
+      "id": "development_general_fbba6982fbfe5fca_sum",
+      "group": "fbba6982fbfe5fca0132e2163c6c8ff267745b479c40828b6770d72ac8786d06",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 16
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 1900
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 128
+        }
+      ],
+      "id": "development_general_6da460804ef42b54_count",
+      "group": "6da460804ef42b54e8dd838749e730681ccdf477d68d865307a6704bcc9d4dcd",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 16
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 1900
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 128
+        }
+      ],
+      "id": "development_general_6da460804ef42b54_sum",
+      "group": "6da460804ef42b54e8dd838749e730681ccdf477d68d865307a6704bcc9d4dcd",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 4
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 1024
+        }
+      ],
+      "id": "development_general_e7170e725415eeb4_count",
+      "group": "e7170e725415eeb457b4bb57d03b2f289fa308b21cfaa75daea5596bf97c69b9",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 4
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 1024
+        }
+      ],
+      "id": "development_general_e7170e725415eeb4_sum",
+      "group": "e7170e725415eeb457b4bb57d03b2f289fa308b21cfaa75daea5596bf97c69b9",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 139
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 123
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 32768
+        }
+      ],
+      "id": "development_general_b7f26c6b44b0b354_count",
+      "group": "b7f26c6b44b0b354fb0f83d46d7fd902ad21d3328eb4dd4a39c68dcd50b93f66",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 139
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 123
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 32768
+        }
+      ],
+      "id": "development_general_b7f26c6b44b0b354_sum",
+      "group": "b7f26c6b44b0b354fb0f83d46d7fd902ad21d3328eb4dd4a39c68dcd50b93f66",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 2048
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 256
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 128
+        }
+      ],
+      "id": "development_general_69da1a194f8730d2_count",
+      "group": "69da1a194f8730d2679d318a68b02af3c31b0ed1d2148b16aac8ff4910e6b200",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 2048
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 256
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 128
+        }
+      ],
+      "id": "development_general_69da1a194f8730d2_sum",
+      "group": "69da1a194f8730d2679d318a68b02af3c31b0ed1d2148b16aac8ff4910e6b200",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 256
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_general_03868c4b6d787f1e_count",
+      "group": "03868c4b6d787f1e74d9bf7b100a54295f9054a52d0f0361159531dab5aad8f8",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 256
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "eq",
+          "value": 80
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 6
+        }
+      ],
+      "id": "development_general_03868c4b6d787f1e_sum",
+      "group": "03868c4b6d787f1e74d9bf7b100a54295f9054a52d0f0361159531dab5aad8f8",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 120000
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 2048
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 2
+        }
+      ],
+      "id": "development_general_b83edee483da92c3_count",
+      "group": "b83edee483da92c3f83a5ea04cc2447d7efc8c6891674fc02592dde032064f47",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 120000
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 2048
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 2
+        }
+      ],
+      "id": "development_general_b83edee483da92c3_sum",
+      "group": "b83edee483da92c3f83a5ea04cc2447d7efc8c6891674fc02592dde032064f47",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 20
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 1900
+        }
+      ],
+      "id": "development_general_1a0e762266ba57be_count",
+      "group": "1a0e762266ba57be7ba757f25afaf75e094e5ed95e1fffa54f113e96486f6848",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 20
+        },
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 8192
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 1900
+        }
+      ],
+      "id": "development_general_1a0e762266ba57be_sum",
+      "group": "1a0e762266ba57be7ba757f25afaf75e094e5ed95e1fffa54f113e96486f6848",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 131072
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 256
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 179
+        }
+      ],
+      "id": "development_general_4c2523ca353ae715_count",
+      "group": "4c2523ca353ae7154e63f68419e476c01a9f444d1fa498828b9b92558818b669",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "lt",
+          "value": 131072
+        },
+        {
+          "column": "IN_PKTS",
+          "operator": "ge",
+          "value": 256
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "eq",
+          "value": 179
+        }
+      ],
+      "id": "development_general_4c2523ca353ae715_sum",
+      "group": "4c2523ca353ae7154e63f68419e476c01a9f444d1fa498828b9b92558818b669",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 1
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 1024
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 256
+        }
+      ],
+      "id": "development_general_2170543c1e82c587_count",
+      "group": "2170543c1e82c58762935357ea1152a5205140952fc948018f296514931e6c0e",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 1
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "lt",
+          "value": 1024
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 256
+        }
+      ],
+      "id": "development_general_2170543c1e82c587_sum",
+      "group": "2170543c1e82c58762935357ea1152a5205140952fc948018f296514931e6c0e",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 0
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 2
+        }
+      ],
+      "id": "development_general_4a8ec17868fc96ef_count",
+      "group": "4a8ec17868fc96ef84f410234f1390f0997b4b76567d77fc00335235b3a1399f",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_PKTS",
+          "operator": "lt",
+          "value": 128
+        },
+        {
+          "column": "L4_DST_PORT",
+          "operator": "ne",
+          "value": 0
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 2
+        }
+      ],
+      "id": "development_general_4a8ec17868fc96ef_sum",
+      "group": "4a8ec17868fc96ef84f410234f1390f0997b4b76567d77fc00335235b3a1399f",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 200
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 2048
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 32
+        }
+      ],
+      "id": "development_general_9dc8816746d9edb4_count",
+      "group": "9dc8816746d9edb40afd8caaeddf32e7748c1c30253a6979c7e247e0670cd26d",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "ge",
+          "value": 200
+        },
+        {
+          "column": "OUT_BYTES",
+          "operator": "ge",
+          "value": 2048
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 32
+        }
+      ],
+      "id": "development_general_9dc8816746d9edb4_sum",
+      "group": "9dc8816746d9edb40afd8caaeddf32e7748c1c30253a6979c7e247e0670cd26d",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 500
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 5353
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 64
+        }
+      ],
+      "id": "development_general_cdb1e01ac990a59c_count",
+      "group": "cdb1e01ac990a59c1e94a8cbb872f26c06c93b6ee1c4bcee4a096b7790996b85",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "FLOW_DURATION_MILLISECONDS",
+          "operator": "lt",
+          "value": 500
+        },
+        {
+          "column": "L4_SRC_PORT",
+          "operator": "ne",
+          "value": 5353
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "ge",
+          "value": 64
+        }
+      ],
+      "id": "development_general_cdb1e01ac990a59c_sum",
+      "group": "cdb1e01ac990a59c1e94a8cbb872f26c06c93b6ee1c4bcee4a096b7790996b85",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "count",
+        "column": null
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 32
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "id": "development_general_fd34ab32ddfd99ff_count",
+      "group": "fd34ab32ddfd99ff3ea414168fd776c36134a87f5d0b663483d8c77dd2f9163f",
+      "stratum": "general",
+      "partition": "development"
+    },
+    {
+      "aggregate": {
+        "function": "sum",
+        "column": "IN_BYTES"
+      },
+      "predicates": [
+        {
+          "column": "IN_BYTES",
+          "operator": "ge",
+          "value": 128
+        },
+        {
+          "column": "OUT_PKTS",
+          "operator": "lt",
+          "value": 32
+        },
+        {
+          "column": "PROTOCOL",
+          "operator": "eq",
+          "value": 1
+        }
+      ],
+      "id": "development_general_fd34ab32ddfd99ff_sum",
+      "group": "fd34ab32ddfd99ff3ea414168fd776c36134a87f5d0b663483d8c77dd2f9163f",
+      "stratum": "general",
+      "partition": "development"
+    }
+  ]
+}

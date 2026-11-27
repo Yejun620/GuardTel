@@ -1,0 +1,86 @@
+{
+  "version": "team-scale-development-v2",
+  "archive_rows": 100000,
+  "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+  "archive_path": "data/processed/nf_unsw_nb15_v2/overnight_100k/selected.csv",
+  "suites": {
+    "development": {
+      "path": "configs/integration/team_scale_v2_2026-11-21/development.json",
+      "sha256": "ccf62ef535b0a03487c315e093423ff58b9ee736808314d67524bce8040cfb99",
+      "queries": 144
+    },
+    "calibration": {
+      "path": "configs/integration/team_scale_v2_2026-11-21/calibration.json",
+      "sha256": "5e1adf00096e6856b8451cf820067370206dd7b83e0c62aa3df16eee2acb253a",
+      "queries": 144
+    },
+    "reserved_final": {
+      "path": "configs/integration/team_scale_v2_2026-11-21/reserved_final.json",
+      "sha256": "6e9e3358061e7788e474bc2b7291b33da9cb288877dd07a99616138497f7df64",
+      "queries": 144
+    }
+  },
+  "generation_seed": 20261121,
+  "historical_predicate_groups_excluded": 3536,
+  "generation_inputs": "Fixed public schema, public literal grids and historical identities only. No data, predictions or labels.",
+  "serious_error": {
+    "tau_rel": 0.5,
+    "tau_abs": {
+      "count": 10,
+      "sum:IN_BYTES": 49368.737,
+      "mean:FLOW_DURATION_MILLISECONDS": 10
+    },
+    "tau_abs_sum_derivation": "10 * 98737474 / 20000 (development answer sum_in_bytes / archive rows)",
+    "sensitivity_tau_rel": [
+      0.25,
+      1.0
+    ]
+  },
+  "g2_lambda": 4,
+  "disagreement_cap": 1000,
+  "threshold_rule": "70th percentile of finite calibration G2 scores, inverted-CDF; inclusive ties; no labels used",
+  "summary_rule": "Exact non-private tail correction, R1 disagreement and 2*summary_SD <= online tolerance",
+  "selected_candidate": "precision; fixed before these development/calibration outcomes",
+  "per_pool_rows": 20000,
+  "pool_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010,
+    1011,
+    1012,
+    1013,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 200,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "automatic_evaluation_suites": [
+    "development",
+    "calibration"
+  ],
+  "reserved_final_scoring_enabled": false,
+  "limitations": [
+    "Query-group disjointness does not imply semantic/statistical independence.",
+    "Uses two/three-predicate conjunctions; historical single-predicate grid identities are largely exhausted. Not a complete deployment distribution.",
+    "50/50 operator/general mixture is an explicit benchmark distribution, not measured deployment prevalence.",
+    "Non-private tail totals use more retained information; no private-summary improvement claim."
+  ]
+}

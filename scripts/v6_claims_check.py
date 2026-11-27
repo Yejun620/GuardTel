@@ -23,8 +23,14 @@ def lookup(doc, path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--claims', default=str(ROOT / 'docs/reports/claims.json'))
+    ap.add_argument('--id-prefix', help='Validate one explicitly named presentation scope; default checks all historical and current claims')
     args = ap.parse_args()
     claims = json.loads(Path(args.claims).read_text())['claims']
+    if args.id_prefix is not None:
+        claims = [claim for claim in claims if claim['id'].startswith(args.id_prefix)]
+        if not claims:
+            print(json.dumps({'claims': 0, 'failures': [{'problem': 'No claims match the requested prefix'}], 'passed': False}))
+            sys.exit(1)
     cache, failures = {}, []
     for c in claims:
         try:

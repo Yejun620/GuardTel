@@ -1,22 +1,1203 @@
 {
-  "note": "Every number in slides or the final report must appear here and pass scripts/v6_claims_check.py. Add the final-suite claims after P5 (source: runs/p5/final/report.json, runs/p6/final/summary.json).",
+  "note": "Legacy claims are preserved. team2026 claims refer to the separate final144 evaluation and development-only followups; they do not reopen legacy P5 or replace its results.",
   "claims": [
-    {"id": "p2.base_rate", "text": "보정 세트에서 모두 답변 시 심각 오류 비율 26.5%", "file": "runs/p2/signal_study.json", "path": "base_rate", "value": 0.265, "tol": 0.0005},
-    {"id": "p2.support_auroc", "text": "지지도 신호 AUROC 0.568 (무작위와 구분 불가)", "file": "runs/p2/signal_study.json", "path": "signals.support_only.auroc", "value": 0.568, "tol": 0.0005},
-    {"id": "p2.support_ci_low", "text": "지지도 AUROC 95% CI 하한 0.380", "file": "runs/p2/signal_study.json", "path": "signals.support_only.auroc_ci_template_cluster.0", "value": 0.380, "tol": 0.0005},
-    {"id": "p2.variance_auroc", "text": "변동 신호 AUROC 0.859", "file": "runs/p2/signal_study.json", "path": "signals.variance_only.auroc", "value": 0.859, "tol": 0.0005},
-    {"id": "p2.dseed_auroc", "text": "seed 간 불일치 AUROC 0.846", "file": "runs/p2/signal_study.json", "path": "signals.disagreement_seed.auroc", "value": 0.846, "tol": 0.0005},
-    {"id": "p2.support_sr70", "text": "지지도 게이트 SR@70 0.321 (무작위 0.265보다 나쁨)", "file": "runs/p2/signal_study.json", "path": "signals.support_only.sr_at_coverage", "value": 0.321, "tol": 0.0005},
-    {"id": "p2.c3_support_auroc", "text": "복잡도 3에서 지지도 AUROC 0.164 (역전)", "file": "runs/p2/signal_study.json", "path": "auroc_by_complexity.3.support_only", "value": 0.164, "tol": 0.0005},
-    {"id": "p2.comparator", "text": "주 비교 대상: seed 간 불일치", "file": "runs/p2/signal_study.json", "path": "primary_comparator", "value": "disagreement_seed"},
-    {"id": "p2.shared_bias", "text": "보정 세트 심각 오류 92개 중 9개는 모델 간 일치 (shared bias)", "file": "runs/p2/signal_study.json", "path": ["shared_bias_serious_with_d_seed_le_0.25"], "value": 9},
-    {"id": "v3.shuffle_median", "text": "라벨 셔플 1,000회 SR@70 중앙값 0.261", "file": "runs/v3/negative_controls.json", "path": "label_shuffle.median", "value": 0.261, "tol": 0.0005},
-    {"id": "v3.shuffle_p", "text": "라벨 셔플 순열 p ≈ 0.001", "file": "runs/v3/negative_controls.json", "path": "label_shuffle.p_value", "value": 0.000999, "tol": 0.000001},
-    {"id": "v3.real_cv", "text": "게이트 교차검증 SR@70 0.117", "file": "runs/v3/negative_controls.json", "path": "real_cv_sr", "value": 0.117, "tol": 0.0005},
-    {"id": "v3.independent", "text": "독립 재계산 불일치 0", "file": "runs/v3/independent_check_calibration.json", "path": "passed", "value": true},
-    {"id": "v3.serving_identical", "text": "원본 차단 여부와 무관하게 서빙 출력 동일", "file": "runs/v3/serving_independence.json", "path": "identical", "value": true},
-    {"id": "gate.threshold", "text": "동결 임계값 t* = 0.277", "file": "configs/release/gate_v1.json", "path": "threshold", "value": 0.27696, "tol": 0.000005},
-    {"id": "gate.lambda", "text": "게이트 G2, λ = 4", "file": "configs/release/gate_v1.json", "path": "params.lambda", "value": 4},
-    {"id": "release.files", "text": "릴리스가 동결됨 (frozen = true)", "file": "configs/release/release_v1.json", "path": "frozen", "value": true}
+    {
+      "id": "p2.base_rate",
+      "text": "보정 세트에서 모두 답변 시 심각 오류 비율 26.5%",
+      "file": "runs/p2/signal_study.json",
+      "path": "base_rate",
+      "value": 0.265,
+      "tol": 0.0005
+    },
+    {
+      "id": "p2.support_auroc",
+      "text": "지지도 신호 AUROC 0.568 (무작위와 구분 불가)",
+      "file": "runs/p2/signal_study.json",
+      "path": "signals.support_only.auroc",
+      "value": 0.568,
+      "tol": 0.0005
+    },
+    {
+      "id": "p2.support_ci_low",
+      "text": "지지도 AUROC 95% CI 하한 0.380",
+      "file": "runs/p2/signal_study.json",
+      "path": "signals.support_only.auroc_ci_template_cluster.0",
+      "value": 0.38,
+      "tol": 0.0005
+    },
+    {
+      "id": "p2.variance_auroc",
+      "text": "변동 신호 AUROC 0.859",
+      "file": "runs/p2/signal_study.json",
+      "path": "signals.variance_only.auroc",
+      "value": 0.859,
+      "tol": 0.0005
+    },
+    {
+      "id": "p2.dseed_auroc",
+      "text": "seed 간 불일치 AUROC 0.846",
+      "file": "runs/p2/signal_study.json",
+      "path": "signals.disagreement_seed.auroc",
+      "value": 0.846,
+      "tol": 0.0005
+    },
+    {
+      "id": "p2.support_sr70",
+      "text": "지지도 게이트 SR@70 0.321 (무작위 0.265보다 나쁨)",
+      "file": "runs/p2/signal_study.json",
+      "path": "signals.support_only.sr_at_coverage",
+      "value": 0.321,
+      "tol": 0.0005
+    },
+    {
+      "id": "p2.c3_support_auroc",
+      "text": "복잡도 3에서 지지도 AUROC 0.164 (역전)",
+      "file": "runs/p2/signal_study.json",
+      "path": "auroc_by_complexity.3.support_only",
+      "value": 0.164,
+      "tol": 0.0005
+    },
+    {
+      "id": "p2.comparator",
+      "text": "주 비교 대상: seed 간 불일치",
+      "file": "runs/p2/signal_study.json",
+      "path": "primary_comparator",
+      "value": "disagreement_seed"
+    },
+    {
+      "id": "p2.shared_bias",
+      "text": "보정 세트 심각 오류 92개 중 9개는 모델 간 일치 (shared bias)",
+      "file": "runs/p2/signal_study.json",
+      "path": [
+        "shared_bias_serious_with_d_seed_le_0.25"
+      ],
+      "value": 9
+    },
+    {
+      "id": "v3.shuffle_median",
+      "text": "라벨 셔플 1,000회 SR@70 중앙값 0.261",
+      "file": "runs/v3/negative_controls.json",
+      "path": "label_shuffle.median",
+      "value": 0.261,
+      "tol": 0.0005
+    },
+    {
+      "id": "v3.shuffle_p",
+      "text": "라벨 셔플 순열 p ≈ 0.001",
+      "file": "runs/v3/negative_controls.json",
+      "path": "label_shuffle.p_value",
+      "value": 0.000999,
+      "tol": 1e-06
+    },
+    {
+      "id": "v3.real_cv",
+      "text": "게이트 교차검증 SR@70 0.117",
+      "file": "runs/v3/negative_controls.json",
+      "path": "real_cv_sr",
+      "value": 0.117,
+      "tol": 0.0005
+    },
+    {
+      "id": "v3.independent",
+      "text": "독립 재계산 불일치 0",
+      "file": "runs/v3/independent_check_calibration.json",
+      "path": "passed",
+      "value": true
+    },
+    {
+      "id": "v3.serving_identical",
+      "text": "원본 차단 여부와 무관하게 서빙 출력 동일",
+      "file": "runs/v3/serving_independence.json",
+      "path": "identical",
+      "value": true
+    },
+    {
+      "id": "gate.threshold",
+      "text": "동결 임계값 t* = 0.277",
+      "file": "configs/release/gate_v1.json",
+      "path": "threshold",
+      "value": 0.27696,
+      "tol": 5e-06
+    },
+    {
+      "id": "gate.lambda",
+      "text": "게이트 G2, λ = 4",
+      "file": "configs/release/gate_v1.json",
+      "path": "params.lambda",
+      "value": 4
+    },
+    {
+      "id": "release.files",
+      "text": "릴리스가 동결됨 (frozen = true)",
+      "file": "configs/release/release_v1.json",
+      "path": "frozen",
+      "value": true
+    },
+    {
+      "id": "team2026.final.unique_queries",
+      "text": "Final demo / scoped followup evidence: final.unique_queries",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "final.unique_queries",
+      "value": 144
+    },
+    {
+      "id": "team2026.demo.archive_rows",
+      "text": "Final demo / scoped followup evidence: demo.archive_rows",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "demo.archive_rows",
+      "value": 100000
+    },
+    {
+      "id": "team2026.demo.primary_training_seed",
+      "text": "Final demo / scoped followup evidence: demo.primary_training_seed",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "demo.primary_training_seed",
+      "value": 42
+    },
+    {
+      "id": "team2026.demo.retained_MiB",
+      "text": "Final demo / scoped followup evidence: demo.retained_MiB",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "demo.retained_MiB",
+      "value": 13.3
+    },
+    {
+      "id": "team2026.final.metrics.answer_all.coverage",
+      "text": "Final demo / scoped followup evidence: final.metrics.answer_all.coverage",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "final.metrics.answer_all.coverage",
+      "value": 1.0
+    },
+    {
+      "id": "team2026.final.metrics.answer_all.serious_rate_among_answers",
+      "text": "Final demo / scoped followup evidence: final.metrics.answer_all.serious_rate_among_answers",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "final.metrics.answer_all.serious_rate_among_answers",
+      "value": 0.4328703703703704
+    },
+    {
+      "id": "team2026.final.metrics.g2.coverage",
+      "text": "Final demo / scoped followup evidence: final.metrics.g2.coverage",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "final.metrics.g2.coverage",
+      "value": 0.7199074074074074
+    },
+    {
+      "id": "team2026.final.metrics.g2.serious_rate_among_answers",
+      "text": "Final demo / scoped followup evidence: final.metrics.g2.serious_rate_among_answers",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "final.metrics.g2.serious_rate_among_answers",
+      "value": 0.29155874989208325
+    },
+    {
+      "id": "team2026.final.metrics.summary_only.coverage",
+      "text": "Final demo / scoped followup evidence: final.metrics.summary_only.coverage",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "final.metrics.summary_only.coverage",
+      "value": 0.5
+    },
+    {
+      "id": "team2026.final.metrics.summary_only.serious_rate_among_answers",
+      "text": "Final demo / scoped followup evidence: final.metrics.summary_only.serious_rate_among_answers",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "final.metrics.summary_only.serious_rate_among_answers",
+      "value": 0.16666666666666666
+    },
+    {
+      "id": "team2026.final.metrics.hybrid.coverage",
+      "text": "Final demo / scoped followup evidence: final.metrics.hybrid.coverage",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "final.metrics.hybrid.coverage",
+      "value": 0.8078703703703703
+    },
+    {
+      "id": "team2026.final.metrics.hybrid.serious_rate_among_answers",
+      "text": "Final demo / scoped followup evidence: final.metrics.hybrid.serious_rate_among_answers",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "final.metrics.hybrid.serious_rate_among_answers",
+      "value": 0.1833431574810885
+    },
+    {
+      "id": "team2026.followups.0.metrics.hybrid.coverage",
+      "text": "Final demo / scoped followup evidence: followups.0.metrics.hybrid.coverage",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "followups.0.metrics.hybrid.coverage",
+      "value": 0.8333333333333334
+    },
+    {
+      "id": "team2026.followups.0.metrics.hybrid.serious_rate_among_answers",
+      "text": "Final demo / scoped followup evidence: followups.0.metrics.hybrid.serious_rate_among_answers",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "followups.0.metrics.hybrid.serious_rate_among_answers",
+      "value": 0.12916375820187073
+    },
+    {
+      "id": "team2026.followups.1.metrics.hybrid.coverage",
+      "text": "Final demo / scoped followup evidence: followups.1.metrics.hybrid.coverage",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "followups.1.metrics.hybrid.coverage",
+      "value": 0.8125
+    },
+    {
+      "id": "team2026.followups.1.metrics.hybrid.serious_rate_among_answers",
+      "text": "Final demo / scoped followup evidence: followups.1.metrics.hybrid.serious_rate_among_answers",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "followups.1.metrics.hybrid.serious_rate_among_answers",
+      "value": 0.11698603472419955
+    },
+    {
+      "id": "team2026.followups.2.metrics.hybrid.coverage",
+      "text": "Final demo / scoped followup evidence: followups.2.metrics.hybrid.coverage",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "followups.2.metrics.hybrid.coverage",
+      "value": 0.9004629629629629
+    },
+    {
+      "id": "team2026.followups.2.metrics.hybrid.serious_rate_among_answers",
+      "text": "Final demo / scoped followup evidence: followups.2.metrics.hybrid.serious_rate_among_answers",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "followups.2.metrics.hybrid.serious_rate_among_answers",
+      "value": 0.2494537825406146
+    },
+    {
+      "id": "team2026.followups.0.combined_six_seed.coverage",
+      "text": "Final demo / scoped followup evidence: followups.0.combined_six_seed.coverage",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "followups.0.combined_six_seed.coverage",
+      "value": 0.8136574074074074
+    },
+    {
+      "id": "team2026.followups.0.combined_six_seed.serious_rate_among_answers",
+      "text": "Final demo / scoped followup evidence: followups.0.combined_six_seed.serious_rate_among_answers",
+      "file": "docs/results/final_demo_2026-11-26.json",
+      "path": "followups.0.combined_six_seed.serious_rate_among_answers",
+      "value": 0.11812910521453317
+    },
+    {
+      "id": "research2026.final.suites.new_final_in_grid.arms.grid_medium.metrics.coverage",
+      "text": "Scoped stronger-control study: final.suites.new_final_in_grid.arms.grid_medium.metrics.coverage",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_in_grid",
+        "arms",
+        "grid_medium",
+        "metrics",
+        "coverage"
+      ],
+      "value": 0.8402777777777778
+    },
+    {
+      "id": "research2026.final.suites.new_final_in_grid.arms.grid_medium.metrics.risk",
+      "text": "Scoped stronger-control study: final.suites.new_final_in_grid.arms.grid_medium.metrics.risk",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_in_grid",
+        "arms",
+        "grid_medium",
+        "metrics",
+        "risk"
+      ],
+      "value": 0.0
+    },
+    {
+      "id": "research2026.final.suites.new_final_in_grid.arms.grid_medium.metrics.answered",
+      "text": "Scoped stronger-control study: final.suites.new_final_in_grid.arms.grid_medium.metrics.answered",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_in_grid",
+        "arms",
+        "grid_medium",
+        "metrics",
+        "answered"
+      ],
+      "value": 121
+    },
+    {
+      "id": "research2026.final.suites.new_final_in_grid.arms.grid_medium.metrics.serious_errors",
+      "text": "Scoped stronger-control study: final.suites.new_final_in_grid.arms.grid_medium.metrics.serious_errors",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_in_grid",
+        "arms",
+        "grid_medium",
+        "metrics",
+        "serious_errors"
+      ],
+      "value": 0
+    },
+    {
+      "id": "research2026.final.suites.new_final_in_grid.arms.grid_fine.metrics.coverage",
+      "text": "Scoped stronger-control study: final.suites.new_final_in_grid.arms.grid_fine.metrics.coverage",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_in_grid",
+        "arms",
+        "grid_fine",
+        "metrics",
+        "coverage"
+      ],
+      "value": 1.0
+    },
+    {
+      "id": "research2026.final.suites.new_final_in_grid.arms.grid_fine.metrics.risk",
+      "text": "Scoped stronger-control study: final.suites.new_final_in_grid.arms.grid_fine.metrics.risk",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_in_grid",
+        "arms",
+        "grid_fine",
+        "metrics",
+        "risk"
+      ],
+      "value": 0.0
+    },
+    {
+      "id": "research2026.final.suites.new_final_in_grid.arms.grid_fine.metrics.answered",
+      "text": "Scoped stronger-control study: final.suites.new_final_in_grid.arms.grid_fine.metrics.answered",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_in_grid",
+        "arms",
+        "grid_fine",
+        "metrics",
+        "answered"
+      ],
+      "value": 144
+    },
+    {
+      "id": "research2026.final.suites.new_final_in_grid.arms.grid_fine.metrics.serious_errors",
+      "text": "Scoped stronger-control study: final.suites.new_final_in_grid.arms.grid_fine.metrics.serious_errors",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_in_grid",
+        "arms",
+        "grid_fine",
+        "metrics",
+        "serious_errors"
+      ],
+      "value": 0
+    },
+    {
+      "id": "research2026.final.suites.new_final_off_grid.arms.grid_medium.metrics.coverage",
+      "text": "Scoped stronger-control study: final.suites.new_final_off_grid.arms.grid_medium.metrics.coverage",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_off_grid",
+        "arms",
+        "grid_medium",
+        "metrics",
+        "coverage"
+      ],
+      "value": 0.6388888888888888
+    },
+    {
+      "id": "research2026.final.suites.new_final_off_grid.arms.grid_medium.metrics.risk",
+      "text": "Scoped stronger-control study: final.suites.new_final_off_grid.arms.grid_medium.metrics.risk",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_off_grid",
+        "arms",
+        "grid_medium",
+        "metrics",
+        "risk"
+      ],
+      "value": 0.0
+    },
+    {
+      "id": "research2026.final.suites.new_final_off_grid.arms.grid_medium.metrics.answered",
+      "text": "Scoped stronger-control study: final.suites.new_final_off_grid.arms.grid_medium.metrics.answered",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_off_grid",
+        "arms",
+        "grid_medium",
+        "metrics",
+        "answered"
+      ],
+      "value": 92
+    },
+    {
+      "id": "research2026.final.suites.new_final_off_grid.arms.grid_medium.metrics.serious_errors",
+      "text": "Scoped stronger-control study: final.suites.new_final_off_grid.arms.grid_medium.metrics.serious_errors",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_off_grid",
+        "arms",
+        "grid_medium",
+        "metrics",
+        "serious_errors"
+      ],
+      "value": 0
+    },
+    {
+      "id": "research2026.final.suites.new_final_off_grid.arms.grid_fine.metrics.coverage",
+      "text": "Scoped stronger-control study: final.suites.new_final_off_grid.arms.grid_fine.metrics.coverage",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_off_grid",
+        "arms",
+        "grid_fine",
+        "metrics",
+        "coverage"
+      ],
+      "value": 0.8611111111111112
+    },
+    {
+      "id": "research2026.final.suites.new_final_off_grid.arms.grid_fine.metrics.risk",
+      "text": "Scoped stronger-control study: final.suites.new_final_off_grid.arms.grid_fine.metrics.risk",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_off_grid",
+        "arms",
+        "grid_fine",
+        "metrics",
+        "risk"
+      ],
+      "value": 0.0
+    },
+    {
+      "id": "research2026.final.suites.new_final_off_grid.arms.grid_fine.metrics.answered",
+      "text": "Scoped stronger-control study: final.suites.new_final_off_grid.arms.grid_fine.metrics.answered",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_off_grid",
+        "arms",
+        "grid_fine",
+        "metrics",
+        "answered"
+      ],
+      "value": 124
+    },
+    {
+      "id": "research2026.final.suites.new_final_off_grid.arms.grid_fine.metrics.serious_errors",
+      "text": "Scoped stronger-control study: final.suites.new_final_off_grid.arms.grid_fine.metrics.serious_errors",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "final",
+        "suites",
+        "new_final_off_grid",
+        "arms",
+        "grid_fine",
+        "metrics",
+        "serious_errors"
+      ],
+      "value": 0
+    },
+    {
+      "id": "research2026.selection.selected.cost.raw_bytes",
+      "text": "Scoped stronger-control study: selection.selected.cost.raw_bytes",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "selection",
+        "selected",
+        "cost",
+        "raw_bytes"
+      ],
+      "value": 39308
+    },
+    {
+      "id": "research2026.selection.selected.cost.common_deflate6_bytes",
+      "text": "Scoped stronger-control study: selection.selected.cost.common_deflate6_bytes",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "selection",
+        "selected",
+        "cost",
+        "common_deflate6_bytes"
+      ],
+      "value": 10433
+    },
+    {
+      "id": "research2026.package.bytes",
+      "text": "Scoped stronger-control study: package.bytes",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "package",
+        "bytes"
+      ],
+      "value": 19053
+    },
+    {
+      "id": "research2026.latency.cases.grid_medium.warm_p95_ms",
+      "text": "Scoped stronger-control study: latency.cases.grid_medium.warm_p95_ms",
+      "file": "docs/results/team_research_2026-11-26/evidence.json",
+      "path": [
+        "latency",
+        "cases",
+        "grid_medium",
+        "warm_p95_ms"
+      ],
+      "value": 0.07188449999999999
+    },
+    {
+      "id": "strength2026.native.development.hybrid_coverage",
+      "text": "CPU strengthening development observation: strength2026.native.development.hybrid_coverage",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "native",
+        "development",
+        "hybrid_coverage"
+      ],
+      "value": 0.7939814814814815
+    },
+    {
+      "id": "strength2026.native.development.hybrid_risk",
+      "text": "CPU strengthening development observation: strength2026.native.development.hybrid_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "native",
+        "development",
+        "hybrid_risk"
+      ],
+      "value": 0.10709445222719559
+    },
+    {
+      "id": "strength2026.native.development.normalized_model_sum_error",
+      "text": "CPU strengthening development observation: strength2026.native.development.normalized_model_sum_error",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "native",
+        "development",
+        "normalized_model_sum_error"
+      ],
+      "value": 1.0144751362126267
+    },
+    {
+      "id": "strength2026.native.development.medium.mean_added_answers",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.native.development.medium.mean_added_answers",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "native",
+        "development",
+        "incremental",
+        "medium",
+        "mean_added_answers"
+      ],
+      "value": 23.0
+    },
+    {
+      "id": "strength2026.native.development.medium.pooled_added_risk",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.native.development.medium.pooled_added_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "native",
+        "development",
+        "incremental",
+        "medium",
+        "pooled_added_risk"
+      ],
+      "value": 0.21739130434782608
+    },
+    {
+      "id": "strength2026.native.stress_development.hybrid_coverage",
+      "text": "CPU strengthening development observation: strength2026.native.stress_development.hybrid_coverage",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "native",
+        "stress_development",
+        "hybrid_coverage"
+      ],
+      "value": 0.7106481481481483
+    },
+    {
+      "id": "strength2026.native.stress_development.hybrid_risk",
+      "text": "CPU strengthening development observation: strength2026.native.stress_development.hybrid_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "native",
+        "stress_development",
+        "hybrid_risk"
+      ],
+      "value": 0.41697864126035245
+    },
+    {
+      "id": "strength2026.native.stress_development.normalized_model_sum_error",
+      "text": "CPU strengthening development observation: strength2026.native.stress_development.normalized_model_sum_error",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "native",
+        "stress_development",
+        "normalized_model_sum_error"
+      ],
+      "value": 0.6205757702132417
+    },
+    {
+      "id": "strength2026.native.stress_development.medium.mean_added_answers",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.native.stress_development.medium.mean_added_answers",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "native",
+        "stress_development",
+        "incremental",
+        "medium",
+        "mean_added_answers"
+      ],
+      "value": 25.0
+    },
+    {
+      "id": "strength2026.native.stress_development.medium.pooled_added_risk",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.native.stress_development.medium.pooled_added_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "native",
+        "stress_development",
+        "incremental",
+        "medium",
+        "pooled_added_risk"
+      ],
+      "value": 0.4266666666666667
+    },
+    {
+      "id": "strength2026.context.development.hybrid_coverage",
+      "text": "CPU strengthening development observation: strength2026.context.development.hybrid_coverage",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context",
+        "development",
+        "hybrid_coverage"
+      ],
+      "value": 0.8055555555555555
+    },
+    {
+      "id": "strength2026.context.development.hybrid_risk",
+      "text": "CPU strengthening development observation: strength2026.context.development.hybrid_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context",
+        "development",
+        "hybrid_risk"
+      ],
+      "value": 0.1187323395282317
+    },
+    {
+      "id": "strength2026.context.development.normalized_model_sum_error",
+      "text": "CPU strengthening development observation: strength2026.context.development.normalized_model_sum_error",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context",
+        "development",
+        "normalized_model_sum_error"
+      ],
+      "value": 0.41092016276912763
+    },
+    {
+      "id": "strength2026.context.development.medium.mean_added_answers",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.context.development.medium.mean_added_answers",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context",
+        "development",
+        "incremental",
+        "medium",
+        "mean_added_answers"
+      ],
+      "value": 22.0
+    },
+    {
+      "id": "strength2026.context.development.medium.pooled_added_risk",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.context.development.medium.pooled_added_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context",
+        "development",
+        "incremental",
+        "medium",
+        "pooled_added_risk"
+      ],
+      "value": 0.19696969696969696
+    },
+    {
+      "id": "strength2026.context.stress_development.hybrid_coverage",
+      "text": "CPU strengthening development observation: strength2026.context.stress_development.hybrid_coverage",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context",
+        "stress_development",
+        "hybrid_coverage"
+      ],
+      "value": 0.6921296296296297
+    },
+    {
+      "id": "strength2026.context.stress_development.hybrid_risk",
+      "text": "CPU strengthening development observation: strength2026.context.stress_development.hybrid_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context",
+        "stress_development",
+        "hybrid_risk"
+      ],
+      "value": 0.3846051271793846
+    },
+    {
+      "id": "strength2026.context.stress_development.normalized_model_sum_error",
+      "text": "CPU strengthening development observation: strength2026.context.stress_development.normalized_model_sum_error",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context",
+        "stress_development",
+        "normalized_model_sum_error"
+      ],
+      "value": 0.31489114235964405
+    },
+    {
+      "id": "strength2026.context.stress_development.medium.mean_added_answers",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.context.stress_development.medium.mean_added_answers",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context",
+        "stress_development",
+        "incremental",
+        "medium",
+        "mean_added_answers"
+      ],
+      "value": 23.0
+    },
+    {
+      "id": "strength2026.context.stress_development.medium.pooled_added_risk",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.context.stress_development.medium.pooled_added_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context",
+        "stress_development",
+        "incremental",
+        "medium",
+        "pooled_added_risk"
+      ],
+      "value": 0.3188405797101449
+    },
+    {
+      "id": "strength2026.unconditional.development.hybrid_coverage",
+      "text": "CPU strengthening development observation: strength2026.unconditional.development.hybrid_coverage",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional",
+        "development",
+        "hybrid_coverage"
+      ],
+      "value": 0.7870370370370369
+    },
+    {
+      "id": "strength2026.unconditional.development.hybrid_risk",
+      "text": "CPU strengthening development observation: strength2026.unconditional.development.hybrid_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional",
+        "development",
+        "hybrid_risk"
+      ],
+      "value": 0.10380367477948797
+    },
+    {
+      "id": "strength2026.unconditional.development.normalized_model_sum_error",
+      "text": "CPU strengthening development observation: strength2026.unconditional.development.normalized_model_sum_error",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional",
+        "development",
+        "normalized_model_sum_error"
+      ],
+      "value": 0.40510640528717157
+    },
+    {
+      "id": "strength2026.unconditional.development.medium.mean_added_answers",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.unconditional.development.medium.mean_added_answers",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional",
+        "development",
+        "incremental",
+        "medium",
+        "mean_added_answers"
+      ],
+      "value": 22.333333333333332
+    },
+    {
+      "id": "strength2026.unconditional.development.medium.pooled_added_risk",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.unconditional.development.medium.pooled_added_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional",
+        "development",
+        "incremental",
+        "medium",
+        "pooled_added_risk"
+      ],
+      "value": 0.1791044776119403
+    },
+    {
+      "id": "strength2026.unconditional.stress_development.hybrid_coverage",
+      "text": "CPU strengthening development observation: strength2026.unconditional.stress_development.hybrid_coverage",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional",
+        "stress_development",
+        "hybrid_coverage"
+      ],
+      "value": 0.6990740740740741
+    },
+    {
+      "id": "strength2026.unconditional.stress_development.hybrid_risk",
+      "text": "CPU strengthening development observation: strength2026.unconditional.stress_development.hybrid_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional",
+        "stress_development",
+        "hybrid_risk"
+      ],
+      "value": 0.36764963551371316
+    },
+    {
+      "id": "strength2026.unconditional.stress_development.normalized_model_sum_error",
+      "text": "CPU strengthening development observation: strength2026.unconditional.stress_development.normalized_model_sum_error",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional",
+        "stress_development",
+        "normalized_model_sum_error"
+      ],
+      "value": 0.3286858195086381
+    },
+    {
+      "id": "strength2026.unconditional.stress_development.medium.mean_added_answers",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.unconditional.stress_development.medium.mean_added_answers",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional",
+        "stress_development",
+        "incremental",
+        "medium",
+        "mean_added_answers"
+      ],
+      "value": 25.0
+    },
+    {
+      "id": "strength2026.unconditional.stress_development.medium.pooled_added_risk",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.unconditional.stress_development.medium.pooled_added_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional",
+        "stress_development",
+        "incremental",
+        "medium",
+        "pooled_added_risk"
+      ],
+      "value": 0.4
+    },
+    {
+      "id": "strength2026.context_backoff.development.hybrid_coverage",
+      "text": "CPU strengthening development observation: strength2026.context_backoff.development.hybrid_coverage",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context_backoff",
+        "development",
+        "hybrid_coverage"
+      ],
+      "value": 0.8078703703703703
+    },
+    {
+      "id": "strength2026.context_backoff.development.hybrid_risk",
+      "text": "CPU strengthening development observation: strength2026.context_backoff.development.hybrid_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context_backoff",
+        "development",
+        "hybrid_risk"
+      ],
+      "value": 0.10246962621185346
+    },
+    {
+      "id": "strength2026.context_backoff.development.normalized_model_sum_error",
+      "text": "CPU strengthening development observation: strength2026.context_backoff.development.normalized_model_sum_error",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context_backoff",
+        "development",
+        "normalized_model_sum_error"
+      ],
+      "value": 0.11322261996944823
+    },
+    {
+      "id": "strength2026.context_backoff.development.medium.mean_added_answers",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.context_backoff.development.medium.mean_added_answers",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context_backoff",
+        "development",
+        "incremental",
+        "medium",
+        "mean_added_answers"
+      ],
+      "value": 21.333333333333332
+    },
+    {
+      "id": "strength2026.context_backoff.development.medium.pooled_added_risk",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.context_backoff.development.medium.pooled_added_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context_backoff",
+        "development",
+        "incremental",
+        "medium",
+        "pooled_added_risk"
+      ],
+      "value": 0.171875
+    },
+    {
+      "id": "strength2026.context_backoff.stress_development.hybrid_coverage",
+      "text": "CPU strengthening development observation: strength2026.context_backoff.stress_development.hybrid_coverage",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context_backoff",
+        "stress_development",
+        "hybrid_coverage"
+      ],
+      "value": 0.710648148148148
+    },
+    {
+      "id": "strength2026.context_backoff.stress_development.hybrid_risk",
+      "text": "CPU strengthening development observation: strength2026.context_backoff.stress_development.hybrid_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context_backoff",
+        "stress_development",
+        "hybrid_risk"
+      ],
+      "value": 0.35593309330933093
+    },
+    {
+      "id": "strength2026.context_backoff.stress_development.normalized_model_sum_error",
+      "text": "CPU strengthening development observation: strength2026.context_backoff.stress_development.normalized_model_sum_error",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context_backoff",
+        "stress_development",
+        "normalized_model_sum_error"
+      ],
+      "value": 0.08782042201991448
+    },
+    {
+      "id": "strength2026.context_backoff.stress_development.medium.mean_added_answers",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.context_backoff.stress_development.medium.mean_added_answers",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context_backoff",
+        "stress_development",
+        "incremental",
+        "medium",
+        "mean_added_answers"
+      ],
+      "value": 22.0
+    },
+    {
+      "id": "strength2026.context_backoff.stress_development.medium.pooled_added_risk",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.context_backoff.stress_development.medium.pooled_added_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "context_backoff",
+        "stress_development",
+        "incremental",
+        "medium",
+        "pooled_added_risk"
+      ],
+      "value": 0.2878787878787879
+    },
+    {
+      "id": "strength2026.unconditional_all.development.hybrid_coverage",
+      "text": "CPU strengthening development observation: strength2026.unconditional_all.development.hybrid_coverage",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional_all",
+        "development",
+        "hybrid_coverage"
+      ],
+      "value": 0.8472222222222222
+    },
+    {
+      "id": "strength2026.unconditional_all.development.hybrid_risk",
+      "text": "CPU strengthening development observation: strength2026.unconditional_all.development.hybrid_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional_all",
+        "development",
+        "hybrid_risk"
+      ],
+      "value": 0.1355390948136527
+    },
+    {
+      "id": "strength2026.unconditional_all.development.normalized_model_sum_error",
+      "text": "CPU strengthening development observation: strength2026.unconditional_all.development.normalized_model_sum_error",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional_all",
+        "development",
+        "normalized_model_sum_error"
+      ],
+      "value": 0.09306906153359089
+    },
+    {
+      "id": "strength2026.unconditional_all.development.medium.mean_added_answers",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.unconditional_all.development.medium.mean_added_answers",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional_all",
+        "development",
+        "incremental",
+        "medium",
+        "mean_added_answers"
+      ],
+      "value": 26.333333333333332
+    },
+    {
+      "id": "strength2026.unconditional_all.development.medium.pooled_added_risk",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.unconditional_all.development.medium.pooled_added_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional_all",
+        "development",
+        "incremental",
+        "medium",
+        "pooled_added_risk"
+      ],
+      "value": 0.2911392405063291
+    },
+    {
+      "id": "strength2026.unconditional_all.stress_development.hybrid_coverage",
+      "text": "CPU strengthening development observation: strength2026.unconditional_all.stress_development.hybrid_coverage",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional_all",
+        "stress_development",
+        "hybrid_coverage"
+      ],
+      "value": 0.7962962962962963
+    },
+    {
+      "id": "strength2026.unconditional_all.stress_development.hybrid_risk",
+      "text": "CPU strengthening development observation: strength2026.unconditional_all.stress_development.hybrid_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional_all",
+        "stress_development",
+        "hybrid_risk"
+      ],
+      "value": 0.35429009493180613
+    },
+    {
+      "id": "strength2026.unconditional_all.stress_development.normalized_model_sum_error",
+      "text": "CPU strengthening development observation: strength2026.unconditional_all.stress_development.normalized_model_sum_error",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional_all",
+        "stress_development",
+        "normalized_model_sum_error"
+      ],
+      "value": 0.09479536080282851
+    },
+    {
+      "id": "strength2026.unconditional_all.stress_development.medium.mean_added_answers",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.unconditional_all.stress_development.medium.mean_added_answers",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional_all",
+        "stress_development",
+        "incremental",
+        "medium",
+        "mean_added_answers"
+      ],
+      "value": 29.0
+    },
+    {
+      "id": "strength2026.unconditional_all.stress_development.medium.pooled_added_risk",
+      "text": "Incremental G2 answers beyond medium synopsis: strength2026.unconditional_all.stress_development.medium.pooled_added_risk",
+      "file": "docs/results/team_strengthening_2026-11-27.json",
+      "path": [
+        "mean_per_seed",
+        "unconditional_all",
+        "stress_development",
+        "incremental",
+        "medium",
+        "pooled_added_risk"
+      ],
+      "value": 0.3793103448275862
+    }
   ]
 }

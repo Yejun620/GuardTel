@@ -1,0 +1,39 @@
+{
+  "version": "final-demo-retained-v1",
+  "archive_rows": 100000,
+  "primary_training_seed": 42,
+  "policy": "team-scale-tail-precision-v2",
+  "source_runtime_sha256": "40c6f8b64f60c6dcdc6f0142da12c3c46b45422c0643c071a7b930a64126a9b2",
+  "source_freeze_sha256": "5e4092f71f57ff5fd26feda916ad661ac30ee0bda6627a18f76c4bdf0a4f1d82",
+  "files": {
+    "serving_index.json": {
+      "sha256": "c15dc436bb7e0d3877dbc09f5aaf359d6638ac6275aa31d6d37ee6fc5c20d141",
+      "bytes": 3768
+    },
+    "seed44.csv": {
+      "sha256": "1b4f354755b56ca86842226c9117bd4404b3aa8a0ad47f31ea60e22430f996bb",
+      "bytes": 538699
+    },
+    "questions.json": {
+      "sha256": "abd7cec97db0c6c17700f0d1db1c666ed7eb27c9f19b828989d684f27274ac5a",
+      "bytes": 1247
+    },
+    "generated_pools.npz": {
+      "sha256": "c388346fd2ce761686c56d3016393d77a38573d6f29858b6cd2dc64dee6fd374",
+      "bytes": 12802054
+    },
+    "seed43.csv": {
+      "sha256": "09a750d985de3494f680855e9c77790b205c919312f20ac560f5e76cc022dbfc",
+      "bytes": 556536
+    },
+    "summary.json": {
+      "sha256": "0e96750c5af6f3768d473daa4e132296e5eb931989e2d6b2b2036d2a15dafecd",
+      "bytes": 39441
+    }
+  },
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "sampling": "Fixed generated tables; no fresh model generation per request",
+  "oracle_answers_included": false,
+  "model_weights_included": false
+}
