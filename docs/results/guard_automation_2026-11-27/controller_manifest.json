@@ -1,0 +1,26 @@
+{
+  "files": {
+    "scripts/guard_automation_common.py": "d7009335380e16a4c8a129e95bebcbff7b6f7bde4adbc83b807ed37bd4699fcc",
+    "scripts/prepare_guard_automation.py": "bf1536cda3c6082b1aea3f73cd29c9b97f9efd534944d56d1f0a7925223dfee6",
+    "scripts/guard_automation_worker.py": "3397f59d319de8cf80988a9eaa38043006029e1b39e7ba4028deacbcfa46dc3d",
+    "scripts/guard_auto_calibrate.py": "4d606c1d43ac830a394d215a8b793388f635700da8ae93e38c9b428858135cfd",
+    "scripts/fit_conditional_guard.py": "76dbd6041f0420a5958389136ae02693ba9b0d2f028b3060c83b03a29dba0d23",
+    "scripts/guard_auto_cpu.py": "4b94579014893b4f51d528c533cf4e6fce4d3dd224d36150b68088ceb93976b4",
+    "scripts/guard_auto_boundary.py": "f833ba76a0471e5dcba7aa4685c48be524c25476d160f5b6a916ba3004c4e7f8",
+    "scripts/guard_auto_install.py": "64b74b0e914ec66d3b0730f2419805fae2e967230e64bd03037ebb7c65a7a5bf",
+    "scripts/run_guard_automation.py": "8b2893a518d01b6c963f3d986daf17b0f5d7d4b793c8d78c2962e916f7c4989f",
+    "scripts/guard_auto_gpu.py": "d38aef63ffe63c14511c1402e3cb34c8cb54a3a2f20a9aa27b2a3dfa2e349fd6",
+    "scripts/guard_auto_generate.py": "8e267463fea97cd25df55972f90071a198c69682c5530df33e2504a5fc0a694c",
+    "app/conditional_guard.py": "73499070a787a0996260e454c6e27b532251cf002ddde3abc4380d8b20c82ad4",
+    "app/guard_joint_head.py": "225dcbd130a277e5f017d06a4f32eac5a2bc8589e01b04584a023caf89e4c950"
+  },
+  "design": {
+    "path": "runs/guard_automation_2026-11-27/design.json",
+    "sha256": "01528539f5c9c9165df054333674af605b0407f44c00121e39a49bd3394e7f66"
+  },
+  "dependencies": "CPU1\u20138 in order; GPU9 then10 only when tuning diagnostics qualify; GPU11 uses tuning-only matched comparisons",
+  "final_queries_executed": 0,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "automatic_promotion": false
+}

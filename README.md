@@ -2,6 +2,31 @@
 
 CSE310 team project by **Jungu Kang, Yejun, Bilol and Sunghyun**. GuardTel studies per-query **Answer / Summary / Abstain** decisions when serving cannot read the original network flow records.
 
+## Conditional Gate diagnostics and checked demo — November 28, 2026
+
+The sequential CPU/GPU followups and four additional diagnostics are complete. These are **exploratory development/calibration/validation results**, with no new final-test execution or automatic model promotion. The [CPU/GPU evidence](docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json) and [four diagnostic reports](docs/results/guard_followup_2026-11-28/report.json) preserve positive and negative findings.
+
+The new workload contains 3,400 questions in 1,700 predicate groups. Conditional tuning, calibration and validation each have 256 fine-summary abstention cases per aggregate. None of the 18 current model/score/aggregate groups passed the frozen cutoff screen. Hindsight selection shows that acceptable model candidates exist in the abstention region, but that label-aware ceiling is not an online Gate or a safety guarantee.
+
+With the same absolute floors, the fine synopsis was actually rerun under 10%, 25% and 50% relative error requirements. On the 1,024-question mixed validation workload it answered 906, 952 and 978 questions respectively, with zero serious errors under each corresponding requirement. This changes the summary's answer/abstain decisions; it is separate from rescoring fixed 50%-policy answers. [Full policy results](docs/results/guard_followup_2026-11-28/stage2/report.json) include the targeted conditional workload and other synopses.
+
+Matched byte-loss and joint-output GPU pilots, followed by the joint method's seeds 43/44 repetitions, trained eight output heads for 30 epochs each with the original backbone frozen. The joint method's mean mixed-validation normalized SUM error was 0.253282 versus 0.097849 for the existing byte-backoff baseline, so it was not adopted. Its comparison against the new independent-output control was inconsistent across seeds. [Tail/context diagnostics](docs/results/guard_followup_2026-11-28/stage3/report.json) locate concentrated byte mass in the problematic seed; this is attribution evidence, not causal identification or a validated clipping repair.
+
+A versioned demo runner fixes stale answers after invalid queries and marks worker failures unavailable. Using the existing NumPy/pandas environment:
+
+```bash
+python -B scripts/serve_checked_demo.py --port 8881
+```
+
+Open `http://127.0.0.1:8881/?lang=ko` or use `?lang=en`. Stop this foreground runner with Ctrl+C. It keeps the existing published hybrid service and its historical results view; it does not integrate the newer fine-summary service into that UI or replace the 8880 launcher. Actual Chromium checks covered English/Korean, all three decisions, invalid inputs, worker loss, server restart and mobile/desktop layout, with 23 baseline checks and five error-recovery regression checks. [Browser evidence](docs/results/guard_followup_2026-11-28/stage4/report.json), [fix evidence](docs/results/guard_followup_2026-11-28/stage4/error_fix/report.json), and [screenshots](docs/results/guard_followup_2026-11-28/stage4/) are included.
+
+All 194 tests completed: 186 passed and eight skipped in the restricted environment. Independent checks covered the saved GPU metrics and the additional ranking/tolerance/tail diagnostics. The publication includes aggregate reports and public query definitions; raw archives, generated banks, neural checkpoints, browser installations and local environments remain outside Git. Full experiment reruns require the hash-identified local inputs. Verify the shared evidence snapshots using Python's standard library:
+
+```bash
+python -B scripts/publish_guard_evidence.py --verify
+python -B scripts/v6_claims_check.py --claims docs/reports/claims_guard_followup_2026-11-28.json
+```
+
 ## Interval refinement and fresh validation — November 27, 2026
 
 Four CPU studies are complete: interval projection/veto, COUNT/SUM-specific risk screening, storage-matched adaptive summaries, and a new one-shot final test. [Bilingual results and figures](docs/results/guard_refinement_2026-11-27/overview.html) and [full numerical evidence](docs/results/guard_refinement_2026-11-27/evidence.json) include unsuccessful candidates.

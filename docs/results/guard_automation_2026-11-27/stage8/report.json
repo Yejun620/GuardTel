@@ -1,0 +1,78 @@
+{
+  "state": "completed",
+  "fresh_environment": {
+    "prefix": "/home/yjlee/CSE310/runs/guard_automation_2026-11-27/stage8/fresh_env",
+    "base": "/home/yjlee/miniforge3/envs/cse310",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3"
+  },
+  "system_site_packages": false,
+  "portable_summary_replay": {
+    "passed": true,
+    "public_cases": 6
+  },
+  "portable_summary_latency_ms": {
+    "median": 0.12354692444205284,
+    "p95": 0.219597015529871,
+    "requests": 30
+  },
+  "portable_summary_rss_kib": 38628,
+  "http_checks": [
+    {
+      "path": "/?lang=ko",
+      "status": 200,
+      "bytes": 10089
+    },
+    {
+      "path": "/?lang=en",
+      "status": 200,
+      "bytes": 10089
+    },
+    {
+      "path": "/demo.js",
+      "status": 200,
+      "bytes": 14162
+    },
+    {
+      "path": "/demo.css",
+      "status": 200,
+      "bytes": 6583
+    },
+    {
+      "path": "/api/status",
+      "status": 200,
+      "bytes": 367
+    },
+    {
+      "path": "/api/questions",
+      "status": 200,
+      "bytes": 1100
+    },
+    {
+      "path": "/api/evidence",
+      "status": 200,
+      "bytes": 4022
+    },
+    {
+      "path": "/api/query",
+      "text": "count where PROTOCOL = 6",
+      "status": 200,
+      "decision": "ANSWER"
+    },
+    {
+      "path": "/api/query",
+      "text": "sum IN_BYTES where L4_DST_PORT = 443",
+      "status": 200,
+      "decision": "ANSWER"
+    }
+  ],
+  "malformed_requests_rejected": true,
+  "cross_origin_rejected": true,
+  "scope": "Fresh dependency install and actual HTTP/JSON/static resource tests. Summary export and published hybrid demo tested separately.",
+  "rendered_browser_test": false,
+  "existing_demo_process_replaced": false,
+  "final_queries_executed": 0,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "automatic_promotion": false
+}

@@ -1,0 +1,56 @@
+{
+  "state": "completed",
+  "suites": {
+    "tuning": {
+      "path": "configs/integration/guard_automation_2026-11-27/tuning.json",
+      "sha256": "4e3e59239822fdc9db66322f64fc3d5e444bcbeff4c0bdf42fd0290ec96f7a2e",
+      "queries": 810,
+      "groups": 405
+    },
+    "calibration": {
+      "path": "configs/integration/guard_automation_2026-11-27/calibration.json",
+      "sha256": "82c19c5b64b8faf81504fdcafe794de96714aa04568b640c10d6b27dcab1d180",
+      "queries": 778,
+      "groups": 389
+    },
+    "conditional_validation": {
+      "path": "configs/integration/guard_automation_2026-11-27/conditional_validation.json",
+      "sha256": "63a8da97da26a83e541435477104c528aa190b03f480d6403535d0a15ac55584",
+      "queries": 788,
+      "groups": 394
+    },
+    "mixed_validation": {
+      "path": "configs/integration/guard_automation_2026-11-27/mixed_validation.json",
+      "sha256": "cf665541235d5d012d71d23aebfc8730a0e31f82707b409c33c9eea5c1b8421a",
+      "queries": 1024,
+      "groups": 512
+    }
+  },
+  "eligible": {
+    "tuning": {
+      "count": 256,
+      "sum": 256
+    },
+    "calibration": {
+      "count": 256,
+      "sum": 256
+    },
+    "conditional_validation": {
+      "count": 256,
+      "sum": 256
+    }
+  },
+  "coarse_clusters": 8734,
+  "selected_groups": 1700,
+  "attempts": 63089,
+  "selection_used_oracle": false,
+  "synopsis_metadata_sha256": "efbdcea0b6d033813364698496b739b046aeac75f2a9232e64475b3c1a1cd96b",
+  "limitations": [
+    "Coarse-cluster separation reduces near-duplicate leakage; it does not establish deployment independence.",
+    "Conditional calibration targets the fine synopsis abstention region, not the full workload."
+  ],
+  "final_queries_executed": 0,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "automatic_promotion": false
+}

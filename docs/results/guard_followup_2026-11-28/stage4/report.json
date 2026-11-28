@@ -1,0 +1,153 @@
+{
+  "state": "completed",
+  "browser": "Chromium",
+  "browser_version": "159.0.8154.6",
+  "headless": true,
+  "rendered_browser_test": true,
+  "checks": [
+    {
+      "name": "startup_en",
+      "passed": true,
+      "service_ready": true,
+      "port": 34991
+    },
+    {
+      "name": "en_query_0",
+      "passed": true,
+      "decision": "ANSWER",
+      "displayed": "\u2248 95,204.8",
+      "scored": false
+    },
+    {
+      "name": "en_query_1",
+      "passed": true,
+      "decision": "SUMMARY",
+      "displayed": "\u2248 23,270.4",
+      "scored": false
+    },
+    {
+      "name": "en_query_2",
+      "passed": true,
+      "decision": "ABSTAIN",
+      "displayed": "Answer withheld",
+      "scored": false
+    },
+    {
+      "name": "en_query_3",
+      "passed": true,
+      "decision": "SUMMARY",
+      "displayed": "\u2248 15,375.6",
+      "scored": false
+    },
+    {
+      "name": "results_tab_en",
+      "passed": true
+    },
+    {
+      "name": "startup_ko",
+      "passed": true,
+      "service_ready": true,
+      "port": 34991
+    },
+    {
+      "name": "ko_query_0",
+      "passed": true,
+      "decision": "ANSWER",
+      "displayed": "\u2248 95,204.8",
+      "scored": false
+    },
+    {
+      "name": "ko_query_1",
+      "passed": true,
+      "decision": "SUMMARY",
+      "displayed": "\u2248 23,270.4",
+      "scored": false
+    },
+    {
+      "name": "ko_query_2",
+      "passed": true,
+      "decision": "ABSTAIN",
+      "displayed": "\uc751\ub2f5\uc744 \ubcf4\ub958\ud588\uc2b5\ub2c8\ub2e4",
+      "scored": false
+    },
+    {
+      "name": "ko_query_3",
+      "passed": true,
+      "decision": "SUMMARY",
+      "displayed": "\u2248 15,375.6",
+      "scored": false
+    },
+    {
+      "name": "results_tab_ko",
+      "passed": true
+    },
+    {
+      "name": "language_toggle",
+      "passed": true
+    },
+    {
+      "name": "invalid_query_13",
+      "passed": true,
+      "status": 400,
+      "text": "drop table flows"
+    },
+    {
+      "name": "invalid_query_14",
+      "passed": true,
+      "status": 400,
+      "text": "mean FLOW_DURATION_MILLISECONDS where PROTOCOL = 6"
+    },
+    {
+      "name": "invalid_query_15",
+      "passed": true,
+      "status": 400,
+      "text": "count where PROTOCOL = 6 and L4_DST_PORT = 443 and IN_BYTES > 1 and OUT_BYTES > 1"
+    },
+    {
+      "name": "recovers_after_invalid_input",
+      "passed": true
+    },
+    {
+      "name": "worker_loss_shows_error",
+      "passed": true,
+      "status": 503
+    },
+    {
+      "name": "reload_disables_unavailable_service",
+      "passed": true
+    },
+    {
+      "name": "server_restart_recovers",
+      "passed": true
+    },
+    {
+      "name": "layout_mobile",
+      "passed": true,
+      "horizontal_overflow": false
+    },
+    {
+      "name": "layout_desktop",
+      "passed": true,
+      "horizontal_overflow": false
+    },
+    {
+      "name": "no_javascript_page_errors",
+      "passed": true
+    }
+  ],
+  "observations": [
+    {
+      "code": "previous_answer_visible_after_invalid_query",
+      "severity": "usability",
+      "detail": "The error is visible but the previous successful answer remains. No new answer is substituted."
+    }
+  ],
+  "javascript_page_errors": [],
+  "isolated_owned_port": 34991,
+  "existing_user_demo_replaced": false,
+  "profile": "Published hybrid demo; research summary export was tested separately in prior CPU8",
+  "final_queries_executed": 0,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "automatic_promotion": false
+}
