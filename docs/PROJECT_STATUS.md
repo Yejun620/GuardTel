@@ -1,6 +1,10 @@
 # GuardTel 현재 상태
 
-최종 업데이트: **2026-11-27**.
+최종 업데이트: **2026-11-30**.
+
+Bilol 브랜치의 선택 통합을 실제 백엔드에 구현했다. 전체 브랜치 merge나 PrvTel 가중치 변경은 아니다. `app/bilol_vendor/UPSTREAM.json`에 원본 커밋·파일 해시를 기록했고, calibration 브랜치의 변동 특징/Gate·saved-zero consensus·coarse 요약 veto/fallback과 query-workload 브랜치의 구조적 지원 범위 검사를 연결했다. `python -B scripts/bilol_backend.py --policy bilol_fine --text 'count where PROTOCOL = 6'`으로 원본·정답 접근을 차단한 응답을 확인할 수 있다. JSON-lines API는 기존 `guardtel-response-v1`을 사용하며 실행 시 정책을 명시한다. 기존 데모와 기본 정책은 유지했다.
+
+CPU 비교는 이전에 살펴본 tuning 810개·mixed-validation 1,024개를 native/backoff × 3 seeds에서 같은 표본으로 수행했다. 모든 예측을 먼저 봉인한 뒤 별도 offline 단계에서 채점했으며 새 최종 실행과 GPU 학습은 0이다. Mixed-validation에서 fine은 978/1,024 응답·심각 오류 0건, fine+Bilol은 backoff seeds 42/43/44 순서로 1,007/1,001/1,001 응답·오류 8/12/5건이었다. 추가 응답의 신뢰성이 입증되지 않아 실험용 옵션으로 보존했다. 기존 상대 50%와 COUNT 10 / SUM 49,368.737의 절대 하한을 유지했다. 원래 20k·5×4,096 표본의 Gate를 100k·20×20,000에 연결했으므로 원본 보정의 신뢰성이 전이된다고 주장하지 않는다. 전체 203 tests = 195 pass + 8 skip이며, [수치 근거](results/bilol_integration_2026-11-30/report.json), [독립 검산](results/bilol_integration_2026-11-30/independent_verification.json), [실행 방법](../README.md)을 참고한다. 아래는 이전 결과 이력이다.
 
 최신4단계 보강 완료: 구간 projection/veto, COUNT·SUM별 위험 보정, 같은 저장 예산의 적응형 요약, 새 최종576개 평가를 모두 수행했다. 실행 폴더는 `runs/guard_refinement_2026-11-27/`, [영어·한국어 결과](results/guard_refinement_2026-11-27/overview.html), 근거는 같은 폴더 evidence.json이다. 새 개발576개·보정2,048개·최종576개를 같은 조건의COUNT/SUM 단위로 분리했고,1600개 predicate group은 정확한 중복과 한 조건 보완 중복을 제외했다. 두 모델 구성×3seeds의 모델/질의 실행은19,200회이며 GPU 학습은0이다. 구조화된 질의군과 하나의 아카이브를 사용하므로 배포 분포 독립성은 주장하지 않는다.
 

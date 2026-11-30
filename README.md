@@ -2,6 +2,34 @@
 
 CSE310 team project by **Jungu Kang, Yejun, Bilol and Sunghyun**. GuardTel studies per-query **Answer / Summary / Abstain** decisions when serving cannot read the original network flow records.
 
+## Selected Bilol backend integration — November 30, 2026
+
+An opt-in backend now runs selected Bilol source code against our current retained PrvTel banks. This is a selective integration, not a merge of both branches or a change to neural weights. [Pinned source provenance](app/bilol_vendor/UPSTREAM.json) records the exact commits and hashes. The calibration branch contributes sampling-variation features, its fixed `.02` relative-standard-error Gate, saved-zero support consensus, and coarse retained evidence with veto/fallback. The query-workload branch contributes its structural coverage checker; its categorical CIDDS workloads, clipped targets, Private-PGM experiments and privacy claims are not transferred.
+
+```bash
+conda activate cse310
+python -B scripts/bilol_backend.py --policy bilol_fine --text 'count where PROTOCOL = 6'
+```
+
+Without `--text`, this accepts JSON lines containing exactly `{"text":"count where PROTOCOL = 6"}` or `{"query":{...}}`. The website/demo team receives `guardtel-response-v1` records with source, decision, uncertainty, versions and `scored:false`. Policy is chosen at startup: `legacy`, `fine`, `bilol_variance`, `bilol_consensus`, `bilol_coarse` or `bilol_fine`. The last policy uses the fine synopsis first, then the original consensus rule plus an interval veto. Model answers carry no summary correctness certificate. The inherited auxiliary slots `43/44` map to actual other-seed tables in `versions.actual_peer_roles`. Serving uses the published retained bundles and Python/NumPy, with no raw records, neural weights or GPU. Its application audit hooks are not an OS sandbox. The existing website/demo is unchanged.
+
+The [matched exploratory CPU comparison](docs/results/bilol_integration_2026-11-30/report.json) evaluated native/backoff banks × three seeds on the same previously examined 810 tuning and 1,024 mixed-validation queries. Decisions were sealed before offline labels were opened. Under the unchanged relative 50% error limit and COUNT 10 / SUM 49,368.737 absolute floors, mixed-validation backoff results were:
+
+| Policy | Seed42 answered / serious errors | Seed43 | Seed44 |
+|---|---:|---:|---:|
+| Fine synopsis | 978 / 0 | 978 / 0 | 978 / 0 |
+| Fine + transferred Bilol Gate | 1,007 / 8 | 1,001 / 12 | 1,001 / 5 |
+
+The transferred Gate adds answers and errors; **it is not promoted to the default policy**. Its original 20k calibration and five 4,096-row batches do not establish reliability for our 100k archive and twenty 20,000-row pools. Zero serious errors refers to the stated tolerance, not exact answers. These are exploratory results on one shared archive, not a new final test or six independent datasets. No new final was scored and no GPU training ran.
+
+[Independent verification](docs/results/bilol_integration_2026-11-30/independent_verification.json) checked 66,024 decisions, 22,008 bounds and 193 protected files. Source parity against both upstream commits and retained-only CLI checks are in `tests/test_bilol_integration.py`. All 203 tests completed: 195 passed and eight skipped. Verify the scoped numerical claims with:
+
+```bash
+python -B scripts/v6_claims_check.py --claims docs/reports/claims_bilol_integration_2026-11-30.json
+```
+
+Full prediction files stay in local `runs/bilol_integration_2026-11-30/`; aggregate evidence is published above. Rerunning requires the manifest-identified local banks and exploratory labels; `scripts/run_bilol_comparison.py` preserves existing attempts. Only the offline `scripts/build_bilol_bundle.py` reads the archive to prepare coarse evidence. The published coarse binary is 139,410 bytes and non-private.
+
 ## Conditional Gate diagnostics and checked demo — November 28, 2026
 
 The sequential CPU/GPU followups and four additional diagnostics are complete. These are **exploratory development/calibration/validation results**, with no new final-test execution or automatic model promotion. The [CPU/GPU evidence](docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json) and [four diagnostic reports](docs/results/guard_followup_2026-11-28/report.json) preserve positive and negative findings.
