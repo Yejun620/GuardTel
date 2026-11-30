@@ -1,0 +1,102 @@
+{
+  "_comment": "Gemini free-tier limits are copied by hand from AI Studio (2026-11-30, project for GuardTel); the API does not expose them. Order = try order. Models missing from ListModels are skipped at start-up.",
+  "gemini": {
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta",
+    "key_env": "GEMINI_API_KEY",
+    "key_file": "~/.config/guardtel/gemini.key",
+    "timeout_s": 12,
+    "max_output_tokens": 1024,
+    "models": [
+      {
+        "id": "gemini-3.5-flash-lite",
+        "label": "Gemini 3.5 Flash Lite",
+        "rpm": 15,
+        "rpd": 500,
+        "thinking": "level"
+      },
+      {
+        "id": "gemini-3.1-flash-lite",
+        "label": "Gemini 3.1 Flash Lite",
+        "rpm": 15,
+        "rpd": 500,
+        "thinking": "level"
+      },
+      {
+        "id": "gemini-3.8-flash",
+        "label": "Gemini 3.8 Flash",
+        "rpm": 5,
+        "rpd": 20,
+        "thinking": "level"
+      },
+      {
+        "id": "gemini-3.6-flash",
+        "label": "Gemini 3.6 Flash",
+        "rpm": 5,
+        "rpd": 20,
+        "thinking": "level"
+      },
+      {
+        "id": "gemini-4-hydrogen",
+        "label": "Gemini 4 Hydrogen",
+        "rpm": 5,
+        "rpd": 20,
+        "thinking": "level"
+      },
+      {
+        "id": "gemini-3-flash-preview",
+        "label": "Gemini 3 Flash",
+        "rpm": 5,
+        "rpd": 20,
+        "thinking": "level"
+      },
+      {
+        "id": "gemini-2.5-flash",
+        "label": "Gemini 2.5 Flash",
+        "rpm": 5,
+        "rpd": 20,
+        "thinking": "budget"
+      },
+      {
+        "id": "gemini-2.5-flash-lite",
+        "label": "Gemini 2.5 Flash Lite",
+        "rpm": 10,
+        "rpd": 20,
+        "thinking": "budget"
+      }
+    ]
+  },
+  "datasets": [
+    {
+      "id": "nf-unsw-nb15-v2",
+      "name": "NF-UNSW-NB15-v2",
+      "ready": true,
+      "meta_ko": "NetFlow · 흐름 100,000개",
+      "meta_en": "NetFlow · 100,000 flows"
+    },
+    {
+      "id": "nf-ton-iot",
+      "name": "NF-ToN-IoT",
+      "ready": false,
+      "meta_ko": "IoT 네트워크 · 보관물 준비 전",
+      "meta_en": "IoT network · bundle not built yet"
+    }
+  ],
+  "engines": [
+    {
+      "id": "hybrid",
+      "name": "GuardTel · hybrid",
+      "ready": true,
+      "meta_ko": "Gate + 요약 · 최종 평가 완료",
+      "meta_en": "Gate + summary · final-evaluated"
+    },
+    {
+      "id": "summary",
+      "name": "GuardTel · summary",
+      "ready": false,
+      "meta_ko": "요약 통계만 사용",
+      "meta_en": "Summary statistics only"
+    }
+  ],
+  "zero_support_guard": true,
+  "_zero_support_guard": "Chat-demo rule, not part of the evaluated hybrid policy: if the Gate accepts a model estimate backed by zero matching generated rows, use a precise supported summary (SUMMARY) or withhold (ABSTAIN). The original decision is shown in the evidence."
+}
