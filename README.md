@@ -2,6 +2,30 @@
 
 CSE310 team project by **Jungu Kang, Yejun, Bilol and Sunghyun**. GuardTel studies per-query **Answer / Summary / Abstain** decisions when serving cannot read the original network flow records.
 
+## Final presentation draft and merged chat demo — December 1, 2026
+
+The editable [PowerPoint draft](docs/final_presentation_2026-11-30/GuardTel_Final_Team_Draft.pptx), [PDF](docs/final_presentation_2026-11-30/GuardTel_Final_Team_Draft.pdf), and [slide overview](docs/final_presentation_2026-11-30/GuardTel_Final_Overview.png) follow the team's agreed speaker order. English slides include English/Korean speaker notes, per-slide owners, timing, and source references. Text, charts, tables and diagrams are editable PowerPoint shapes. Edit the PPTX directly; the generator refuses to overwrite it unless explicitly requested.
+
+| Slides | Speaker | Content |
+|---|---|---|
+| 1–3 | Bilol | Brief introduction and retained representations |
+| 4–6 | Bilol | Experimental contract and overall results |
+| 7–10 | Yejun | Progress since midpoint, byte improvements, Gate limits and integration |
+| 11–12 | Sunghyun | Offline/online architecture and query execution |
+| 13 | Jungu | **Live Demo — 여기서부터 데모 시연** |
+| 14 | Bilol | **Conclusion** |
+
+The draft budgets **14 minutes including a four-minute demo**, leaving one minute within the 15-minute limit. The final slide is Conclusion. Frozen final results and exploratory development results are labeled separately. [Validation](docs/final_presentation_2026-11-30/deck_validation.json) checks all slide text in the actual LibreOffice PPTX-to-PDF export and verifies the slide order and bilingual notes. The 23 evidence references pass `python -B scripts/v6_claims_check.py --claims docs/final_presentation_2026-11-30/claims.json`.
+
+Jungu's chat branch (`a626cfa`) is merged as `54d5db8`; it includes the ported Sunghyun `nlq2` parser. Sunghyun's latest branch was also fetched into a separate review worktree. The paused `jungu/v2-eval` draft remains separate. Post-merge tests: 212 passed, eight skipped, zero failed. Actual HTTP and English/Korean browser smoke checks passed with no Gemini requests; the demo screenshot in the PPTX is a real capture. Optional Gemini routing still needs a separate live-provider check. To run the chat with deterministic fallbacks:
+
+```bash
+conda activate cse310
+python -B -m app.chat.server --port 8890 --no-llm
+```
+
+Open `http://127.0.0.1:8890/?lang=en` or `?lang=ko`; stop with Ctrl+C. The chat's configurable zero-support override is separate from the historically evaluated hybrid policy. Fine-summary and Bilol-transfer backends remain explicit experimental options, not an unannounced replacement of the chat engine.
+
 ## Selected Bilol backend integration — November 30, 2026
 
 An opt-in backend now runs selected Bilol source code against our current retained PrvTel banks. This is a selective integration, not a merge of both branches or a change to neural weights. [Pinned source provenance](app/bilol_vendor/UPSTREAM.json) records the exact commits and hashes. The calibration branch contributes sampling-variation features, its fixed `.02` relative-standard-error Gate, saved-zero support consensus, and coarse retained evidence with veto/fallback. The query-workload branch contributes its structural coverage checker; its categorical CIDDS workloads, clipped targets, Private-PGM experiments and privacy claims are not transferred.

@@ -1,6 +1,10 @@
 # GuardTel 현재 상태
 
-최종 업데이트: **2026-11-30**.
+최종 업데이트: **2026-12-01**.
+
+최종 발표 초안을 추가했다. [편집 가능한 PPTX](final_presentation_2026-11-30/GuardTel_Final_Team_Draft.pptx)는 영어 본문, 영어·한국어 발표자 노트, 담당자·시간·근거를 포함한다. 1–3 Bilol 소개, 4–6 Bilol 전체 결과, 7–10 Yejun 중간점검 후 진행, 11–12 Sunghyun 아키텍처, 13 Jungu 데모 전환, 14 Bilol Conclusion이다. 데모 4분을 포함한 계획 시간 14분으로 15분 상한에 1분 여유가 있다. 실제 LibreOffice로 PDF 변환해 14장 전체 텍스트와 배치를 검사했고 발표 수치23개를 근거와 대조했다. 새 평가·GPU 학습은 수행하지 않았다.
+
+Bilol 선택 통합은 `119730d`로 공유 브랜치에 푸시했다. 이후 Jungu의 최신 채팅 데모 `a626cfa`를 병합한 커밋은 `54d5db8`이다. 이 안에는 Sunghyun의 `44872fa` nlq2 파서가 포팅돼 있으며, 원래 브랜치도 별도 worktree로 확보했다. 보류 중인 v2-eval 초안은 별도 유지했다. 병합 후 220 tests = 212 pass + 8 skip, 외부 Gemini 요청 없는 실제 HTTP·영어/한국어 브라우저 검증을 통과했다. 기존 frozen hybrid와 채팅의 zero-support 추가 규칙은 다르므로 과거 성능 수치가 새 채팅 정책의 재평가 결과인 것처럼 설명하지 않는다. [실행 방법](../README.md)을 참고한다.
 
 Bilol 브랜치의 선택 통합을 실제 백엔드에 구현했다. 전체 브랜치 merge나 PrvTel 가중치 변경은 아니다. `app/bilol_vendor/UPSTREAM.json`에 원본 커밋·파일 해시를 기록했고, calibration 브랜치의 변동 특징/Gate·saved-zero consensus·coarse 요약 veto/fallback과 query-workload 브랜치의 구조적 지원 범위 검사를 연결했다. `python -B scripts/bilol_backend.py --policy bilol_fine --text 'count where PROTOCOL = 6'`으로 원본·정답 접근을 차단한 응답을 확인할 수 있다. JSON-lines API는 기존 `guardtel-response-v1`을 사용하며 실행 시 정책을 명시한다. 기존 데모와 기본 정책은 유지했다.
 
