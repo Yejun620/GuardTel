@@ -1,0 +1,92 @@
+{
+  "version": "2.0-draft",
+  "status": "DRAFT",
+  "document": "docs/reports/50_EVAL_CONTRACT_V2_DRAFT.md",
+  "basis": "프로젝트 내용/GuardTel_Integrated_Proposal_KO_EN_2026-11-12.pdf (discussion draft v1.0)",
+  "privacy_guarantee_claimed": false,
+  "archives": {
+    "a20k": {
+      "path": "data/processed/nf_unsw_nb15_v2/pilot_selected.csv",
+      "sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+      "rows": 20000
+    },
+    "a100k": {
+      "path": "data/processed/nf_unsw_nb15_v2/overnight_100k/selected.csv",
+      "sha256": null,
+      "rows": 100000,
+      "status": "TBD: scripts/prepare_overnight_100k.py output; not present locally on 2026-11-17"
+    }
+  },
+  "aggregates": [
+    {"function": "count", "column": null},
+    {"function": "sum", "column": "IN_BYTES"}
+  ],
+  "serious_error": {
+    "metric": "q_error",
+    "definition": "q = max((e+s)/(y+s), (y+s)/(e+s)); serious iff q > threshold",
+    "threshold": 2.0,
+    "smoothing": {"count": 1, "sum:IN_BYTES": 1024},
+    "sensitivity": {"threshold": [1.5, 4.0], "smoothing_scale": [0.1, 10.0]},
+    "negative_estimates": "rejected: source adapters must return non-negative estimates"
+  },
+  "support_bins": [[0, 0], [1, 9], [10, 99], [100, null]],
+  "coverage": {
+    "primary": null,
+    "primary_status": "TBD: choose with the team before the freeze (proposal gives no value)",
+    "report": [0.5, 0.7, 0.9],
+    "risk_targets": [0.1, 0.2],
+    "minimum_meaningful_coverage": 0.3
+  },
+  "policy_record": {
+    "decisions": ["ANSWER", "ABSTAIN"],
+    "support_status": ["exact", "approximate", "unsupported"],
+    "forbidden_fields": ["truth", "true_support", "error", "abs_error", "rel_error", "q_error", "serious", "label"]
+  },
+  "workload": {
+    "seed": 20261117,
+    "pairs": true,
+    "pairs_status": "TBD: proposal says 'COUNT/SUM pairs included'; draft pairs every predicate set",
+    "predicate_sets_per_complexity": {"1": 34, "2": 33, "3": 33},
+    "split_targets": {"development": 0.4, "calibration": 0.2, "final": 0.4},
+    "split_order": ["development", "calibration", "final"],
+    "operator_probabilities": {"numeric": {"ge": 0.5, "lt": 0.5}, "categorical": {"eq": 0.8, "ne": 0.2}},
+    "max_tries": 10000,
+    "numeric_columns": ["IN_BYTES", "OUT_BYTES", "IN_PKTS", "OUT_PKTS", "FLOW_DURATION_MILLISECONDS"],
+    "port_columns": ["L4_SRC_PORT", "L4_DST_PORT"],
+    "grids": {
+      "IN_BYTES": [64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 65536, 262144, 1048576],
+      "OUT_BYTES": [64, 128, 256, 512, 1024, 4096, 16384, 65536, 262144, 1048576],
+      "IN_PKTS": [2, 4, 8, 16, 32, 64, 128, 256],
+      "OUT_PKTS": [1, 2, 4, 8, 16, 32, 64, 256],
+      "FLOW_DURATION_MILLISECONDS": [1, 5, 10, 50, 100, 500, 1000, 5000, 10000, 60000, 600000],
+      "L4_DST_PORT": [0, 21, 22, 23, 25, 53, 80, 110, 111, 123, 135, 137, 139, 143, 161, 179, 389, 443, 445,
+                      993, 995, 1433, 1900, 3306, 3389, 5060, 5353, 8080, 8443],
+      "L4_SRC_PORT": [0, 20, 53, 67, 80, 123, 137, 443, 1900, 5353, 8080],
+      "PROTOCOL": [1, 6, 17]
+    },
+    "families": {
+      "IN_BYTES": [["low", 1024], ["mid", 65536], ["high", null]],
+      "OUT_BYTES": [["low", 1024], ["mid", 65536], ["high", null]],
+      "IN_PKTS": [["low", 8], ["mid", 64], ["high", null]],
+      "OUT_PKTS": [["low", 8], ["mid", 64], ["high", null]],
+      "FLOW_DURATION_MILLISECONDS": [["low", 100], ["mid", 10000], ["high", null]],
+      "L4_SRC_PORT": [["well_known", 1024], ["registered", null]],
+      "L4_DST_PORT": [["well_known", 1024], ["registered", null]],
+      "PROTOCOL": [["all", null]]
+    },
+    "families_rule": "a value v belongs to the first family whose upper bound is null or > v",
+    "group_rule": "group = complexity + sorted (column, family) pairs; a group lies in exactly one split",
+    "inspected_suites": [
+      "configs/evaluation/query_split_v1/development.json",
+      "configs/evaluation/calibration_v1/queries.json"
+    ],
+    "inspected_pending": [
+      "TBD: teammates' 154-query pilot (location unknown)",
+      "TBD: the final identity the proposal says was exposed in early exploration"
+    ],
+    "carry_development": "configs/evaluation/query_split_v1/development.json",
+    "carry_rule": "carried COUNT queries with 1-3 predicates are added to development with their SUM(IN_BYTES) pair; their groups are forced into development",
+    "protected_suites": [],
+    "protected_status": "TBD: whether the sealed v1 final (96) joins the v2 final; if it does, add it here and regenerate"
+  }
+}

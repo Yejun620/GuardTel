@@ -20,7 +20,8 @@
 - 사용자와는 **한국어**로 소통해요. 계획 문서는 한국어로 처음부터 끝까지 써요.
 - 평가 규칙은 `10_EVAL_CONTRACT.md` v1.0과 `configs/evaluation/contract_v1.json`만 따라요.
 - 모든 발표 숫자는 파일 경로와 JSON 키로 추적할 수 있어야 해요(`docs/reports/claims.json`, V6).
-- 새 코드는 **고정되지 않은 위치**에 둬요: `app/`, `scripts/p4_*`, `scripts/p6_*`, `scripts/v*_*`, `tests/test_app*.py` 등.
+- 새 코드는 **고정되지 않은 위치**에 둬요: `app/`, `src/guardtel_v2/`, `scripts/p4_*`, `scripts/p6_*`, `scripts/v*_*`, `tests/test_app*.py`, `tests/test_v2_*.py` 등. (고정 목록은 `src/guardtel/*.py`만 glob해요.)
+- v2 워크로드의 정답(개발 포함)은 워크로드 manifest를 고정하기 전에 계산하지 않아요. 최종 분할 정답은 v2 정책 동결 뒤 한 번만 계산해요.
 - `.conda-inference`에 패키지를 추가할 때는 아래 순서를 지켜요.
   1. `pip freeze > $SCRATCH/constraints.txt`로 현재 버전을 고정해요.
   2. `pip install <pkg> --constraint $SCRATCH/constraints.txt`로 설치해요.
@@ -49,7 +50,8 @@
 | P3-F 동결 | **완료** 2026-11-09 (UTC 11-08 15:06), 기준 커밋 `2ab0964`, 47개 파일 고정 | `release_v1.json` 커밋 필요. 이제 `10_EVAL_CONTRACT.md` 포함 고정 파일은 오타 수정도 금지 |
 | P4 | 1차 완료(2026-11-09): `app/` 서비스·결정 로그·DSL·CLI·대시보드·평가 화면, `scripts/p4_demo_boundary.sh`, 데모 쿼리 고정(`app/demo_queries.json`), Streamlit 1.67.0을 기존 버전 고정으로 설치(dry-run 동일 확인) | 완료 |
 | P6-prep | **완료** (2026-11-09): `scripts/p6_make_report.py`(그림 4개 + 보고서 + summary.json, 보정 dry-run으로 검증), 실패 분류 고정 `40_FAILURE_TAXONOMY.md`, `scripts/v6_claims_check.py` + `docs/reports/claims.json`(17개 통과), `scripts/demo_check.sh`(V7, PASS), `scripts/p5_run_once.sh` | 다음: 11-22 P5까지 대기. 그사이 P7 준비(대체 자료 `docs/demo_fallback/`, 슬라이드 초안), 선택 G 트랙 |
-| P5 | 11-22 고정 | 6.4절 |
+| P5 | **보류** (2026-11-17): 본 결과가 통합 제안서 워크로드(v2)로 바뀌었어요. 새 final에 봉인된 96개가 들어가는지 팀 답을 받기 전에는 실행하지 않아요(들어가면 v2 동결 11-25 뒤로) | 6.4절 |
+| v2 평가 (통합 제안서) | 시작 2026-11-17, 브랜치 `jungu/v2-eval`. 계약 초안 `50_EVAL_CONTRACT_V2_DRAFT.md` + `configs/evaluation/v2/contract_v2_draft.json`, `src/guardtel_v2/`(contract, metrics, workload, leak_audit, schema, evaluate), `scripts/v2_make_workload.py`, `tests/test_v2_eval.py`(21개). 워크로드는 dry-run만 했고 고정하지 않았어요. 정답 계산은 아직 금지예요 | 다음: 팀 답(50장 10절) → 워크로드 고정 → 개발·보정 정답 → 비용 측정기, 위험 기준선 어댑터, summary-first 고정 정책 |
 
 일정: V3 11-09–13, 동결 11-13–14(최종 기한 11-21), P4 ~12-01, P6-prep 11-15–21, P5 11-22, V5 11-22–23, P6 11-23–29, G 트랙 go/no-go 11-24, P7 11-30–12-06, V7 12-04·12-05, 데모 12-07.
 
