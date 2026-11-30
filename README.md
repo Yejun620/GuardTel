@@ -4,18 +4,20 @@ CSE310 team project by **Jungu Kang, Yejun, Bilol and Sunghyun**. GuardTel studi
 
 ## Final presentation draft and merged chat demo — December 1, 2026
 
-The editable [PowerPoint draft](docs/final_presentation_2026-11-30/GuardTel_Final_Team_Draft.pptx), [PDF](docs/final_presentation_2026-11-30/GuardTel_Final_Team_Draft.pdf), and [slide overview](docs/final_presentation_2026-11-30/GuardTel_Final_Overview.png) follow the team's agreed speaker order. English slides include English/Korean speaker notes, per-slide owners, timing, and source references. Text, charts, tables and diagrams are editable PowerPoint shapes. Edit the PPTX directly; the generator refuses to overwrite it unless explicitly requested.
+The revised editable [PowerPoint v2](docs/final_presentation_2026-12-01/GuardTel_Final_Presentation_v2.pptx), [PDF](docs/final_presentation_2026-12-01/GuardTel_Final_Presentation_v2.pdf), and [slide overview](docs/final_presentation_2026-12-01/GuardTel_Final_v2_Overview.png) follow the team's clarified speaker order. English slides include English/Korean speaker notes, per-slide owners, timing, and source references. Text, charts, tables and diagrams are editable PowerPoint shapes. Edit the PPTX directly; the generator refuses to overwrite it unless explicitly requested. The [original draft](docs/final_presentation_2026-11-30/GuardTel_Final_Team_Draft.pptx) is preserved.
 
 | Slides | Speaker | Content |
 |---|---|---|
-| 1–3 | Bilol | Brief introduction and retained representations |
-| 4–6 | Bilol | Experimental contract and overall results |
-| 7–10 | Yejun | Progress since midpoint, byte improvements, Gate limits and integration |
-| 11–12 | Sunghyun | Offline/online architecture and query execution |
+| 1–2 | Bilol | Brief topic and implementation introduction |
+| 3–5 | Bilol | Actual MODEL/SUMMARY/ABSTAIN examples, baseline coverage/error rates and separate fine-summary results |
+| 6–9 | Yejun | Progress since midpoint: scale, multiple seeds, byte/Gate improvements and the demo |
+| 10–12 | Sunghyun | User-to-response architecture, GuardTel routing and an end-to-end query example |
 | 13 | Jungu | **Live Demo — 여기서부터 데모 시연** |
 | 14 | Bilol | **Conclusion** |
 
-The draft budgets **14 minutes including a four-minute demo**, leaving one minute within the 15-minute limit. The final slide is Conclusion. Frozen final results and exploratory development results are labeled separately. [Validation](docs/final_presentation_2026-11-30/deck_validation.json) checks all slide text in the actual LibreOffice PPTX-to-PDF export and verifies the slide order and bilingual notes. The 23 evidence references pass `python -B scripts/v6_claims_check.py --claims docs/final_presentation_2026-11-30/claims.json`.
+The draft budgets **14 minutes including a four-minute demo**, leaving one minute within the 15-minute limit. The final slide is Conclusion. Actual unscored chat examples, the historical frozen hybrid final144 and the separate fine-summary final576 are labeled separately. [Validation](docs/final_presentation_2026-12-01/deck_validation.json) checks all slide text in the actual LibreOffice PPTX-to-PDF export and verifies the slide order and bilingual notes. The 25 evidence references pass `python -B scripts/v6_claims_check.py --claims docs/final_presentation_2026-12-01/claims.json`.
+
+The architecture follows the current implementation: user question → optional Gemini/rule parsing → validated structured query → saved PrvTel table execution → GuardTel evidence checks → templated text/cards → user. PrvTel generation occurs offline. The output formatter does not make a second Gemini request. Six illustrative public queries were checked without original truth or Gemini calls; they are not an accuracy benchmark.
 
 Jungu's chat branch (`a626cfa`) is merged as `54d5db8`; it includes the ported Sunghyun `nlq2` parser. Sunghyun's latest branch was also fetched into a separate review worktree. The paused `jungu/v2-eval` draft remains separate. Post-merge tests: 212 passed, eight skipped, zero failed. Actual HTTP and English/Korean browser smoke checks passed with no Gemini requests; the demo screenshot in the PPTX is a real capture. Optional Gemini routing still needs a separate live-provider check. To run the chat with deterministic fallbacks:
 

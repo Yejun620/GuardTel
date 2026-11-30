@@ -2,6 +2,8 @@
 
 최종 업데이트: **2026-12-01**.
 
+발표 구성 재확인에 따라 [PPTX v2](final_presentation_2026-12-01/GuardTel_Final_Presentation_v2.pptx)와 [PDF](final_presentation_2026-12-01/GuardTel_Final_Presentation_v2.pdf)를 추가했다. 영어 본문·EN/KO 노트의14장이며 1–2 Bilol 소개,3–5 Bilol 통계,6–9 Yejun 진행,10–12 Sunghyun 전체 아키텍처,13 Jungu 데모,14 Bilol 결론이다. 설명10분+데모4분+전환여유1분으로15분상한에 맞췄다. 통계는 실제MODEL/SUMMARY/ABSTAIN 예시, 과거동결144개 응답률·오류율, 별도fine요약576개 결과를 구분한다. Gemini는 선택적질문해석이고 최종문장은템플릿으로생성한다. PrvTel은offline생성,live는저장표조회라는실제구조를그림과예시로표시했다.25개근거수치·실제PPTX 렌더링·EN/KO노트를확인했고 v1은보존했다. 아래첫초안설명은이전이력이다.
+
 최종 발표 초안을 추가했다. [편집 가능한 PPTX](final_presentation_2026-11-30/GuardTel_Final_Team_Draft.pptx)는 영어 본문, 영어·한국어 발표자 노트, 담당자·시간·근거를 포함한다. 1–3 Bilol 소개, 4–6 Bilol 전체 결과, 7–10 Yejun 중간점검 후 진행, 11–12 Sunghyun 아키텍처, 13 Jungu 데모 전환, 14 Bilol Conclusion이다. 데모 4분을 포함한 계획 시간 14분으로 15분 상한에 1분 여유가 있다. 실제 LibreOffice로 PDF 변환해 14장 전체 텍스트와 배치를 검사했고 발표 수치23개를 근거와 대조했다. 새 평가·GPU 학습은 수행하지 않았다.
 
 Bilol 선택 통합은 `119730d`로 공유 브랜치에 푸시했다. 이후 Jungu의 최신 채팅 데모 `a626cfa`를 병합한 커밋은 `54d5db8`이다. 이 안에는 Sunghyun의 `44872fa` nlq2 파서가 포팅돼 있으며, 원래 브랜치도 별도 worktree로 확보했다. 보류 중인 v2-eval 초안은 별도 유지했다. 병합 후 220 tests = 212 pass + 8 skip, 외부 Gemini 요청 없는 실제 HTTP·영어/한국어 브라우저 검증을 통과했다. 기존 frozen hybrid와 채팅의 zero-support 추가 규칙은 다르므로 과거 성능 수치가 새 채팅 정책의 재평가 결과인 것처럼 설명하지 않는다. [실행 방법](../README.md)을 참고한다.
