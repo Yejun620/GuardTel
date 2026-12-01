@@ -49,7 +49,7 @@
     get(k, d) { try { const v = localStorage.getItem('gtchat.' + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
     set(k, v) { try { localStorage.setItem('gtchat.' + k, JSON.stringify(v)); } catch (e) { /* private mode */ } }
   };
-  const S = { variant: store.get('variant', 'flat') === 'glass' ? 'glass' : 'flat', lang: store.get('lang', 'ko'), theme: store.get('theme', 'system'), motion: store.get('motion', 'rich'), evOpen: store.get('evOpen', false) };
+  const S = { variant: store.get('variant', 'flat') === 'glass' ? 'glass' : 'flat', lang: store.get('lang', 'ko'), theme: store.get('theme', 'system'), motion: store.get('motion', 'rich'), evOpen: store.get('evOpen', false), engine: store.get('engine', 'hybrid') === 'witness' ? 'witness' : 'hybrid' };
   const sysDark = matchMedia('(prefers-color-scheme: dark)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const rich = () => S.motion === 'rich' && !reduced.matches;
@@ -88,7 +88,7 @@
       sbNote: '어떤 질문이든 같은 가짜 답이 나와요. 아래 채팅 3개에서 SUMMARY와 ABSTAIN 카드(두 종류)도 볼 수 있어요.', queryRan: '실행한 쿼리', llmUsed: n => `오늘 ${n}회 사용 · 무료 모델을 차례로 시도`, llmOff: '키가 없거나 한도를 다 써서 꺼져 있어요', off: '꺼짐', keyOn: '연결됨', keyOff: '없음 · 규칙 기반', viaGemini: m => `Gemini ${m}`, viaRules: '규칙 기반으로 답함', offline: '서버에 연결할 수 없어요', newHere: '새 대화', showRaw: '원시 추정값 보기', hideRaw: '원시 추정값 숨기기', design: '디자인', designDesc: '시안 비교용', flat: '플랫', glass: '글래스',
       addData: '입력 데이터 선택', inputData: '입력 데이터', inUse: '사용 중', soon: '준비 중',
       dsUNSWmeta: 'NetFlow · 흐름 100,000개', dsTONmeta: 'IoT 네트워크 · 보관물 준비 전', upload: '내 데이터 올리기', uploadMeta: 'pcap · CSV',
-      engine: 'GuardTel 엔진', engHybridMeta: 'Gate + 요약 · 최종 평가 완료', engSummaryMeta: '요약 통계만 사용',
+      engine: 'GuardTel 엔진', engHybridMeta: 'Gate + 요약 · 최종 평가 완료', engSummaryMeta: '요약 통계만 사용', engWitnessMeta: '모델 4개 비교 · 원본 데이터 없이', engSwitched: n => `엔진: ${n}`,
       llm: '질문 이해', llmAuto: 'Gemini · 자동 선택', llmAutoMeta: '무료 모델을 차례로 시도', llmRules: '규칙 기반 (nlq2 + 한국어 규칙)', llmRulesMeta: 'Gemini를 못 쓸 때 자동으로 사용',
       chooseModel: '엔진 선택', send: '보내기', stop: '중단',
       steps: ['질문 이해', '쿼리 실행', 'Gate 판정'],
@@ -115,7 +115,7 @@
       sbNote: 'Every question returns the same fake answer. The three chats below preview the SUMMARY card and both ABSTAIN cards.', queryRan: 'Query run', llmUsed: n => `${n} calls today · tries free models in order`, llmOff: 'Off: no key or quota used up', off: 'Off', keyOn: 'Connected', keyOff: 'None · rules only', viaGemini: m => `Gemini ${m}`, viaRules: 'Answered with rules', offline: 'Cannot reach the server', newHere: 'New chat', showRaw: 'Show raw estimate', hideRaw: 'Hide raw estimate', design: 'Design', designDesc: 'For comparing mockups', flat: 'Flat', glass: 'Glass',
       addData: 'Choose input data', inputData: 'Input data', inUse: 'In use', soon: 'Coming soon',
       dsUNSWmeta: 'NetFlow · 100,000 flows', dsTONmeta: 'IoT network · bundle not built yet', upload: 'Upload my data', uploadMeta: 'pcap · CSV',
-      engine: 'GuardTel engine', engHybridMeta: 'Gate + summary · final-evaluated', engSummaryMeta: 'Summary statistics only',
+      engine: 'GuardTel engine', engHybridMeta: 'Gate + summary · final-evaluated', engSummaryMeta: 'Summary statistics only', engWitnessMeta: 'Four models compared · no original data', engSwitched: n => `Engine: ${n}`,
       llm: 'Question parsing', llmAuto: 'Gemini · automatic', llmAutoMeta: 'Tries free models in order', llmRules: 'Rule-based (nlq2)', llmRulesMeta: 'Used when Gemini is unavailable',
       chooseModel: 'Choose engine', send: 'Send', stop: 'Stop',
       steps: ['Understand', 'Run query', 'Gate decision'],
@@ -180,7 +180,7 @@
                 </div>
                 <div class="row-spacer"></div>
                 <div class="pop-wrap">
-                  <button type="button" class="model-btn" id="modelBtn" aria-haspopup="menu" aria-expanded="false" data-ta="chooseModel">${icon('cpu', 'sm')}<span>hybrid</span>${icon('chevDown', 'xs chev')}</button>
+                  <button type="button" class="model-btn" id="modelBtn" aria-haspopup="menu" aria-expanded="false" data-ta="chooseModel">${icon('cpu', 'sm')}<span id="engineName">hybrid</span>${icon('chevDown', 'xs chev')}</button>
                   <div class="popover right" id="modelMenu" role="menu"></div>
                 </div>
                 <button type="submit" class="send-btn" id="sendBtn" disabled></button>
@@ -218,9 +218,11 @@
     const llm = state.status && state.status.llm;
     const llmOn = !!(llm && llm.enabled);
     const used = llm && llm.models ? llm.models.reduce((a, m) => a + (m.used_today || 0), 0) : 0;
+    const en = document.getElementById('engineName'); if (en) en.textContent = S.engine;
     el.modelMenu.innerHTML = `
       <div class="pop-label">${t('engine')}</div>
-      ${popItem('cpu', 'GuardTel · hybrid', t('engHybridMeta'), icon('check', 'check'), 'current')}
+      ${popItem('cpu', 'GuardTel · hybrid', t('engHybridMeta'), S.engine === 'hybrid' ? icon('check', 'check') : '', 'engine:hybrid')}
+      ${popItem('layers', 'GuardTel · witness', t('engWitnessMeta'), S.engine === 'witness' ? icon('check', 'check') : '', 'engine:witness')}
       ${popItem('layers', 'GuardTel · summary', t('engSummaryMeta'), `<span class="tag-soon">${t('soon')}</span>`, 'soon')}
       <div class="pop-sep"></div>
       <div class="pop-label">${t('llm')}</div>
@@ -360,7 +362,7 @@
     let resp;
     try {
       const r = await fetch('/api/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: run.ctrl.signal,
-        body: JSON.stringify({ text, lang: S.lang, context: chat.context || {} }) });
+        body: JSON.stringify({ text, lang: S.lang, context: Object.assign({}, chat.context || {}, { engine: S.engine }) }) });
       resp = await r.json();
     } catch (e) {
       timers.forEach(clearTimeout);
@@ -372,6 +374,7 @@
     for (let i = reached; i < 3; i++) { if (!stepEls[i].classList.contains('active')) step(i); await sleep(rich() ? 160 : 0, run); done(i); }
     if (run.aborted) return stopped(msg, chat, text);
     const ctx = resp.context || {};
+    if (ctx.engine === 'hybrid' || ctx.engine === 'witness') { S.engine = ctx.engine; store.set('engine', S.engine); renderChrome(); }
     if (ctx.reset) chat.context = {};
     else chat.context = Object.assign({}, chat.context, ctx);
     if (resp.cards && resp.cards[0]) chat.kind = resp.cards[resp.cards.length - 1].decision;
@@ -618,6 +621,10 @@
   [el.plusMenu, el.modelMenu].forEach(m => m.addEventListener('click', e => {
     const it = e.target.closest('.pop-item'); if (!it) return;
     closePops();
+    if (it.dataset.action.startsWith('engine:')) {
+      S.engine = it.dataset.action.slice(7); store.set('engine', S.engine); renderChrome();
+      toast(t('engSwitched')('GuardTel · ' + S.engine), 'check'); return;
+    }
     toast(it.dataset.action === 'soon' ? t('soonToast') : t('currentToast'), it.dataset.action === 'soon' ? 'sparkle' : 'check');
   }));
   document.addEventListener('click', e => { if (!e.target.closest('.pop-wrap')) closePops(); });

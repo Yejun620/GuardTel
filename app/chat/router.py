@@ -32,6 +32,7 @@ class Router:
         self.cache_path = Path(cache_path) if cache_path else None
         self.cache = self._load_cache()
         self.lock = threading.Lock()
+        self.local = threading.local()          # per-request engine choice (hybrid | witness)
 
     # ------------------------------------------------------------ cache
     def _load_cache(self):
@@ -59,6 +60,8 @@ class Router:
         started = time.perf_counter()
         context = context or {}
         previous = context.get('last_query')
+        engines = {e['id'] for e in self.config.get('engines', []) if e.get('ready')}
+        self.local.engine = context.get('engine') if context.get('engine') in engines else 'hybrid'
         text = (text or '').strip()[:1000]
         natural = not text.startswith('/') and not DSL_START.match(text)
         lang = context.get('lang_lock') or (detect_lang(text, ui_lang) if natural else ui_lang)
@@ -128,7 +131,16 @@ class Router:
             return self.reply(arg, R.pick(R.TEXT['lang_' + arg], arg), context={'lang_lock': arg})
         if cmd == 'reset':
             return self.reply(lang, R.pick(R.TEXT['reset'], lang), context={'reset': True})
-        if cmd in ('mode', 'compare'):
+        if cmd == 'mode':
+            ready = {e['id']: e for e in self.config.get('engines', []) if e.get('ready')}
+            if arg in ready:
+                e = ready[arg]
+                return self.reply(lang, (f"엔진을 **{e['name']}**(으)로 바꿨어요. {e['meta_ko']}" if lang == 'ko' else
+                                         f"Engine switched to **{e['name']}**. {e['meta_en']}"), context={'engine': arg})
+            names = ', '.join(f"`{k}`" for k in ready)
+            return self.reply(lang, (f'쓸 수 있는 엔진: {names}. 예: `/mode witness`' if lang == 'ko' else
+                                     f'Available engines: {names}. e.g. `/mode witness`'))
+        if cmd == 'compare':
             return self.reply(lang, R.pick(R.TEXT['soon'], lang))
         return self.reply(lang, R.pick(R.TEXT['help'], lang))
 
@@ -226,6 +238,16 @@ class Router:
 
     # ------------------------------------------------------------ execution
     def run(self, q, lang, subject):
+        if getattr(self.local, 'engine', 'hybrid') == 'witness' and not q['group_by']:
+            from app.chat import witness_card as W
+            res = self.worker.call({'op': 'witness', 'query': q})
+            if not res.get('ok'):
+                raise RuntimeError(res.get('error'))
+            text, card = W.card(q, res['result'], lang, subject)
+            card['record'] = {'engine': 'witness', 'decision': res['result'].get('decision'),
+                              'verdict': res['result']['verdict'], 'reason': res['result'].get('reason')}
+            dec = res['result'].get('decision', 'ABSTAIN')
+            return text, card, dec, (res['result']['value'] if res['result']['verdict'] == 'zero' else None)
         t, code = P.tier(q)
         if t == 'verified':
             res = self.worker.call({'op': 'ask', 'query': P.to_backend(q)})

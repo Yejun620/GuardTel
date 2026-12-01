@@ -1,0 +1,3437 @@
+{
+ "conventions": "see ir.py docstring",
+ "dev": [
+  {
+   "id": "d001",
+   "type": "basic",
+   "text": "How many flows are there?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d002",
+   "type": "basic",
+   "text": "How many TCP flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 6
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d003",
+   "type": "basic",
+   "text": "How many UDP flows were there?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d004",
+   "type": "basic",
+   "text": "How many ICMP flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 1
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d005",
+   "type": "basic",
+   "text": "How many DNS flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d006",
+   "type": "basic",
+   "text": "How many SSH connections?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 22
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d007",
+   "type": "basic",
+   "text": "Number of flows to port 443",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 443
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d008",
+   "type": "basic",
+   "text": "How many TCP flows to port 22?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 6
+     },
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 22
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d009",
+   "type": "basic",
+   "text": "How many flows from source port 53?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_SRC_PORT",
+      "op": "eq",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d010",
+   "type": "basic",
+   "text": "How many web flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "DST_CATEGORY",
+      "op": "eq",
+      "value": "Web"
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d011",
+   "type": "basic",
+   "text": "How many email flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "DST_CATEGORY",
+      "op": "eq",
+      "value": "Email"
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d012",
+   "type": "basic",
+   "text": "How many database connections?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "DST_CATEGORY",
+      "op": "eq",
+      "value": "Database"
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d013",
+   "type": "basic",
+   "text": "Count the UDP flows to DNS",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     },
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d014",
+   "type": "basic",
+   "text": "How many FTP flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "in",
+      "value": [
+       20,
+       21
+      ]
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d015",
+   "type": "basic",
+   "text": "How many flows with no reply?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "OUT_PKTS",
+      "op": "eq",
+      "value": 0
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d016",
+   "type": "basic",
+   "text": "How many single-packet flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "TOTAL_PKTS",
+      "op": "eq",
+      "value": 1
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d017",
+   "type": "basic",
+   "text": "How many TCP flows larger than 1 MB?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 6
+     },
+     {
+      "field": "TOTAL_BYTES",
+      "op": "gt",
+      "value": 1048576
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d018",
+   "type": "basic",
+   "text": "How many flows under 500 bytes?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "TOTAL_BYTES",
+      "op": "lt",
+      "value": 500
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d019",
+   "type": "basic",
+   "text": "How many flows with more than 100 packets?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "TOTAL_PKTS",
+      "op": "gt",
+      "value": 100
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d020",
+   "type": "basic",
+   "text": "How many flows longer than 5 seconds?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "FLOW_DURATION_MILLISECONDS",
+      "op": "gt",
+      "value": 5000
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d021",
+   "type": "basic",
+   "text": "How many UDP flows with no reply?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     },
+     {
+      "field": "OUT_PKTS",
+      "op": "eq",
+      "value": 0
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d022",
+   "type": "basic",
+   "text": "How many flows to port 22 or 23?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "in",
+      "value": [
+       22,
+       23
+      ]
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d023",
+   "type": "basic",
+   "text": "How many RDP flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 3389
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d024",
+   "type": "basic",
+   "text": "How many SMB flows smaller than 128 bytes?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 445
+     },
+     {
+      "field": "TOTAL_BYTES",
+      "op": "lt",
+      "value": 128
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d025",
+   "type": "bytes",
+   "text": "How much traffic went to SSH?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 22
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d026",
+   "type": "bytes",
+   "text": "How much UDP traffic?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d027",
+   "type": "bytes",
+   "text": "Total bytes to web servers",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "DST_CATEGORY",
+      "op": "eq",
+      "value": "Web"
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d028",
+   "type": "bytes",
+   "text": "How many incoming bytes went to SMTP?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "IN_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 25
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d029",
+   "type": "bytes",
+   "text": "How much outgoing traffic did DNS flows send?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "OUT_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d030",
+   "type": "bytes",
+   "text": "Total data volume",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d031",
+   "type": "bytes",
+   "text": "How much traffic was there in total?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d032",
+   "type": "packets",
+   "text": "How many packets went to DNS?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_PKTS",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d033",
+   "type": "packets",
+   "text": "Total packets for TCP flows",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_PKTS",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 6
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d034",
+   "type": "packets",
+   "text": "How many incoming packets to port 80?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "IN_PKTS",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 80
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d035",
+   "type": "stats",
+   "text": "Average size of UDP flows",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "mean",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d036",
+   "type": "stats",
+   "text": "Average duration of TCP flows",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "mean",
+     "field": "FLOW_DURATION_MILLISECONDS",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 6
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d037",
+   "type": "stats",
+   "text": "What is the largest flow?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "max",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d038",
+   "type": "stats",
+   "text": "Maximum bytes of a DNS flow",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "max",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d039",
+   "type": "stats",
+   "text": "Smallest UDP flow",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "min",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d040",
+   "type": "stats",
+   "text": "Median size of TCP flows",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "median",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 6
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d041",
+   "type": "stats",
+   "text": "95th percentile of flow duration",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "percentile",
+     "field": "FLOW_DURATION_MILLISECONDS",
+     "p": 95,
+     "of": null
+    },
+    "filters": [],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d042",
+   "type": "stats",
+   "text": "What is the longest flow?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "max",
+     "field": "FLOW_DURATION_MILLISECONDS",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d043",
+   "type": "stats",
+   "text": "How big are DNS flows on average?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "mean",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d044",
+   "type": "stats",
+   "text": "Average number of packets per flow",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "mean",
+     "field": "TOTAL_PKTS",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d045",
+   "type": "stats",
+   "text": "90th percentile size of HTTP flows",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "percentile",
+     "field": "TOTAL_BYTES",
+     "p": 90,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 80
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d046",
+   "type": "distinct",
+   "text": "How many different destination ports are there?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "distinct",
+     "field": "L4_DST_PORT",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d047",
+   "type": "distinct",
+   "text": "How many distinct services are used?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "distinct",
+     "field": "DST_SERVICE",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d048",
+   "type": "distinct",
+   "text": "How many unique source ports do UDP flows use?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "distinct",
+     "field": "L4_SRC_PORT",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d049",
+   "type": "share",
+   "text": "What share of flows are UDP?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "share",
+     "field": null,
+     "p": null,
+     "of": "flows"
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d050",
+   "type": "share",
+   "text": "What percent of traffic is web?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "share",
+     "field": null,
+     "p": null,
+     "of": "bytes"
+    },
+    "filters": [
+     {
+      "field": "DST_CATEGORY",
+      "op": "eq",
+      "value": "Web"
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d051",
+   "type": "share",
+   "text": "What fraction of flows have no reply?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "share",
+     "field": null,
+     "p": null,
+     "of": "flows"
+    },
+    "filters": [
+     {
+      "field": "OUT_PKTS",
+      "op": "eq",
+      "value": 0
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d052",
+   "type": "share",
+   "text": "Percentage of bytes going to SSH",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "share",
+     "field": null,
+     "p": null,
+     "of": "bytes"
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 22
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d053",
+   "type": "logic",
+   "text": "How many flows not on port 53?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "ne",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d054",
+   "type": "logic",
+   "text": "How many non-DNS UDP flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     },
+     {
+      "field": "L4_DST_PORT",
+      "op": "ne",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d055",
+   "type": "logic",
+   "text": "How many flows between 1 KB and 10 KB?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "TOTAL_BYTES",
+      "op": "between",
+      "value": [
+       1024,
+       10240
+      ]
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d056",
+   "type": "logic",
+   "text": "How many flows over 10 kilobytes?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "TOTAL_BYTES",
+      "op": "gt",
+      "value": 10240
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d057",
+   "type": "logic",
+   "text": "How many TCP or UDP flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "in",
+      "value": [
+       6,
+       17
+      ]
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d058",
+   "type": "logic",
+   "text": "How many flows that are not TCP?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "ne",
+      "value": 6
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d059",
+   "type": "logic",
+   "text": "How many flows except web?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "DST_CATEGORY",
+      "op": "ne",
+      "value": "Web"
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d060",
+   "type": "logic",
+   "text": "How many flows with at least 2 packets and at most 10 packets?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "TOTAL_PKTS",
+      "op": "ge",
+      "value": 2
+     },
+     {
+      "field": "TOTAL_PKTS",
+      "op": "le",
+      "value": 10
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d061",
+   "type": "logic",
+   "text": "How many flows bigger than 2 megabytes?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "TOTAL_BYTES",
+      "op": "gt",
+      "value": 2097152
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d062",
+   "type": "logic",
+   "text": "UDP flows to DNS or NTP",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     },
+     {
+      "field": "L4_DST_PORT",
+      "op": "in",
+      "value": [
+       53,
+       123
+      ]
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d063",
+   "type": "group",
+   "text": "Traffic per protocol",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "PROTOCOL",
+    "shape": "table",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d064",
+   "type": "group",
+   "text": "Flows by service",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "DST_SERVICE",
+    "shape": "table",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d065",
+   "type": "group",
+   "text": "Break down flows by protocol",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "PROTOCOL",
+    "shape": "table",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d066",
+   "type": "group",
+   "text": "Number of flows per destination port",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "L4_DST_PORT",
+    "shape": "table",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d067",
+   "type": "group",
+   "text": "Average flow size for each protocol",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "mean",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "PROTOCOL",
+    "shape": "table",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d068",
+   "type": "group",
+   "text": "How many flows per category?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "DST_CATEGORY",
+    "shape": "table",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d069",
+   "type": "group",
+   "text": "Bytes per service for TCP",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 6
+     }
+    ],
+    "group_by": "DST_SERVICE",
+    "shape": "table",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d070",
+   "type": "top",
+   "text": "Top 5 ports by number of flows",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "L4_DST_PORT",
+    "shape": "top",
+    "order": "desc",
+    "limit": 5,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d071",
+   "type": "top",
+   "text": "Which port gets the most traffic?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "L4_DST_PORT",
+    "shape": "top",
+    "order": "desc",
+    "limit": 1,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d072",
+   "type": "top",
+   "text": "Which service has the most flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "DST_SERVICE",
+    "shape": "top",
+    "order": "desc",
+    "limit": 1,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d073",
+   "type": "top",
+   "text": "Top 3 services by traffic",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "DST_SERVICE",
+    "shape": "top",
+    "order": "desc",
+    "limit": 3,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d074",
+   "type": "top",
+   "text": "Which protocol is used the least?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "PROTOCOL",
+    "shape": "top",
+    "order": "asc",
+    "limit": 1,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d075",
+   "type": "top",
+   "text": "Are there more TCP or UDP flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "in",
+      "value": [
+       6,
+       17
+      ]
+     }
+    ],
+    "group_by": "PROTOCOL",
+    "shape": "top",
+    "order": "desc",
+    "limit": 1,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d076",
+   "type": "top",
+   "text": "What is the ratio of TCP to UDP flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "in",
+      "value": [
+       6,
+       17
+      ]
+     }
+    ],
+    "group_by": "PROTOCOL",
+    "shape": "ratio",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d077",
+   "type": "top",
+   "text": "Top 10 source ports",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "L4_SRC_PORT",
+    "shape": "top",
+    "order": "desc",
+    "limit": 10,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d078",
+   "type": "top",
+   "text": "Which service has the longest flows on average?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "mean",
+     "field": "FLOW_DURATION_MILLISECONDS",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "DST_SERVICE",
+    "shape": "top",
+    "order": "desc",
+    "limit": 1,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d079",
+   "type": "top",
+   "text": "Does DNS or HTTP have more traffic?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "in",
+      "value": [
+       53,
+       80
+      ]
+     }
+    ],
+    "group_by": "DST_SERVICE",
+    "shape": "top",
+    "order": "desc",
+    "limit": 1,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "d080",
+   "type": "unsupported",
+   "text": "How many flows in the last 5 hours?",
+   "expect": {
+    "kind": "unsupported",
+    "reason": "no timestamps in the data"
+   }
+  },
+  {
+   "id": "d081",
+   "type": "unsupported",
+   "text": "Traffic from 10.0.0.5",
+   "expect": {
+    "kind": "unsupported",
+    "reason": "no IP addresses in the data"
+   }
+  },
+  {
+   "id": "d082",
+   "type": "unsupported",
+   "text": "Flows on November 3",
+   "expect": {
+    "kind": "unsupported",
+    "reason": "no dates in the data"
+   }
+  },
+  {
+   "id": "d083",
+   "type": "unsupported",
+   "text": "Which host sends the most traffic?",
+   "expect": {
+    "kind": "unsupported",
+    "reason": "no hosts in the data"
+   }
+  },
+  {
+   "id": "d084",
+   "type": "unsupported",
+   "text": "How much YouTube traffic?",
+   "expect": {
+    "kind": "unsupported",
+    "reason": "no application names, only ports"
+   }
+  },
+  {
+   "id": "d085",
+   "type": "unsupported",
+   "text": "What is the average latency?",
+   "expect": {
+    "kind": "unsupported",
+    "reason": "no latency in the data"
+   }
+  },
+  {
+   "id": "d086",
+   "type": "unsupported",
+   "text": "How many flows per hour?",
+   "expect": {
+    "kind": "unsupported",
+    "reason": "no timestamps in the data"
+   }
+  },
+  {
+   "id": "d087",
+   "type": "nonsense",
+   "text": "Is the network healthy?",
+   "expect": {
+    "kind": "not_understood",
+    "reason": "not a measurable question"
+   }
+  },
+  {
+   "id": "d088",
+   "type": "nonsense",
+   "text": "Tell me something interesting",
+   "expect": {
+    "kind": "not_understood",
+    "reason": "not a measurable question"
+   }
+  },
+  {
+   "id": "d089",
+   "type": "nonsense",
+   "text": "How many purple flows?",
+   "expect": {
+    "kind": "not_understood",
+    "reason": "unknown word: purple"
+   }
+  },
+  {
+   "id": "d090",
+   "type": "whatif",
+   "text": "What if we block SSH?",
+   "expect": {
+    "kind": "whatif",
+    "block": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 22
+     }
+    ]
+   }
+  },
+  {
+   "id": "d091",
+   "type": "whatif",
+   "text": "What if we block port 23 and 3389?",
+   "expect": {
+    "kind": "whatif",
+    "block": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "in",
+      "value": [
+       23,
+       3389
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "d092",
+   "type": "whatif",
+   "text": "What happens if the firewall denies UDP?",
+   "expect": {
+    "kind": "whatif",
+    "block": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     }
+    ]
+   }
+  },
+  {
+   "id": "d093",
+   "type": "whatif",
+   "text": "What if we block SMB and RDP?",
+   "expect": {
+    "kind": "whatif",
+    "block": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "in",
+      "value": [
+       445,
+       3389
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "test": [
+  {
+   "id": "t001",
+   "type": "basic",
+   "text": "Give me the total number of flows",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t002",
+   "type": "basic",
+   "text": "How many connections used TCP?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 6
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t003",
+   "type": "basic",
+   "text": "count of udp",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t004",
+   "type": "basic",
+   "text": "How many sessions hit port 8080?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 8080
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t005",
+   "type": "basic",
+   "text": "How many flows went to the SSH service?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 22
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t006",
+   "type": "basic",
+   "text": "How many lookups went to DNS over UDP?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     },
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t007",
+   "type": "basic",
+   "text": "How many mail flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "DST_CATEGORY",
+      "op": "eq",
+      "value": "Email"
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t008",
+   "type": "basic",
+   "text": "How many unanswered flows are there?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "OUT_PKTS",
+      "op": "eq",
+      "value": 0
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t009",
+   "type": "basic",
+   "text": "How many flows above 5 MB?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "TOTAL_BYTES",
+      "op": "gt",
+      "value": 5242880
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t010",
+   "type": "basic",
+   "text": "How many flows shorter than 1 second?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "FLOW_DURATION_MILLISECONDS",
+      "op": "lt",
+      "value": 1000
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t011",
+   "type": "basic",
+   "text": "How many TCP connections from source port 80?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 6
+     },
+     {
+      "field": "L4_SRC_PORT",
+      "op": "eq",
+      "value": 80
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t012",
+   "type": "basic",
+   "text": "How many telnet sessions?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 23
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t013",
+   "type": "bytes",
+   "text": "How many bytes did FTP transfer?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "in",
+      "value": [
+       20,
+       21
+      ]
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t014",
+   "type": "bytes",
+   "text": "What is the total incoming volume for HTTPS?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "IN_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 443
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t015",
+   "type": "packets",
+   "text": "Sum of packets sent to port 25",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_PKTS",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 25
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t016",
+   "type": "bytes",
+   "text": "How much data did ICMP use?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 1
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t017",
+   "type": "stats",
+   "text": "What's the mean size of a TCP flow?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "mean",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 6
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t018",
+   "type": "stats",
+   "text": "Biggest DNS flow",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "max",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t019",
+   "type": "stats",
+   "text": "What is the minimum duration of UDP flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "min",
+     "field": "FLOW_DURATION_MILLISECONDS",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t020",
+   "type": "stats",
+   "text": "Median duration of web flows",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "median",
+     "field": "FLOW_DURATION_MILLISECONDS",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "DST_CATEGORY",
+      "op": "eq",
+      "value": "Web"
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t021",
+   "type": "stats",
+   "text": "99th percentile of flow size",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "percentile",
+     "field": "TOTAL_BYTES",
+     "p": 99,
+     "of": null
+    },
+    "filters": [],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t022",
+   "type": "stats",
+   "text": "How long do SSH flows last on average?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "mean",
+     "field": "FLOW_DURATION_MILLISECONDS",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 22
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t023",
+   "type": "distinct",
+   "text": "How many different services appear?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "distinct",
+     "field": "DST_SERVICE",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t024",
+   "type": "distinct",
+   "text": "Number of unique destination ports for TCP",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "distinct",
+     "field": "L4_DST_PORT",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 6
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t025",
+   "type": "share",
+   "text": "What proportion of flows are TCP?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "share",
+     "field": null,
+     "p": null,
+     "of": "flows"
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 6
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t026",
+   "type": "share",
+   "text": "How much of the traffic, in percent, goes to email?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "share",
+     "field": null,
+     "p": null,
+     "of": "bytes"
+    },
+    "filters": [
+     {
+      "field": "DST_CATEGORY",
+      "op": "eq",
+      "value": "Email"
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t027",
+   "type": "share",
+   "text": "What percentage of flows are single-packet?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "share",
+     "field": null,
+     "p": null,
+     "of": "flows"
+    },
+    "filters": [
+     {
+      "field": "TOTAL_PKTS",
+      "op": "eq",
+      "value": 1
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t028",
+   "type": "logic",
+   "text": "How many flows that aren't DNS?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "ne",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t029",
+   "type": "logic",
+   "text": "UDP flows excluding port 53",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "eq",
+      "value": 17
+     },
+     {
+      "field": "L4_DST_PORT",
+      "op": "ne",
+      "value": 53
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t030",
+   "type": "logic",
+   "text": "How many flows from 100 bytes to 1 KB?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "TOTAL_BYTES",
+      "op": "between",
+      "value": [
+       100,
+       1024
+      ]
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t031",
+   "type": "logic",
+   "text": "How many flows over 64 kilobytes?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "TOTAL_BYTES",
+      "op": "gt",
+      "value": 65536
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t032",
+   "type": "logic",
+   "text": "How many ICMP or UDP flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "in",
+      "value": [
+       1,
+       17
+      ]
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t033",
+   "type": "logic",
+   "text": "Flows with fewer than 3 packets",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "TOTAL_PKTS",
+      "op": "lt",
+      "value": 3
+     }
+    ],
+    "group_by": null,
+    "shape": "number",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t034",
+   "type": "group",
+   "text": "Show traffic for each service",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "DST_SERVICE",
+    "shape": "table",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t035",
+   "type": "group",
+   "text": "Count flows grouped by protocol",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "PROTOCOL",
+    "shape": "table",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t036",
+   "type": "group",
+   "text": "Average size per category",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "mean",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "DST_CATEGORY",
+    "shape": "table",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t037",
+   "type": "group",
+   "text": "Packets per protocol",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_PKTS",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "PROTOCOL",
+    "shape": "table",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t038",
+   "type": "top",
+   "text": "What are the 5 busiest ports?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "L4_DST_PORT",
+    "shape": "top",
+    "order": "desc",
+    "limit": 5,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t039",
+   "type": "top",
+   "text": "Which destination port receives the most bytes?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "L4_DST_PORT",
+    "shape": "top",
+    "order": "desc",
+    "limit": 1,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t040",
+   "type": "top",
+   "text": "List the top 3 protocols by traffic",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "PROTOCOL",
+    "shape": "top",
+    "order": "desc",
+    "limit": 3,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t041",
+   "type": "top",
+   "text": "Which category has the fewest flows?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [],
+    "group_by": "DST_CATEGORY",
+    "shape": "top",
+    "order": "asc",
+    "limit": 1,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t042",
+   "type": "top",
+   "text": "Is there more UDP or ICMP traffic?",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "sum",
+     "field": "TOTAL_BYTES",
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "in",
+      "value": [
+       17,
+       1
+      ]
+     }
+    ],
+    "group_by": "PROTOCOL",
+    "shape": "top",
+    "order": "desc",
+    "limit": 1,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t043",
+   "type": "top",
+   "text": "TCP to UDP ratio",
+   "expect": {
+    "kind": "query",
+    "measure": {
+     "op": "count",
+     "field": null,
+     "p": null,
+     "of": null
+    },
+    "filters": [
+     {
+      "field": "PROTOCOL",
+      "op": "in",
+      "value": [
+       6,
+       17
+      ]
+     }
+    ],
+    "group_by": "PROTOCOL",
+    "shape": "ratio",
+    "order": null,
+    "limit": null,
+    "reason": null,
+    "block": null
+   }
+  },
+  {
+   "id": "t044",
+   "type": "unsupported",
+   "text": "How much traffic did 192.168.1.10 send?",
+   "expect": {
+    "kind": "unsupported",
+    "reason": "no IP addresses in the data"
+   }
+  },
+  {
+   "id": "t045",
+   "type": "unsupported",
+   "text": "How many flows yesterday?",
+   "expect": {
+    "kind": "unsupported",
+    "reason": "no dates in the data"
+   }
+  },
+  {
+   "id": "t046",
+   "type": "unsupported",
+   "text": "Which user downloaded the most?",
+   "expect": {
+    "kind": "unsupported",
+    "reason": "no users in the data"
+   }
+  },
+  {
+   "id": "t047",
+   "type": "unsupported",
+   "text": "How many Netflix flows?",
+   "expect": {
+    "kind": "unsupported",
+    "reason": "no application names, only ports"
+   }
+  },
+  {
+   "id": "t048",
+   "type": "nonsense",
+   "text": "Make it better",
+   "expect": {
+    "kind": "not_understood",
+    "reason": "not a measurable question"
+   }
+  },
+  {
+   "id": "t049",
+   "type": "nonsense",
+   "text": "How many blue flows?",
+   "expect": {
+    "kind": "not_understood",
+    "reason": "unknown word: blue"
+   }
+  },
+  {
+   "id": "t050",
+   "type": "whatif",
+   "text": "What if the firewall blocks telnet?",
+   "expect": {
+    "kind": "whatif",
+    "block": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 23
+     }
+    ]
+   }
+  },
+  {
+   "id": "t051",
+   "type": "whatif",
+   "text": "Simulate blocking port 445",
+   "expect": {
+    "kind": "whatif",
+    "block": [
+     {
+      "field": "L4_DST_PORT",
+      "op": "eq",
+      "value": 445
+     }
+    ]
+   }
+  }
+ ]
+}
