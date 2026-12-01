@@ -238,7 +238,7 @@ class Router:
 
     # ------------------------------------------------------------ execution
     def run(self, q, lang, subject):
-        if getattr(self.local, 'engine', 'hybrid') == 'witness' and not q['group_by']:
+        if getattr(self.local, 'engine', 'hybrid') == 'witness':
             from app.chat import witness_card as W
             res = self.worker.call({'op': 'witness', 'query': q})
             if not res.get('ok'):

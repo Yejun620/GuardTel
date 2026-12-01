@@ -62,19 +62,32 @@ Every round froze its rules and questions in a file first, then graded once offl
 | 6 | `exp/round6.py` | wider questions (26 new services) | `exp/graded_round6.json` |
 | 7 | `exp/round7.py` | every threshold from principles (no tuning on real data) | `exp/graded_round7.json` |
 | 8 | `exp/round8.py` | rule U (unrealistic UDP sizes), rule F (documented service barely generated) | `exp/graded_round8.json` |
-| 9 | `exp/round9.py` | four PrvTel models as independent witnesses (K9), new question shapes | `exp/graded_round9.json` |
+| 9 | `exp/round9.py` | compare four PrvTel models (K9), new question shapes | `exp/graded_round9.json` |
 | – | `exp/ladder.py` | every round's rules on the same round-9 questions | `exp/ladder.csv` |
 | – | `exp/patterns.py` | search for right/wrong patterns (rows file stays local) | – |
 
-Round 9 (280 new-shape questions, graded once): one model alone 30–34% seriously wrong among shown answers;
-four models compared **9.7%**, answering 65%. All four say 0 → 5% wrong (152). Models disagree → 74% of those
-hidden answers would have been wrong (78). Models agree on a non-zero number → 62% wrong (13), so such answers
-are shown as *not confirmed*. Wrong-answer patterns held on new questions; right-answer patterns did not.
+Round 9 generated 280 new-shape questions; **255 rows enter the saved evaluation**. Among the research-shown
+values, one model alone was 30–34% seriously wrong; K9 was **16/165 (9.7%)**. Those 165 include **13 unconfirmed
+non-zero warnings**, eight of which were seriously wrong. Research-shown coverage is **165/255 (64.7%)** on
+evaluated rows, or **165/280 (58.9%)** of all generated questions. The current chat withholds those 13 warnings;
+9.7% and 64.7% are historical research metrics, not freshly measured chat performance.
+
+The zero group had eight serious errors among 152 verdicts (5.3%). Its actual rule requires at least three
+defined estimates, all available estimates within tolerance of their median, and median zero. It does **not**
+require four exact zeros and does not verify absence in the original records. Disagreement hid 78 values,
+about 74% of which would have been seriously wrong. Non-zero agreement alone was unreliable.
+
+These historical errors use `max(50% of abs(estimate), aggregate floor)`, unlike the team's truth-relative
+contract. Do not directly compare the rates with the team's 144/576-query results. Original graded files and
+numerical K8/K9 rules are preserved; integration clarifies wording and validates retained-input hashes.
 
 ## 5. The engine, as one file: `app/witness_engine.py`
 
 Rounds 7–9 packed into one file that reads PrvTel output only (no raw data, no truth, no summary table).
-Its verdicts are identical to `exp/round8.py` + `exp/round9.py` on 1,126 graded questions.
+The upstream author reports verdict parity with `exp/round8.py` + `exp/round9.py` on 1,126 graded questions.
+Integration checks numerical function/constant AST parity against upstream commit `c011dcb` without rerunning
+those closed evaluations. Grouped queries remain in the selected witness engine and explicitly abstain.
+The default chat engine remains **hybrid**; witness is opt-in, and `/mode hybrid` switches back.
 
 ```
 python -B -m app.witness_engine                       # terminal demo
@@ -85,6 +98,10 @@ python -B -m unittest tests.test_app_witness
 ```
 
 Inputs: `artifacts/witness_v1/old20k_batches.npz` (our 20k model, 10 × 4,000 rows) and the 100k outputs already in
-`artifacts/serving/final_demo_v1/` (seed 42 pools, seed 43/44 draws). The chat shows counts and sums per 100,000
-flows (×5); the verdict is computed per 20,000 flows, the scale it was tested at. Non-private prototype: no
-privacy guarantee, no PrvTel paper reproduction.
+`artifacts/serving/final_demo_v1/` (seed 42 pools, seed 43/44 draws). The four generated-output files are pinned
+in `artifacts/witness_v1/retained_manifest.json`; a missing or changed file fails closed before loading.
+Seed 43/44 each use one 20k draw split into five batches and reuse it for the extra-support check. They are
+not five additional independent draws, nor four independent real datasets. The chat displays counts and sums
+per 100,000 flows (×5); the verdict is still computed per 20,000 flows. This is not a new 100k accuracy test.
+Non-private prototype: no privacy guarantee, no PrvTel paper reproduction. Integration evidence is in
+`docs/results/witness_integration_2026-12-01/`; no original grading or GPU training is rerun.

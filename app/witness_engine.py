@@ -20,15 +20,19 @@ How it decides (every threshold from network standards, the error definition, or
   HTTPS, NTP, and services the public UNSW-NB15 description lists) is never generated, if the asked rows
   break physics clearly more than the model's own average, if its UDP sizes are unrealistic and the
   question is about UDP sizes (rule U), or if a documented service is barely generated (rule F).
-  Across models ("K9"): fewer than 3 models answer -> hide; any model farther from the middle value
-  than the allowed error -> hide (models disagree); all agree on 0 -> answer 0; all agree on a non-zero
-  number -> show it as NOT CONFIRMED (agreement alone cannot certify a number).
-Testing (280 new-shape questions, rules frozen first, graded once offline against the real 20k pilot):
-  one model alone 30-34% seriously wrong -> four models 9.7% of shown answers, answering 65% of questions.
-Seriously wrong = off by more than half the answer (slack: 10 flows, 10 packets, ~49 KB, 0.5 pp share).
+  Across models ("K9"): fewer than 3 defined estimates -> hide; any available estimate farther from
+  their median than the allowed error -> hide; median 0 -> return 0; otherwise apply the own-check
+  veto or report NOT CONFIRMED. Median 0 does not require four exact zeros and is not proof of truth.
+Historical round9 (20k pilot, graded once): 280 questions generated; 255 enter the saved evaluation.
+  165 research-shown values include 13 unconfirmed non-zero warnings: 16/165 serious errors (9.7%).
+  Research-shown coverage is 165/255 (64.7%), or 165/280 (58.9%) including all generated questions.
+  Chat withholds the 13 unconfirmed non-zero values. These are not newly graded chat/100k metrics.
+The historical error limit is max(50% of the ESTIMATE, the aggregate floor), not the team's
+truth-relative error definition. Decision-time tolerance also uses a model estimate, without truth.
 Non-private research prototype: no privacy guarantee is claimed; not a reproduction of PrvTel paper numbers.
 """
 import json
+import hashlib
 import math
 import statistics
 import sys
@@ -44,6 +48,7 @@ for _p in (ROOT, ROOT / 'src'):
 
 ENGINE_ID = 'witness'
 VERSION = 'witness-k9-v1'
+PRESENTATION_VERSION = 'witness-integration-v1'
 COLS = ['L4_SRC_PORT', 'L4_DST_PORT', 'PROTOCOL', 'IN_BYTES', 'OUT_BYTES', 'IN_PKTS', 'OUT_PKTS',
         'FLOW_DURATION_MILLISECONDS']
 ROWS, ARCHIVE, NBATCH = 4000, 20000, 5   # answers are per 20,000 flows (the pilot's size), as tested
@@ -67,27 +72,62 @@ NAMED_FIELDS = ('L4_DST_PORT', 'L4_SRC_PORT', 'PROTOCOL', 'DST_CATEGORY')
 CMP = {'eq': np.equal, 'ne': np.not_equal, 'gt': np.greater, 'ge': np.greater_equal,
        'lt': np.less, 'le': np.less_equal}
 
-# What each verdict meant in testing (round 9: 280 new-shape questions, graded once, aggregates only)
+# Historical aggregates only; these must never be used to change an online verdict.
+# Original graded_round9.json and the frozen decision functions remain unchanged.
+HISTORICAL_EVALUATION = {
+    'source_commit': 'c011dcb', 'round': 9, 'archive_rows': 20000,
+    'questions_generated': 280, 'questions_evaluated': 255,
+    'research_shown_including_unconfirmed': 165, 'research_serious_errors': 16,
+    'research_shown_risk': 16 / 165,
+    'research_shown_coverage_evaluated': 165 / 255,
+    'research_shown_coverage_generated': 165 / 280,
+    'zero_group': 152, 'zero_group_serious_errors': 8,
+    'unconfirmed_group': 13, 'unconfirmed_serious_errors': 8,
+    'chat_mapping': 'zero -> ANSWER; non-zero unconfirmed -> ABSTAIN',
+    'error_limit': 'max(0.5 * abs(estimate), aggregate floor)',
+    'new_chat_or_100k_evaluation': False,
+}
 EVIDENCE = {
-    'zero': {'n': 152, 'seriously_wrong': 0.053},
-    'not_confirmed': {'n': 13, 'seriously_wrong': 0.615},
+    'zero': {'n': 152, 'serious_errors': 8, 'seriously_wrong': 8 / 152},
+    'not_confirmed': {'n': 13, 'serious_errors': 8, 'seriously_wrong': 8 / 13},
     'disagree': {'n': 78, 'seriously_wrong': 0.74},
     'few_models': {'n': 7, 'seriously_wrong': 1.0},
     'own_checks': {'n': 5, 'seriously_wrong': 0.2},
-    'shown': {'n': 165, 'share_answered': 0.647, 'seriously_wrong': 0.097},
+    'shown': {'n': 165, 'serious_errors': 16, 'share_answered': 165 / 255,
+              'seriously_wrong': 16 / 165, 'includes_unconfirmed': True},
     'one_model_alone': {'seriously_wrong': [0.30, 0.34]},
 }
 REASON_TEXT = {
-    'few_models': ('Fewer than 3 models can answer this.', '답할 수 있는 모델이 3개보다 적어요.'),
+    'few_models': ('Fewer than 3 model estimates are available.', '계산 가능한 모델 추정값이 3개보다 적어요.'),
     'disagree': ('The models disagree by more than the allowed error.', '모델끼리 허용 오차보다 크게 엇갈려요.'),
     'own_checks': ('The models agree, but 2 or more fail their own checks.', '모델끼리 일치하지만 2개 이상이 자체 검사에서 걸렸어요.'),
-    'zero': ('All four models agree there is (almost) none.', '모델 4개 모두 거의 없다고 해요.'),
+    'zero': ('The available estimates are within tolerance and their median is 0; the original value is not verified.',
+             '계산 가능한 추정값들이 허용 범위 안에 있고 중앙값이 0이에요. 원본의 0을 확인한 것은 아니에요.'),
     'not_confirmed': ('The models agree on this number, but agreement alone cannot confirm it.',
                       '모델끼리 이 숫자에 일치하지만, 일치만으로는 맞다고 확인할 수 없어요.'),
 }
 
 
 # ------------------------------------------------------------------ tables
+def verify_retained_inputs(root):
+    """Validate only the four pinned generated-output assets, before reading them."""
+    root = Path(root).resolve()
+    manifest = json.loads((root / 'artifacts/witness_v1/retained_manifest.json').read_text())
+    required = {'artifacts/witness_v1/old20k_batches.npz',
+                'artifacts/serving/final_demo_v1/generated_pools.npz',
+                'artifacts/serving/final_demo_v1/seed43.csv',
+                'artifacts/serving/final_demo_v1/seed44.csv'}
+    if manifest.get('version') != 1 or set(manifest.get('files', {})) != required:
+        raise ValueError('Incomplete witness retained-input manifest')
+    for name, item in manifest['files'].items():
+        path = root / name
+        if path.is_symlink() or not path.resolve().is_relative_to(root):
+            raise ValueError('Unsafe witness retained-input path')
+        if hashlib.sha256(path.read_bytes()).hexdigest() != item['sha256']:
+            raise ValueError('Witness retained input changed: ' + name)
+    return hashlib.sha256((root / 'artifacts/witness_v1/retained_manifest.json').read_bytes()).hexdigest()
+
+
 def add_derived(df):
     from studio.ports import category_of
     df = df.copy()
@@ -289,7 +329,7 @@ class Model:
 
 # ------------------------------------------------------------------ the four witnesses
 def _pool_batches(path, first, count):
-    with np.load(path) as z:
+    with np.load(path, allow_pickle=False) as z:
         n = len(z['PROTOCOL']) // 20
         return [pd.DataFrame({c: z[c][i * n: i * n + ROWS].astype('int64') for c in COLS})
                 for i in range(first, first + count)]
@@ -301,13 +341,14 @@ def _csv_batches(path):
 
 
 def _old_batches(path, seeds):
-    with np.load(path) as z:
+    with np.load(path, allow_pickle=False) as z:
         return [pd.DataFrame({c: z[f'b{s}_{c}'].astype('int64') for c in COLS}) for s in seeds]
 
 
 class WitnessEngine:
     def __init__(self, root=ROOT):
         root = Path(root)
+        self.inputs_sha256 = verify_retained_inputs(root)
         serving = root / 'artifacts/serving/final_demo_v1'
         old = root / 'artifacts/witness_v1/old20k_batches.npz'
         c43, c44 = _csv_batches(serving / 'seed43.csv'), _csv_batches(serving / 'seed44.csv')
@@ -322,6 +363,7 @@ class WitnessEngine:
     def status(self):
         return {'engine': ENGINE_ID, 'version': VERSION, 'models': {m.name: m.status() for m in self.models},
                 'batches_per_question': NBATCH * len(self.models), 'rows_per_batch': ROWS, 'answers_per': ARCHIVE,
+                'presentation_version': PRESENTATION_VERSION, 'retained_manifest_sha256': self.inputs_sha256,
                 'privacy_guarantee_claimed': False, 'paper_reproduction_claimed': False}
 
     def ask(self, ir):
@@ -338,6 +380,8 @@ class WitnessEngine:
         out.update(median=med, tolerance=tol)
         if any(abs(e - med) > tol for e in ests):
             return dict(out, verdict='hidden', value=None, reason='disagree')
+        # Preserve frozen K9 semantics: median-zero, even with only three defined estimates.
+        # This branch precedes the own-check veto. It is not a four-exact-zero guarantee.
         if med == 0:
             return dict(out, verdict='zero', value=0.0, reason='zero')
         if sum(1 for p in per if p['estimate'] is not None and p['own_check'] == 'abstain') >= 2:
@@ -350,6 +394,8 @@ class WitnessEngine:
         res['decision'] = {'zero': 'ANSWER', 'not_confirmed': 'ABSTAIN', 'hidden': 'ABSTAIN',
                            'unsupported': 'ABSTAIN'}[res['verdict']]
         res['evidence_in_testing'] = EVIDENCE.get(res['reason'])
+        res['historical_evaluation'] = dict(HISTORICAL_EVALUATION)
+        res['presentation_version'] = PRESENTATION_VERSION
         return res
 
 
@@ -394,11 +440,16 @@ def show(res, text=None):
 
 
 def report():
-    print('Witness engine in testing: 280 new-shape questions, rules frozen first, graded once offline.')
+    print('Historical witness round9: 280 generated questions; 255 enter the saved evaluation; 20,000-flow pilot.')
     print(f"  one model alone: {EVIDENCE['one_model_alone']['seriously_wrong'][0]:.0%}-"
           f"{EVIDENCE['one_model_alone']['seriously_wrong'][1]:.0%} seriously wrong")
     s = EVIDENCE['shown']
-    print(f"  four models: answered {s['share_answered']:.0%}, {s['seriously_wrong']:.1%} of shown answers seriously wrong")
+    print(f"  research shown: 165/255 ({s['share_answered']:.1%}), including 13 unconfirmed non-zero warnings")
+    print(f"  research serious errors: 16/165 ({s['seriously_wrong']:.1%}); shown/all generated = 165/280 (58.9%)")
+    print('  chat mapping withholds unconfirmed non-zero values; it is not the research shown=165 policy.')
+    print('  historical zero group: 8/152 (5.3%) serious errors; zero is not proof of original absence.')
+    print('  error limit: max(50% of estimate, floor). Different from the team truth-relative contract.')
+    print('  no new chat or 100,000-flow accuracy evaluation; no final inference rerun.')
     for k in ('zero', 'not_confirmed', 'disagree', 'few_models', 'own_checks'):
         print(f"    {REASON_TEXT[k][0]:62s} {EVIDENCE[k]['n']:4d}   {EVIDENCE[k]['seriously_wrong']:.0%} seriously wrong")
 

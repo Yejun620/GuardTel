@@ -2,6 +2,14 @@
 
 CSE310 team project by **Jungu Kang, Yejun, Bilol and Sunghyun**. GuardTel studies per-query **Answer / Summary / Abstain** decisions when serving cannot read the original network flow records.
 
+## Optional witness engine — integrated December 2, 2026
+
+Sunghyun's `sunghyun/final` (`c011dcb`) is merged. **Hybrid remains the default**. Choose **GuardTel · witness** or type `/mode witness`; return with `/mode hybrid`. Launch: `python -B -m app.chat.server --port 8890 --no-llm`. Jungu can choose the demo engine at the team meeting.
+
+Witness compares saved outputs from the 20k model and 100k seeds42/43/44 without original records, truth or summaries. Frozen K9 requires at least three defined estimates, agreement within tolerance, then median zero for a zero answer. This does not require four exact zeros or verify the original zero. Non-zero unconfirmed values are withheld behind the collapsed raw-value control; grouped queries explicitly abstain in witness mode.
+
+Historical **9.7% = 16/165** includes **13 unconfirmed warnings**. Research coverage is **165/255 (64.7%)** evaluated questions or **165/280 (58.9%)** generated questions. Current chat withholds those warnings. Historical errors are estimate-relative, unlike the team's truth-relative contract. Displaying20k COUNT/SUM verdicts at100k scale (×5) is not a new100k/chat benchmark. [Verification](docs/results/witness_integration_2026-12-01/verification.json), [HTTP/browser checks](docs/results/witness_integration_2026-12-01/smoke_check.json), and [research details](sunghyun_lab/nlq2/README.md) record the scope. 229 tests passed, eight skipped; numerical AST and193 protected files match. No final inference, GPU training or Gemini calls were made.
+
 ## Final presentation draft and merged chat demo — December 1, 2026
 
 The revised editable [PowerPoint v2](docs/final_presentation_2026-12-01/GuardTel_Final_Presentation_v2.pptx), [PDF](docs/final_presentation_2026-12-01/GuardTel_Final_Presentation_v2.pdf), and [slide overview](docs/final_presentation_2026-12-01/GuardTel_Final_v2_Overview.png) follow the team's clarified speaker order. English slides include English/Korean speaker notes, per-slide owners, timing, and source references. Text, charts, tables and diagrams are editable PowerPoint shapes. Edit the PPTX directly; the generator refuses to overwrite it unless explicitly requested. The [original draft](docs/final_presentation_2026-11-30/GuardTel_Final_Team_Draft.pptx) is preserved.
