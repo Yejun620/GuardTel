@@ -212,12 +212,12 @@ TEXT = {
     'help': ('네트워크 흐름에 대한 질문을 한국어나 영어로 물어보세요. 예: "TCP 흐름은 몇 개야?"\n'
              '- GuardTel이 판정해요: **COUNT**(흐름 수)와 **SUM(IN_BYTES)**(들어온 바이트 합계), 조건 최대 3개\n'
              '- 그 밖의 질문(평균, 중앙값, 상위 N개 등)은 ABSTAIN으로 표시하고, 원시 추정값만 열어 볼 수 있어요\n'
-             '- 명령: `/examples` 예시, `/schema` 열과 규칙, `/datasets` 데이터, `/about` 소개, `/lang ko|en`, `/reset`\n'
+             '- 명령: `/examples` 예시, `/schema` 열과 규칙, `/datasets` 데이터, `/about` 소개, `/mode hybrid|witness` 엔진, `/lang ko|en`, `/reset`\n'
              '- 쿼리를 직접 써도 돼요: `count where PROTOCOL = 6`',
              'Ask about network flows in English or Korean, e.g. "How many TCP flows are there?"\n'
              '- GuardTel decides **COUNT** (flows) and **SUM(IN_BYTES)** (incoming bytes) with up to 3 conditions\n'
              '- Other questions (mean, median, top N, ...) are shown as ABSTAIN; only a raw estimate can be opened\n'
-             '- Commands: `/examples`, `/schema`, `/datasets`, `/about`, `/lang ko|en`, `/reset`\n'
+             '- Commands: `/examples`, `/schema`, `/datasets`, `/about`, `/mode hybrid|witness`, `/lang ko|en`, `/reset`\n'
              '- You can also type a query: `count where PROTOCOL = 6`'),
     'schema': ('**열**: `L4_SRC_PORT` 출발지 포트, `L4_DST_PORT` 목적지 포트, `PROTOCOL` (6 TCP, 17 UDP, 1 ICMP), `IN_BYTES`/`OUT_BYTES` 바이트, `IN_PKTS`/`OUT_PKTS` 패킷, `FLOW_DURATION_MILLISECONDS` 지속 시간\n'
                '**연산자**: `=` `!=` `<` `<=` `>` `>=` (정수)\n'

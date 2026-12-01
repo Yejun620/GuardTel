@@ -149,6 +149,7 @@ def main():
                   threshold=service.threshold, pools=raw.k, rows_per_pool=raw.n,
                   boundary='Python audit hooks in a separate worker; not an OS sandbox', privacy_guarantee_claimed=False)
     print(json.dumps(clean(status)), flush=True)
+    witness = None
     for line in sys.stdin:
         try:
             req = json.loads(line)
@@ -161,6 +162,11 @@ def main():
                 res = dict(ok=True, record=rec, evidence=h)
             elif op == 'raw':
                 res = dict(ok=True, result=raw.ask(req['query']))
+            elif op == 'witness':        # Sunghyun's four-model engine (PrvTel output only), loaded on first use
+                if witness is None:
+                    from app.witness_engine import WitnessEngine
+                    witness = WitnessEngine()
+                res = dict(ok=True, result=witness.ask_chat(req['query']))
             else:
                 raise ValueError('unknown op')
             if attempts:

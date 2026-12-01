@@ -1,0 +1,9052 @@
+[
+ {
+  "id": "x0000",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 25
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 2048
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 16
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0001",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 300
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0002",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Directory, auth & VPN"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 10000
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 6
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0003",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      25,
+      110,
+      143
+     ]
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 65536
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 50
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0004",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 100
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 1
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0005",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 2048
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 12
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0006",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 873
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 128
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0007",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 6881
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 128
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 6
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0008",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      67,
+      68
+     ]
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 1048576
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0009",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 256
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 1
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0010",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 79
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 300
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0011",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 2048
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0012",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      20,
+      21
+     ]
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 512
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 8
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0013",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 3128
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 500000
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 6
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0014",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 3000
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 20
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0015",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 9100
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 65536
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0016",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 8443
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 4096
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 2
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0017",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 100
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 4
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0018",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      161,
+      162
+     ]
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 100
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 2
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0019",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 1521
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 4096
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0020",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 300
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 20
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0021",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 131072
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0022",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 256
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 50
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0023",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      161,
+      162
+     ]
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 131072
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0024",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 513
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 128
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0025",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 1048576
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0026",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 700
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 16
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0027",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 69
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 50000
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0028",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 1500
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 20
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0029",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5000
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 64
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0030",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5631
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 3000
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 32
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0031",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Web"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 500000
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0032",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 79
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 1024
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 16
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0033",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 515
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 64
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0034",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 1024
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0035",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 128
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0036",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 4096
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0037",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Directory, auth & VPN"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 1048576
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0038",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 4096
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 4
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0039",
+  "family": "count3",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 128
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 2
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0040",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0041",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 8443
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0042",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0043",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0044",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      25,
+      110,
+      143
+     ]
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0045",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0046",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 2049
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0047",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      465,
+      587
+     ]
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0048",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Name & network infrastructure"
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0049",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 7
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0050",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "File transfer & sharing"
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0051",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 9100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0052",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 6667
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0053",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5190
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0054",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Remote access & management"
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0055",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 514
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0056",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Web"
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0057",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      500,
+      4500
+     ]
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0058",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 3389
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0059",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 123
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0060",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 8080
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0061",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 1521
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0062",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 10000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0063",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 1900
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0064",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 636
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0065",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 6379
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0066",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0067",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 3128
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0068",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5432
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0069",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 443
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0070",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5900
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0071",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      20,
+      21
+     ]
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0072",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 631
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0073",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Directory, auth & VPN"
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0074",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "P2P, chat & discovery"
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0075",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5222
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0076",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      110,
+      995
+     ]
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0077",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5353
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0078",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      389,
+      636
+     ]
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0079",
+  "family": "outbytes_sum",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 1433
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0080",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      500,
+      4500
+     ]
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0081",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      5060,
+      5061
+     ]
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0082",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 520
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 1
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0083",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 12
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0084",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 80
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 8
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0085",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 179
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0086",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5000
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0087",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0088",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5900
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 2
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0089",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5432
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 20
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0090",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 16
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0091",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 1
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0092",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0093",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5353
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0094",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 631
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0095",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5900
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 4
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0096",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "File transfer & sharing"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0097",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0098",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 10000
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 32
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0099",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      137,
+      138,
+      139
+     ]
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0100",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Web"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 32
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0101",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Directory, auth & VPN"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 6
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0102",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 5
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0103",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 79
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0104",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Directory, auth & VPN"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 8
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0105",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 11211
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0106",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      20,
+      21
+     ]
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 16
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0107",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5631
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0108",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0109",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Email"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0110",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 3306
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0111",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 6379
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0112",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Name & network infrastructure"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0113",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 11211
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 1
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0114",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 8
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0115",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5190
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 1
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0116",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "File transfer & sharing"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0117",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0118",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Email"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0119",
+  "family": "outbytes_mean_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "mean",
+    "field": "OUT_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 1
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0120",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 6
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0121",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 873
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 5
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0122",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Remote access & management"
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 8
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0123",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 5
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0124",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Name & network infrastructure"
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 20
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0125",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      161,
+      162
+     ]
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 32
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0126",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Directory, auth & VPN"
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 2
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0127",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Email"
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0128",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 1194
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0129",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0130",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 80
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0131",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      161,
+      162
+     ]
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0132",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 32
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0133",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Email"
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0134",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 50
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0135",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 50
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0136",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      5060,
+      5061
+     ]
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0137",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 520
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 2
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0138",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 6000
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0139",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0140",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 69
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0141",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 12
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0142",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 10000
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0143",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 6
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0144",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "P2P, chat & discovery"
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 4
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0145",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 20
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0146",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0147",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5631
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0148",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Web"
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0149",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 8
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0150",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0151",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 80
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0152",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 6379
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 12
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0153",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 16
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0154",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 6881
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0155",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Web"
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0156",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Web"
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 16
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0157",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 27017
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "lt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0158",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 20
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0159",
+  "family": "inpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 6667
+    },
+    {
+     "field": "IN_PKTS",
+     "op": "gt",
+     "value": 1
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0160",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 2049
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0161",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 50
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0162",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 16
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0163",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 9100
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0164",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0165",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0166",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Web"
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 1
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0167",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 10000
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0168",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 427
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0169",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "File transfer & sharing"
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0170",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      389,
+      636
+     ]
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 32
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0171",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 1900
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 50
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0172",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "P2P, chat & discovery"
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 6
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0173",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Remote access & management"
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 4
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0174",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 3128
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 5
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0175",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 995
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0176",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 9100
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 6
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0177",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 512
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 6
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0178",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 6379
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 16
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0179",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Name & network infrastructure"
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0180",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 12
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0181",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      67,
+      68
+     ]
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 12
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0182",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5222
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 4
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0183",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      161,
+      162
+     ]
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0184",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Remote access & management"
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0185",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Directory, auth & VPN"
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0186",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Web"
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 1
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0187",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 12
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0188",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Email"
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 50
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0189",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      500,
+      4500
+     ]
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0190",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 1080
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0191",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0192",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 8
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0193",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 123
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 1
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0194",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 445
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 12
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0195",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 8443
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 12
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0196",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 8443
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0197",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 8
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0198",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5900
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "gt",
+     "value": 12
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0199",
+  "family": "outpkts_count",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "count",
+    "field": null,
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 631
+    },
+    {
+     "field": "OUT_PKTS",
+     "op": "lt",
+     "value": 2
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0200",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 10000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0201",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 119
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 4096
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0202",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 50000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0203",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Web"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0204",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 131072
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0205",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Email"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 256
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0206",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 128
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0207",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Name & network infrastructure"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 1500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0208",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 123
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0209",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0210",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0211",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Web"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 700
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0212",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Name & network infrastructure"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 3000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0213",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 135
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 50000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0214",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 179
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 10000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0215",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 514
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 8192
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0216",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 636
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 65536
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0217",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 427
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 131072
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0218",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 1024
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0219",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 6000
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 300
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0220",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 443
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 1024
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0221",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0222",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 520
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 4096
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0223",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 2048
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0224",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 23
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 50000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0225",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Name & network infrastructure"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 300
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0226",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 3306
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 500000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0227",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 80
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 131072
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0228",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "File transfer & sharing"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 1024
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0229",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 16384
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0230",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 548
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0231",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      25,
+      110,
+      143
+     ]
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 131072
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0232",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "P2P, chat & discovery"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 500000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0233",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      67,
+      68
+     ]
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 512
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0234",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Remote access & management"
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 4096
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0235",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 636
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 65536
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0236",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "bytes"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 548
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 8192
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0237",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 23
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 8192
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0238",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 8080
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "gt",
+     "value": 10000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0239",
+  "family": "share_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "share",
+    "field": null,
+    "p": null,
+    "of": "flows"
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 548
+    },
+    {
+     "field": "TOTAL_BYTES",
+     "op": "lt",
+     "value": 10000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0240",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5000
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 8
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0241",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 8888
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0242",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 20
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0243",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      20,
+      21
+     ]
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0244",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5190
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 50
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0245",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0246",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5353
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0247",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Name & network infrastructure"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0248",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0249",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 514
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0250",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 548
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0251",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      80,
+      443,
+      8080
+     ]
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 4
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0252",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0253",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0254",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Database"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 1000
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0255",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 6000
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 2
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0256",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "P2P, chat & discovery"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 32
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0257",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Email"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 8
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0258",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 25
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 4
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0259",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 12
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0260",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 995
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 32
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0261",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 3128
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0262",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 32
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0263",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 119
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 16
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0264",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      161,
+      162
+     ]
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 16
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0265",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 111
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 5
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0266",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Remote access & management"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 20
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0267",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 113
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 64
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0268",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Remote access & management"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 50
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0269",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 17
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 12
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0270",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 5432
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 500
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0271",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 6667
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 6
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0272",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Email"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 32
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0273",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Web"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 3
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0274",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Directory, auth & VPN"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0275",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "PROTOCOL",
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0276",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 3389
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 10
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0277",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "DST_CATEGORY",
+     "op": "eq",
+     "value": "Remote access & management"
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 100
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0278",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_BYTES",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "eq",
+     "value": 23
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "gt",
+     "value": 32
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ },
+ {
+  "id": "x0279",
+  "family": "sum_cond",
+  "in_anchor": false,
+  "ir": {
+   "kind": "query",
+   "measure": {
+    "op": "sum",
+    "field": "TOTAL_PKTS",
+    "p": null,
+    "of": null
+   },
+   "filters": [
+    {
+     "field": "L4_DST_PORT",
+     "op": "in",
+     "value": [
+      25,
+      110,
+      143
+     ]
+    },
+    {
+     "field": "TOTAL_PKTS",
+     "op": "lt",
+     "value": 200
+    }
+   ],
+   "group_by": null,
+   "shape": "number",
+   "order": null,
+   "limit": null,
+   "reason": null,
+   "block": null
+  }
+ }
+]

@@ -1,0 +1,438 @@
+{
+ "questions_sha256": "23ab204969df347166b161b47cbedcc467ae015ea336295944a47e5ef0550ec3",
+ "n_questions": 390,
+ "spread_max": 0.5,
+ "z": 2.0,
+ "old_20k": {
+  "baselines": {
+   "p0_hard": 0.2882,
+   "p0_noreply": 0.30403309203722856
+  },
+  "card": {
+   "answer": {
+    "n": 10,
+    "graded": 10,
+    "serious": 6,
+    "rate": 0.6,
+    "ci95": [
+     0.3126695474501864,
+     0.8318224187964902
+    ]
+   },
+   "warn": {
+    "n": 16,
+    "graded": 16,
+    "serious": 10,
+    "rate": 0.625,
+    "ci95": [
+     0.3864064709793481,
+     0.815190174452472
+    ]
+   },
+   "zero": {
+    "n": 255,
+    "graded": 255,
+    "serious": 19,
+    "rate": 0.07450980392156863,
+    "ci95": [
+     0.048216127435991685,
+     0.11343331376665888
+    ]
+   },
+   "abstain": {
+    "n": 51,
+    "graded": 51,
+    "serious": 37,
+    "rate": 0.7254901960784313,
+    "ci95": [
+     0.5905308805092127,
+     0.8288587798945684
+    ]
+   },
+   "all shown (\u2705\u26a0\ufe0f\ud83d\udd0d)": {
+    "n": 281,
+    "serious": 35,
+    "rate": 0.12455516014234876,
+    "ci95": [
+     0.09093724741656684,
+     0.168300167343075
+    ]
+   },
+   "model alone": {
+    "n": 332,
+    "serious": 72,
+    "rate": 0.21686746987951808,
+    "ci95": [
+     0.17591116674645021,
+     0.2643011238095738
+    ]
+   }
+  },
+  "abstain_reasons": {
+   "2 batches disagree": {
+    "count": 17,
+    "mean": 1.0
+   },
+   "3 usual service never generated": {
+    "count": 30,
+    "mean": 0.5333333333333333
+   },
+   "4 asked rows more broken than usual": {
+    "count": 4,
+    "mean": 1.0
+   }
+  },
+  "warn_reasons": {
+   "5b UDP mostly big": {
+    "count": 16,
+    "mean": 0.625
+   }
+  },
+  "by_family": {
+   "bytes_sum": {
+    "abstain": {
+     "count": 3,
+     "mean": 1.0
+    },
+    "zero": {
+     "count": 22,
+     "mean": 0.0
+    }
+   },
+   "count1": {
+    "abstain": {
+     "count": 3,
+     "mean": 0.6666666666666666
+    },
+    "zero": {
+     "count": 22,
+     "mean": 0.045454545454545456
+    }
+   },
+   "count2": {
+    "abstain": {
+     "count": 5,
+     "mean": 0.6
+    },
+    "zero": {
+     "count": 35,
+     "mean": 0.05714285714285714
+    }
+   },
+   "inbytes_mean": {
+    "abstain": {
+     "count": 2,
+     "mean": 1.0
+    }
+   },
+   "inbytes_size": {
+    "abstain": {
+     "count": 8,
+     "mean": 0.625
+    },
+    "answer": {
+     "count": 2,
+     "mean": 0.0
+    },
+    "warn": {
+     "count": 6,
+     "mean": 0.8333333333333334
+    },
+    "zero": {
+     "count": 24,
+     "mean": 0.08333333333333333
+    }
+   },
+   "inbytes_sum": {
+    "abstain": {
+     "count": 3,
+     "mean": 1.0
+    },
+    "zero": {
+     "count": 22,
+     "mean": 0.0
+    }
+   },
+   "packets": {
+    "abstain": {
+     "count": 7,
+     "mean": 0.7142857142857143
+    },
+    "answer": {
+     "count": 2,
+     "mean": 1.0
+    },
+    "warn": {
+     "count": 2,
+     "mean": 0.0
+    },
+    "zero": {
+     "count": 29,
+     "mean": 0.2413793103448276
+    }
+   },
+   "pkts_sum": {
+    "abstain": {
+     "count": 3,
+     "mean": 0.6666666666666666
+    },
+    "zero": {
+     "count": 22,
+     "mean": 0.2727272727272727
+    }
+   },
+   "reply": {
+    "abstain": {
+     "count": 3,
+     "mean": 0.0
+    },
+    "zero": {
+     "count": 22,
+     "mean": 0.045454545454545456
+    }
+   },
+   "share": {
+    "abstain": {
+     "count": 5,
+     "mean": 0.8
+    },
+    "zero": {
+     "count": 35,
+     "mean": 0.0
+    }
+   },
+   "size": {
+    "abstain": {
+     "count": 6,
+     "mean": 0.8333333333333334
+    },
+    "answer": {
+     "count": 4,
+     "mean": 0.5
+    },
+    "warn": {
+     "count": 8,
+     "mean": 0.625
+    },
+    "zero": {
+     "count": 22,
+     "mean": 0.0
+    }
+   },
+   "stat": {
+    "abstain": {
+     "count": 3,
+     "mean": 1.0
+    },
+    "answer": {
+     "count": 2,
+     "mean": 1.0
+    }
+   }
+  }
+ },
+ "new_100k": {
+  "baselines": {
+   "p0_hard": 0.2813,
+   "p0_noreply": 0.27786968694324254
+  },
+  "card": {
+   "answer": {
+    "n": 9,
+    "graded": 9,
+    "serious": 6,
+    "rate": 0.6666666666666666,
+    "ci95": [
+     0.35419734749908977,
+     0.879418401317257
+    ]
+   },
+   "warn": {
+    "n": 5,
+    "graded": 5,
+    "serious": 4,
+    "rate": 0.8,
+    "ci95": [
+     0.3755282641185388,
+     0.9637768390302125
+    ]
+   },
+   "zero": {
+    "n": 257,
+    "graded": 257,
+    "serious": 21,
+    "rate": 0.08171206225680934,
+    "ci95": [
+     0.054063498574880374,
+     0.12168147461957937
+    ]
+   },
+   "abstain": {
+    "n": 54,
+    "graded": 54,
+    "serious": 41,
+    "rate": 0.7592592592592593,
+    "ci95": [
+     0.6305222087076177,
+     0.8535584529614926
+    ]
+   },
+   "all shown (\u2705\u26a0\ufe0f\ud83d\udd0d)": {
+    "n": 271,
+    "serious": 31,
+    "rate": 0.11439114391143912,
+    "ci95": [
+     0.08176714099183155,
+     0.15779484671308652
+    ]
+   },
+   "model alone": {
+    "n": 325,
+    "serious": 72,
+    "rate": 0.22153846153846155,
+    "ci95": [
+     0.17978830672777998,
+     0.26979471439850083
+    ]
+   }
+  },
+  "abstain_reasons": {
+   "3 usual service never generated": {
+    "count": 44,
+    "mean": 0.75
+   },
+   "4 asked rows more broken than usual": {
+    "count": 10,
+    "mean": 0.8
+   }
+  },
+  "warn_reasons": {
+   "5b UDP mostly big": {
+    "count": 5,
+    "mean": 0.8
+   }
+  },
+  "by_family": {
+   "bytes_sum": {
+    "abstain": {
+     "count": 3,
+     "mean": 1.0
+    },
+    "zero": {
+     "count": 22,
+     "mean": 0.0
+    }
+   },
+   "count1": {
+    "abstain": {
+     "count": 3,
+     "mean": 1.0
+    },
+    "zero": {
+     "count": 22,
+     "mean": 0.045454545454545456
+    }
+   },
+   "count2": {
+    "abstain": {
+     "count": 5,
+     "mean": 0.8
+    },
+    "zero": {
+     "count": 35,
+     "mean": 0.05714285714285714
+    }
+   },
+   "inbytes_size": {
+    "abstain": {
+     "count": 12,
+     "mean": 0.5833333333333334
+    },
+    "answer": {
+     "count": 2,
+     "mean": 1.0
+    },
+    "warn": {
+     "count": 2,
+     "mean": 0.5
+    },
+    "zero": {
+     "count": 24,
+     "mean": 0.08333333333333333
+    }
+   },
+   "inbytes_sum": {
+    "abstain": {
+     "count": 3,
+     "mean": 1.0
+    },
+    "zero": {
+     "count": 22,
+     "mean": 0.0
+    }
+   },
+   "packets": {
+    "abstain": {
+     "count": 7,
+     "mean": 0.7142857142857143
+    },
+    "answer": {
+     "count": 1,
+     "mean": 0.0
+    },
+    "zero": {
+     "count": 32,
+     "mean": 0.28125
+    }
+   },
+   "pkts_sum": {
+    "abstain": {
+     "count": 3,
+     "mean": 1.0
+    },
+    "zero": {
+     "count": 22,
+     "mean": 0.2727272727272727
+    }
+   },
+   "reply": {
+    "abstain": {
+     "count": 3,
+     "mean": 0.3333333333333333
+    },
+    "zero": {
+     "count": 22,
+     "mean": 0.045454545454545456
+    }
+   },
+   "share": {
+    "abstain": {
+     "count": 5,
+     "mean": 1.0
+    },
+    "zero": {
+     "count": 35,
+     "mean": 0.0
+    }
+   },
+   "size": {
+    "abstain": {
+     "count": 10,
+     "mean": 0.7
+    },
+    "answer": {
+     "count": 6,
+     "mean": 0.6666666666666666
+    },
+    "warn": {
+     "count": 3,
+     "mean": 1.0
+    },
+    "zero": {
+     "count": 21,
+     "mean": 0.0
+    }
+   }
+  }
+ }
+}

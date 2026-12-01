@@ -1,0 +1,327 @@
+{
+ "th_hard": 0.02,
+ "spread": 0.14,
+ "pools_sha256": "c388346fd2ce761686c56d3016393d77a38573d6f29858b6cd2dc64dee6fd374",
+ "old_20k_model": {
+  "n_questions": 155,
+  "report": [
+   {
+    "variant": "model alone",
+    "n": 155,
+    "shown": 1.0,
+    "serious_shown": 0.4645161290322581,
+    "plain": 155,
+    "serious_plain": 0.4645161290322581,
+    "warned": 0,
+    "serious_warned": null
+   },
+   {
+    "variant": "spread only",
+    "n": 155,
+    "shown": 0.8,
+    "serious_shown": 0.3629032258064516,
+    "plain": 124,
+    "serious_plain": 0.3629032258064516,
+    "warned": 0,
+    "serious_warned": null
+   },
+   {
+    "variant": "knowledge anchor (K0)",
+    "n": 155,
+    "shown": 0.4,
+    "serious_shown": 0.22580645161290322,
+    "plain": 31,
+    "serious_plain": 0.16129032258064516,
+    "warned": 31,
+    "serious_warned": 0.2903225806451613
+   },
+   {
+    "variant": "+ \u2461 model profile",
+    "n": 155,
+    "shown": 0.4,
+    "serious_shown": 0.22580645161290322,
+    "plain": 31,
+    "serious_plain": 0.16129032258064516,
+    "warned": 31,
+    "serious_warned": 0.2903225806451613
+   },
+   {
+    "variant": "+ \u2462 public-doc hints",
+    "n": 155,
+    "shown": 0.38064516129032255,
+    "serious_shown": 0.22033898305084745,
+    "plain": 31,
+    "serious_plain": 0.16129032258064516,
+    "warned": 28,
+    "serious_warned": 0.2857142857142857
+   }
+  ],
+  "by_reach": {
+   "true": [
+    {
+     "variant": "model alone",
+     "n": 34,
+     "shown": 1.0,
+     "serious_shown": 0.38235294117647056,
+     "plain": 34,
+     "serious_plain": 0.38235294117647056,
+     "warned": 0,
+     "serious_warned": null
+    },
+    {
+     "variant": "spread only",
+     "n": 34,
+     "shown": 0.7941176470588235,
+     "serious_shown": 0.2962962962962963,
+     "plain": 27,
+     "serious_plain": 0.2962962962962963,
+     "warned": 0,
+     "serious_warned": null
+    },
+    {
+     "variant": "knowledge anchor (K0)",
+     "n": 34,
+     "shown": 0.5588235294117647,
+     "serious_shown": 0.2631578947368421,
+     "plain": 6,
+     "serious_plain": 0.16666666666666666,
+     "warned": 13,
+     "serious_warned": 0.3076923076923077
+    },
+    {
+     "variant": "+ \u2461 model profile",
+     "n": 34,
+     "shown": 0.5588235294117647,
+     "serious_shown": 0.2631578947368421,
+     "plain": 6,
+     "serious_plain": 0.16666666666666666,
+     "warned": 13,
+     "serious_warned": 0.3076923076923077
+    },
+    {
+     "variant": "+ \u2462 public-doc hints",
+     "n": 34,
+     "shown": 0.5294117647058824,
+     "serious_shown": 0.2777777777777778,
+     "plain": 6,
+     "serious_plain": 0.16666666666666666,
+     "warned": 12,
+     "serious_warned": 0.3333333333333333
+    }
+   ],
+   "false": [
+    {
+     "variant": "model alone",
+     "n": 121,
+     "shown": 1.0,
+     "serious_shown": 0.48760330578512395,
+     "plain": 121,
+     "serious_plain": 0.48760330578512395,
+     "warned": 0,
+     "serious_warned": null
+    },
+    {
+     "variant": "spread only",
+     "n": 121,
+     "shown": 0.8016528925619835,
+     "serious_shown": 0.38144329896907214,
+     "plain": 97,
+     "serious_plain": 0.38144329896907214,
+     "warned": 0,
+     "serious_warned": null
+    },
+    {
+     "variant": "knowledge anchor (K0)",
+     "n": 121,
+     "shown": 0.35537190082644626,
+     "serious_shown": 0.20930232558139536,
+     "plain": 25,
+     "serious_plain": 0.16,
+     "warned": 18,
+     "serious_warned": 0.2777777777777778
+    },
+    {
+     "variant": "+ \u2461 model profile",
+     "n": 121,
+     "shown": 0.35537190082644626,
+     "serious_shown": 0.20930232558139536,
+     "plain": 25,
+     "serious_plain": 0.16,
+     "warned": 18,
+     "serious_warned": 0.2777777777777778
+    },
+    {
+     "variant": "+ \u2462 public-doc hints",
+     "n": 121,
+     "shown": 0.33884297520661155,
+     "serious_shown": 0.1951219512195122,
+     "plain": 25,
+     "serious_plain": 0.16,
+     "warned": 16,
+     "serious_warned": 0.25
+    }
+   ]
+  }
+ },
+ "new_100k_model": {
+  "n_questions": 139,
+  "report": [
+   {
+    "variant": "model alone",
+    "n": 139,
+    "shown": 1.0,
+    "serious_shown": 0.43884892086330934,
+    "plain": 139,
+    "serious_plain": 0.43884892086330934,
+    "warned": 0,
+    "serious_warned": null
+   },
+   {
+    "variant": "spread only",
+    "n": 139,
+    "shown": 0.9424460431654677,
+    "serious_shown": 0.4122137404580153,
+    "plain": 131,
+    "serious_plain": 0.4122137404580153,
+    "warned": 0,
+    "serious_warned": null
+   },
+   {
+    "variant": "knowledge anchor (K0)",
+    "n": 139,
+    "shown": 0.539568345323741,
+    "serious_shown": 0.3466666666666667,
+    "plain": 42,
+    "serious_plain": 0.35714285714285715,
+    "warned": 33,
+    "serious_warned": 0.3333333333333333
+   },
+   {
+    "variant": "+ \u2461 model profile",
+    "n": 139,
+    "shown": 0.539568345323741,
+    "serious_shown": 0.3466666666666667,
+    "plain": 42,
+    "serious_plain": 0.35714285714285715,
+    "warned": 33,
+    "serious_warned": 0.3333333333333333
+   },
+   {
+    "variant": "+ \u2462 public-doc hints",
+    "n": 139,
+    "shown": 0.43884892086330934,
+    "serious_shown": 0.26229508196721313,
+    "plain": 37,
+    "serious_plain": 0.2702702702702703,
+    "warned": 24,
+    "serious_warned": 0.25
+   }
+  ],
+  "by_reach": {
+   "true": [
+    {
+     "variant": "model alone",
+     "n": 34,
+     "shown": 1.0,
+     "serious_shown": 0.4117647058823529,
+     "plain": 34,
+     "serious_plain": 0.4117647058823529,
+     "warned": 0,
+     "serious_warned": null
+    },
+    {
+     "variant": "spread only",
+     "n": 34,
+     "shown": 0.9117647058823529,
+     "serious_shown": 0.3870967741935484,
+     "plain": 31,
+     "serious_plain": 0.3870967741935484,
+     "warned": 0,
+     "serious_warned": null
+    },
+    {
+     "variant": "knowledge anchor (K0)",
+     "n": 34,
+     "shown": 0.6764705882352942,
+     "serious_shown": 0.34782608695652173,
+     "plain": 7,
+     "serious_plain": 0.2857142857142857,
+     "warned": 16,
+     "serious_warned": 0.375
+    },
+    {
+     "variant": "+ \u2461 model profile",
+     "n": 34,
+     "shown": 0.6764705882352942,
+     "serious_shown": 0.34782608695652173,
+     "plain": 7,
+     "serious_plain": 0.2857142857142857,
+     "warned": 16,
+     "serious_warned": 0.375
+    },
+    {
+     "variant": "+ \u2462 public-doc hints",
+     "n": 34,
+     "shown": 0.5,
+     "serious_shown": 0.23529411764705882,
+     "plain": 6,
+     "serious_plain": 0.16666666666666666,
+     "warned": 11,
+     "serious_warned": 0.2727272727272727
+    }
+   ],
+   "false": [
+    {
+     "variant": "model alone",
+     "n": 105,
+     "shown": 1.0,
+     "serious_shown": 0.44761904761904764,
+     "plain": 105,
+     "serious_plain": 0.44761904761904764,
+     "warned": 0,
+     "serious_warned": null
+    },
+    {
+     "variant": "spread only",
+     "n": 105,
+     "shown": 0.9523809523809523,
+     "serious_shown": 0.42,
+     "plain": 100,
+     "serious_plain": 0.42,
+     "warned": 0,
+     "serious_warned": null
+    },
+    {
+     "variant": "knowledge anchor (K0)",
+     "n": 105,
+     "shown": 0.49523809523809526,
+     "serious_shown": 0.34615384615384615,
+     "plain": 35,
+     "serious_plain": 0.37142857142857144,
+     "warned": 17,
+     "serious_warned": 0.29411764705882354
+    },
+    {
+     "variant": "+ \u2461 model profile",
+     "n": 105,
+     "shown": 0.49523809523809526,
+     "serious_shown": 0.34615384615384615,
+     "plain": 35,
+     "serious_plain": 0.37142857142857144,
+     "warned": 17,
+     "serious_warned": 0.29411764705882354
+    },
+    {
+     "variant": "+ \u2462 public-doc hints",
+     "n": 105,
+     "shown": 0.41904761904761906,
+     "serious_shown": 0.2727272727272727,
+     "plain": 31,
+     "serious_plain": 0.2903225806451613,
+     "warned": 13,
+     "serious_warned": 0.23076923076923078
+    }
+   ]
+  }
+ }
+}
