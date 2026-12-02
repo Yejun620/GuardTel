@@ -1,0 +1,154 @@
+{
+  "scope": "Two disjoint query batches on the same archive; each remains separately reported",
+  "original_200": {
+    "generator_alone": {
+      "queries": 200,
+      "answered": 200,
+      "acceptable": 121,
+      "serious_errors": 79,
+      "exact": 56,
+      "abstained": 0,
+      "unsupported": 0,
+      "runtime_failures": 0,
+      "coverage": 1.0,
+      "useful_coverage": 0.605,
+      "serious_error_rate": 0.395,
+      "decisions": {
+        "ANSWER": 200
+      }
+    },
+    "hybrid": {
+      "queries": 200,
+      "answered": 145,
+      "acceptable": 100,
+      "serious_errors": 45,
+      "exact": 52,
+      "abstained": 55,
+      "unsupported": 0,
+      "runtime_failures": 0,
+      "coverage": 0.725,
+      "useful_coverage": 0.5,
+      "serious_error_rate": 0.3103448275862069,
+      "decisions": {
+        "ANSWER": 144,
+        "ABSTAIN": 55,
+        "SUMMARY": 1
+      }
+    },
+    "chat_hybrid": {
+      "queries": 200,
+      "answered": 49,
+      "acceptable": 17,
+      "serious_errors": 32,
+      "exact": 0,
+      "abstained": 151,
+      "unsupported": 0,
+      "runtime_failures": 0,
+      "coverage": 0.245,
+      "useful_coverage": 0.085,
+      "serious_error_rate": 0.6530612244897959,
+      "decisions": {
+        "ABSTAIN": 151,
+        "ANSWER": 48,
+        "SUMMARY": 1
+      }
+    },
+    "fine_summary": {
+      "queries": 200,
+      "answered": 174,
+      "acceptable": 174,
+      "serious_errors": 0,
+      "exact": 128,
+      "abstained": 26,
+      "unsupported": 0,
+      "runtime_failures": 0,
+      "coverage": 0.87,
+      "useful_coverage": 0.87,
+      "serious_error_rate": 0.0,
+      "decisions": {
+        "SUMMARY": 174,
+        "ABSTAIN": 26
+      }
+    }
+  },
+  "fresh_500": {
+    "generator_alone": {
+      "queries": 500,
+      "answered": 500,
+      "acceptable": 312,
+      "serious_errors": 188,
+      "exact": 168,
+      "abstained": 0,
+      "unsupported": 0,
+      "runtime_failures": 0,
+      "coverage": 1.0,
+      "useful_coverage": 0.624,
+      "serious_error_rate": 0.376,
+      "decisions": {
+        "ANSWER": 500
+      }
+    },
+    "hybrid": {
+      "queries": 500,
+      "answered": 363,
+      "acceptable": 281,
+      "serious_errors": 82,
+      "exact": 158,
+      "abstained": 137,
+      "unsupported": 0,
+      "runtime_failures": 0,
+      "coverage": 0.726,
+      "useful_coverage": 0.562,
+      "serious_error_rate": 0.22589531680440772,
+      "decisions": {
+        "ANSWER": 363,
+        "ABSTAIN": 137
+      }
+    },
+    "chat_hybrid": {
+      "queries": 500,
+      "answered": 97,
+      "acceptable": 39,
+      "serious_errors": 58,
+      "exact": 0,
+      "abstained": 403,
+      "unsupported": 0,
+      "runtime_failures": 0,
+      "coverage": 0.194,
+      "useful_coverage": 0.078,
+      "serious_error_rate": 0.5979381443298969,
+      "decisions": {
+        "ABSTAIN": 403,
+        "ANSWER": 97
+      }
+    },
+    "fine_summary": {
+      "queries": 500,
+      "answered": 454,
+      "acceptable": 454,
+      "serious_errors": 0,
+      "exact": 312,
+      "abstained": 46,
+      "unsupported": 0,
+      "runtime_failures": 0,
+      "coverage": 0.908,
+      "useful_coverage": 0.908,
+      "serious_error_rate": 0.0,
+      "decisions": {
+        "SUMMARY": 454,
+        "ABSTAIN": 46
+      }
+    }
+  },
+  "chat_rule_diagnostic_500": {
+    "extra_chat_rejections": 266,
+    "acceptable_lost": 242,
+    "incorrect_prevented": 24,
+    "exact_true_zeros_lost": 158,
+    "acceptable_nonzero_zeros_lost": 84
+  },
+  "source_and_thresholds_identical": true,
+  "prior_query_overlap": 0,
+  "prior_complement_overlap": 0,
+  "new_scoring_of_old_queries": false
+}

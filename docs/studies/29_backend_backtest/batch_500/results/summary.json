@@ -1,0 +1,565 @@
+{
+  "version": "backend-backtest-v1",
+  "source_commit": "c011dcbb0b898eb29e8c1e4968e64af86a8b9345",
+  "queries": 500,
+  "predicate_pairs": 250,
+  "archive_rows": 100000,
+  "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+  "policies": {
+    "generator_alone": {
+      "queries": 500,
+      "answered": 500,
+      "acceptable": 312,
+      "serious_errors": 188,
+      "exact": 168,
+      "abstained": 0,
+      "unsupported": 0,
+      "runtime_failures": 0,
+      "coverage": 1.0,
+      "useful_coverage": 0.624,
+      "serious_error_rate": 0.376,
+      "decisions": {
+        "ANSWER": 500
+      }
+    },
+    "hybrid": {
+      "queries": 500,
+      "answered": 363,
+      "acceptable": 281,
+      "serious_errors": 82,
+      "exact": 158,
+      "abstained": 137,
+      "unsupported": 0,
+      "runtime_failures": 0,
+      "coverage": 0.726,
+      "useful_coverage": 0.562,
+      "serious_error_rate": 0.22589531680440772,
+      "decisions": {
+        "ANSWER": 363,
+        "ABSTAIN": 137
+      }
+    },
+    "chat_hybrid": {
+      "queries": 500,
+      "answered": 97,
+      "acceptable": 39,
+      "serious_errors": 58,
+      "exact": 0,
+      "abstained": 403,
+      "unsupported": 0,
+      "runtime_failures": 0,
+      "coverage": 0.194,
+      "useful_coverage": 0.078,
+      "serious_error_rate": 0.5979381443298969,
+      "decisions": {
+        "ABSTAIN": 403,
+        "ANSWER": 97
+      }
+    },
+    "fine_summary": {
+      "queries": 500,
+      "answered": 454,
+      "acceptable": 454,
+      "serious_errors": 0,
+      "exact": 312,
+      "abstained": 46,
+      "unsupported": 0,
+      "runtime_failures": 0,
+      "coverage": 0.908,
+      "useful_coverage": 0.908,
+      "serious_error_rate": 0.0,
+      "decisions": {
+        "SUMMARY": 454,
+        "ABSTAIN": 46
+      }
+    }
+  },
+  "by_aggregate": {
+    "count": {
+      "generator_alone": {
+        "queries": 250,
+        "answered": 250,
+        "acceptable": 170,
+        "serious_errors": 80,
+        "exact": 84,
+        "abstained": 0,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 1.0,
+        "useful_coverage": 0.68,
+        "serious_error_rate": 0.32,
+        "decisions": {
+          "ANSWER": 250
+        }
+      },
+      "hybrid": {
+        "queries": 250,
+        "answered": 191,
+        "acceptable": 153,
+        "serious_errors": 38,
+        "exact": 79,
+        "abstained": 59,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.764,
+        "useful_coverage": 0.612,
+        "serious_error_rate": 0.19895287958115182,
+        "decisions": {
+          "ANSWER": 191,
+          "ABSTAIN": 59
+        }
+      },
+      "chat_hybrid": {
+        "queries": 250,
+        "answered": 58,
+        "acceptable": 33,
+        "serious_errors": 25,
+        "exact": 0,
+        "abstained": 192,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.232,
+        "useful_coverage": 0.132,
+        "serious_error_rate": 0.43103448275862066,
+        "decisions": {
+          "ABSTAIN": 192,
+          "ANSWER": 58
+        }
+      },
+      "fine_summary": {
+        "queries": 250,
+        "answered": 227,
+        "acceptable": 227,
+        "serious_errors": 0,
+        "exact": 159,
+        "abstained": 23,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.908,
+        "useful_coverage": 0.908,
+        "serious_error_rate": 0.0,
+        "decisions": {
+          "SUMMARY": 227,
+          "ABSTAIN": 23
+        }
+      }
+    },
+    "sum": {
+      "generator_alone": {
+        "queries": 250,
+        "answered": 250,
+        "acceptable": 142,
+        "serious_errors": 108,
+        "exact": 84,
+        "abstained": 0,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 1.0,
+        "useful_coverage": 0.568,
+        "serious_error_rate": 0.432,
+        "decisions": {
+          "ANSWER": 250
+        }
+      },
+      "hybrid": {
+        "queries": 250,
+        "answered": 172,
+        "acceptable": 128,
+        "serious_errors": 44,
+        "exact": 79,
+        "abstained": 78,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.688,
+        "useful_coverage": 0.512,
+        "serious_error_rate": 0.2558139534883721,
+        "decisions": {
+          "ANSWER": 172,
+          "ABSTAIN": 78
+        }
+      },
+      "chat_hybrid": {
+        "queries": 250,
+        "answered": 39,
+        "acceptable": 6,
+        "serious_errors": 33,
+        "exact": 0,
+        "abstained": 211,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.156,
+        "useful_coverage": 0.024,
+        "serious_error_rate": 0.8461538461538461,
+        "decisions": {
+          "ABSTAIN": 211,
+          "ANSWER": 39
+        }
+      },
+      "fine_summary": {
+        "queries": 250,
+        "answered": 227,
+        "acceptable": 227,
+        "serious_errors": 0,
+        "exact": 153,
+        "abstained": 23,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.908,
+        "useful_coverage": 0.908,
+        "serious_error_rate": 0.0,
+        "decisions": {
+          "SUMMARY": 227,
+          "ABSTAIN": 23
+        }
+      }
+    }
+  },
+  "by_grid": {
+    "public_literals": {
+      "generator_alone": {
+        "queries": 252,
+        "answered": 252,
+        "acceptable": 165,
+        "serious_errors": 87,
+        "exact": 96,
+        "abstained": 0,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 1.0,
+        "useful_coverage": 0.6547619047619048,
+        "serious_error_rate": 0.34523809523809523,
+        "decisions": {
+          "ANSWER": 252
+        }
+      },
+      "hybrid": {
+        "queries": 252,
+        "answered": 186,
+        "acceptable": 151,
+        "serious_errors": 35,
+        "exact": 90,
+        "abstained": 66,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.7380952380952381,
+        "useful_coverage": 0.5992063492063492,
+        "serious_error_rate": 0.1881720430107527,
+        "decisions": {
+          "ANSWER": 186,
+          "ABSTAIN": 66
+        }
+      },
+      "chat_hybrid": {
+        "queries": 252,
+        "answered": 44,
+        "acceptable": 23,
+        "serious_errors": 21,
+        "exact": 0,
+        "abstained": 208,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.1746031746031746,
+        "useful_coverage": 0.09126984126984126,
+        "serious_error_rate": 0.4772727272727273,
+        "decisions": {
+          "ABSTAIN": 208,
+          "ANSWER": 44
+        }
+      },
+      "fine_summary": {
+        "queries": 252,
+        "answered": 236,
+        "acceptable": 236,
+        "serious_errors": 0,
+        "exact": 179,
+        "abstained": 16,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.9365079365079365,
+        "useful_coverage": 0.9365079365079365,
+        "serious_error_rate": 0.0,
+        "decisions": {
+          "SUMMARY": 236,
+          "ABSTAIN": 16
+        }
+      }
+    },
+    "midpoint_literals": {
+      "generator_alone": {
+        "queries": 248,
+        "answered": 248,
+        "acceptable": 147,
+        "serious_errors": 101,
+        "exact": 72,
+        "abstained": 0,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 1.0,
+        "useful_coverage": 0.592741935483871,
+        "serious_error_rate": 0.40725806451612906,
+        "decisions": {
+          "ANSWER": 248
+        }
+      },
+      "hybrid": {
+        "queries": 248,
+        "answered": 177,
+        "acceptable": 130,
+        "serious_errors": 47,
+        "exact": 68,
+        "abstained": 71,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.7137096774193549,
+        "useful_coverage": 0.5241935483870968,
+        "serious_error_rate": 0.2655367231638418,
+        "decisions": {
+          "ABSTAIN": 71,
+          "ANSWER": 177
+        }
+      },
+      "chat_hybrid": {
+        "queries": 248,
+        "answered": 53,
+        "acceptable": 16,
+        "serious_errors": 37,
+        "exact": 0,
+        "abstained": 195,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.21370967741935484,
+        "useful_coverage": 0.06451612903225806,
+        "serious_error_rate": 0.6981132075471698,
+        "decisions": {
+          "ABSTAIN": 195,
+          "ANSWER": 53
+        }
+      },
+      "fine_summary": {
+        "queries": 248,
+        "answered": 218,
+        "acceptable": 218,
+        "serious_errors": 0,
+        "exact": 133,
+        "abstained": 30,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.8790322580645161,
+        "useful_coverage": 0.8790322580645161,
+        "serious_error_rate": 0.0,
+        "decisions": {
+          "SUMMARY": 218,
+          "ABSTAIN": 30
+        }
+      }
+    }
+  },
+  "by_truth": {
+    "zero": {
+      "generator_alone": {
+        "queries": 176,
+        "answered": 176,
+        "acceptable": 171,
+        "serious_errors": 5,
+        "exact": 168,
+        "abstained": 0,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 1.0,
+        "useful_coverage": 0.9715909090909091,
+        "serious_error_rate": 0.028409090909090908,
+        "decisions": {
+          "ANSWER": 176
+        }
+      },
+      "hybrid": {
+        "queries": 176,
+        "answered": 161,
+        "acceptable": 159,
+        "serious_errors": 2,
+        "exact": 158,
+        "abstained": 15,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.9147727272727273,
+        "useful_coverage": 0.9034090909090909,
+        "serious_error_rate": 0.012422360248447204,
+        "decisions": {
+          "ANSWER": 161,
+          "ABSTAIN": 15
+        }
+      },
+      "chat_hybrid": {
+        "queries": 176,
+        "answered": 3,
+        "acceptable": 1,
+        "serious_errors": 2,
+        "exact": 0,
+        "abstained": 173,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.017045454545454544,
+        "useful_coverage": 0.005681818181818182,
+        "serious_error_rate": 0.6666666666666666,
+        "decisions": {
+          "ABSTAIN": 173,
+          "ANSWER": 3
+        }
+      },
+      "fine_summary": {
+        "queries": 176,
+        "answered": 164,
+        "acceptable": 164,
+        "serious_errors": 0,
+        "exact": 155,
+        "abstained": 12,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.9318181818181818,
+        "useful_coverage": 0.9318181818181818,
+        "serious_error_rate": 0.0,
+        "decisions": {
+          "SUMMARY": 164,
+          "ABSTAIN": 12
+        }
+      }
+    },
+    "nonzero": {
+      "generator_alone": {
+        "queries": 324,
+        "answered": 324,
+        "acceptable": 141,
+        "serious_errors": 183,
+        "exact": 0,
+        "abstained": 0,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 1.0,
+        "useful_coverage": 0.4351851851851852,
+        "serious_error_rate": 0.5648148148148148,
+        "decisions": {
+          "ANSWER": 324
+        }
+      },
+      "hybrid": {
+        "queries": 324,
+        "answered": 202,
+        "acceptable": 122,
+        "serious_errors": 80,
+        "exact": 0,
+        "abstained": 122,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.6234567901234568,
+        "useful_coverage": 0.3765432098765432,
+        "serious_error_rate": 0.39603960396039606,
+        "decisions": {
+          "ABSTAIN": 122,
+          "ANSWER": 202
+        }
+      },
+      "chat_hybrid": {
+        "queries": 324,
+        "answered": 94,
+        "acceptable": 38,
+        "serious_errors": 56,
+        "exact": 0,
+        "abstained": 230,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.29012345679012347,
+        "useful_coverage": 0.11728395061728394,
+        "serious_error_rate": 0.5957446808510638,
+        "decisions": {
+          "ABSTAIN": 230,
+          "ANSWER": 94
+        }
+      },
+      "fine_summary": {
+        "queries": 324,
+        "answered": 290,
+        "acceptable": 290,
+        "serious_errors": 0,
+        "exact": 157,
+        "abstained": 34,
+        "unsupported": 0,
+        "runtime_failures": 0,
+        "coverage": 0.8950617283950617,
+        "useful_coverage": 0.8950617283950617,
+        "serious_error_rate": 0.0,
+        "decisions": {
+          "SUMMARY": 290,
+          "ABSTAIN": 34
+        }
+      }
+    }
+  },
+  "paired_bootstrap_95pct_difference_from_generator": {
+    "hybrid": {
+      "coverage": [
+        -0.32599999999999996,
+        -0.22599999999999998
+      ],
+      "useful_coverage": [
+        -0.08999999999999997,
+        -0.038000000000000034
+      ],
+      "serious_error_rate": [
+        -0.18753157098548934,
+        -0.11395995670995676
+      ]
+    },
+    "chat_hybrid": {
+      "coverage": [
+        -0.846,
+        -0.764
+      ],
+      "useful_coverage": [
+        -0.6,
+        -0.4899500000000003
+      ],
+      "serious_error_rate": [
+        0.13999403669724772,
+        0.3048963524130189
+      ]
+    },
+    "fine_summary": {
+      "coverage": [
+        -0.126,
+        -0.062000000000000055
+      ],
+      "useful_coverage": [
+        0.22999999999999998,
+        0.3420000000000001
+      ],
+      "serious_error_rate": [
+        -0.43005,
+        -0.326
+      ]
+    }
+  },
+  "query_sha256": "eda2a4606730b799c7acbd8815927a512b8b6595242e9081f28b46648c500292",
+  "prediction_sha256": "1dab412207c852690e5fd0e57f3e6c91b7ea605e007a982a5639e7bdaa4ecd4d",
+  "tolerance": {
+    "tau_rel": 0.5,
+    "tau_abs": {
+      "count": 10,
+      "sum:IN_BYTES": 49368.737,
+      "mean:FLOW_DURATION_MILLISECONDS": 10
+    },
+    "tau_abs_sum_derivation": "10 * 98737474 / 20000 (development answer sum_in_bytes / archive rows)",
+    "sensitivity_tau_rel": [
+      0.25,
+      1.0
+    ]
+  },
+  "privacy_guarantee_claimed": false,
+  "limitations": [
+    "One training archive and seed42 candidate; no independent traffic or privacy claim.",
+    "Queries are schema-designed, not measured user traffic; identity disjointness is not statistical independence.",
+    "Frozen hybrid and chat override are distinct policies; structured backend queries bypass natural-language parsing.",
+    "Acceptable means within the original 50%/absolute-floor tolerance, not necessarily exact.",
+    "Fine synopsis has additional raw-derived retained information; storage costs are reported separately.",
+    "Bootstrap describes the fixed query mix with COUNT/SUM pairs clustered; not future-error assurance."
+  ]
+}
