@@ -1,0 +1,61 @@
+{
+  "scope": "Post-hoc explanation of saved results only; no new predictions, scoring, tuning or policy promotion",
+  "source_commit": "c011dcbb0b898eb29e8c1e4968e64af86a8b9345",
+  "input_sha256": {
+    "manifest.json": "2d1624600ce828c9b6530a2ed83af9e097b4d631de88470954209b7b61a6557c",
+    "predictions.json": "5b2b7faede278376a22097da850b2c67beddbb1f57f529f66b74f50cb8a64aaf",
+    "prediction_seal.json": "045433f593510e6ba14d3a7b10aca767906462a4731dd36a61660f7cc350d4f3",
+    "scored_rows.json": "cd041e1303ec1e05ccad25d1a69ced7b6c5129732bfbe6a27f3f001e8c9e6bea",
+    "summary.json": "34c3e6185542491b49ca29555a643318d1cdc7fb3b9ffcd95545dc1b023664f8"
+  },
+  "static_support_source_sha256": {
+    "studio/guard3.py": "975bc497be5c3006e12ef5ee9d713e9401580f05148cf468f0d12169575ac8e5",
+    "app/chat/router.py": "aa27b8e118d5806292fa121975e660bf44c5be2ae60980a99252a7b43261d28c",
+    "app/team_scale.py": "cffa1e575c3c5720aec774e3b7d3be1b345d79e6cc419200eea6a990a43e3673"
+  },
+  "withheld_funnel": {
+    "queries": 200,
+    "already_withheld_by_hybrid": 55,
+    "additional_chat_withheld": 96,
+    "total_chat_withheld": 151,
+    "remaining_answers": 49
+  },
+  "additional_rejections": {
+    "exact_true_zeros": 52,
+    "nonzero_truth_but_zero_within_tolerance": 31,
+    "serious_errors_prevented": 13,
+    "total_acceptable_lost": 83
+  },
+  "by_aggregate": {
+    "count": {
+      "rejected": 48,
+      "acceptable_lost": 40,
+      "incorrect_prevented": 8
+    },
+    "sum": {
+      "rejected": 48,
+      "acceptable_lost": 43,
+      "incorrect_prevented": 5
+    }
+  },
+  "fallback": {
+    "legacy_summary_supported_queries": 2,
+    "additional_rejections_supported": 0,
+    "original_abstentions_supported": 0,
+    "additional_rejections_with_unretained_fields": 82,
+    "additional_rejections_other_shape_reasons": 14,
+    "fine_summary_acceptable_on_all_chat_withheld": 141,
+    "fine_summary_acceptable_on_additional_rejections": 95
+  },
+  "accounting": {
+    "new_inference_calls": 0,
+    "new_oracle_calls": 0,
+    "new_grading_calls": 0,
+    "frozen_policy_changes": 0
+  },
+  "limitations": [
+    "Same-archive designed-query benchmark; withheld fraction is not a production traffic estimate.",
+    "Acceptable includes approximate answers inside the original error floors.",
+    "Fine-summary overlap is an archived control comparison, not a newly evaluated combined policy."
+  ]
+}
