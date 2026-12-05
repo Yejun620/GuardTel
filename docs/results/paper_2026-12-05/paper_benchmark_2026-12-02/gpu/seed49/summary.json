@@ -1,0 +1,127 @@
+{
+  "dataset": "NF-UNSW-NB15-v2",
+  "upstream_commit": "87750339670b63a9568036fdc607df623b47bf71",
+  "source_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+  "training_reference_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+  "seed": 49,
+  "privacy": "none",
+  "privacy_guarantee_claimed": false,
+  "postprocessing_manifest_sha256": null,
+  "blocked_raw_access_attempts": [],
+  "diagnostics_reference": "training archive",
+  "python_hash_seed": "49",
+  "command": [
+    "scripts/run_prvtel_pilot.py",
+    "--config",
+    "/home/yjlee/CSE310/configs/paper_benchmark_2026-12-02/seed49.json",
+    "--out",
+    "/home/yjlee/CSE310/runs/paper_benchmark_2026-12-02/gpu/seed49"
+  ],
+  "training_rows": 100000,
+  "training_columns": [
+    "L4_SRC_PORT",
+    "L4_DST_PORT",
+    "PROTOCOL",
+    "IN_BYTES",
+    "OUT_BYTES",
+    "IN_PKTS",
+    "OUT_PKTS",
+    "FLOW_DURATION_MILLISECONDS"
+  ],
+  "encoded_features": 77,
+  "num_continuous": 35,
+  "categorical_sizes": [
+    10,
+    10,
+    10,
+    10,
+    2
+  ],
+  "epochs": 200,
+  "generated_rows": 20000,
+  "parameters": 3866883,
+  "gpu": "NVIDIA TITAN RTX",
+  "torch": "2.5.1+cu121",
+  "gpu_peak_allocated_mib": 92.474609375,
+  "elapsed_seconds": 4660.8109133485705,
+  "checkpoint_bytes": 15479184,
+  "checks": {
+    "finite_training_input": true,
+    "checkpoint_reload": true,
+    "finite_decoded_output": true,
+    "generated_schema_matches_reference": true
+  },
+  "query_diagnostics": [
+    {
+      "query": "all_flows",
+      "kind": "count",
+      "true": 100000,
+      "estimate": 100000.0,
+      "absolute_error": 0.0,
+      "relative_error": 0.0
+    },
+    {
+      "query": "tcp",
+      "kind": "count",
+      "true": 76654,
+      "estimate": 67755.0,
+      "absolute_error": 8899.0,
+      "relative_error": 0.11609309364155818
+    },
+    {
+      "query": "udp",
+      "kind": "count",
+      "true": 22761,
+      "estimate": 32245.0,
+      "absolute_error": 9484.0,
+      "relative_error": 0.4166776503668556
+    },
+    {
+      "query": "destination_port_443",
+      "kind": "count",
+      "true": 5,
+      "estimate": 0.0,
+      "absolute_error": 5.0,
+      "relative_error": 1.0
+    },
+    {
+      "query": "udp_destination_53",
+      "kind": "count",
+      "true": 15368,
+      "estimate": 0.0,
+      "absolute_error": 15368.0,
+      "relative_error": 1.0
+    },
+    {
+      "query": "tcp_destination_443",
+      "kind": "count",
+      "true": 5,
+      "estimate": 0.0,
+      "absolute_error": 5.0,
+      "relative_error": 1.0
+    },
+    {
+      "query": "udp_in_bytes_under_1024",
+      "kind": "count",
+      "true": 22626,
+      "estimate": 16870.0,
+      "absolute_error": 5756.0,
+      "relative_error": 0.2543975956863785
+    },
+    {
+      "query": "sum_in_bytes",
+      "kind": "sum",
+      "true": 499396434.0,
+      "estimate": 528271940.0,
+      "absolute_error": 28875506.0,
+      "relative_error": 0.05782080934923135
+    }
+  ],
+  "scope": "Single-GPU wrapper around native PrvTel modules; reduced-field non-private smoke/pilot only. Diagnostics use the training archive, not held-out GuardTel evaluation.",
+  "wrapper_changes": [
+    "Single-process DataLoader instead of upstream Dask/DDP entry point",
+    "Seeded one-worker Word2Vec with fixed field order",
+    "Preserve float embeddings during nearest-neighbor inversion",
+    "Eight selected fields, reduced model and training size"
+  ]
+}

@@ -2,6 +2,16 @@
 
 CSE310 team project by **Jungu Kang, Yejun, Bilol and Sunghyun**. GuardTel studies per-query **Answer / Summary / Abstain** decisions when serving cannot read the original network flow records.
 
+## Paper experiments and IEEE draft — December 5, 2026
+
+The current manuscript is [GuardTel Draft3.pdf](paper/GuardTel%20Draft3.pdf), with [editable Overleaf sources](paper/GuardTel%20Draft3%20Overleaf.zip). Earlier drafts are preserved in `paper/archive/`. Author names and affiliations still need team confirmation.
+
+[Published aggregate evidence](docs/results/paper_2026-12-05/current_summary.json) and its [SHA256 manifest](docs/results/paper_2026-12-05/manifest.json) cover the benchmark, independent generators, fixed-input ablations, conditional queries, synopsis certificates, and calibration-size study. The implementation is an eight-field, non-private adaptation; it does not reproduce the full PrvTel benchmark or its privacy guarantee. Original archives, weights, generated banks and per-query labels remain separate dependencies.
+
+On the latest frozen 576-query workload per dataset, nonempty-query coverage/risk was 58.93%/0% for UNSW synopsis certificates and 44.44%/0% for ToN-IoT. TVAE-primary fallback increased coverage to 70.36% and 54.13%, but model-only additional-answer risk was 12.24% and 9.84%. Five training seeds are paired repeats, not independent datasets. A separate 7,776-query calibration-size diagnostic enabled additional answers with more calibration data, but the full ToN arm had 2 errors among 18 model additions despite its empirical 5% calibration target. Zero serious errors refers to the declared tolerance, not exact numerical equality.
+
+An explicitly registered three-seed correlation-coefficient comparison is running through the `rtx2080` SSH alias, whose actual device is TITAN RTX. Both coefficient10 and coefficient0 controls are retrained in the same remote environment to avoid confounding the older PyTorch2.5.1 runs with remote PyTorch2.1.2. It uses the exact encoded inputs, two concurrent jobs, and no quality-based checkpoint selection. Checkpoints will be collected and evaluated automatically. It is not a completed result or a promoted demo model.
+
 ## Optional witness engine — integrated December 2, 2026
 
 Sunghyun's `sunghyun/final` (`c011dcb`) is merged. **Hybrid remains the default**. Choose **GuardTel · witness** or type `/mode witness`; return with `/mode hybrid`. Launch: `python -B -m app.chat.server --port 8890 --no-llm`. Jungu can choose the demo engine at the team meeting.

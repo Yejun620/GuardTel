@@ -1,0 +1,98 @@
+{
+  "status": "completed",
+  "pooled_evaluation": [
+    {
+      "split": "evaluation",
+      "method": "off",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 2325,
+      "serious_errors": 463,
+      "coverage": 1.0,
+      "risk": 0.19913978494623655
+    },
+    {
+      "split": "evaluation",
+      "method": "guard_quantile",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 412,
+      "serious_errors": 149,
+      "coverage": 0.17720430107526883,
+      "risk": 0.3616504854368932
+    },
+    {
+      "split": "evaluation",
+      "method": "hybrid",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1604,
+      "serious_errors": 84,
+      "coverage": 0.6898924731182796,
+      "risk": 0.05236907730673317
+    },
+    {
+      "split": "evaluation",
+      "method": "summary_only",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1325,
+      "serious_errors": 0,
+      "coverage": 0.5698924731182796,
+      "risk": 0.0
+    },
+    {
+      "split": "evaluation",
+      "method": "summary_first",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1604,
+      "serious_errors": 75,
+      "coverage": 0.6898924731182796,
+      "risk": 0.046758104738154616
+    },
+    {
+      "split": "evaluation",
+      "method": "interval_certificate",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1574,
+      "serious_errors": 62,
+      "coverage": 0.676989247311828,
+      "risk": 0.03939008894536213
+    },
+    {
+      "split": "evaluation",
+      "method": "heterogeneous_veto",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1475,
+      "serious_errors": 12,
+      "coverage": 0.6344086021505376,
+      "risk": 0.008135593220338983
+    }
+  ],
+  "unique_queries": 1516,
+  "seeds": [
+    42,
+    43,
+    44,
+    48,
+    49
+  ],
+  "independent_truths": 1516,
+  "independent_generated_estimates": 22740,
+  "independently_checked_error_flags": 53060,
+  "summary_intervals_checked": 1200,
+  "calibration_only_fit": true,
+  "all_decisions_sealed_before_evaluation_truth": true,
+  "scope": "Supplemental matched correlation coefficient0 vs10 component study on the previously explored original archive; no new blind test",
+  "automatic_promotion": false
+}

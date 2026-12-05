@@ -1,0 +1,6809 @@
+{
+  "sensitivity": [
+    {
+      "tau_rel": 0.1,
+      "method": "GaussianCopula",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 1494,
+      "serious_errors": 345,
+      "coverage": 1.0,
+      "risk": 0.23092369477911648,
+      "mean_normalized_error": 42991.28594304976
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "GaussianCopula",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 54,
+      "serious_errors": 39,
+      "coverage": 1.0,
+      "risk": 0.7222222222222222,
+      "mean_normalized_error": 43.490804611081394
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "GaussianCopula",
+      "family": "count",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 46,
+      "coverage": 1.0,
+      "risk": 0.10648148148148148,
+      "mean_normalized_error": 3.22249092068539
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "GaussianCopula",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 18,
+      "serious_errors": 3,
+      "coverage": 1.0,
+      "risk": 0.16666666666666666,
+      "mean_normalized_error": 0.3855050173916776
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "GaussianCopula",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 153,
+      "coverage": 1.0,
+      "risk": 0.3541666666666667,
+      "mean_normalized_error": 4.7321242384169535
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "GaussianCopula",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 126,
+      "serious_errors": 57,
+      "coverage": 1.0,
+      "risk": 0.4523809523809524,
+      "mean_normalized_error": 509701.85643763054
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "GaussianCopula",
+      "family": "sum",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 47,
+      "coverage": 1.0,
+      "risk": 0.1087962962962963,
+      "mean_normalized_error": 1.7487302936806857
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.25",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 168,
+      "serious_errors": 112,
+      "coverage": 0.11244979919678715,
+      "risk": 0.6666666666666666,
+      "mean_normalized_error": 13.577222773857908
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.25",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 23,
+      "serious_errors": 23,
+      "coverage": 0.42592592592592593,
+      "risk": 1.0,
+      "mean_normalized_error": 2.656159032204162
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.25",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.25",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.25",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 70,
+      "serious_errors": 45,
+      "coverage": 0.16203703703703703,
+      "risk": 0.6428571428571429,
+      "mean_normalized_error": 30.91314534155622
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.25",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 73,
+      "serious_errors": 44,
+      "coverage": 0.5793650793650794,
+      "risk": 0.6027397260273972,
+      "mean_normalized_error": 0.7663482871942853
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.25",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.5",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 177,
+      "serious_errors": 120,
+      "coverage": 0.11847389558232932,
+      "risk": 0.6779661016949152,
+      "mean_normalized_error": 12.935260304951791
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.5",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 23,
+      "serious_errors": 23,
+      "coverage": 0.42592592592592593,
+      "risk": 1.0,
+      "mean_normalized_error": 2.656159032204162
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.5",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.5",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.5",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 70,
+      "serious_errors": 45,
+      "coverage": 0.16203703703703703,
+      "risk": 0.6428571428571429,
+      "mean_normalized_error": 30.91314534155622
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.5",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 82,
+      "serious_errors": 52,
+      "coverage": 0.6507936507936508,
+      "risk": 0.6341463414634146,
+      "mean_normalized_error": 0.7867204016283089
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.5",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.75",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 204,
+      "serious_errors": 141,
+      "coverage": 0.13654618473895583,
+      "risk": 0.6911764705882353,
+      "mean_normalized_error": 11.985487321339212
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.75",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 24,
+      "serious_errors": 24,
+      "coverage": 0.4444444444444444,
+      "risk": 1.0,
+      "mean_normalized_error": 2.6769910553680116
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.75",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.75",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.75",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 71,
+      "serious_errors": 45,
+      "coverage": 0.16435185185185186,
+      "risk": 0.6338028169014085,
+      "mean_normalized_error": 30.484439069139935
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.75",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 107,
+      "serious_errors": 72,
+      "coverage": 0.8492063492063492,
+      "risk": 0.6728971962616822,
+      "mean_normalized_error": 2.022226961888945
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.75",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.9",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 302,
+      "serious_errors": 225,
+      "coverage": 0.20214190093708165,
+      "risk": 0.7450331125827815,
+      "mean_normalized_error": 12.478402836593823
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.9",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 43,
+      "serious_errors": 43,
+      "coverage": 0.7962962962962963,
+      "risk": 1.0,
+      "mean_normalized_error": 2.8063019041158017
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.9",
+      "family": "count",
+      "queries": 432,
+      "answered": 5,
+      "serious_errors": 2,
+      "coverage": 0.011574074074074073,
+      "risk": 0.4,
+      "mean_normalized_error": 0.7175280898876405
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.9",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.9",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 134,
+      "serious_errors": 101,
+      "coverage": 0.3101851851851852,
+      "risk": 0.753731343283582,
+      "mean_normalized_error": 24.700894685951088
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.9",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 113,
+      "serious_errors": 77,
+      "coverage": 0.8968253968253969,
+      "risk": 0.6814159292035398,
+      "mean_normalized_error": 1.968919217188486
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@0.9",
+      "family": "sum",
+      "queries": 432,
+      "answered": 7,
+      "serious_errors": 2,
+      "coverage": 0.016203703703703703,
+      "risk": 0.2857142857142857,
+      "mean_normalized_error": 15.973039266453144
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@1.0",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 339,
+      "serious_errors": 259,
+      "coverage": 0.22690763052208834,
+      "risk": 0.7640117994100295,
+      "mean_normalized_error": 12.633525265703522
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@1.0",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 43,
+      "serious_errors": 43,
+      "coverage": 0.7962962962962963,
+      "risk": 1.0,
+      "mean_normalized_error": 2.8063019041158017
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@1.0",
+      "family": "count",
+      "queries": 432,
+      "answered": 14,
+      "serious_errors": 11,
+      "coverage": 0.032407407407407406,
+      "risk": 0.7857142857142857,
+      "mean_normalized_error": 30.788698682796674
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@1.0",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@1.0",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 154,
+      "serious_errors": 118,
+      "coverage": 0.35648148148148145,
+      "risk": 0.7662337662337663,
+      "mean_normalized_error": 21.93886403430307
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@1.0",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 113,
+      "serious_errors": 77,
+      "coverage": 0.8968253968253969,
+      "risk": 0.6814159292035398,
+      "mean_normalized_error": 1.968919217188486
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "guard@1.0",
+      "family": "sum",
+      "queries": 432,
+      "answered": 15,
+      "serious_errors": 10,
+      "coverage": 0.034722222222222224,
+      "risk": 0.6666666666666666,
+      "mean_normalized_error": 8.665291254159285
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "hybrid",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 994,
+      "serious_errors": 147,
+      "coverage": 0.6653279785809906,
+      "risk": 0.14788732394366197,
+      "mean_normalized_error": 2.4959445845581834
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "hybrid",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 24,
+      "serious_errors": 24,
+      "coverage": 0.4444444444444444,
+      "risk": 1.0,
+      "mean_normalized_error": 2.6769910553680116
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "hybrid",
+      "family": "count",
+      "queries": 432,
+      "answered": 396,
+      "serious_errors": 3,
+      "coverage": 0.9166666666666666,
+      "risk": 0.007575757575757576,
+      "mean_normalized_error": 0.07553683165202611
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "hybrid",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "hybrid",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 71,
+      "serious_errors": 45,
+      "coverage": 0.16435185185185186,
+      "risk": 0.6338028169014085,
+      "mean_normalized_error": 30.484439069139935
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "hybrid",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 107,
+      "serious_errors": 72,
+      "coverage": 0.8492063492063492,
+      "risk": 0.6728971962616822,
+      "mean_normalized_error": 2.022226961888945
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "hybrid",
+      "family": "sum",
+      "queries": 432,
+      "answered": 396,
+      "serious_errors": 3,
+      "coverage": 0.9166666666666666,
+      "risk": 0.007575757575757576,
+      "mean_normalized_error": 0.015240120092795406
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "off",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 1494,
+      "serious_errors": 322,
+      "coverage": 1.0,
+      "risk": 0.21552878179384202,
+      "mean_normalized_error": 3.0402287001345663
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "off",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 54,
+      "serious_errors": 53,
+      "coverage": 1.0,
+      "risk": 0.9814814814814815,
+      "mean_normalized_error": 2.581422410653624
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "off",
+      "family": "count",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 24,
+      "coverage": 1.0,
+      "risk": 0.05555555555555555,
+      "mean_normalized_error": 1.0669776542011933
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "off",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 18,
+      "serious_errors": 11,
+      "coverage": 1.0,
+      "risk": 0.6111111111111112,
+      "mean_normalized_error": 0.6922929759492777
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "off",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 123,
+      "coverage": 1.0,
+      "risk": 0.2847222222222222,
+      "mean_normalized_error": 7.876666808524705
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "off",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 126,
+      "serious_errors": 89,
+      "coverage": 1.0,
+      "risk": 0.7063492063492064,
+      "mean_normalized_error": 2.931059725886015
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "off",
+      "family": "sum",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 22,
+      "coverage": 1.0,
+      "risk": 0.05092592592592592,
+      "mean_normalized_error": 0.36406402985979947
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.25",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 290,
+      "serious_errors": 226,
+      "coverage": 0.19410977242302543,
+      "risk": 0.7793103448275862,
+      "mean_normalized_error": 14.874172035925222
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.25",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 25,
+      "serious_errors": 25,
+      "coverage": 0.46296296296296297,
+      "risk": 1.0,
+      "mean_normalized_error": 1.832074120029546
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.25",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.25",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 4,
+      "coverage": 0.4444444444444444,
+      "risk": 0.5,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.25",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 132,
+      "serious_errors": 112,
+      "coverage": 0.3055555555555556,
+      "risk": 0.8484848484848485,
+      "mean_normalized_error": 25.500457566575015
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.25",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 71,
+      "coverage": 0.8412698412698413,
+      "risk": 0.6698113207547169,
+      "mean_normalized_error": 3.2934904587774936
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.25",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.5",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 325,
+      "serious_errors": 243,
+      "coverage": 0.2175368139223561,
+      "risk": 0.7476923076923077,
+      "mean_normalized_error": 13.428770742883582
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.5",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 33,
+      "serious_errors": 32,
+      "coverage": 0.6111111111111112,
+      "risk": 0.9696969696969697,
+      "mean_normalized_error": 2.2909936825702566
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.5",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.5",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 4,
+      "coverage": 0.4444444444444444,
+      "risk": 0.5,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.5",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 122,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7672955974842768,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.5",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 71,
+      "coverage": 0.8412698412698413,
+      "risk": 0.6698113207547169,
+      "mean_normalized_error": 3.2934904587774936
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.5",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.75",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 327,
+      "serious_errors": 245,
+      "coverage": 0.21887550200803213,
+      "risk": 0.7492354740061162,
+      "mean_normalized_error": 13.373352632752958
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.75",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 35,
+      "serious_errors": 34,
+      "coverage": 0.6481481481481481,
+      "risk": 0.9714285714285714,
+      "mean_normalized_error": 2.409674599939189
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.75",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.75",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 4,
+      "coverage": 0.4444444444444444,
+      "risk": 0.5,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.75",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 122,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7672955974842768,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.75",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 71,
+      "coverage": 0.8412698412698413,
+      "risk": 0.6698113207547169,
+      "mean_normalized_error": 3.2934904587774936
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.75",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.9",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 350,
+      "serious_errors": 267,
+      "coverage": 0.23427041499330656,
+      "risk": 0.7628571428571429,
+      "mean_normalized_error": 12.658198977998426
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.9",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 53,
+      "serious_errors": 52,
+      "coverage": 0.9814814814814815,
+      "risk": 0.9811320754716981,
+      "mean_normalized_error": 2.592632690066809
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.9",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.9",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 4,
+      "coverage": 0.4444444444444444,
+      "risk": 0.5,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.9",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 122,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7672955974842768,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.9",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 111,
+      "serious_errors": 75,
+      "coverage": 0.8809523809523809,
+      "risk": 0.6756756756756757,
+      "mean_normalized_error": 3.1830846706664566
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@0.9",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@1.0",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 357,
+      "serious_errors": 273,
+      "coverage": 0.2389558232931727,
+      "risk": 0.7647058823529411,
+      "mean_normalized_error": 12.447294564147288
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@1.0",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 53,
+      "serious_errors": 52,
+      "coverage": 0.9814814814814815,
+      "risk": 0.9811320754716981,
+      "mean_normalized_error": 2.592632690066809
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@1.0",
+      "family": "count",
+      "queries": 432,
+      "answered": 12,
+      "serious_errors": 11,
+      "coverage": 0.027777777777777776,
+      "risk": 0.9166666666666666,
+      "mean_normalized_error": 36.004889771757284
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@1.0",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 4,
+      "coverage": 0.4444444444444444,
+      "risk": 0.5,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@1.0",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 122,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7672955974842768,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@1.0",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 111,
+      "serious_errors": 75,
+      "coverage": 0.8809523809523809,
+      "risk": 0.6756756756756757,
+      "mean_normalized_error": 3.1830846706664566
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "simple@1.0",
+      "family": "sum",
+      "queries": 432,
+      "answered": 14,
+      "serious_errors": 9,
+      "coverage": 0.032407407407407406,
+      "risk": 0.6428571428571429,
+      "mean_normalized_error": 9.15033479798299
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 192,
+      "serious_errors": 5,
+      "coverage": 0.3855421686746988,
+      "risk": 0.026041666666666668,
+      "mean_normalized_error": 0.6543228873191684
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch",
+      "family": "count",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 6,
+      "serious_errors": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "mean_normalized_error": 0.023570706561515928
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 144,
+      "serious_errors": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "mean_normalized_error": 0.0
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 42,
+      "serious_errors": 5,
+      "coverage": 1.0,
+      "risk": 0.11904761904761904,
+      "mean_normalized_error": 2.9878230982359817
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch",
+      "family": "sum",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch_upstream",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 192,
+      "serious_errors": 55,
+      "coverage": 0.3855421686746988,
+      "risk": 0.2864583333333333,
+      "mean_normalized_error": 6.294061501474231
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch_upstream",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch_upstream",
+      "family": "count",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch_upstream",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 6,
+      "serious_errors": 3,
+      "coverage": 1.0,
+      "risk": 0.5,
+      "mean_normalized_error": 0.5697743270745491
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch_upstream",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 144,
+      "serious_errors": 32,
+      "coverage": 1.0,
+      "risk": 0.2222222222222222,
+      "mean_normalized_error": 0.4094759720025088
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch_upstream",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 42,
+      "serious_errors": 20,
+      "coverage": 1.0,
+      "risk": 0.47619047619047616,
+      "mean_normalized_error": 27.28753862743437
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "sketch_upstream",
+      "family": "sum",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "summary",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 264,
+      "serious_errors": 2,
+      "coverage": 0.5301204819277109,
+      "risk": 0.007575757575757576,
+      "mean_normalized_error": 0.04551632740498832
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "summary",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "summary",
+      "family": "count",
+      "queries": 144,
+      "answered": 132,
+      "serious_errors": 1,
+      "coverage": 0.9166666666666666,
+      "risk": 0.007575757575757576,
+      "mean_normalized_error": 0.07553683165202611
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "summary",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "summary",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "summary",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.1,
+      "method": "summary",
+      "family": "sum",
+      "queries": 144,
+      "answered": 132,
+      "serious_errors": 1,
+      "coverage": 0.9166666666666666,
+      "risk": 0.007575757575757576,
+      "mean_normalized_error": 0.015495823157950533
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "GaussianCopula",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 1494,
+      "serious_errors": 317,
+      "coverage": 1.0,
+      "risk": 0.21218206157965194,
+      "mean_normalized_error": 42991.28594304976
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "GaussianCopula",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 54,
+      "serious_errors": 33,
+      "coverage": 1.0,
+      "risk": 0.6111111111111112,
+      "mean_normalized_error": 43.490804611081394
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "GaussianCopula",
+      "family": "count",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 46,
+      "coverage": 1.0,
+      "risk": 0.10648148148148148,
+      "mean_normalized_error": 3.22249092068539
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "GaussianCopula",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 18,
+      "serious_errors": 3,
+      "coverage": 1.0,
+      "risk": 0.16666666666666666,
+      "mean_normalized_error": 0.3855050173916776
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "GaussianCopula",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 150,
+      "coverage": 1.0,
+      "risk": 0.3472222222222222,
+      "mean_normalized_error": 4.7321242384169535
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "GaussianCopula",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 126,
+      "serious_errors": 39,
+      "coverage": 1.0,
+      "risk": 0.30952380952380953,
+      "mean_normalized_error": 509701.85643763054
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "GaussianCopula",
+      "family": "sum",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 46,
+      "coverage": 1.0,
+      "risk": 0.10648148148148148,
+      "mean_normalized_error": 1.7487302936806857
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.25",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 168,
+      "serious_errors": 102,
+      "coverage": 0.11244979919678715,
+      "risk": 0.6071428571428571,
+      "mean_normalized_error": 13.577222773857908
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.25",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 23,
+      "serious_errors": 22,
+      "coverage": 0.42592592592592593,
+      "risk": 0.9565217391304348,
+      "mean_normalized_error": 2.656159032204162
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.25",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.25",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.25",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 70,
+      "serious_errors": 44,
+      "coverage": 0.16203703703703703,
+      "risk": 0.6285714285714286,
+      "mean_normalized_error": 30.91314534155622
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.25",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 73,
+      "serious_errors": 36,
+      "coverage": 0.5793650793650794,
+      "risk": 0.4931506849315068,
+      "mean_normalized_error": 0.7663482871942853
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.25",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.5",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 177,
+      "serious_errors": 109,
+      "coverage": 0.11847389558232932,
+      "risk": 0.615819209039548,
+      "mean_normalized_error": 12.935260304951791
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.5",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 23,
+      "serious_errors": 22,
+      "coverage": 0.42592592592592593,
+      "risk": 0.9565217391304348,
+      "mean_normalized_error": 2.656159032204162
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.5",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.5",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.5",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 70,
+      "serious_errors": 44,
+      "coverage": 0.16203703703703703,
+      "risk": 0.6285714285714286,
+      "mean_normalized_error": 30.91314534155622
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.5",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 82,
+      "serious_errors": 43,
+      "coverage": 0.6507936507936508,
+      "risk": 0.524390243902439,
+      "mean_normalized_error": 0.7867204016283089
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.5",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.75",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 204,
+      "serious_errors": 125,
+      "coverage": 0.13654618473895583,
+      "risk": 0.6127450980392157,
+      "mean_normalized_error": 11.985487321339212
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.75",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 24,
+      "serious_errors": 23,
+      "coverage": 0.4444444444444444,
+      "risk": 0.9583333333333334,
+      "mean_normalized_error": 2.6769910553680116
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.75",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.75",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.75",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 71,
+      "serious_errors": 44,
+      "coverage": 0.16435185185185186,
+      "risk": 0.6197183098591549,
+      "mean_normalized_error": 30.484439069139935
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.75",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 107,
+      "serious_errors": 58,
+      "coverage": 0.8492063492063492,
+      "risk": 0.5420560747663551,
+      "mean_normalized_error": 2.022226961888945
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.75",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.9",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 302,
+      "serious_errors": 205,
+      "coverage": 0.20214190093708165,
+      "risk": 0.6788079470198676,
+      "mean_normalized_error": 12.478402836593823
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.9",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 43,
+      "serious_errors": 40,
+      "coverage": 0.7962962962962963,
+      "risk": 0.9302325581395349,
+      "mean_normalized_error": 2.8063019041158017
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.9",
+      "family": "count",
+      "queries": 432,
+      "answered": 5,
+      "serious_errors": 2,
+      "coverage": 0.011574074074074073,
+      "risk": 0.4,
+      "mean_normalized_error": 0.7175280898876405
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.9",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.9",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 134,
+      "serious_errors": 99,
+      "coverage": 0.3101851851851852,
+      "risk": 0.7388059701492538,
+      "mean_normalized_error": 24.700894685951088
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.9",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 113,
+      "serious_errors": 62,
+      "coverage": 0.8968253968253969,
+      "risk": 0.5486725663716814,
+      "mean_normalized_error": 1.968919217188486
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@0.9",
+      "family": "sum",
+      "queries": 432,
+      "answered": 7,
+      "serious_errors": 2,
+      "coverage": 0.016203703703703703,
+      "risk": 0.2857142857142857,
+      "mean_normalized_error": 15.973039266453144
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@1.0",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 339,
+      "serious_errors": 239,
+      "coverage": 0.22690763052208834,
+      "risk": 0.7050147492625368,
+      "mean_normalized_error": 12.633525265703522
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@1.0",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 43,
+      "serious_errors": 40,
+      "coverage": 0.7962962962962963,
+      "risk": 0.9302325581395349,
+      "mean_normalized_error": 2.8063019041158017
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@1.0",
+      "family": "count",
+      "queries": 432,
+      "answered": 14,
+      "serious_errors": 11,
+      "coverage": 0.032407407407407406,
+      "risk": 0.7857142857142857,
+      "mean_normalized_error": 30.788698682796674
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@1.0",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@1.0",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 154,
+      "serious_errors": 116,
+      "coverage": 0.35648148148148145,
+      "risk": 0.7532467532467533,
+      "mean_normalized_error": 21.93886403430307
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@1.0",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 113,
+      "serious_errors": 62,
+      "coverage": 0.8968253968253969,
+      "risk": 0.5486725663716814,
+      "mean_normalized_error": 1.968919217188486
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "guard@1.0",
+      "family": "sum",
+      "queries": 432,
+      "answered": 15,
+      "serious_errors": 10,
+      "coverage": 0.034722222222222224,
+      "risk": 0.6666666666666666,
+      "mean_normalized_error": 8.665291254159285
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "hybrid",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 994,
+      "serious_errors": 128,
+      "coverage": 0.6653279785809906,
+      "risk": 0.12877263581488935,
+      "mean_normalized_error": 2.4959445845581834
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "hybrid",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 24,
+      "serious_errors": 23,
+      "coverage": 0.4444444444444444,
+      "risk": 0.9583333333333334,
+      "mean_normalized_error": 2.6769910553680116
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "hybrid",
+      "family": "count",
+      "queries": 432,
+      "answered": 396,
+      "serious_errors": 3,
+      "coverage": 0.9166666666666666,
+      "risk": 0.007575757575757576,
+      "mean_normalized_error": 0.07553683165202611
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "hybrid",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "hybrid",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 71,
+      "serious_errors": 44,
+      "coverage": 0.16435185185185186,
+      "risk": 0.6197183098591549,
+      "mean_normalized_error": 30.484439069139935
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "hybrid",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 107,
+      "serious_errors": 58,
+      "coverage": 0.8492063492063492,
+      "risk": 0.5420560747663551,
+      "mean_normalized_error": 2.022226961888945
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "hybrid",
+      "family": "sum",
+      "queries": 432,
+      "answered": 396,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.015240120092795406
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "off",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 1494,
+      "serious_errors": 299,
+      "coverage": 1.0,
+      "risk": 0.2001338688085676,
+      "mean_normalized_error": 3.0402287001345663
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "off",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 54,
+      "serious_errors": 50,
+      "coverage": 1.0,
+      "risk": 0.9259259259259259,
+      "mean_normalized_error": 2.581422410653624
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "off",
+      "family": "count",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 24,
+      "coverage": 1.0,
+      "risk": 0.05555555555555555,
+      "mean_normalized_error": 1.0669776542011933
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "off",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 18,
+      "serious_errors": 8,
+      "coverage": 1.0,
+      "risk": 0.4444444444444444,
+      "mean_normalized_error": 0.6922929759492777
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "off",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 121,
+      "coverage": 1.0,
+      "risk": 0.2800925925925926,
+      "mean_normalized_error": 7.876666808524705
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "off",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 126,
+      "serious_errors": 74,
+      "coverage": 1.0,
+      "risk": 0.5873015873015873,
+      "mean_normalized_error": 2.931059725886015
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "off",
+      "family": "sum",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 22,
+      "coverage": 1.0,
+      "risk": 0.05092592592592592,
+      "mean_normalized_error": 0.36406402985979947
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.25",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 290,
+      "serious_errors": 207,
+      "coverage": 0.19410977242302543,
+      "risk": 0.7137931034482758,
+      "mean_normalized_error": 14.874172035925222
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.25",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 25,
+      "serious_errors": 23,
+      "coverage": 0.46296296296296297,
+      "risk": 0.92,
+      "mean_normalized_error": 1.832074120029546
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.25",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.25",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 3,
+      "coverage": 0.4444444444444444,
+      "risk": 0.375,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.25",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 132,
+      "serious_errors": 110,
+      "coverage": 0.3055555555555556,
+      "risk": 0.8333333333333334,
+      "mean_normalized_error": 25.500457566575015
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.25",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 57,
+      "coverage": 0.8412698412698413,
+      "risk": 0.5377358490566038,
+      "mean_normalized_error": 3.2934904587774936
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.25",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.5",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 325,
+      "serious_errors": 223,
+      "coverage": 0.2175368139223561,
+      "risk": 0.6861538461538461,
+      "mean_normalized_error": 13.428770742883582
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.5",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 33,
+      "serious_errors": 29,
+      "coverage": 0.6111111111111112,
+      "risk": 0.8787878787878788,
+      "mean_normalized_error": 2.2909936825702566
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.5",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.5",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 3,
+      "coverage": 0.4444444444444444,
+      "risk": 0.375,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.5",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 120,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7547169811320755,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.5",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 57,
+      "coverage": 0.8412698412698413,
+      "risk": 0.5377358490566038,
+      "mean_normalized_error": 3.2934904587774936
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.5",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.75",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 327,
+      "serious_errors": 225,
+      "coverage": 0.21887550200803213,
+      "risk": 0.6880733944954128,
+      "mean_normalized_error": 13.373352632752958
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.75",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 35,
+      "serious_errors": 31,
+      "coverage": 0.6481481481481481,
+      "risk": 0.8857142857142857,
+      "mean_normalized_error": 2.409674599939189
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.75",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.75",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 3,
+      "coverage": 0.4444444444444444,
+      "risk": 0.375,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.75",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 120,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7547169811320755,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.75",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 57,
+      "coverage": 0.8412698412698413,
+      "risk": 0.5377358490566038,
+      "mean_normalized_error": 3.2934904587774936
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.75",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.9",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 350,
+      "serious_errors": 246,
+      "coverage": 0.23427041499330656,
+      "risk": 0.7028571428571428,
+      "mean_normalized_error": 12.658198977998426
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.9",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 53,
+      "serious_errors": 49,
+      "coverage": 0.9814814814814815,
+      "risk": 0.9245283018867925,
+      "mean_normalized_error": 2.592632690066809
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.9",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.9",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 3,
+      "coverage": 0.4444444444444444,
+      "risk": 0.375,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.9",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 120,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7547169811320755,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.9",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 111,
+      "serious_errors": 60,
+      "coverage": 0.8809523809523809,
+      "risk": 0.5405405405405406,
+      "mean_normalized_error": 3.1830846706664566
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@0.9",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@1.0",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 357,
+      "serious_errors": 252,
+      "coverage": 0.2389558232931727,
+      "risk": 0.7058823529411765,
+      "mean_normalized_error": 12.447294564147288
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@1.0",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 53,
+      "serious_errors": 49,
+      "coverage": 0.9814814814814815,
+      "risk": 0.9245283018867925,
+      "mean_normalized_error": 2.592632690066809
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@1.0",
+      "family": "count",
+      "queries": 432,
+      "answered": 12,
+      "serious_errors": 11,
+      "coverage": 0.027777777777777776,
+      "risk": 0.9166666666666666,
+      "mean_normalized_error": 36.004889771757284
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@1.0",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 3,
+      "coverage": 0.4444444444444444,
+      "risk": 0.375,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@1.0",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 120,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7547169811320755,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@1.0",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 111,
+      "serious_errors": 60,
+      "coverage": 0.8809523809523809,
+      "risk": 0.5405405405405406,
+      "mean_normalized_error": 3.1830846706664566
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "simple@1.0",
+      "family": "sum",
+      "queries": 432,
+      "answered": 14,
+      "serious_errors": 9,
+      "coverage": 0.032407407407407406,
+      "risk": 0.6428571428571429,
+      "mean_normalized_error": 9.15033479798299
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 192,
+      "serious_errors": 3,
+      "coverage": 0.3855421686746988,
+      "risk": 0.015625,
+      "mean_normalized_error": 0.6543228873191684
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch",
+      "family": "count",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 6,
+      "serious_errors": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "mean_normalized_error": 0.023570706561515928
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 144,
+      "serious_errors": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "mean_normalized_error": 0.0
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 42,
+      "serious_errors": 3,
+      "coverage": 1.0,
+      "risk": 0.07142857142857142,
+      "mean_normalized_error": 2.9878230982359817
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch",
+      "family": "sum",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch_upstream",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 192,
+      "serious_errors": 51,
+      "coverage": 0.3855421686746988,
+      "risk": 0.265625,
+      "mean_normalized_error": 6.294061501474231
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch_upstream",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch_upstream",
+      "family": "count",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch_upstream",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 6,
+      "serious_errors": 3,
+      "coverage": 1.0,
+      "risk": 0.5,
+      "mean_normalized_error": 0.5697743270745491
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch_upstream",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 144,
+      "serious_errors": 32,
+      "coverage": 1.0,
+      "risk": 0.2222222222222222,
+      "mean_normalized_error": 0.4094759720025088
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch_upstream",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 42,
+      "serious_errors": 16,
+      "coverage": 1.0,
+      "risk": 0.38095238095238093,
+      "mean_normalized_error": 27.28753862743437
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "sketch_upstream",
+      "family": "sum",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "summary",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 264,
+      "serious_errors": 1,
+      "coverage": 0.5301204819277109,
+      "risk": 0.003787878787878788,
+      "mean_normalized_error": 0.04551632740498832
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "summary",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "summary",
+      "family": "count",
+      "queries": 144,
+      "answered": 132,
+      "serious_errors": 1,
+      "coverage": 0.9166666666666666,
+      "risk": 0.007575757575757576,
+      "mean_normalized_error": 0.07553683165202611
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "summary",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "summary",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "summary",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.25,
+      "method": "summary",
+      "family": "sum",
+      "queries": 144,
+      "answered": 132,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.015495823157950533
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "GaussianCopula",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 1494,
+      "serious_errors": 292,
+      "coverage": 1.0,
+      "risk": 0.19544846050870146,
+      "mean_normalized_error": 42991.28594304976
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "GaussianCopula",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 54,
+      "serious_errors": 33,
+      "coverage": 1.0,
+      "risk": 0.6111111111111112,
+      "mean_normalized_error": 43.490804611081394
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "GaussianCopula",
+      "family": "count",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 46,
+      "coverage": 1.0,
+      "risk": 0.10648148148148148,
+      "mean_normalized_error": 3.22249092068539
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "GaussianCopula",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 18,
+      "serious_errors": 3,
+      "coverage": 1.0,
+      "risk": 0.16666666666666666,
+      "mean_normalized_error": 0.3855050173916776
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "GaussianCopula",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 141,
+      "coverage": 1.0,
+      "risk": 0.3263888888888889,
+      "mean_normalized_error": 4.7321242384169535
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "GaussianCopula",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 126,
+      "serious_errors": 30,
+      "coverage": 1.0,
+      "risk": 0.23809523809523808,
+      "mean_normalized_error": 509701.85643763054
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "GaussianCopula",
+      "family": "sum",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 39,
+      "coverage": 1.0,
+      "risk": 0.09027777777777778,
+      "mean_normalized_error": 1.7487302936806857
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.25",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 168,
+      "serious_errors": 84,
+      "coverage": 0.11244979919678715,
+      "risk": 0.5,
+      "mean_normalized_error": 13.577222773857908
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.25",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 23,
+      "serious_errors": 20,
+      "coverage": 0.42592592592592593,
+      "risk": 0.8695652173913043,
+      "mean_normalized_error": 2.656159032204162
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.25",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.25",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.25",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 70,
+      "serious_errors": 39,
+      "coverage": 0.16203703703703703,
+      "risk": 0.5571428571428572,
+      "mean_normalized_error": 30.91314534155622
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.25",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 73,
+      "serious_errors": 25,
+      "coverage": 0.5793650793650794,
+      "risk": 0.3424657534246575,
+      "mean_normalized_error": 0.7663482871942853
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.25",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.5",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 177,
+      "serious_errors": 87,
+      "coverage": 0.11847389558232932,
+      "risk": 0.4915254237288136,
+      "mean_normalized_error": 12.935260304951791
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.5",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 23,
+      "serious_errors": 20,
+      "coverage": 0.42592592592592593,
+      "risk": 0.8695652173913043,
+      "mean_normalized_error": 2.656159032204162
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.5",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.5",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.5",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 70,
+      "serious_errors": 39,
+      "coverage": 0.16203703703703703,
+      "risk": 0.5571428571428572,
+      "mean_normalized_error": 30.91314534155622
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.5",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 82,
+      "serious_errors": 28,
+      "coverage": 0.6507936507936508,
+      "risk": 0.34146341463414637,
+      "mean_normalized_error": 0.7867204016283089
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.5",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.75",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 204,
+      "serious_errors": 100,
+      "coverage": 0.13654618473895583,
+      "risk": 0.49019607843137253,
+      "mean_normalized_error": 11.985487321339212
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.75",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 24,
+      "serious_errors": 21,
+      "coverage": 0.4444444444444444,
+      "risk": 0.875,
+      "mean_normalized_error": 2.6769910553680116
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.75",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.75",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.75",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 71,
+      "serious_errors": 39,
+      "coverage": 0.16435185185185186,
+      "risk": 0.5492957746478874,
+      "mean_normalized_error": 30.484439069139935
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.75",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 107,
+      "serious_errors": 40,
+      "coverage": 0.8492063492063492,
+      "risk": 0.37383177570093457,
+      "mean_normalized_error": 2.022226961888945
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.75",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.9",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 302,
+      "serious_errors": 178,
+      "coverage": 0.20214190093708165,
+      "risk": 0.5894039735099338,
+      "mean_normalized_error": 12.478402836593823
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.9",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 43,
+      "serious_errors": 36,
+      "coverage": 0.7962962962962963,
+      "risk": 0.8372093023255814,
+      "mean_normalized_error": 2.8063019041158017
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.9",
+      "family": "count",
+      "queries": 432,
+      "answered": 5,
+      "serious_errors": 2,
+      "coverage": 0.011574074074074073,
+      "risk": 0.4,
+      "mean_normalized_error": 0.7175280898876405
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.9",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.9",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 134,
+      "serious_errors": 94,
+      "coverage": 0.3101851851851852,
+      "risk": 0.7014925373134329,
+      "mean_normalized_error": 24.700894685951088
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.9",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 113,
+      "serious_errors": 44,
+      "coverage": 0.8968253968253969,
+      "risk": 0.3893805309734513,
+      "mean_normalized_error": 1.968919217188486
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@0.9",
+      "family": "sum",
+      "queries": 432,
+      "answered": 7,
+      "serious_errors": 2,
+      "coverage": 0.016203703703703703,
+      "risk": 0.2857142857142857,
+      "mean_normalized_error": 15.973039266453144
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@1.0",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 339,
+      "serious_errors": 212,
+      "coverage": 0.22690763052208834,
+      "risk": 0.6253687315634219,
+      "mean_normalized_error": 12.633525265703522
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@1.0",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 43,
+      "serious_errors": 36,
+      "coverage": 0.7962962962962963,
+      "risk": 0.8372093023255814,
+      "mean_normalized_error": 2.8063019041158017
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@1.0",
+      "family": "count",
+      "queries": 432,
+      "answered": 14,
+      "serious_errors": 11,
+      "coverage": 0.032407407407407406,
+      "risk": 0.7857142857142857,
+      "mean_normalized_error": 30.788698682796674
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@1.0",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@1.0",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 154,
+      "serious_errors": 111,
+      "coverage": 0.35648148148148145,
+      "risk": 0.7207792207792207,
+      "mean_normalized_error": 21.93886403430307
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@1.0",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 113,
+      "serious_errors": 44,
+      "coverage": 0.8968253968253969,
+      "risk": 0.3893805309734513,
+      "mean_normalized_error": 1.968919217188486
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "guard@1.0",
+      "family": "sum",
+      "queries": 432,
+      "answered": 15,
+      "serious_errors": 10,
+      "coverage": 0.034722222222222224,
+      "risk": 0.6666666666666666,
+      "mean_normalized_error": 8.665291254159285
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "hybrid",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 994,
+      "serious_errors": 100,
+      "coverage": 0.6653279785809906,
+      "risk": 0.1006036217303823,
+      "mean_normalized_error": 2.4959445845581834
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "hybrid",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 24,
+      "serious_errors": 21,
+      "coverage": 0.4444444444444444,
+      "risk": 0.875,
+      "mean_normalized_error": 2.6769910553680116
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "hybrid",
+      "family": "count",
+      "queries": 432,
+      "answered": 396,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.07553683165202611
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "hybrid",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "hybrid",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 71,
+      "serious_errors": 39,
+      "coverage": 0.16435185185185186,
+      "risk": 0.5492957746478874,
+      "mean_normalized_error": 30.484439069139935
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "hybrid",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 107,
+      "serious_errors": 40,
+      "coverage": 0.8492063492063492,
+      "risk": 0.37383177570093457,
+      "mean_normalized_error": 2.022226961888945
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "hybrid",
+      "family": "sum",
+      "queries": 432,
+      "answered": 396,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.015240120092795406
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "off",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 1494,
+      "serious_errors": 269,
+      "coverage": 1.0,
+      "risk": 0.18005354752342703,
+      "mean_normalized_error": 3.0402287001345663
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "off",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 54,
+      "serious_errors": 46,
+      "coverage": 1.0,
+      "risk": 0.8518518518518519,
+      "mean_normalized_error": 2.581422410653624
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "off",
+      "family": "count",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 24,
+      "coverage": 1.0,
+      "risk": 0.05555555555555555,
+      "mean_normalized_error": 1.0669776542011933
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "off",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 18,
+      "serious_errors": 6,
+      "coverage": 1.0,
+      "risk": 0.3333333333333333,
+      "mean_normalized_error": 0.6922929759492777
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "off",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 116,
+      "coverage": 1.0,
+      "risk": 0.26851851851851855,
+      "mean_normalized_error": 7.876666808524705
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "off",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 126,
+      "serious_errors": 55,
+      "coverage": 1.0,
+      "risk": 0.4365079365079365,
+      "mean_normalized_error": 2.931059725886015
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "off",
+      "family": "sum",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 22,
+      "coverage": 1.0,
+      "risk": 0.05092592592592592,
+      "mean_normalized_error": 0.36406402985979947
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.25",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 290,
+      "serious_errors": 184,
+      "coverage": 0.19410977242302543,
+      "risk": 0.6344827586206897,
+      "mean_normalized_error": 14.874172035925222
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.25",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 25,
+      "serious_errors": 19,
+      "coverage": 0.46296296296296297,
+      "risk": 0.76,
+      "mean_normalized_error": 1.832074120029546
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.25",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.25",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 3,
+      "coverage": 0.4444444444444444,
+      "risk": 0.375,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.25",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 132,
+      "serious_errors": 105,
+      "coverage": 0.3055555555555556,
+      "risk": 0.7954545454545454,
+      "mean_normalized_error": 25.500457566575015
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.25",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 43,
+      "coverage": 0.8412698412698413,
+      "risk": 0.4056603773584906,
+      "mean_normalized_error": 3.2934904587774936
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.25",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.5",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 325,
+      "serious_errors": 200,
+      "coverage": 0.2175368139223561,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 13.428770742883582
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.5",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 33,
+      "serious_errors": 25,
+      "coverage": 0.6111111111111112,
+      "risk": 0.7575757575757576,
+      "mean_normalized_error": 2.2909936825702566
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.5",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.5",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 3,
+      "coverage": 0.4444444444444444,
+      "risk": 0.375,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.5",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 115,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7232704402515723,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.5",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 43,
+      "coverage": 0.8412698412698413,
+      "risk": 0.4056603773584906,
+      "mean_normalized_error": 3.2934904587774936
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.5",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.75",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 327,
+      "serious_errors": 202,
+      "coverage": 0.21887550200803213,
+      "risk": 0.617737003058104,
+      "mean_normalized_error": 13.373352632752958
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.75",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 35,
+      "serious_errors": 27,
+      "coverage": 0.6481481481481481,
+      "risk": 0.7714285714285715,
+      "mean_normalized_error": 2.409674599939189
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.75",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.75",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 3,
+      "coverage": 0.4444444444444444,
+      "risk": 0.375,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.75",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 115,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7232704402515723,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.75",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 43,
+      "coverage": 0.8412698412698413,
+      "risk": 0.4056603773584906,
+      "mean_normalized_error": 3.2934904587774936
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.75",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.9",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 350,
+      "serious_errors": 223,
+      "coverage": 0.23427041499330656,
+      "risk": 0.6371428571428571,
+      "mean_normalized_error": 12.658198977998426
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.9",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 53,
+      "serious_errors": 45,
+      "coverage": 0.9814814814814815,
+      "risk": 0.8490566037735849,
+      "mean_normalized_error": 2.592632690066809
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.9",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.9",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 3,
+      "coverage": 0.4444444444444444,
+      "risk": 0.375,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.9",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 115,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7232704402515723,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.9",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 111,
+      "serious_errors": 46,
+      "coverage": 0.8809523809523809,
+      "risk": 0.4144144144144144,
+      "mean_normalized_error": 3.1830846706664566
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@0.9",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@1.0",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 357,
+      "serious_errors": 229,
+      "coverage": 0.2389558232931727,
+      "risk": 0.6414565826330533,
+      "mean_normalized_error": 12.447294564147288
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@1.0",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 53,
+      "serious_errors": 45,
+      "coverage": 0.9814814814814815,
+      "risk": 0.8490566037735849,
+      "mean_normalized_error": 2.592632690066809
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@1.0",
+      "family": "count",
+      "queries": 432,
+      "answered": 12,
+      "serious_errors": 11,
+      "coverage": 0.027777777777777776,
+      "risk": 0.9166666666666666,
+      "mean_normalized_error": 36.004889771757284
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@1.0",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 3,
+      "coverage": 0.4444444444444444,
+      "risk": 0.375,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@1.0",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 115,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7232704402515723,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@1.0",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 111,
+      "serious_errors": 46,
+      "coverage": 0.8809523809523809,
+      "risk": 0.4144144144144144,
+      "mean_normalized_error": 3.1830846706664566
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "simple@1.0",
+      "family": "sum",
+      "queries": 432,
+      "answered": 14,
+      "serious_errors": 9,
+      "coverage": 0.032407407407407406,
+      "risk": 0.6428571428571429,
+      "mean_normalized_error": 9.15033479798299
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 192,
+      "serious_errors": 3,
+      "coverage": 0.3855421686746988,
+      "risk": 0.015625,
+      "mean_normalized_error": 0.6543228873191684
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch",
+      "family": "count",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 6,
+      "serious_errors": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "mean_normalized_error": 0.023570706561515928
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 144,
+      "serious_errors": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "mean_normalized_error": 0.0
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 42,
+      "serious_errors": 3,
+      "coverage": 1.0,
+      "risk": 0.07142857142857142,
+      "mean_normalized_error": 2.9878230982359817
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch",
+      "family": "sum",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch_upstream",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 192,
+      "serious_errors": 28,
+      "coverage": 0.3855421686746988,
+      "risk": 0.14583333333333334,
+      "mean_normalized_error": 6.294061501474231
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch_upstream",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch_upstream",
+      "family": "count",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch_upstream",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 6,
+      "serious_errors": 1,
+      "coverage": 1.0,
+      "risk": 0.16666666666666666,
+      "mean_normalized_error": 0.5697743270745491
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch_upstream",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 144,
+      "serious_errors": 20,
+      "coverage": 1.0,
+      "risk": 0.1388888888888889,
+      "mean_normalized_error": 0.4094759720025088
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch_upstream",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 42,
+      "serious_errors": 7,
+      "coverage": 1.0,
+      "risk": 0.16666666666666666,
+      "mean_normalized_error": 27.28753862743437
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "sketch_upstream",
+      "family": "sum",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "summary",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 264,
+      "serious_errors": 0,
+      "coverage": 0.5301204819277109,
+      "risk": 0.0,
+      "mean_normalized_error": 0.04551632740498832
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "summary",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "summary",
+      "family": "count",
+      "queries": 144,
+      "answered": 132,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.07553683165202611
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "summary",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "summary",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "summary",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 0.5,
+      "method": "summary",
+      "family": "sum",
+      "queries": 144,
+      "answered": 132,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.015495823157950533
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "GaussianCopula",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 1494,
+      "serious_errors": 217,
+      "coverage": 1.0,
+      "risk": 0.14524765729585007,
+      "mean_normalized_error": 42991.28594304976
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "GaussianCopula",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 54,
+      "serious_errors": 33,
+      "coverage": 1.0,
+      "risk": 0.6111111111111112,
+      "mean_normalized_error": 43.490804611081394
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "GaussianCopula",
+      "family": "count",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 44,
+      "coverage": 1.0,
+      "risk": 0.10185185185185185,
+      "mean_normalized_error": 3.22249092068539
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "GaussianCopula",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 18,
+      "serious_errors": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "mean_normalized_error": 0.3855050173916776
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "GaussianCopula",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 90,
+      "coverage": 1.0,
+      "risk": 0.20833333333333334,
+      "mean_normalized_error": 4.7321242384169535
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "GaussianCopula",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 126,
+      "serious_errors": 15,
+      "coverage": 1.0,
+      "risk": 0.11904761904761904,
+      "mean_normalized_error": 509701.85643763054
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "GaussianCopula",
+      "family": "sum",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 35,
+      "coverage": 1.0,
+      "risk": 0.08101851851851852,
+      "mean_normalized_error": 1.7487302936806857
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.25",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 168,
+      "serious_errors": 32,
+      "coverage": 0.11244979919678715,
+      "risk": 0.19047619047619047,
+      "mean_normalized_error": 13.577222773857908
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.25",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 23,
+      "serious_errors": 5,
+      "coverage": 0.42592592592592593,
+      "risk": 0.21739130434782608,
+      "mean_normalized_error": 2.656159032204162
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.25",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.25",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.25",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 70,
+      "serious_errors": 26,
+      "coverage": 0.16203703703703703,
+      "risk": 0.37142857142857144,
+      "mean_normalized_error": 30.91314534155622
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.25",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 73,
+      "serious_errors": 1,
+      "coverage": 0.5793650793650794,
+      "risk": 0.0136986301369863,
+      "mean_normalized_error": 0.7663482871942853
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.25",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.5",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 177,
+      "serious_errors": 33,
+      "coverage": 0.11847389558232932,
+      "risk": 0.1864406779661017,
+      "mean_normalized_error": 12.935260304951791
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.5",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 23,
+      "serious_errors": 5,
+      "coverage": 0.42592592592592593,
+      "risk": 0.21739130434782608,
+      "mean_normalized_error": 2.656159032204162
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.5",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.5",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.5",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 70,
+      "serious_errors": 26,
+      "coverage": 0.16203703703703703,
+      "risk": 0.37142857142857144,
+      "mean_normalized_error": 30.91314534155622
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.5",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 82,
+      "serious_errors": 2,
+      "coverage": 0.6507936507936508,
+      "risk": 0.024390243902439025,
+      "mean_normalized_error": 0.7867204016283089
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.5",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.75",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 204,
+      "serious_errors": 38,
+      "coverage": 0.13654618473895583,
+      "risk": 0.18627450980392157,
+      "mean_normalized_error": 11.985487321339212
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.75",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 24,
+      "serious_errors": 6,
+      "coverage": 0.4444444444444444,
+      "risk": 0.25,
+      "mean_normalized_error": 2.6769910553680116
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.75",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.75",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.75",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 71,
+      "serious_errors": 26,
+      "coverage": 0.16435185185185186,
+      "risk": 0.36619718309859156,
+      "mean_normalized_error": 30.484439069139935
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.75",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 107,
+      "serious_errors": 6,
+      "coverage": 0.8492063492063492,
+      "risk": 0.056074766355140186,
+      "mean_normalized_error": 2.022226961888945
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.75",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.9",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 302,
+      "serious_errors": 72,
+      "coverage": 0.20214190093708165,
+      "risk": 0.23841059602649006,
+      "mean_normalized_error": 12.478402836593823
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.9",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 43,
+      "serious_errors": 10,
+      "coverage": 0.7962962962962963,
+      "risk": 0.23255813953488372,
+      "mean_normalized_error": 2.8063019041158017
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.9",
+      "family": "count",
+      "queries": 432,
+      "answered": 5,
+      "serious_errors": 0,
+      "coverage": 0.011574074074074073,
+      "risk": 0.0,
+      "mean_normalized_error": 0.7175280898876405
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.9",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.9",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 134,
+      "serious_errors": 55,
+      "coverage": 0.3101851851851852,
+      "risk": 0.41044776119402987,
+      "mean_normalized_error": 24.700894685951088
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.9",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 113,
+      "serious_errors": 6,
+      "coverage": 0.8968253968253969,
+      "risk": 0.05309734513274336,
+      "mean_normalized_error": 1.968919217188486
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@0.9",
+      "family": "sum",
+      "queries": 432,
+      "answered": 7,
+      "serious_errors": 1,
+      "coverage": 0.016203703703703703,
+      "risk": 0.14285714285714285,
+      "mean_normalized_error": 15.973039266453144
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@1.0",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 339,
+      "serious_errors": 82,
+      "coverage": 0.22690763052208834,
+      "risk": 0.24188790560471976,
+      "mean_normalized_error": 12.633525265703522
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@1.0",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 43,
+      "serious_errors": 10,
+      "coverage": 0.7962962962962963,
+      "risk": 0.23255813953488372,
+      "mean_normalized_error": 2.8063019041158017
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@1.0",
+      "family": "count",
+      "queries": 432,
+      "answered": 14,
+      "serious_errors": 2,
+      "coverage": 0.032407407407407406,
+      "risk": 0.14285714285714285,
+      "mean_normalized_error": 30.788698682796674
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@1.0",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@1.0",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 154,
+      "serious_errors": 62,
+      "coverage": 0.35648148148148145,
+      "risk": 0.4025974025974026,
+      "mean_normalized_error": 21.93886403430307
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@1.0",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 113,
+      "serious_errors": 6,
+      "coverage": 0.8968253968253969,
+      "risk": 0.05309734513274336,
+      "mean_normalized_error": 1.968919217188486
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "guard@1.0",
+      "family": "sum",
+      "queries": 432,
+      "answered": 15,
+      "serious_errors": 2,
+      "coverage": 0.034722222222222224,
+      "risk": 0.13333333333333333,
+      "mean_normalized_error": 8.665291254159285
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "hybrid",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 994,
+      "serious_errors": 38,
+      "coverage": 0.6653279785809906,
+      "risk": 0.03822937625754527,
+      "mean_normalized_error": 2.4959445845581834
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "hybrid",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 24,
+      "serious_errors": 6,
+      "coverage": 0.4444444444444444,
+      "risk": 0.25,
+      "mean_normalized_error": 2.6769910553680116
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "hybrid",
+      "family": "count",
+      "queries": 432,
+      "answered": 396,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.07553683165202611
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "hybrid",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "hybrid",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 71,
+      "serious_errors": 26,
+      "coverage": 0.16435185185185186,
+      "risk": 0.36619718309859156,
+      "mean_normalized_error": 30.484439069139935
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "hybrid",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 107,
+      "serious_errors": 6,
+      "coverage": 0.8492063492063492,
+      "risk": 0.056074766355140186,
+      "mean_normalized_error": 2.022226961888945
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "hybrid",
+      "family": "sum",
+      "queries": 432,
+      "answered": 396,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.015240120092795406
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "off",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 1494,
+      "serious_errors": 89,
+      "coverage": 1.0,
+      "risk": 0.059571619812583666,
+      "mean_normalized_error": 3.0402287001345663
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "off",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 54,
+      "serious_errors": 10,
+      "coverage": 1.0,
+      "risk": 0.18518518518518517,
+      "mean_normalized_error": 2.581422410653624
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "off",
+      "family": "count",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 3,
+      "coverage": 1.0,
+      "risk": 0.006944444444444444,
+      "mean_normalized_error": 1.0669776542011933
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "off",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 18,
+      "serious_errors": 1,
+      "coverage": 1.0,
+      "risk": 0.05555555555555555,
+      "mean_normalized_error": 0.6922929759492777
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "off",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 66,
+      "coverage": 1.0,
+      "risk": 0.1527777777777778,
+      "mean_normalized_error": 7.876666808524705
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "off",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 126,
+      "serious_errors": 7,
+      "coverage": 1.0,
+      "risk": 0.05555555555555555,
+      "mean_normalized_error": 2.931059725886015
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "off",
+      "family": "sum",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 2,
+      "coverage": 1.0,
+      "risk": 0.004629629629629629,
+      "mean_normalized_error": 0.36406402985979947
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.25",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 290,
+      "serious_errors": 83,
+      "coverage": 0.19410977242302543,
+      "risk": 0.28620689655172415,
+      "mean_normalized_error": 14.874172035925222
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.25",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 25,
+      "serious_errors": 5,
+      "coverage": 0.46296296296296297,
+      "risk": 0.2,
+      "mean_normalized_error": 1.832074120029546
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.25",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 3,
+      "coverage": 0.013888888888888888,
+      "risk": 0.5,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.25",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 1,
+      "coverage": 0.4444444444444444,
+      "risk": 0.125,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.25",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 132,
+      "serious_errors": 66,
+      "coverage": 0.3055555555555556,
+      "risk": 0.5,
+      "mean_normalized_error": 25.500457566575015
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.25",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 7,
+      "coverage": 0.8412698412698413,
+      "risk": 0.0660377358490566,
+      "mean_normalized_error": 3.2934904587774936
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.25",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 1,
+      "coverage": 0.03009259259259259,
+      "risk": 0.07692307692307693,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.5",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 325,
+      "serious_errors": 85,
+      "coverage": 0.2175368139223561,
+      "risk": 0.26153846153846155,
+      "mean_normalized_error": 13.428770742883582
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.5",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 33,
+      "serious_errors": 7,
+      "coverage": 0.6111111111111112,
+      "risk": 0.21212121212121213,
+      "mean_normalized_error": 2.2909936825702566
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.5",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 3,
+      "coverage": 0.013888888888888888,
+      "risk": 0.5,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.5",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 1,
+      "coverage": 0.4444444444444444,
+      "risk": 0.125,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.5",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 66,
+      "coverage": 0.3680555555555556,
+      "risk": 0.41509433962264153,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.5",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 7,
+      "coverage": 0.8412698412698413,
+      "risk": 0.0660377358490566,
+      "mean_normalized_error": 3.2934904587774936
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.5",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 1,
+      "coverage": 0.03009259259259259,
+      "risk": 0.07692307692307693,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.75",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 327,
+      "serious_errors": 86,
+      "coverage": 0.21887550200803213,
+      "risk": 0.26299694189602446,
+      "mean_normalized_error": 13.373352632752958
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.75",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 35,
+      "serious_errors": 8,
+      "coverage": 0.6481481481481481,
+      "risk": 0.22857142857142856,
+      "mean_normalized_error": 2.409674599939189
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.75",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 3,
+      "coverage": 0.013888888888888888,
+      "risk": 0.5,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.75",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 1,
+      "coverage": 0.4444444444444444,
+      "risk": 0.125,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.75",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 66,
+      "coverage": 0.3680555555555556,
+      "risk": 0.41509433962264153,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.75",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 7,
+      "coverage": 0.8412698412698413,
+      "risk": 0.0660377358490566,
+      "mean_normalized_error": 3.2934904587774936
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.75",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 1,
+      "coverage": 0.03009259259259259,
+      "risk": 0.07692307692307693,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.9",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 350,
+      "serious_errors": 88,
+      "coverage": 0.23427041499330656,
+      "risk": 0.25142857142857145,
+      "mean_normalized_error": 12.658198977998426
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.9",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 53,
+      "serious_errors": 10,
+      "coverage": 0.9814814814814815,
+      "risk": 0.18867924528301888,
+      "mean_normalized_error": 2.592632690066809
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.9",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 3,
+      "coverage": 0.013888888888888888,
+      "risk": 0.5,
+      "mean_normalized_error": 70.62086448630662
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.9",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 1,
+      "coverage": 0.4444444444444444,
+      "risk": 0.125,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.9",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 66,
+      "coverage": 0.3680555555555556,
+      "risk": 0.41509433962264153,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.9",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 111,
+      "serious_errors": 7,
+      "coverage": 0.8809523809523809,
+      "risk": 0.06306306306306306,
+      "mean_normalized_error": 3.1830846706664566
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@0.9",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 1,
+      "coverage": 0.03009259259259259,
+      "risk": 0.07692307692307693,
+      "mean_normalized_error": 9.471050801067433
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@1.0",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 357,
+      "serious_errors": 89,
+      "coverage": 0.2389558232931727,
+      "risk": 0.24929971988795518,
+      "mean_normalized_error": 12.447294564147288
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@1.0",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 53,
+      "serious_errors": 10,
+      "coverage": 0.9814814814814815,
+      "risk": 0.18867924528301888,
+      "mean_normalized_error": 2.592632690066809
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@1.0",
+      "family": "count",
+      "queries": 432,
+      "answered": 12,
+      "serious_errors": 3,
+      "coverage": 0.027777777777777776,
+      "risk": 0.25,
+      "mean_normalized_error": 36.004889771757284
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@1.0",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 1,
+      "coverage": 0.4444444444444444,
+      "risk": 0.125,
+      "mean_normalized_error": 0.7111003334428434
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@1.0",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 66,
+      "coverage": 0.3680555555555556,
+      "risk": 0.41509433962264153,
+      "mean_normalized_error": 21.302516108696057
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@1.0",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 111,
+      "serious_errors": 7,
+      "coverage": 0.8809523809523809,
+      "risk": 0.06306306306306306,
+      "mean_normalized_error": 3.1830846706664566
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "simple@1.0",
+      "family": "sum",
+      "queries": 432,
+      "answered": 14,
+      "serious_errors": 2,
+      "coverage": 0.032407407407407406,
+      "risk": 0.14285714285714285,
+      "mean_normalized_error": 9.15033479798299
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 192,
+      "serious_errors": 2,
+      "coverage": 0.3855421686746988,
+      "risk": 0.010416666666666666,
+      "mean_normalized_error": 0.6543228873191684
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch",
+      "family": "count",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 6,
+      "serious_errors": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "mean_normalized_error": 0.023570706561515928
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 144,
+      "serious_errors": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "mean_normalized_error": 0.0
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 42,
+      "serious_errors": 2,
+      "coverage": 1.0,
+      "risk": 0.047619047619047616,
+      "mean_normalized_error": 2.9878230982359817
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch",
+      "family": "sum",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch_upstream",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 192,
+      "serious_errors": 8,
+      "coverage": 0.3855421686746988,
+      "risk": 0.041666666666666664,
+      "mean_normalized_error": 6.294061501474231
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch_upstream",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch_upstream",
+      "family": "count",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch_upstream",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 6,
+      "serious_errors": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "mean_normalized_error": 0.5697743270745491
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch_upstream",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 144,
+      "serious_errors": 4,
+      "coverage": 1.0,
+      "risk": 0.027777777777777776,
+      "mean_normalized_error": 0.4094759720025088
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch_upstream",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 42,
+      "serious_errors": 4,
+      "coverage": 1.0,
+      "risk": 0.09523809523809523,
+      "mean_normalized_error": 27.28753862743437
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "sketch_upstream",
+      "family": "sum",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "summary",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 264,
+      "serious_errors": 0,
+      "coverage": 0.5301204819277109,
+      "risk": 0.0,
+      "mean_normalized_error": 0.04551632740498832
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "summary",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "summary",
+      "family": "count",
+      "queries": 144,
+      "answered": 132,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.07553683165202611
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "summary",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "summary",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "summary",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null
+    },
+    {
+      "tau_rel": 1.0,
+      "method": "summary",
+      "family": "sum",
+      "queries": 144,
+      "answered": 132,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.015495823157950533
+    }
+  ],
+  "matched_coverage": [
+    {
+      "seed": 42,
+      "family": "ALL",
+      "method": "GuardTel",
+      "answered": 70,
+      "queries": 498,
+      "coverage": 0.14056224899598393,
+      "risk": 0.5285714285714286,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "ALL",
+      "method": "simple rank",
+      "answered": 70,
+      "queries": 498,
+      "coverage": 0.14056224899598393,
+      "risk": 0.6285714285714286,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "cardinality",
+      "method": "GuardTel",
+      "answered": 7,
+      "queries": 18,
+      "coverage": 0.3888888888888889,
+      "risk": 1.0,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "cardinality",
+      "method": "simple rank",
+      "answered": 7,
+      "queries": 18,
+      "coverage": 0.3888888888888889,
+      "risk": 1.0,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "count",
+      "method": "GuardTel",
+      "answered": 0,
+      "queries": 144,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "count",
+      "method": "simple rank",
+      "answered": 0,
+      "queries": 144,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "entropy",
+      "method": "GuardTel",
+      "answered": 0,
+      "queries": 6,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "entropy",
+      "method": "simple rank",
+      "answered": 0,
+      "queries": 6,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "frequency",
+      "method": "GuardTel",
+      "answered": 22,
+      "queries": 144,
+      "coverage": 0.1527777777777778,
+      "risk": 0.5454545454545454,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "frequency",
+      "method": "simple rank",
+      "answered": 22,
+      "queries": 144,
+      "coverage": 0.1527777777777778,
+      "risk": 0.8181818181818182,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "quantile",
+      "method": "GuardTel",
+      "answered": 39,
+      "queries": 42,
+      "coverage": 0.9285714285714286,
+      "risk": 0.46153846153846156,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "quantile",
+      "method": "simple rank",
+      "answered": 39,
+      "queries": 42,
+      "coverage": 0.9285714285714286,
+      "risk": 0.4358974358974359,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "sum",
+      "method": "GuardTel",
+      "answered": 2,
+      "queries": 144,
+      "coverage": 0.013888888888888888,
+      "risk": 0.0,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 42,
+      "family": "sum",
+      "method": "simple rank",
+      "answered": 2,
+      "queries": 144,
+      "coverage": 0.013888888888888888,
+      "risk": 0.5,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "ALL",
+      "method": "GuardTel",
+      "answered": 64,
+      "queries": 498,
+      "coverage": 0.1285140562248996,
+      "risk": 0.4375,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "ALL",
+      "method": "simple rank",
+      "answered": 64,
+      "queries": 498,
+      "coverage": 0.1285140562248996,
+      "risk": 0.5,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "cardinality",
+      "method": "GuardTel",
+      "answered": 5,
+      "queries": 18,
+      "coverage": 0.2777777777777778,
+      "risk": 0.6,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "cardinality",
+      "method": "simple rank",
+      "answered": 5,
+      "queries": 18,
+      "coverage": 0.2777777777777778,
+      "risk": 0.4,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "count",
+      "method": "GuardTel",
+      "answered": 0,
+      "queries": 144,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "count",
+      "method": "simple rank",
+      "answered": 0,
+      "queries": 144,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "entropy",
+      "method": "GuardTel",
+      "answered": 0,
+      "queries": 6,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "entropy",
+      "method": "simple rank",
+      "answered": 0,
+      "queries": 6,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "frequency",
+      "method": "GuardTel",
+      "answered": 26,
+      "queries": 144,
+      "coverage": 0.18055555555555555,
+      "risk": 0.5769230769230769,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "frequency",
+      "method": "simple rank",
+      "answered": 26,
+      "queries": 144,
+      "coverage": 0.18055555555555555,
+      "risk": 0.8076923076923077,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "quantile",
+      "method": "GuardTel",
+      "answered": 33,
+      "queries": 42,
+      "coverage": 0.7857142857142857,
+      "risk": 0.30303030303030304,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "quantile",
+      "method": "simple rank",
+      "answered": 33,
+      "queries": 42,
+      "coverage": 0.7857142857142857,
+      "risk": 0.45454545454545453,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "sum",
+      "method": "GuardTel",
+      "answered": 0,
+      "queries": 144,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 43,
+      "family": "sum",
+      "method": "simple rank",
+      "answered": 0,
+      "queries": 144,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "ALL",
+      "method": "GuardTel",
+      "answered": 70,
+      "queries": 498,
+      "coverage": 0.14056224899598393,
+      "risk": 0.5,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "ALL",
+      "method": "simple rank",
+      "answered": 70,
+      "queries": 498,
+      "coverage": 0.14056224899598393,
+      "risk": 0.5571428571428572,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "cardinality",
+      "method": "GuardTel",
+      "answered": 12,
+      "queries": 18,
+      "coverage": 0.6666666666666666,
+      "risk": 0.9166666666666666,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "cardinality",
+      "method": "simple rank",
+      "answered": 12,
+      "queries": 18,
+      "coverage": 0.6666666666666666,
+      "risk": 0.8333333333333334,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "count",
+      "method": "GuardTel",
+      "answered": 0,
+      "queries": 144,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "count",
+      "method": "simple rank",
+      "answered": 0,
+      "queries": 144,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "entropy",
+      "method": "GuardTel",
+      "answered": 0,
+      "queries": 6,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "entropy",
+      "method": "simple rank",
+      "answered": 0,
+      "queries": 6,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "frequency",
+      "method": "GuardTel",
+      "answered": 23,
+      "queries": 144,
+      "coverage": 0.1597222222222222,
+      "risk": 0.5217391304347826,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "frequency",
+      "method": "simple rank",
+      "answered": 23,
+      "queries": 144,
+      "coverage": 0.1597222222222222,
+      "risk": 0.8695652173913043,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "quantile",
+      "method": "GuardTel",
+      "answered": 35,
+      "queries": 42,
+      "coverage": 0.8333333333333334,
+      "risk": 0.34285714285714286,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "quantile",
+      "method": "simple rank",
+      "answered": 35,
+      "queries": 42,
+      "coverage": 0.8333333333333334,
+      "risk": 0.4,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "sum",
+      "method": "GuardTel",
+      "answered": 0,
+      "queries": 144,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    },
+    {
+      "seed": 44,
+      "family": "sum",
+      "method": "simple rank",
+      "answered": 0,
+      "queries": 144,
+      "coverage": 0.0,
+      "risk": null,
+      "note": "Diagnostic matched coverage; rankings use sealed retained-only features, no labels"
+    }
+  ],
+  "cluster_bootstrap": [
+    {
+      "method": "GaussianCopula",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 1494,
+      "serious_errors": 292,
+      "coverage": 1.0,
+      "risk": 0.19544846050870146,
+      "mean_normalized_error": 42991.28594304976,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.14416132936607998,
+        0.2490351160503252
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 192,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "guard@0.75",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 204,
+      "serious_errors": 100,
+      "coverage": 0.13654618473895583,
+      "risk": 0.49019607843137253,
+      "mean_normalized_error": 11.985487321339212,
+      "coverage_ci95": [
+        0.08818611790065244,
+        0.1917206028626452
+      ],
+      "risk_ci95": [
+        0.3597812540994359,
+        0.6320811450431174
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 192,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "hybrid",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 994,
+      "serious_errors": 100,
+      "coverage": 0.6653279785809906,
+      "risk": 0.1006036217303823,
+      "mean_normalized_error": 2.4959445845581834,
+      "coverage_ci95": [
+        0.5885593957683763,
+        0.7469276312208927
+      ],
+      "risk_ci95": [
+        0.060875339948321686,
+        0.14208556577369047
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 192,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "off",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 1494,
+      "serious_errors": 269,
+      "coverage": 1.0,
+      "risk": 0.18005354752342703,
+      "mean_normalized_error": 3.0402287001345663,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.1380841932323858,
+        0.225020836788413
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 192,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "simple@0.75",
+      "family": "ALL",
+      "queries": 1494,
+      "answered": 327,
+      "serious_errors": 202,
+      "coverage": 0.21887550200803213,
+      "risk": 0.617737003058104,
+      "mean_normalized_error": 13.373352632752958,
+      "coverage_ci95": [
+        0.16057274522712311,
+        0.28135896991801995
+      ],
+      "risk_ci95": [
+        0.5165121003356298,
+        0.7243823210261262
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 192,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 192,
+      "serious_errors": 3,
+      "coverage": 0.3855421686746988,
+      "risk": 0.015625,
+      "mean_normalized_error": 0.6543228873191684,
+      "coverage_ci95": [
+        0.2801550030115946,
+        0.4804988299838754
+      ],
+      "risk_ci95": [
+        0.0,
+        0.05084745762711865
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 192,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch_upstream",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 192,
+      "serious_errors": 28,
+      "coverage": 0.3855421686746988,
+      "risk": 0.14583333333333334,
+      "mean_normalized_error": 6.294061501474231,
+      "coverage_ci95": [
+        0.2801550030115946,
+        0.4804988299838754
+      ],
+      "risk_ci95": [
+        0.08332317073170731,
+        0.21538793103448275
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 192,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "summary",
+      "family": "ALL",
+      "queries": 498,
+      "answered": 264,
+      "serious_errors": 0,
+      "coverage": 0.5301204819277109,
+      "risk": 0.0,
+      "mean_normalized_error": 0.04551632740498832,
+      "coverage_ci95": [
+        0.44085874610729187,
+        0.6264034910850592
+      ],
+      "risk_ci95": [
+        0.0,
+        0.0
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 192,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "GaussianCopula",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 54,
+      "serious_errors": 33,
+      "coverage": 1.0,
+      "risk": 0.6111111111111112,
+      "mean_normalized_error": 43.490804611081394,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.3888888888888889,
+        0.8333333333333334
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "guard@0.75",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 24,
+      "serious_errors": 21,
+      "coverage": 0.4444444444444444,
+      "risk": 0.875,
+      "mean_normalized_error": 2.6769910553680116,
+      "coverage_ci95": [
+        0.25925925925925924,
+        0.6296296296296297
+      ],
+      "risk_ci95": [
+        0.7083333333333334,
+        1.0
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "hybrid",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 24,
+      "serious_errors": 21,
+      "coverage": 0.4444444444444444,
+      "risk": 0.875,
+      "mean_normalized_error": 2.6769910553680116,
+      "coverage_ci95": [
+        0.25925925925925924,
+        0.6296296296296297
+      ],
+      "risk_ci95": [
+        0.7083333333333334,
+        1.0
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "off",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 54,
+      "serious_errors": 46,
+      "coverage": 1.0,
+      "risk": 0.8518518518518519,
+      "mean_normalized_error": 2.581422410653624,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.7407407407407407,
+        0.9444444444444444
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "simple@0.75",
+      "family": "cardinality",
+      "queries": 54,
+      "answered": 35,
+      "serious_errors": 27,
+      "coverage": 0.6481481481481481,
+      "risk": 0.7714285714285715,
+      "mean_normalized_error": 2.409674599939189,
+      "coverage_ci95": [
+        0.46296296296296297,
+        0.8333333333333334
+      ],
+      "risk_ci95": [
+        0.6249155405405405,
+        0.9117647058823529
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch_upstream",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "summary",
+      "family": "cardinality",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "GaussianCopula",
+      "family": "count",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 46,
+      "coverage": 1.0,
+      "risk": 0.10648148148148148,
+      "mean_normalized_error": 3.22249092068539,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.06018518518518518,
+        0.1550925925925926
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "guard@0.75",
+      "family": "count",
+      "queries": 432,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "hybrid",
+      "family": "count",
+      "queries": 432,
+      "answered": 396,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.07553683165202611,
+      "coverage_ci95": [
+        0.8680555555555556,
+        0.9583333333333334
+      ],
+      "risk_ci95": [
+        0.0,
+        0.0
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "off",
+      "family": "count",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 24,
+      "coverage": 1.0,
+      "risk": 0.05555555555555555,
+      "mean_normalized_error": 1.0669776542011933,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.023148148148148147,
+        0.09490740740740741
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "simple@0.75",
+      "family": "count",
+      "queries": 432,
+      "answered": 6,
+      "serious_errors": 6,
+      "coverage": 0.013888888888888888,
+      "risk": 1.0,
+      "mean_normalized_error": 70.62086448630662,
+      "coverage_ci95": [
+        0.0023148148148148147,
+        0.027777777777777776
+      ],
+      "risk_ci95": [
+        1.0,
+        1.0
+      ],
+      "valid_risk_bootstrap_replicates": 1989,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch",
+      "family": "count",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch_upstream",
+      "family": "count",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "summary",
+      "family": "count",
+      "queries": 144,
+      "answered": 132,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.07553683165202611,
+      "coverage_ci95": [
+        0.8680555555555556,
+        0.9583333333333334
+      ],
+      "risk_ci95": [
+        0.0,
+        0.0
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "GaussianCopula",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 18,
+      "serious_errors": 3,
+      "coverage": 1.0,
+      "risk": 0.16666666666666666,
+      "mean_normalized_error": 0.3855050173916776,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.0,
+        0.5
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "guard@0.75",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "hybrid",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "off",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 18,
+      "serious_errors": 6,
+      "coverage": 1.0,
+      "risk": 0.3333333333333333,
+      "mean_normalized_error": 0.6922929759492777,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.05555555555555555,
+        0.6666666666666666
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "simple@0.75",
+      "family": "entropy",
+      "queries": 18,
+      "answered": 8,
+      "serious_errors": 3,
+      "coverage": 0.4444444444444444,
+      "risk": 0.375,
+      "mean_normalized_error": 0.7111003334428434,
+      "coverage_ci95": [
+        0.16666666666666666,
+        0.7222222222222222
+      ],
+      "risk_ci95": [
+        0.0,
+        1.0
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 6,
+      "serious_errors": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "mean_normalized_error": 0.023570706561515928,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.0,
+        0.0
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch_upstream",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 6,
+      "serious_errors": 1,
+      "coverage": 1.0,
+      "risk": 0.16666666666666666,
+      "mean_normalized_error": 0.5697743270745491,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.0,
+        0.5
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "summary",
+      "family": "entropy",
+      "queries": 6,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "GaussianCopula",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 141,
+      "coverage": 1.0,
+      "risk": 0.3263888888888889,
+      "mean_normalized_error": 4.7321242384169535,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.20833333333333334,
+        0.4513888888888889
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "guard@0.75",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 71,
+      "serious_errors": 39,
+      "coverage": 0.16435185185185186,
+      "risk": 0.5492957746478874,
+      "mean_normalized_error": 30.484439069139935,
+      "coverage_ci95": [
+        0.11805555555555555,
+        0.2152777777777778
+      ],
+      "risk_ci95": [
+        0.3332386363636364,
+        0.7727424242424241
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "hybrid",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 71,
+      "serious_errors": 39,
+      "coverage": 0.16435185185185186,
+      "risk": 0.5492957746478874,
+      "mean_normalized_error": 30.484439069139935,
+      "coverage_ci95": [
+        0.11805555555555555,
+        0.2152777777777778
+      ],
+      "risk_ci95": [
+        0.3332386363636364,
+        0.7727424242424241
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "off",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 116,
+      "coverage": 1.0,
+      "risk": 0.26851851851851855,
+      "mean_normalized_error": 7.876666808524705,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.19212962962962962,
+        0.34953703703703703
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "simple@0.75",
+      "family": "frequency",
+      "queries": 432,
+      "answered": 159,
+      "serious_errors": 115,
+      "coverage": 0.3680555555555556,
+      "risk": 0.7232704402515723,
+      "mean_normalized_error": 21.302516108696057,
+      "coverage_ci95": [
+        0.2708333333333333,
+        0.4699074074074074
+      ],
+      "risk_ci95": [
+        0.6014437183248866,
+        0.8395108849307322
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 144,
+      "serious_errors": 0,
+      "coverage": 1.0,
+      "risk": 0.0,
+      "mean_normalized_error": 0.0,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.0,
+        0.0
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch_upstream",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 144,
+      "serious_errors": 20,
+      "coverage": 1.0,
+      "risk": 0.1388888888888889,
+      "mean_normalized_error": 0.4094759720025088,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.06944444444444445,
+        0.20833333333333334
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "summary",
+      "family": "frequency",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 18,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "GaussianCopula",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 126,
+      "serious_errors": 30,
+      "coverage": 1.0,
+      "risk": 0.23809523809523808,
+      "mean_normalized_error": 509701.85643763054,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.047619047619047616,
+        0.47619047619047616
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "guard@0.75",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 107,
+      "serious_errors": 40,
+      "coverage": 0.8492063492063492,
+      "risk": 0.37383177570093457,
+      "mean_normalized_error": 2.022226961888945,
+      "coverage_ci95": [
+        0.7857142857142857,
+        0.9047619047619048
+      ],
+      "risk_ci95": [
+        0.20754716981132076,
+        0.5263157894736842
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "hybrid",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 107,
+      "serious_errors": 40,
+      "coverage": 0.8492063492063492,
+      "risk": 0.37383177570093457,
+      "mean_normalized_error": 2.022226961888945,
+      "coverage_ci95": [
+        0.7857142857142857,
+        0.9047619047619048
+      ],
+      "risk_ci95": [
+        0.20754716981132076,
+        0.5263157894736842
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "off",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 126,
+      "serious_errors": 55,
+      "coverage": 1.0,
+      "risk": 0.4365079365079365,
+      "mean_normalized_error": 2.931059725886015,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.2698412698412698,
+        0.5873015873015873
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "simple@0.75",
+      "family": "quantile",
+      "queries": 126,
+      "answered": 106,
+      "serious_errors": 43,
+      "coverage": 0.8412698412698413,
+      "risk": 0.4056603773584906,
+      "mean_normalized_error": 3.2934904587774936,
+      "coverage_ci95": [
+        0.7063492063492064,
+        0.9365079365079365
+      ],
+      "risk_ci95": [
+        0.2336448598130841,
+        0.5833333333333334
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 42,
+      "serious_errors": 3,
+      "coverage": 1.0,
+      "risk": 0.07142857142857142,
+      "mean_normalized_error": 2.9878230982359817,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.0,
+        0.21428571428571427
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch_upstream",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 42,
+      "serious_errors": 7,
+      "coverage": 1.0,
+      "risk": 0.16666666666666666,
+      "mean_normalized_error": 27.28753862743437,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.023809523809523808,
+        0.3333333333333333
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "summary",
+      "family": "quantile",
+      "queries": 42,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 6,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "GaussianCopula",
+      "family": "sum",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 39,
+      "coverage": 1.0,
+      "risk": 0.09027777777777778,
+      "mean_normalized_error": 1.7487302936806857,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.04861111111111111,
+        0.13657407407407407
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "guard@0.75",
+      "family": "sum",
+      "queries": 432,
+      "answered": 2,
+      "serious_errors": 0,
+      "coverage": 0.004629629629629629,
+      "risk": 0.0,
+      "mean_normalized_error": 0.009084696657319794,
+      "coverage_ci95": [
+        0.0,
+        0.011574074074074073
+      ],
+      "risk_ci95": [
+        0.0,
+        0.0
+      ],
+      "valid_risk_bootstrap_replicates": 1726,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "hybrid",
+      "family": "sum",
+      "queries": 432,
+      "answered": 396,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.015240120092795406,
+      "coverage_ci95": [
+        0.8680555555555556,
+        0.9583333333333334
+      ],
+      "risk_ci95": [
+        0.0,
+        0.0
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "off",
+      "family": "sum",
+      "queries": 432,
+      "answered": 432,
+      "serious_errors": 22,
+      "coverage": 1.0,
+      "risk": 0.05092592592592592,
+      "mean_normalized_error": 0.36406402985979947,
+      "coverage_ci95": [
+        1.0,
+        1.0
+      ],
+      "risk_ci95": [
+        0.020833333333333332,
+        0.08796296296296297
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "simple@0.75",
+      "family": "sum",
+      "queries": 432,
+      "answered": 13,
+      "serious_errors": 8,
+      "coverage": 0.03009259259259259,
+      "risk": 0.6153846153846154,
+      "mean_normalized_error": 9.471050801067433,
+      "coverage_ci95": [
+        0.011574074074074073,
+        0.05092592592592592
+      ],
+      "risk_ci95": [
+        0.2857142857142857,
+        0.9166666666666666
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch",
+      "family": "sum",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "sketch_upstream",
+      "family": "sum",
+      "queries": 144,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null,
+      "mean_normalized_error": null,
+      "coverage_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_ci95": null,
+      "valid_risk_bootstrap_replicates": 0,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    },
+    {
+      "method": "summary",
+      "family": "sum",
+      "queries": 144,
+      "answered": 132,
+      "serious_errors": 0,
+      "coverage": 0.9166666666666666,
+      "risk": 0.0,
+      "mean_normalized_error": 0.015495823157950533,
+      "coverage_ci95": [
+        0.8680555555555556,
+        0.9583333333333334
+      ],
+      "risk_ci95": [
+        0.0,
+        0.0
+      ],
+      "valid_risk_bootstrap_replicates": 2000,
+      "groups": 144,
+      "note": "Cluster bootstrap on one archive; not a population-level or independent-dataset confidence claim"
+    }
+  ],
+  "paired_risk_changes": [
+    {
+      "family": "ALL",
+      "comparison": "guard@0.75 minus off",
+      "risk_change_ci95": [
+        0.18996388438081432,
+        0.4534195293495088
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "ALL",
+      "comparison": "simple@0.75 minus off",
+      "risk_change_ci95": [
+        0.3421683357957164,
+        0.5480585358913532
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "ALL",
+      "comparison": "hybrid minus off",
+      "risk_change_ci95": [
+        -0.11018580243145093,
+        -0.05233990833919876
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "cardinality",
+      "comparison": "guard@0.75 minus off",
+      "risk_change_ci95": [
+        -0.10185185185185186,
+        0.14814814814814814
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "cardinality",
+      "comparison": "simple@0.75 minus off",
+      "risk_change_ci95": [
+        -0.15476190476190477,
+        -0.025764895330112725
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "cardinality",
+      "comparison": "hybrid minus off",
+      "risk_change_ci95": [
+        -0.10185185185185186,
+        0.14814814814814814
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "count",
+      "comparison": "guard@0.75 minus off",
+      "risk_change_ci95": null,
+      "valid_replicates": 0
+    },
+    {
+      "family": "count",
+      "comparison": "simple@0.75 minus off",
+      "risk_change_ci95": [
+        0.9050925925925926,
+        0.9768518518518519
+      ],
+      "valid_replicates": 1989
+    },
+    {
+      "family": "count",
+      "comparison": "hybrid minus off",
+      "risk_change_ci95": [
+        -0.09490740740740741,
+        -0.023148148148148147
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "entropy",
+      "comparison": "guard@0.75 minus off",
+      "risk_change_ci95": null,
+      "valid_replicates": 0
+    },
+    {
+      "family": "entropy",
+      "comparison": "simple@0.75 minus off",
+      "risk_change_ci95": [
+        -0.1111111111111111,
+        0.6111111111111112
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "entropy",
+      "comparison": "hybrid minus off",
+      "risk_change_ci95": null,
+      "valid_replicates": 0
+    },
+    {
+      "family": "frequency",
+      "comparison": "guard@0.75 minus off",
+      "risk_change_ci95": [
+        0.07665127008481439,
+        0.48617603884372174
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "frequency",
+      "comparison": "simple@0.75 minus off",
+      "risk_change_ci95": [
+        0.3439915957175428,
+        0.5750261350059735
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "frequency",
+      "comparison": "hybrid minus off",
+      "risk_change_ci95": [
+        0.07665127008481439,
+        0.48617603884372174
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "quantile",
+      "comparison": "guard@0.75 minus off",
+      "risk_change_ci95": [
+        -0.09845004668534078,
+        -0.03298872180451136
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "quantile",
+      "comparison": "simple@0.75 minus off",
+      "risk_change_ci95": [
+        -0.10894660894660896,
+        0.02732125298496979
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "quantile",
+      "comparison": "hybrid minus off",
+      "risk_change_ci95": [
+        -0.09845004668534078,
+        -0.03298872180451136
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "sum",
+      "comparison": "guard@0.75 minus off",
+      "risk_change_ci95": [
+        -0.08796296296296297,
+        -0.020833333333333332
+      ],
+      "valid_replicates": 1726
+    },
+    {
+      "family": "sum",
+      "comparison": "simple@0.75 minus off",
+      "risk_change_ci95": [
+        0.25336550024050025,
+        0.8536342592592593
+      ],
+      "valid_replicates": 2000
+    },
+    {
+      "family": "sum",
+      "comparison": "hybrid minus off",
+      "risk_change_ci95": [
+        -0.08796296296296297,
+        -0.020833333333333332
+      ],
+      "valid_replicates": 2000
+    }
+  ],
+  "macro": [
+    {
+      "method": "GaussianCopula",
+      "macro_coverage": 1.0,
+      "macro_risk_answered_families": 0.25650352733686066,
+      "families_with_defined_risk": 6,
+      "total_families": 6
+    },
+    {
+      "method": "guard@0.75",
+      "macro_coverage": 0.24377204585537918,
+      "macro_risk_answered_families": 0.4495318875872055,
+      "families_with_defined_risk": 4,
+      "total_families": 6
+    },
+    {
+      "method": "hybrid",
+      "macro_coverage": 0.5485559964726631,
+      "macro_risk_answered_families": 0.3596255100697644,
+      "families_with_defined_risk": 5,
+      "total_families": 6
+    },
+    {
+      "method": "off",
+      "macro_coverage": 1.0,
+      "macro_risk_answered_families": 0.3327821869488536,
+      "families_with_defined_risk": 6,
+      "total_families": 6
+    },
+    {
+      "method": "simple@0.75",
+      "macro_coverage": 0.3909832451499118,
+      "macro_risk_answered_families": 0.6484573340705416,
+      "families_with_defined_risk": 6,
+      "total_families": 6
+    },
+    {
+      "method": "sketch",
+      "macro_coverage": 0.5,
+      "macro_risk_answered_families": 0.023809523809523808,
+      "families_with_defined_risk": 3,
+      "total_families": 6
+    },
+    {
+      "method": "sketch_upstream",
+      "macro_coverage": 0.5,
+      "macro_risk_answered_families": 0.1574074074074074,
+      "families_with_defined_risk": 3,
+      "total_families": 6
+    },
+    {
+      "method": "summary",
+      "macro_coverage": 0.3055555555555555,
+      "macro_risk_answered_families": 0.0,
+      "families_with_defined_risk": 2,
+      "total_families": 6
+    }
+  ],
+  "independent_label_checks": 68,
+  "independent_checked_ids": [
+    "062c8518c116a9ad71f4",
+    "14358e8404decf764575",
+    "1557d47cefa3501db319",
+    "18822ea77e873280e8a1",
+    "2373539fc4f1110abe25",
+    "250deb02af8b7c208785",
+    "29737b3779f2d4ba32ee",
+    "5349ba89e50db35f707a",
+    "5bd77d344286da6c95f0",
+    "6b66a9fd548b32b639ee",
+    "74f9ac6d8c521cb8cb5e",
+    "7b8999b5813423c618bd",
+    "0013bde9645dd71925b3",
+    "0110a46cd2cf35f94b82",
+    "011586da12eda8643e75",
+    "01329638ad43e5ba598e",
+    "021dceaa0c423db0f9f4",
+    "045c58052ef56fd8c064",
+    "0478ab8eebb26af828d8",
+    "05dee35ae864c4e49e61",
+    "082d1db55b5d8fe59ae6",
+    "0990769e2224e9d8868c",
+    "09fb4f9668fe90634c76",
+    "0a1ba66b2727d7ba9118",
+    "14dfe641fab4dc7030f5",
+    "24c4289d5ce78997ead2",
+    "2934e760d3139d0422b8",
+    "2f87e5b919eb57d1b0bf",
+    "54e83c1e8a9facee9056",
+    "71d99a2d13de486d5eac",
+    "b4db21d537173c0dd2c0",
+    "bdc1bae25e4ab7573221",
+    "006b0595caec517fb977",
+    "00aff2fffd75a3d8551d",
+    "014fcb38b4a989f1c901",
+    "01c84ea144a289f39ca7",
+    "023d9bbc59f08a72ecb8",
+    "02662afa3a98071b4d1e",
+    "043660a4ea90a065da7b",
+    "04dbe9be0323d3c6f359",
+    "058a89c1471ee29189be",
+    "063240e0556bce6c72c2",
+    "071d117e1db42ac3ce4e",
+    "09dcb9d9c194b3b95556",
+    "007d61281113c9fcff4d",
+    "00dbd7d0a5629e0c5430",
+    "01d227d37d2bd7a7dd81",
+    "03559211169818075005",
+    "0f261b824c50e0d93dca",
+    "11798dd70b9fb990d6e4",
+    "16eadcd4ebbc4095924a",
+    "21598571bd92798179cd",
+    "26fddb40e71939f5b3f5",
+    "29846c9ffca5298d40e9",
+    "2b0e3e57579d402165e9",
+    "2f3492e34c331a78eeab",
+    "00d3061d10b9889544d1",
+    "02b7911e6c00dc09e640",
+    "05e493c3eb008d21f75a",
+    "0751fb81adcd0468840c",
+    "083f5ba7eda3388ce73c",
+    "087fdb0afbd63a94d29d",
+    "08dc2251101af229ad6e",
+    "0a795b59344bf4577bd9",
+    "0ac6c1ec60b5bdcf3a95",
+    "0bb8e18fc9219ea4da01",
+    "0da07e22f0fbe210f11d",
+    "0f6076a636f3edade8f5"
+  ],
+  "statistics_scope": "One dataset; historical seeds42/43/44 plus fresh48/49; no method changes after final labels.",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

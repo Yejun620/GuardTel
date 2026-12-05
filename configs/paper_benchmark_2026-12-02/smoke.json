@@ -1,0 +1,51 @@
+{
+  "name": "paper_native_seed480002",
+  "input": "data/processed/nf_unsw_nb15_v2/overnight_100k/selected.csv",
+  "seed": 480002,
+  "privacy": "none",
+  "embedding_columns": [
+    "L4_SRC_PORT",
+    "L4_DST_PORT",
+    "PROTOCOL"
+  ],
+  "embedding_size": 10,
+  "transforms": {
+    "default": [
+      {
+        "method": "standard"
+      }
+    ],
+    "custom": [
+      {
+        "method": "GMM_log",
+        "columns": [
+          "IN_BYTES",
+          "OUT_BYTES",
+          "IN_PKTS",
+          "OUT_PKTS",
+          "FLOW_DURATION_MILLISECONDS"
+        ]
+      }
+    ]
+  },
+  "model": {
+    "type": "vae_corr",
+    "model_kwargs": {
+      "hidden_dim": 512,
+      "latent_dim": 32,
+      "use_beta": true,
+      "regularizer_type": "kl",
+      "lr": 0.0005
+    }
+  },
+  "training": {
+    "epochs": 2,
+    "batch_size": 128,
+    "gpu_memory_gib": 0.5
+  },
+  "generation": {
+    "rows": 20000,
+    "batch_size": 512
+  },
+  "scope": "New non-private paper benchmark; NF-UNSW 8-field adaptation, not full paper reproduction."
+}

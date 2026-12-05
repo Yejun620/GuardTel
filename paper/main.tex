@@ -2,254 +2,420 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amssymb,booktabs,graphicx,url}
 \usepackage[hidelinks]{hyperref}
-\title{GuardTel: Evaluating Selective Answers over Retained Synthetic Network Records}
+\title{GuardTel: Evidence-Aware Conditional Queries over Retained Network Statistics}
 \author{\IEEEauthorblockN{Team BYteS}
-\IEEEauthorblockA{CSE 310 Final Project Report\\Draft for team review; author affiliations to be completed}}
+\IEEEauthorblockA{CSE 310 Project Report---Draft 3\\Author names and affiliations to be finalized}}
 \begin{document}
 \maketitle
 \begin{abstract}
-When a query service cannot access original network-flow records, retained
-synthetic records offer estimates without retaining the original rows.
-However, plausible records do not ensure accurate answers.
-We evaluate a selective-answer layer using sample support, cross-model
-disagreement, and a separately retained synopsis. Our non-private, eight-field
-adaptation of the PrvTel benchmark uses one 100,000-record archive, five PrvTel
-training seeds, a Gaussian Copula baseline, two explicitly labeled CountSketch
-implementations, and five TVAE models with compact port encodings.
-On 498 evaluation queries, PrvTel without protection has 18.84\% serious-error
-risk at full coverage. Our primary Gate has 54.25\% risk at 9.92\%
-coverage, while summary augmentation has 8.95\% risk at 60.12\%
-coverage. These results distinguish useful retained summaries from the
-limitations of the current learned-model trust signals. All answers are sealed
-before offline scoring; separate implementations verify the stored results.
+When original network-flow records are unavailable to a query service, synthetic
+records and compact statistical synopses can supply estimates. GuardTel separates
+deterministic interval certificates, empirically screened model estimates,
+certified-empty results, and abstention for conditional counts, sums, quantiles,
+and joint-bin frequencies. We compare five PrvTel and five TVAE training seeds
+with Gaussian Copula and synopsis baselines on two network datasets. On a new
+fixed workload with 576 evaluation questions per dataset, synopsis certificates
+answer 58.93\% of nonempty-subset requests on UNSW and 44.44\% on ToN-IoT,
+with no observed serious errors at the configured tolerance. TVAE-primary
+fallbacks increase coverage to 70.36\% and 54.13\%, but their model-only
+additional answers have 12.24\% and 9.84\% serious-error risk. A separate
+registered calibration-size experiment distinguishes additional calibration
+evidence from changes to model weights or gate rules. These results support
+evidence-aware answering and strong synopsis baselines, rather than universal
+model necessity or guaranteed reliability from model agreement. All serving
+answers are sealed before offline scoring. Our eight-field implementation is
+non-private and is not a numerical reproduction of PrvTel's privacy benchmark.
 \end{abstract}
 \begin{IEEEkeywords}
-network telemetry, synthetic data, selective prediction, data retention
+network telemetry, data retention, conditional queries, synopses, selective prediction
 \end{IEEEkeywords}
 
 \section{Introduction}
-Network operators ask retrospective questions such as how many flows matched a
-protocol and destination port, or how many bytes those flows transferred.
-Keeping every original record may be undesirable. PrvTel proposes a specialized
-generative retention framework~\cite{prvtel}. We study a narrower serving
-question: after originals become unavailable to the query service, which
-estimates should be shown?
+Network operators ask retrospective questions about traffic conditions: for
+example, the 95th percentile of incoming bytes among UDP flows to destination
+port 53 with duration above a threshold. A query service may have permission
+to read retained artifacts but no access to original flow rows. PrvTel learns
+a telemetry generator for long-term retention~\cite{prvtel}. A generator,
+however, can produce plausible rows whose query answers are inaccurate.
+Compact synopses are another option, and must be strong baselines rather than
+incidental fallback mechanisms.
 
-Our contribution is an auditable comparison of protection policies over fixed
-generated tables. The OFF and ON variants share the same model outputs; the
-protection policy changes answer selection rather than byte values or samples.
-We separately evaluate a summary fallback, so that additional retained
-information is not mistaken for an improvement in the generator.
-The empirical result is conditional: abstention and agreement are not
-correctness certificates, and low observed risk must be reported with coverage,
-task support, and storage cost.
+We study evidence-aware answering over \emph{fixed retained artifacts}. GuardTel
+first checks whether retained intervals support a numerical answer or prove
+that no rows match. Model-based estimates can be returned by separately named
+empirical policies when a certificate is unavailable. They remain estimates;
+agreement does not turn them into certificates. Unsupported or insufficiently
+supported requests are withheld.
+
+Our contributions are (1) an auditable conditional-query serving contract with
+explicit empty-set semantics; (2) operator-specific conservative certificates
+over a compact joint grid, compared with empirical model signals; and (3) a
+controlled evaluation separating model quality, protection, task support, and
+retention cost. We preserve unsuccessful policies and strong synopsis baselines
+alongside positive findings.
 
 \section{Scope and Related Work}
-PrvTel combines telemetry-specific encodings and a specialized VAE~\cite{prvtel}.
-Our prototype reuses its pinned public implementation but is non-private.
-It does not reproduce the paper's DP guarantees, full multi-dataset benchmark,
-or reported numerical results. The eight retained fields omit IP addresses and
-labels, so IP-dependent tasks are excluded.
-The public source is pinned at commit \texttt{8775033}.
+PrvTel combines telemetry encodings, a correlation-aware VAE, and a privacy
+mechanism~\cite{prvtel}. We reuse its public model implementation at commit
+\texttt{8775033}, using eight nonnegative fields without its DP stage. The
+results are an adaptation, not a full numerical reproduction.
+TVAE~\cite{tvae} uses SDV~\cite{sdv} with RDT UniformEncoder for ports instead
+of infeasible high-cardinality one-hot ports; Gaussian Copula is a non-neural comparator.
+Their training budgets differ, so we do not claim compute-matched training.
+The upstream fidelity routines, original/repaired CountSketch implementations,
+and the earlier mixed-statistic benchmark are preserved with Draft~1. The
+conditional workload here extends that eight-field adaptation; it is not the
+complete official benchmark or the frozen live-demo policy. CountSketch's
+earlier supported tasks do not implement these conditional predicates.
 
-We include a non-neural Gaussian Copula and the TVAE tabular model~\cite{tvae}.
-TVAE uses the official SDV implementation~\cite{sdv}. Because the two port fields
-contain over 72,000 categories in total, a dense one-hot encoding is impractical
-under our budget. We explicitly adapt TVAE using RDT UniformEncoder for ports,
-while retaining categorical protocol handling~\cite{rdt}. This adaptation is
-named in every result and is not presented as vanilla TVAE.
+Approximate query processing already studies accuracy and cost trade-offs,
+including error annotations~\cite{blinkdb}. Selective prediction studies
+abstention and risk--coverage trade-offs~\cite{selective}. GuardTel applies
+these ideas to retained-only telemetry answering, explicitly separating
+deterministic synopsis evidence from empirical model disagreement. The first ToN-IoT experiment checks certificates only. A subsequent
+registered extension compares generators on both datasets using new questions.
 
-The upstream CountSketch update uses pandas label alignment where positional
-bucket updates are intended. A six-row fixture with true frequencies $(3,2,1)$
-returns $(0,0,0)$. We preserve and report that implementation and a separately
-labeled positional-update repair with the original hashes and query function.
+\section{Query and Serving Contract}
+The fields are source/destination ports, protocol, incoming/outgoing bytes and
+packets, and flow duration. Predicates are conjunctions of equality, lower
+bounds, and strict upper bounds. COUNT and SUM(IN\_BYTES) return zero for an
+empty subset. Conditional quantiles and frequencies are undefined for an
+empty subset; a numerical answer to such a request is a semantic error.
+Quantiles use linear interpolation. Conditional frequency divides a joint-bin
+count by the matching-record count, not by the full archive size.
 
-\section{Method}
-\subsection{Offline construction and retained-only serving}
-Offline training reads the original archive. Each generator produces five
-independent 20,000-record draws, concatenated into a 100,000-record retained
-table. A serving worker reads only retained artifacts and query specifications.
-Its answers and source hashes are sealed before a separate evaluator reads
-reference answers. Python audit hooks deny raw and label access during serving;
-these hooks are an engineering check, not an OS isolation or privacy proof.
+The API distinguishes a certified numerical answer, an empirical numerical
+estimate, a certified-empty response, and abstention. Empty generated samples
+alone do not prove that the original archive had no matching rows.
+The reference evaluator is separate from serving. Predictions and input hashes
+are sealed before evaluation labels are constructed. Only calibration labels
+are available to calibration code. Python audit hooks deny raw and label reads
+in serving; this is an engineering audit, not an OS isolation or privacy proof.
 
-\subsection{Protection rules}
-For query $q$ and model $s$, let $u_q$ be mean matching-record support per draw.
-Let $d_q$ be the worst disagreement with the four other model estimates,
-normalized by the estimate-relative error scale. Our G2-shaped statistic adapter
-uses
+\section{Retained Evidence and Certificates}
+\subsection{Compact conditional synopsis}
+The synopsis stores counts and nonnegative IN\_BYTES sums for occupied cells
+of a public joint grid, plus eight global minima and maxima. These artifacts
+are constructed from the archive and schema without query IDs, workload
+answers, or evaluation labels. We do not retain complete marginal histograms
+when only extrema are needed for conditional bounds.
+
+For a predicate, a cell is certain if every value in its ranges satisfies the
+predicate, and possible if its ranges overlap every atom. Summing certain and
+possible masses yields count or byte-sum outer bounds $[L,U]$. The bounds can
+be conservative, since overlapping atoms need not all be jointly attainable.
+
+\subsection{Conditional frequency and quantile bounds}
+Let $[N_L,N_U]$ bound the matching-row count and $[H_L,H_U]$ the matching
+joint-bin count. If $N_L>0$, a conditional probability lies in
 \begin{equation}
- s_G(q)=-\log_{10}(1+u_q)+4\log(1+\min(d_q,10^6)).
+ [H_L/N_U,\;\min(1,H_U/N_L)].
 \end{equation}
-The simple Gate replaces cross-model disagreement with within-model draw
-variation. Both abstain at zero support. Per-family thresholds use the 75th
-percentile of calibration scores without labels. This is a score-quantile rule;
-it does not guarantee 75\% evaluation coverage. The adapter extends the
-prototype's COUNT/SUM policy to statistic families and is not the frozen demo
-policy.
+If $N_U=0$, the condition is certified empty. If $N_L=0<N_U$, nonemptiness is
+unproven, so no conditional probability or quantile receives a numerical
+certificate.
 
-The hybrid additionally reads a non-private public-grid synopsis containing
-counts and IN\_BYTES sums. It can replace a rejected model estimate with a
-certified interval point or abstain on unresolved conflict. The summary is
-additional information, not a model-free check obtained at no retention cost.
+For a quantile $q$, we use the possible cells' lower-value weighted order
+statistic at rank $\lfloor(N_L-1)q\rfloor$ as a lower bound. For the upper
+bound we use the certain cells' upper-value statistic at rank
+$\lceil(N_U-1)q\rceil$ when that rank exists, otherwise the possible maximum.
+Global extrema cap unbounded terminal bins. These conservative bounds also
+cover the adjacent ranks used by interpolation.
+
+\subsection{Configured-error certificate}
+For nonnegative truth $t\in[L,U]$, the configured acceptance rule is
+$|a-t|\leq\max(\rho t,b)$, where $b$ is an operator-specific floor. For
+$0\leq\rho<1$, a sufficient and exact feasibility test at this interval
+abstraction is
+\begin{equation}
+ U-\max(\rho U,b)\leq a\leq L+\max(\rho L,b).
+\end{equation}
+We choose a nonnegative point satisfying these inequalities, or abstain. A
+model point can be checked against the same condition. Failure certifies only
+that this interval abstraction is insufficient, not that every possible
+estimator or richer representation must fail. Counts and sums require no
+nonempty-subset assumption. All certificates assume exact, non-private,
+nonnegative retained aggregates; noisy summaries would require different bounds.
+
+\section{Empirical Model Policies}
+We compare native model answers, within-model variability, a G2-shaped
+cross-seed score, and cross-generator vetoes. The G2-shaped rule combines
+matching support with disagreement among PrvTel seeds; per-family cutoffs use
+the calibration-score 75th percentile without labels. A veto checks whether
+the primary estimate is within the configured estimate-relative scale of the
+other generators. A TVAE-primary veto is reported separately from PrvTel.
+Writing $u$ for mean matching support per 20k-row batch and $d$ for maximum
+cross-seed disagreement divided by $\max(0.5|a|,b)$, the G2-shaped score is
+\begin{equation}
+ -\log_{10}(1+u)+4\log(1+\min(d,10^6)).
+\end{equation}
+The simple gate replaces the second term with log-transformed within-model
+standard deviation on the same scale. Both require positive support; G2
+requires three defined peer answers and the simple gate three defined batches.
+
+Hierarchical policies return synopsis certificates first and use model
+estimates only on residual questions. A calibration-only policy selects
+per-family disagreement cuts targeting at most 5\% \emph{observed} unsafe
+calibration answers, with at least 20 answers and five context blocks. If no
+cut is feasible, it abstains. This target is not a distribution-free guarantee.
+On the first conditional workload this policy supplies no residual numbers;
+infeasible calibration cuts remain explicit. Later studies examine new queries
+and a larger calibration budget without altering that original result.
 
 \section{Experimental Setup}
-We use one fixed 100,000-record NF-UNSW archive with eight nonnegative integer
-fields: source/destination ports, protocol, incoming/outgoing bytes and packets,
-and flow duration. The workload has 796 queries, grouped to keep closely
-related predicates together: 149 calibration, 149 development, and 498 evaluation
-queries. The original run was completed before the TVAE supplement was
-registered; TVAE uses the same fixed workload and is not a new blind test.
-No original method, threshold, or query was changed for this supplement.
+We use original and source-row-disjoint 100k NF-UNSW-NB15-v2 archives. Five
+PrvTel and five TVAE training seeds (42, 43, 44, 48, 49) supply fixed 100k-row
+banks, using 200 and 300 training epochs respectively. Copula has one deterministic fit per archive and five sampling repeats,
+not five independent training runs. A separate paired PrvTel ablation removes
+two correlation-penalty coefficients from the unchanged architecture and exact
+encoded training inputs. It uses the original archive and is not another dataset.
 
-PrvTel seeds are 42, 43, 44, 48, and 49; the last two are new 200-epoch runs.
-TVAE uses the same five seed identifiers with the published 300-epoch defaults
-and the disclosed port encoding. Training recipes are not compute matched.
-Gaussian Copula has one deterministic parameter fit with five sampling repeats,
-which are not five independently trained models. GPU runs use a TITAN RTX shared
-with other work under the same account; timings are indicative.
+NF-ToN-IoT-v2~\cite{netflow} is a separate IoT-network dataset. We uniformly
+select 100k of its 16,940,496 rows with a preregistered random seed and retain
+the same eight fields. The first ToN study is synopsis-only. The subsequent extension trains
+five ToN PrvTel and five ToN TVAE models with the same 200/300-epoch recipes.
+UNSW and ToN results in that extension use the same new public-literal query
+workload, frozen before ToN training and scoring.
 
-The unchanged upstream fidelity routines report KS/mean CDF distances, auto-bin
-entropy, pair cardinality, and the upstream flattened-pair frequency metric.
-The latter is not joint-frequency distance. Selective-answer extensions use
-native-unit quantiles, public-bin entropy, pair cardinality, joint-bin
-probabilities, and conditional COUNT/SUM. Unsafe auto-histogram allocations are
-explicitly unavailable rather than silently assigned new bins.
+The new workload contains 1728 public-literal queries: conditional
+COUNT/SUM, IN\_BYTES median and 95th percentile, duration 95th percentile,
+and conditional joint-bin frequency. Broad, service-port, and rare-port
+contexts include public-cut and off-grid duration thresholds. Whole context
+blocks, including all related predicate variants and operators, stay together
+in development/calibration/evaluation splits. There are 576 evaluation
+questions per archive. These are new queries over previously explored UNSW
+archives; the public synthetic workload is not a measured user-query distribution.
 
-A shown estimate $\hat a$ is seriously wrong when
-\begin{equation}
- |\hat a-a|>\max(0.5|a|,b_f),
-\end{equation}
-where $a$ is the reference and $b_f$ is the preregistered family floor. Floors
-are 10 counts/cardinalities, 49,368.737 bytes for SUM, one native unit for
-quantiles, 0.05 nats for entropy, and 0.001 for probabilities. Risk divides wrong
-shown answers by all shown answers and is undefined at zero coverage. Sensitivity
-uses relative thresholds 0.10, 0.25, 0.50, and 1.00 without changing decisions.
-Group bootstrap intervals describe workload uncertainty on this archive;
-training seeds are not independent datasets.
+The serious-error budget preserves $\rho=0.5$ and absolute floors COUNT10,
+SUM49,368.737 bytes, quantile1 native unit, and frequency0.001. Zero observed
+serious errors does not mean exact numerical equality. Sensitivity rescoring
+at stricter relative budgets does not re-certify the old decisions.
+
+We report defined-numeric coverage and numerical risk, invalid numbers on
+undefined requests, and service coverage/risk including certified-empty
+responses. Nonempty and nonzero strata expose easy-zero effects. Model-only
+additional answers are reported separately. Context-block bootstraps use
+2,000 draws, conditional on each archive; seeds are not independent datasets.
+Diagnostic exact matched-count rankings use retained features only and are
+not presented as online coverage guarantees. Storage tables count compressed
+retained banks, grid aggregates, extrema, and their data metadata. They exclude
+shared code, query definitions, and small score-cut/calibration configurations
+(the combined calibrated-rules JSON is 11,013 bytes). Generator weights are optional for fixed-bank serving
+and excluded from these retained-data costs.
 
 \section{Results}
-\begin{table*}[t]
-\caption{Unchanged official PrvTel fidelity metrics averaged across five runs
-per generator. Lower is better. Entropy uses only the shared safely evaluable
-fields: IN\_BYTES, IN\_PKTS, L4\_DST\_PORT, L4\_SRC\_PORT, OUT\_BYTES, OUT\_PKTS, PROTOCOL. The last metric flattens paired columns in upstream
-code and is not joint-frequency distance. No privacy-equivalent comparison is
-claimed. Cross-dimensional values inherit upstream rounding.}
-\label{tab:fidelity}\centering\small
-\begin{tabular}{lrrrrr}\toprule
-Generator & KS & Mean CDF & Entropy rel. & Cardinality rel. & Flattened freq.\\\midrule
-PrvTel & 0.3329 & 0.1808 & 0.3234 & 0.9991 & 0.6534 \\
-Gaussian Copula & 0.2026 & 0.1190 & 0.0445 & 12.8142 & 0.5149 \\
-TVAE + port encoding & 0.1249 & 0.0807 & 0.1199 & 5.3477 & 0.4586 \\
-\bottomrule\end{tabular}
-\end{table*}
+\subsection{Controlled same-estimate verification}
+On the previously explored global-statistic workload, the same rich-synopsis
+midpoint answers had 8.17\% serious-error risk at full coverage. Applying
+only the interval check retained 89.89\% coverage with zero observed serious
+errors, without changing any accepted estimate. Projection plus certification
+raised coverage to 90.75\%. This component test supports verification's
+utility, not the necessity of every generative-model component.
 
-\begin{table*}[t]
-\caption{Pooled evaluation results over fixed runs. Retained storage is the
-serialized serving closure; optional generator artifacts are separate and
-unnecessary for a fixed-table service. Unsupported tasks reduce overall coverage
-and never count as correct. Values from distinct capability sets are not an
-accuracy ranking.}
-\label{tab:main}\centering\small
-\begin{tabular}{lrrrr}\toprule
-Method & Coverage (\%) & Serious-error risk (\%) & Retained (KiB) & Optional models (MiB)\\\midrule
-PrvTel OFF & 100.00 & 18.84 & 561.6 & 82.9 \\
-Simple Gate & 18.27 & 63.74 & 561.6 & 82.9 \\
-GuardTel Gate & 9.92 & 54.25 & 2807.9 & 414.3 \\
-GuardTel + summary & 60.12 & 8.95 & 2846.3 & 414.3 \\
-Summary only & 50.20 & 0.00 & 38.4 & 0.0 \\
-CountSketch (fixed) & 38.55 & 1.56 & 260.6 & 0.0 \\
-CountSketch (upstream) & 38.55 & 19.79 & 267.6 & 0.0 \\
-Gaussian Copula & 100.00 & 21.61 & 1479.0 & 9.0 \\
-TVAE + port encoding & 100.00 & 14.98 & 1325.4 & 10.7 \\
-\bottomrule\end{tabular}
-\end{table*}
+\subsection{Conditional numerical answers}
+Tables~\ref{tab:original} and~\ref{tab:disjoint} focus on genuinely nonempty
+subsets; Table~\ref{tab:cross} separately includes empty-condition semantics.
+We preserve the complete family, seed, and sensitivity results in artifacts.
+\begin{table}[t]\centering\scriptsize
+\caption{Original UNSW archive: nonempty-query numeric coverage/risk (\%), and mean retained MiB per deployment.}\label{tab:original}
+\begin{tabular}{lrrr}\toprule Method & Cov. & Risk & MiB\\\midrule
+PrvTel & 75.42 & 50.00 & 0.548 \\
+TVAE & 86.67 & 47.60 & 1.294 \\
+Copula & 96.25 & 51.62 & 1.444 \\
+Simple gate & 55.94 & 48.04 & 0.548 \\
+G2-shaped gate & 37.50 & 32.22 & 2.742 \\
+Grid midpoint & 100.00 & 19.79 & 0.065 \\
+Grid certificate & 59.90 & 0.00 & 0.065 \\
+Grid + PrvTel veto & 66.88 & 0.62 & 3.352 \\
+Grid + TVAE veto & 67.60 & 0.62 & 3.352 \\
+Grid + calibrated & 59.90 & 0.00 & 3.352 \\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[t]\centering\scriptsize
+\caption{Disjoint UNSW archive: same metrics and frozen policies.}\label{tab:disjoint}
+\begin{tabular}{lrrr}\toprule Method & Cov. & Risk & MiB\\\midrule
+PrvTel & 80.23 & 49.00 & 0.603 \\
+TVAE & 90.80 & 53.29 & 1.295 \\
+Copula & 95.40 & 51.20 & 1.448 \\
+Simple gate & 64.48 & 48.13 & 0.603 \\
+G2-shaped gate & 40.00 & 37.93 & 3.015 \\
+Grid midpoint & 100.00 & 24.71 & 0.065 \\
+Grid certificate & 56.32 & 0.00 & 0.065 \\
+Grid + PrvTel veto & 63.45 & 1.45 & 3.412 \\
+Grid + TVAE veto & 64.71 & 0.36 & 3.412 \\
+Grid + calibrated & 56.32 & 0.00 & 3.412 \\
+\bottomrule\end{tabular}\end{table}
+\begin{figure*}[t]\centering
+\includegraphics[width=.96\textwidth]{figures/conditional_frontier.pdf}
+\caption{Conditional numerical coverage and observed serious-error risk on nonempty subsets. Lower risk and higher coverage are desirable; retained artifacts and costs differ. No population-level reliability guarantee is inferred.}
+\label{fig:frontier}\end{figure*}
 
-\begin{table*}[t]
-\caption{Per-family coverage/risk (\%). A dash denotes unsupported tasks, not
-zero error. Entropy and frequency in this selective table use public bins.}
-\label{tab:family}\centering\footnotesize
-\begin{tabular}{lrrrrrr}\toprule
-Method & COUNT & SUM & Quantile & Entropy & Cardinality & Frequency\\\midrule
-PrvTel OFF & 100.00/6.67 & 100.00/6.25 & 100.00/44.76 & 100.00/16.67 & 100.00/85.56 & 100.00/27.78 \\
-Simple Gate & 1.67/100.00 & 1.39/100.00 & 87.14/44.26 & 50.00/13.33 & 43.33/76.92 & 27.22/79.08 \\
-GuardTel Gate & 0.00/-- & 0.00/-- & 65.24/35.77 & 23.33/0.00 & 70.00/90.48 & 5.56/70.00 \\
-GuardTel + summary & 88.19/0.00 & 85.42/0.00 & 65.24/35.77 & 23.33/0.00 & 70.00/90.48 & 5.56/70.00 \\
-Summary only & 88.19/0.00 & 85.42/0.00 & -- & -- & -- & -- \\
-CountSketch (fixed) & -- & -- & 100.00/7.14 & 100.00/0.00 & -- & 100.00/0.00 \\
-CountSketch (upstream) & -- & -- & 100.00/19.05 & 100.00/16.67 & -- & 100.00/20.14 \\
-Gaussian Copula & 100.00/17.22 & 100.00/14.58 & 100.00/11.90 & 100.00/16.67 & 100.00/61.11 & 100.00/31.11 \\
-TVAE + port encoding & 100.00/6.67 & 100.00/5.97 & 100.00/3.81 & 100.00/16.67 & 100.00/46.67 & 100.00/31.53 \\
-\bottomrule\end{tabular}
-\end{table*}
+\subsection{Certificates across two network datasets}
+The synopsis midpoint and certificate policies use identical retained
+statistics. A certified-empty response is useful evidence of no matching
+records but is not a numerical quantile/frequency answer. The ToN experiment
+checks this deterministic evidence path only.
+\begin{table}[t]\centering\scriptsize
+\caption{Synopsis OFF/ON: numerically defined coverage and unsafe service risk (\%); invalid numbers and certified-empty counts are unique questions. Unsafe includes serious numerical errors, invalid numbers, and false empty claims.}\label{tab:cross}
+\begin{tabular}{lrrrr}\toprule Archive/policy & Cov. & Unsafe & Invalid & Empty\\\midrule
+UNSW orig., OFF & 100.00 & 31.42 & 116 & 140 \\
+UNSW orig., ON & 67.50 & 0.00 & 0 & 140 \\
+UNSW disj., OFF & 100.00 & 30.90 & 112 & 156 \\
+UNSW disj., ON & 67.86 & 0.00 & 0 & 156 \\
+ToN-IoT, OFF & 100.00 & 33.16 & 128 & 88 \\
+ToN-IoT, ON & 60.56 & 0.00 & 0 & 88 \\
+\bottomrule\end{tabular}\end{table}
 
-\subsection{Protection is not automatically useful}
-At the prespecified setting, the Gate's risk is 54.25\% at 9.92\%
-coverage, compared with 18.84\% at full coverage for OFF. The Gate's observed
-risk is higher in this comparison. Different shown subsets prevent treating
-the difference as a matched-coverage causal improvement. The retained results
-also include diagnostic matched-coverage comparisons with the simple Gate.
-Support-based rejection can discard correct zero answers, changing the
-difficulty of the shown subset; the analysis therefore reports zero and
-nonzero reference strata. One retained Gate answer in the cardinality family was 2100, against a reference value of 311. Its normalized error was 11.50. This counterexample prevents treating accepted answers as certified correct.
+\subsection{What do models add beyond certificates?}
+Table~\ref{tab:added} reports only numerical model outputs on residual
+questions. A low pooled risk dominated by certified synopsis answers cannot
+be substituted for low model-only risk. The richer schema-wide synopsis in
+the earlier global workload answered 90.75\% at roughly 0.24MB, versus
+62.54\% and 0.48\% risk for a roughly 6.08MB multi-generator policy. That
+result is evidence against universal model necessity within that workload.
+\begin{table}[t]\centering\scriptsize
+\caption{Residual model answers beyond synopsis certificates, pooled over five seeds. Unsafe includes numerical errors and numbers on undefined requests.}\label{tab:added}
+\begin{tabular}{lrrr}\toprule Archive/fallback & Added & Unsafe & Risk(\%)\\\midrule
+Original: calibrated & 0 & 0 & -- \\
+Original: PrvTel veto & 67 & 4 & 5.97 \\
+Original: TVAE veto & 78 & 4 & 5.13 \\
+Disjoint: calibrated & 0 & 0 & -- \\
+Disjoint: PrvTel veto & 62 & 8 & 12.90 \\
+Disjoint: TVAE veto & 74 & 2 & 2.70 \\
+\bottomrule\end{tabular}\end{table}
 
-\subsection{Summaries and independent baselines}
-The hybrid reaches 60.12\% coverage with 8.95\% risk. Summary alone
-reaches 50.20\% overall coverage and 0.00\% observed risk, within
-its conditional COUNT/SUM support. This is not a guarantee for arbitrary unseen
-queries or other statistic families. Table~\ref{tab:family} separates these
-capabilities from the generative and sketch baselines.
+\subsection{Matched counts and tolerance sensitivity}
+Table~\ref{tab:matched} fixes the primary PrvTel estimates and the per-seed,
+per-family number of residual answers. Only their ranking changes. All methods
+share the same certified-synopsis floor. Cross-generator disagreement is not
+uniformly better than cross-seed ranking at these matched counts; the TVAE
+distance row ranks PrvTel points and must not be confused with TVAE-primary
+answers. This is an unlabeled diagnostic, not an evaluation-label-tuned
+deployment policy.
+\begin{table}[t]\centering\scriptsize
+\caption{Matched residual PrvTel answers: unsafe / additional outputs, pooled over five seeds.}\label{tab:matched}
+\begin{tabular}{lrr}\toprule Ranking signal & Original & Disjoint\\\midrule
+Cross-seed G2 & 4/67 & 8/62 \\
+Within-model variation & 22/67 & 26/62 \\
+PrvTel--TVAE distance & 6/67 & 8/62 \\
+Multi-generator veto & 4/67 & 8/62 \\
+\bottomrule\end{tabular}\end{table}
 
-\begin{figure}[t]\centering
-\includegraphics[width=\columnwidth]{figures/risk_coverage.pdf}
-\caption{Observed risk and coverage on the fixed mixed workload. Methods have
-different supported families; see Table~\ref{tab:family}. No dominance claim is
-made from this plot alone.}\label{fig:rc}
-\end{figure}
+Table~\ref{tab:sensitivity} rescores the same certificate-selected outputs
+under tighter relative budgets. These outputs were certified at $\rho=0.5$;
+they are not promised to meet a new, stricter setting without re-certification.
+Absolute floors are unchanged. No observed error at the configured threshold
+is evidence of tolerance compliance, not exact answers.
+\begin{table}[t]\centering\scriptsize
+\caption{Unsafe service risk (\%) of fixed certificate-selected answers under different relative error budgets.}\label{tab:sensitivity}
+\begin{tabular}{lrrr}\toprule Archive & $\rho=.5$ & $\rho=.25$ & $\rho=.1$\\\midrule
+UNSW original & 0.00 & 0.00 & 5.62 \\
+UNSW disjoint & 0.00 & 0.00 & 5.48 \\
+ToN-IoT & 0.00 & 0.65 & 4.90 \\
+\bottomrule\end{tabular}\end{table}
 
-\subsection{Costs and reproducibility}
-Cross-model protection requires all five retained banks, whereas OFF and the
-simple Gate require one. Sketch costs include candidate vocabularies. Generator
-sizes include retained encoders, vocabularies, and indices, not just neural
-weights. CPU/GPU time and measured memory are stored per run.
-Independent SQLite and standard-library implementations verify every one of
-the 796 reference answers and all 3,980 TVAE estimates; serious-error flags and
-unchanged OFF/ON point values are checked separately. All data paths, hashes,
-capabilities, sensitivity outputs, and representative failures are retained in
-the experiment artifacts.
+The disjoint archive's TVAE-primary residual contains 74 outputs across seeds,
+but only 24 unique questions in nine context blocks. Its additional service
+coverage is 2.57 percentage points, with a context-block bootstrap 95\% interval
+of [1.04,4.34] points conditional on that archive. This limited evidence cannot
+establish a population error guarantee. The paired regularizer-off ablation
+and all failed calibrated gates remain in the aggregate artifacts; neither is
+silently substituted for the prespecified primary PrvTel model.
 
-\section{Limitations and Threats to Validity}
-One archive and repeated seeds cannot establish generalization to other network
-traces. Empty and rare conditions influence aggregate risk, so per-family and
-zero/nonzero results are necessary. Summary, sketch, and generative artifacts
-retain different information and are not DP-equivalent. This implementation
-does not provide a differential privacy guarantee.
+\subsection{Two-dataset generator validation on new questions}
+The ToN generator extension uses a different preregistered 1,728-question
+workload, with 576 evaluation questions per archive. Its predicate signatures
+do not repeat the first conditional suite. Both archives were previously
+explored; new questions do not make them blind datasets. All models retain
+the same row budget and each method retains its original policy recipe.
+Table~\ref{tab:tonextension} reports nonempty-subset numerical coverage/risk;
+additional outputs are pooled across five seeds, not independent questions.
+\begin{table}[t]\centering\scriptsize
+\caption{New two-dataset study. Cov./risk are percentages on nonempty requests. Added wrong/total refers only to model outputs beyond certificates.}\label{tab:tonextension}
+\begin{tabular}{lrrr}\toprule Dataset/method & Cov. & Risk & Added wrong/total\\\midrule
+UNSW, Synopsis & 58.93 & 0.00 & -- \\
+UNSW, + PrvTel & 68.21 & 2.27 & 13/78 \\
+UNSW, + TVAE & 70.36 & 2.03 & 12/98 \\
+ToN-IoT, Synopsis & 44.44 & 0.00 & -- \\
+ToN-IoT, + PrvTel & 51.67 & 1.08 & 7/91 \\
+ToN-IoT, + TVAE & 54.13 & 1.76 & 12/122 \\
+\bottomrule\end{tabular}\end{table}
 
-The TVAE port encoding is an explicit practical adaptation and may lose
-cross-field detail. Default training budgets differ across models. The added
-TVAE comparison reuses a workload whose original results already existed.
-Although its parameters were frozen before TVAE scoring, this is a supplemental
-comparison, not an independent final dataset. Observed risks do not prove
-deployment reliability. A stronger gate requires a new preregistered study,
-rather than adjusting this study's thresholds after seeing these results.
+The TVAE fallback's residual risk is 12/98 on UNSW and 12/122 on ToN;
+the PrvTel fallback has 13/78 and 7/91. The earlier UNSW result of 2/74
+therefore does not generalize as a 2.70\% reliability claim. Different query
+sets must not be interpreted as a model degradation caused by training.
+At matched residual PrvTel answer counts, cross-seed ranking has 9 errors
+versus 13 for the multi-generator veto on UNSW, and 4 versus 7 on ToN.
+Complex agreement checks are not uniformly better than simpler signals.
+
+Post-hoc synopsis re-certification at relative budget 0.10, with original
+absolute floors unchanged, answers 39.88\% of nonempty UNSW requests and
+36.90\% on ToN without an observed serious error at that setting. These
+are re-certified decisions, not a claim that the original answers meet all
+stricter budgets. The analysis is explicitly labeled post-hoc.
+
+\subsection{Calibration-size diagnostic}
+We separately freeze 7,776 new questions, grouping related packet thresholds
+and duration variants under 52 parent contexts. Entire parent contexts stay
+together: 6,120 calibration questions in 41 contexts and 1,656 evaluation
+questions in 11 contexts. Nested 20\%, 50\%, and 100\% calibration budgets
+are compared on the same held-out questions. All arm predictions are sealed
+before evaluation labels are constructed. The empirical 5\% target, minimum 20
+answers, minimum 5 contexts, model banks, synopsis, and cut-selection algorithm
+are unchanged. This is a diagnostic, not test-set selection of a final gate.
+\begin{table}[t]\centering\scriptsize
+\caption{Calibration-size study: model-only additional answers/errors and overall nonempty-query coverage.}\label{tab:calexpand}
+\begin{tabular}{lrrr}\toprule Dataset/calibration & Added & Unsafe & Cov.(\%)\\\midrule
+UNSW, synopsis & 0 & 0 & 50.56 \\
+UNSW, 20\% & 0 & 0 & 50.56 \\
+UNSW, 50\% & 1 & 0 & 50.62 \\
+UNSW, 100\% & 34 & 1 & 52.43 \\
+ToN-IoT, synopsis & 0 & 0 & 64.87 \\
+ToN-IoT, 20\% & 0 & 0 & 64.87 \\
+ToN-IoT, 50\% & 0 & 0 & 64.87 \\
+ToN-IoT, 100\% & 18 & 2 & 65.52 \\
+\bottomrule\end{tabular}\end{table}
+UNSW: 414--551 residual quantile calibration candidates per seed at the full budget; ToN-IoT: 300--454 residual quantile calibration candidates per seed at the full budget. A larger candidate count alone is not a correctness guarantee.
+At the full calibration budget, UNSW has 34 additional outputs, including one
+invalid numerical answer to an undefined empty-subset request. ToN has 18
+additional outputs and two serious numerical errors (11.11\%), despite the
+5\% calibration target. More calibration can enable a gate without establishing
+that its target risk transfers to held-out requests. The full-calibration
+nonempty coverage gains over synopsis alone are 1.86 and 0.65 percentage points.
+Only 11 parent contexts are held out; uncertainty conditional on these archives
+does not establish deployment reliability or an independent-network guarantee.
+
+\section{Limitations and Reproducibility}
+The study is non-private, limited to eight fields, fixed retained banks, two
+network datasets for certificates and generator comparisons.
+Different UNSW samples and training seeds are not independent networks.
+Original global-workload analyses were post-hoc; the conditional workload and
+methods were frozen before their answer generation and scoring. All results,
+including unsuccessful gates and regularizer trade-offs, are preserved.
+The generous original relative-error budget and absolute floors must be
+considered alongside stricter-threshold and nonzero-stratum diagnostics.
+
+The synopsis grid and extrema are standard statistical information, and the
+interval test is standard monotone reasoning. Our contribution is their
+auditable conditional-serving implementation and controlled evaluation, not a
+new privacy mechanism or a claim of uniquely optimal answer selection.
+Manifests record code, data, query, and prediction hashes. A support archive
+contains code/configuration/aggregate results; raw data and model artifacts are
+separate, so the support ZIP alone is not a full from-scratch reproduction.
 
 \section{Conclusion}
-We provide a reproducible evaluation of selective network-statistic answers
-under raw-record unavailability. The study separates generator quality,
-answer protection, and the value of additional retained summaries. The current
-Gate does not justify a blanket trust claim. Practical conclusions must be
-conditioned on supported queries, answer coverage, observed risk, and total
-retention cost.
+GuardTel treats retained evidence as a condition for answering. Deterministic
+certificates, empirically screened model estimates, certified absence, and
+abstention are distinct outcomes. The study measures when compact synopses
+suffice and whether models provide useful additional coverage, rather than
+assuming that realistic-looking synthetic records are trustworthy answers.
 
-\begin{thebibliography}{5}
-\bibitem{prvtel} Y. Zhou, F. Zhao, E. Wang, A. K. Coskun, D. Agrawal,
-A. El Abbadi, and Z. Liu, ``PrvTel: Lightweight Models for Private and Accurate
-Telemetry Data Retention,'' in \emph{Proc. USENIX NSDI}, 2026, pp. 1827--1843.
-\bibitem{tvae} L. Xu, M. Skoularidou, A. Cuesta-Infante, and K. Veeramachaneni,
-``Modeling Tabular Data using Conditional GAN,'' in \emph{NeurIPS}, 2019.
-\bibitem{sdv} DataCebo, ``TVAESynthesizer,'' SDV documentation. [Online]. Available:
-\url{https://docs.sdv.dev/sdv/modeling/single-table-synthesizers/tvaesynthesizer.md}
-\bibitem{rdt} DataCebo, ``UniformEncoder,'' RDT documentation. [Online]. Available:
-\url{https://docs.sdv.dev/rdt/transformers-glossary/categorical/uniformencoder}
+\begin{thebibliography}{6}
+\bibitem{prvtel} Y. Zhou \emph{et al.}, ``PrvTel: Lightweight Models for Private and Accurate Telemetry Data Retention,'' \emph{USENIX NSDI}, 2026, pp.1827--1843.
+\bibitem{tvae} L. Xu, M. Skoularidou, A. Cuesta-Infante, and K. Veeramachaneni, ``Modeling Tabular Data using Conditional GAN,'' \emph{NeurIPS}, 2019.
+\bibitem{blinkdb} S. Agarwal \emph{et al.}, ``BlinkDB: Queries with Bounded Errors and Bounded Response Times on Very Large Data,'' \emph{EuroSys}, 2013, pp.29--42.
+\bibitem{selective} Y. Geifman and R. El-Yaniv, ``Selective Classification for Deep Neural Networks,'' \emph{NeurIPS}, 2017.
+\bibitem{netflow} M. Sarhan, S. Layeghy, and M. Portmann, ``Towards a Standard Feature Set for Network Intrusion Detection System Datasets,'' \emph{Mobile Networks and Applications}, 2022, doi:10.1007/s11036-021-01843-0.
+\bibitem{sdv} DataCebo, ``SDV TVAESynthesizer and GaussianCopulaSynthesizer documentation,'' \url{https://docs.sdv.dev/}.
 \end{thebibliography}
 \end{document}

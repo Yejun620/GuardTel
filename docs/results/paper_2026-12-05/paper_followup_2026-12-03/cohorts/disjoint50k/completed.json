@@ -1,0 +1,224 @@
+{
+  "status": "completed",
+  "cohort": "disjoint50k",
+  "rows": 50000,
+  "queries": 796,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "source_row_scope": "same trace, rows disjoint from original paper100k",
+  "independent_truth_checks": 796,
+  "independent_tvae_estimates": 2388,
+  "independent_native_copula_estimates": 4776,
+  "summary_intervals_checked": 480,
+  "independently_checked_error_flags": 35820,
+  "serving_seconds": 14.118004009127617,
+  "peak_analysis_rss_mib": 736.24609375,
+  "seed_spread": [
+    {
+      "method": "GaussianCopula",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 1.0,
+      "risk_mean": 0.1680053547523427,
+      "risk_min": 0.1606425702811245,
+      "risk_max": 0.17269076305220885
+    },
+    {
+      "method": "TVAE-UniformPorts",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 1.0,
+      "risk_mean": 0.14123159303882196,
+      "risk_min": 0.13654618473895583,
+      "risk_max": 0.1465863453815261
+    },
+    {
+      "method": "guard@0.25",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 0.06559571619812583,
+      "risk_mean": 0.5138645138645138,
+      "risk_min": 0.42857142857142855,
+      "risk_max": 0.5675675675675675
+    },
+    {
+      "method": "guard@0.5",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 0.09236947791164658,
+      "risk_mean": 0.4209736305423637,
+      "risk_min": 0.3611111111111111,
+      "risk_max": 0.4528301886792453
+    },
+    {
+      "method": "guard@0.75",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 0.1184738955823293,
+      "risk_mean": 0.46759259259259256,
+      "risk_min": 0.4107142857142857,
+      "risk_max": 0.5
+    },
+    {
+      "method": "guard@0.9",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 0.17737617135207498,
+      "risk_mean": 0.5659439219784047,
+      "risk_min": 0.48863636363636365,
+      "risk_max": 0.6091954022988506
+    },
+    {
+      "method": "guard@1.0",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 0.21017402945113792,
+      "risk_mean": 0.6053019563037069,
+      "risk_min": 0.5154639175257731,
+      "risk_max": 0.6698113207547169
+    },
+    {
+      "method": "hybrid",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 0.6646586345381525,
+      "risk_mean": 0.08351268417704531,
+      "risk_min": 0.0701219512195122,
+      "risk_max": 0.09253731343283582
+    },
+    {
+      "method": "off",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 1.0,
+      "risk_mean": 0.1646586345381526,
+      "risk_min": 0.14457831325301204,
+      "risk_max": 0.18473895582329317
+    },
+    {
+      "method": "simple@0.25",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 0.18406961178045514,
+      "risk_mean": 0.6354374895885391,
+      "risk_min": 0.53125,
+      "risk_max": 0.7011494252873564
+    },
+    {
+      "method": "simple@0.5",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 0.2008032128514056,
+      "risk_mean": 0.6396316102198455,
+      "risk_min": 0.5353535353535354,
+      "risk_max": 0.7070707070707071
+    },
+    {
+      "method": "simple@0.75",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 0.2074966532797858,
+      "risk_mean": 0.6343144905181018,
+      "risk_min": 0.54,
+      "risk_max": 0.7087378640776699
+    },
+    {
+      "method": "simple@0.9",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 0.2188755020080321,
+      "risk_mean": 0.621738441256181,
+      "risk_min": 0.5137614678899083,
+      "risk_max": 0.7142857142857143
+    },
+    {
+      "method": "simple@1.0",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "coverage_mean": 0.22021419009370816,
+      "risk_mean": 0.6246587928003858,
+      "risk_min": 0.5225225225225225,
+      "risk_max": 0.7142857142857143
+    },
+    {
+      "method": "sketch",
+      "seeds": [
+        null
+      ],
+      "coverage_mean": 0.3855421686746988,
+      "risk_mean": 0.005208333333333333,
+      "risk_min": 0.005208333333333333,
+      "risk_max": 0.005208333333333333
+    },
+    {
+      "method": "sketch_upstream",
+      "seeds": [
+        null
+      ],
+      "coverage_mean": 0.3855421686746988,
+      "risk_mean": 0.13541666666666666,
+      "risk_min": 0.13541666666666666,
+      "risk_max": 0.13541666666666666
+    },
+    {
+      "method": "summary",
+      "seeds": [
+        null
+      ],
+      "coverage_mean": 0.5461847389558233,
+      "risk_mean": 0.0,
+      "risk_min": 0.0,
+      "risk_max": 0.0
+    }
+  ],
+  "completed_utc": "2026-12-03T21:24:43.332527+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

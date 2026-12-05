@@ -1,0 +1,51 @@
+{
+  "state": "failed",
+  "controller_pid": 3620940,
+  "jobs": [
+    "smoke",
+    "seed48",
+    "seed49"
+  ],
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false,
+  "snapshot": {
+    "free_mib": 5938,
+    "used_mib": 18085,
+    "own_gpu_processes": {
+      "3115329": 11900
+    },
+    "all_gpu_memory": {
+      "3115329": 11900,
+      "3483851": 5528,
+      "3602447": 646
+    },
+    "own_job_limit": 2
+  },
+  "updated_utc": "2026-12-02T09:48:35.259766+00:00",
+  "job": "smoke",
+  "pid": 3620949,
+  "started_utc": "2026-12-02T09:33:28.527331+00:00",
+  "config_sha256": "db3664e262ba5785bfd262f716ad2b2fef8575e9f47a08978350dd139d776243",
+  "peak_process_mib": 354,
+  "process_mib": 354,
+  "smoke": {
+    "status": "passed",
+    "job": "smoke",
+    "seed": 480002,
+    "epochs": 2,
+    "elapsed_seconds": 96.72162208054215,
+    "peak_process_mib": 354,
+    "torch_peak_allocated_mib": 92.474609375,
+    "gpu_samples": 89,
+    "config_sha256": "db3664e262ba5785bfd262f716ad2b2fef8575e9f47a08978350dd139d776243",
+    "engine_sha256": "978895eef17e5136580025eb6f05b413bf184484c030328f298c4f650e973d92",
+    "privacy_guarantee_claimed": false,
+    "paper_numerical_reproduction_claimed": false,
+    "legacy_final_queries_executed": 0,
+    "automatic_promotion": false,
+    "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d"
+  },
+  "error": "RuntimeError: CPU prerequisite failed; full training not started"
+}

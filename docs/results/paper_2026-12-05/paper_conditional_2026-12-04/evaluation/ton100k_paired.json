@@ -1,0 +1,79 @@
+{
+  "rows": [
+    {
+      "method": "grid_midpoint",
+      "reference": "grid_certified",
+      "family": "ALL",
+      "coverage_change_ci95": [
+        0.3628472222222222,
+        0.5711805555555556
+      ],
+      "risk_change_ci95": [
+        0.21870659722222222,
+        0.4444444444444444
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_midpoint",
+      "reference": "grid_certified",
+      "family": "count",
+      "coverage_change_ci95": [
+        0.07291666666666663,
+        0.29166666666666663
+      ],
+      "risk_change_ci95": [
+        0.07291666666666667,
+        0.2604166666666667
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_midpoint",
+      "reference": "grid_certified",
+      "family": "frequency",
+      "coverage_change_ci95": [
+        0.375,
+        0.71875
+      ],
+      "risk_change_ci95": [
+        0.3125,
+        0.65625
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_midpoint",
+      "reference": "grid_certified",
+      "family": "quantile",
+      "coverage_change_ci95": [
+        0.5347222222222222,
+        0.8229166666666666
+      ],
+      "risk_change_ci95": [
+        0.2743055555555556,
+        0.5903645833333329
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_midpoint",
+      "reference": "grid_certified",
+      "family": "sum",
+      "coverage_change_ci95": [
+        0.0,
+        0.07291666666666663
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.07291666666666667
+      ],
+      "defined_risk_replicates": 2000
+    }
+  ],
+  "note": "Service-coverage/unsafe-risk block bootstrap; numeric and empty-status metrics reported separately",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}
