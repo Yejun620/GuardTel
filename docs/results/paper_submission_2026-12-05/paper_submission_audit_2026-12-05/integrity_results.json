@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "case": "grid_payload_checksum",
+      "rejected": true
+    },
+    {
+      "case": "synopsis_wrong_archive",
+      "rejected": true
+    },
+    {
+      "case": "pinned_metadata_wrong_version",
+      "rejected": true
+    },
+    {
+      "case": "bank_wrong_archive_before_io",
+      "rejected": true
+    },
+    {
+      "case": "histogram_payload_checksum",
+      "rejected": true
+    }
+  ],
+  "boundary": {
+    "attempts": 3,
+    "blocked": 3,
+    "audit_denials": 3,
+    "limitation": "Python audit hook, not OS security isolation"
+  },
+  "utc": "2026-12-05T07:56:53.811550+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}
