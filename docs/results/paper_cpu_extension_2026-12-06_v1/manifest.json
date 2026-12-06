@@ -2,6 +2,11 @@
   "files": {
     "analysis/03_gate_diagnosis.json": "bd25aa3085cce2543981d8c600a4d90ae3b4d653cfdb27bae29fd7aa5375b218",
     "analysis/04_fresh_workload.json": "d2e172a190cf820e92d37b55b9099486ef1c4874e238446ee041ea3d4946d8c3",
+    "analysis/06_off_on.json": "a4f57724ee21c9323af8c39da07442a66832e63d65c3d69bcbd583176c1d38ba",
+    "analysis/07_matched_residual.json": "ed11ee4a8e133a0d0bce263dc37e673520055e059be0b9653402683b51a672f5",
+    "analysis/08_stability.json": "672207169cb4fd56348d47f94be21a640da8f030ad4aacc48360aa3b04c604cb",
+    "analysis/09_auxiliary_ablation.json": "b20f282b75e7a4640770dc8a38cfa8eaf7f71f3bda4a93b7bc1f94bcac97c809",
+    "analysis/10_error_attribution.json": "74e0d00b811d76c667168ac2f3ec767458285a850ec2f60a9477de0bd90ff247",
     "evaluation/aligned/cpu_new100k_grid.json": "c0936ef712765a77ef9dcca7f36e90e927d6371c9ffc173686fa1c829c6af0ac",
     "evaluation/aligned/cpu_ton100k_grid.json": "34f6ede49a8d1d46206c9d5e4b127031d4fbf6af6eb7177bd51c8691464f9d5a",
     "evaluation/aligned/local_hidden256_grid.json": "40554cf6b7ee1c7f0c367f52cb9852935be72472e720acc57f952515e7e27bc6",
@@ -38,7 +43,43 @@
     "evaluation/aligned/remote_lambda1_histogram.json": "c2f4ce84828d4d66daf9fa591348ea3756c344a865663643ea1d95764a01f495",
     "evaluation/aligned/remote_lambda3_histogram.json": "0c4658f245748bded3de3a7c144761bf3ccfcb0a60cd0ca0fa8192ebee8fb505",
     "evaluation/aligned/remote_same_environment_control3_histogram.json": "fb036952ab9fe88c3c5110dab4e2ef0bc8c857c72bbf6133c17f1aa27bd178f8",
-    "status.json": "8893b54cc1962a0fce88ed91ddb74fbb09bd7b4cdc641006a49e8805887f7cd6"
+    "evaluation/fresh/cpu_new100k_grid.json": "c782f2de7defe3613183ceb69de9fc335247dcfceaa2281ce776ce562f1339a7",
+    "evaluation/fresh/cpu_ton100k_grid.json": "3292ab13ca36dc8abe852785dbabb55ff94b8b545e5bbecbc98c0a40c8d62c4d",
+    "evaluation/fresh/local_hidden256_grid.json": "636e34880d694d71b1418ac8afd88ac0c1119d57aa5e6c3b39794d3476fe2d1d",
+    "evaluation/fresh/local_hidden1024_grid.json": "0379acb1fae267c9c64f853bbb1abc1de23965ef1d68927895142d0e7171437c",
+    "evaluation/fresh/local_diagonal_grid.json": "458064093771a837c7c62957b8a318a1c30a6ee96f8b201d5d216ad6fa68ea73",
+    "evaluation/fresh/local_trajectory_50_grid.json": "7f72a9b753e4d0997da5a2bcaca752420245b8b73856f3c259da0569a68dab4b",
+    "evaluation/fresh/local_trajectory_100_grid.json": "7869b89c8c9b8ea56eaffba78dcdeff2436942fac4972a0d9e83e035958023c8",
+    "evaluation/fresh/local_trajectory_200_grid.json": "44164ce4348670f8bcfce7e8265bb29dbf937b1e8505f5d3769c7b037703aace",
+    "evaluation/fresh/local_trajectory_400_grid.json": "ea5b1b9921687d31e3d95fe6194cd5ef08bcdaf74805edc6bb2e2ae1adf4878c",
+    "evaluation/fresh/local_ctgan_grid.json": "9a4c82749f31ac0371f97a6d887ed0cf1b86c8a4656a1ef0bfb8219a17beb168",
+    "evaluation/fresh/local_same_environment_control3_grid.json": "a5ab5dabf6a1c1da7a9dbc435caf7b116ac0bd59de696672aa15c458b5bf2b3f",
+    "evaluation/fresh/remote_reg10_grid.json": "1406e3edf487a94d8ba196054adca63ec773b21b2ac34da84abe6b093139f2d7",
+    "evaluation/fresh/remote_reg0_grid.json": "0cda61aee472dfceb41d6b2b9a1f28906aca062f9143afe9952fec1a0ec8a040",
+    "evaluation/fresh/remote_continuous_off_grid.json": "d73c0195522ac8ecbc961c1bb310c351b58a4a8a222883d3d877b10335dcb50c",
+    "evaluation/fresh/remote_categorical_off_grid.json": "0403baa1ae6da59b49b235a4c50c757e71e4998997fa69e21f1ca4b9dc620517",
+    "evaluation/fresh/remote_lambda1_grid.json": "6d1d4473abe169210e07d5cb001376cc54269a47aac21d990c8714a155318e0d",
+    "evaluation/fresh/remote_lambda3_grid.json": "60b84781ee49e11b1c1a15855a1ddaf67c068a129eaa2ce93bab8faaf0a3b837",
+    "evaluation/fresh/remote_same_environment_control3_grid.json": "908e9ff942a58f343de8253bb1a740fb1d7b9c4324c3aa74a6f9ca5ac789a3f6",
+    "evaluation/fresh/cpu_new100k_histogram.json": "89f42f2e14887b91c31bb5adeb6c9147531b19f80ffc2df986bed3c24c4ee23a",
+    "evaluation/fresh/cpu_ton100k_histogram.json": "662b9e7c040f4a334c5dce2908325770df5c408f759e94c4dd958da911e47775",
+    "evaluation/fresh/local_hidden256_histogram.json": "888fc3b3290d644d93292e29b5574244e5178db69efcee6bd1262261e7a2d942",
+    "evaluation/fresh/local_hidden1024_histogram.json": "50df78234c26ff0c94feb6bf8d2f5c31eba0e2d341b81b05a3477000b365cd88",
+    "evaluation/fresh/local_diagonal_histogram.json": "d433114f37a74ba271506e653dbbc3ce551c693579127fe7edd4a40503db8032",
+    "evaluation/fresh/local_trajectory_50_histogram.json": "a201cbf5920c36f430a7941db82030fee59e2fcd263d62bd13beb143135be206",
+    "evaluation/fresh/local_trajectory_100_histogram.json": "9cb259e54f5cf3b1592f05c2f84ae855d117d03049233594c708ba19d1fb1cf7",
+    "evaluation/fresh/local_trajectory_200_histogram.json": "b650df4b1f2b5d81c9ce90df0dbb41621f2a8ccf0a7e202f4f22f33c4352e5ec",
+    "evaluation/fresh/local_trajectory_400_histogram.json": "84ca8ebd493c431dd120410244692894282619eee788285bdda1b78cae9d094a",
+    "evaluation/fresh/local_ctgan_histogram.json": "c9de2a6fdc0420b37df753a5ca82288493ea8d3cdf3876c52c9882da469577fe",
+    "evaluation/fresh/local_same_environment_control3_histogram.json": "f86c4f54fa9375c3e0e7b4dff056b80b5c4e73f3ef95150ac572d5fd879901fd",
+    "evaluation/fresh/remote_reg10_histogram.json": "5fc4ea29794fb45017c6b9e43764a6c2bc37dc3a276fc0b1165b9434383f3208",
+    "evaluation/fresh/remote_reg0_histogram.json": "cf6bee94e857455748daf4054df77ea593a1596aeedb228c3eead3089c6b9850",
+    "evaluation/fresh/remote_continuous_off_histogram.json": "20cc3c1bd784c4f92efb2eea22b59112a173279be9d9d112b2be4a728311d222",
+    "evaluation/fresh/remote_categorical_off_histogram.json": "b64b4c206590f9728b57629a9c6597cdf470cc4f915d66591b5318113486a100",
+    "evaluation/fresh/remote_lambda1_histogram.json": "3ee4c5ed0770cb1131fc187742e5e42e2f037fae8453fec26de71cc4d2faaa1d",
+    "evaluation/fresh/remote_lambda3_histogram.json": "537e8e4f268332a484bf812f919551e27e3f6c0db7f6f393d5983eedd76aa012",
+    "evaluation/fresh/remote_same_environment_control3_histogram.json": "54e82cc8a04a9fbd9b509e48184821b3f0c059a5b8881362cd1bb7bffd3ab26e",
+    "status.json": "cdca436fe8f6dc8c4f26b8342a649dc201da92e5251900bbaa7a5e949acd014d"
   },
   "sources": {
     "analysis/03_gate_diagnosis.json": {
@@ -50,6 +91,31 @@
       "path": "runs/paper_cpu_extension_2026-12-06_v1/analysis/04_fresh_workload.json",
       "sha256": "d2e172a190cf820e92d37b55b9099486ef1c4874e238446ee041ea3d4946d8c3",
       "filtered": false
+    },
+    "analysis/06_off_on.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/analysis/06_off_on.json",
+      "sha256": "a4f57724ee21c9323af8c39da07442a66832e63d65c3d69bcbd583176c1d38ba",
+      "filtered": false
+    },
+    "analysis/07_matched_residual.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/analysis/07_matched_residual.json",
+      "sha256": "ed11ee4a8e133a0d0bce263dc37e673520055e059be0b9653402683b51a672f5",
+      "filtered": false
+    },
+    "analysis/08_stability.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/analysis/08_stability.json",
+      "sha256": "672207169cb4fd56348d47f94be21a640da8f030ad4aacc48360aa3b04c604cb",
+      "filtered": false
+    },
+    "analysis/09_auxiliary_ablation.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/analysis/09_auxiliary_ablation.json",
+      "sha256": "b20f282b75e7a4640770dc8a38cfa8eaf7f71f3bda4a93b7bc1f94bcac97c809",
+      "filtered": false
+    },
+    "analysis/10_error_attribution.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/analysis/10_error_attribution.json",
+      "sha256": "8cfef8c8a5e2225fb1ea09511983781217f0cdf85d6e7cb22115b1ef7763409a",
+      "filtered": true
     },
     "evaluation/aligned/cpu_new100k_grid.json": {
       "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/aligned/cpu_new100k_grid.json",
@@ -230,9 +296,189 @@
       "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/aligned/remote_same_environment_control3_histogram.json",
       "sha256": "fb036952ab9fe88c3c5110dab4e2ef0bc8c857c72bbf6133c17f1aa27bd178f8",
       "filtered": false
+    },
+    "evaluation/fresh/cpu_new100k_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json",
+      "sha256": "c782f2de7defe3613183ceb69de9fc335247dcfceaa2281ce776ce562f1339a7",
+      "filtered": false
+    },
+    "evaluation/fresh/cpu_ton100k_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json",
+      "sha256": "3292ab13ca36dc8abe852785dbabb55ff94b8b545e5bbecbc98c0a40c8d62c4d",
+      "filtered": false
+    },
+    "evaluation/fresh/local_hidden256_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_hidden256_grid.json",
+      "sha256": "636e34880d694d71b1418ac8afd88ac0c1119d57aa5e6c3b39794d3476fe2d1d",
+      "filtered": false
+    },
+    "evaluation/fresh/local_hidden1024_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_hidden1024_grid.json",
+      "sha256": "0379acb1fae267c9c64f853bbb1abc1de23965ef1d68927895142d0e7171437c",
+      "filtered": false
+    },
+    "evaluation/fresh/local_diagonal_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_diagonal_grid.json",
+      "sha256": "458064093771a837c7c62957b8a318a1c30a6ee96f8b201d5d216ad6fa68ea73",
+      "filtered": false
+    },
+    "evaluation/fresh/local_trajectory_50_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_trajectory_50_grid.json",
+      "sha256": "7f72a9b753e4d0997da5a2bcaca752420245b8b73856f3c259da0569a68dab4b",
+      "filtered": false
+    },
+    "evaluation/fresh/local_trajectory_100_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_trajectory_100_grid.json",
+      "sha256": "7869b89c8c9b8ea56eaffba78dcdeff2436942fac4972a0d9e83e035958023c8",
+      "filtered": false
+    },
+    "evaluation/fresh/local_trajectory_200_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_trajectory_200_grid.json",
+      "sha256": "44164ce4348670f8bcfce7e8265bb29dbf937b1e8505f5d3769c7b037703aace",
+      "filtered": false
+    },
+    "evaluation/fresh/local_trajectory_400_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_trajectory_400_grid.json",
+      "sha256": "ea5b1b9921687d31e3d95fe6194cd5ef08bcdaf74805edc6bb2e2ae1adf4878c",
+      "filtered": false
+    },
+    "evaluation/fresh/local_ctgan_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_ctgan_grid.json",
+      "sha256": "9a4c82749f31ac0371f97a6d887ed0cf1b86c8a4656a1ef0bfb8219a17beb168",
+      "filtered": false
+    },
+    "evaluation/fresh/local_same_environment_control3_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_same_environment_control3_grid.json",
+      "sha256": "a5ab5dabf6a1c1da7a9dbc435caf7b116ac0bd59de696672aa15c458b5bf2b3f",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_reg10_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_reg10_grid.json",
+      "sha256": "1406e3edf487a94d8ba196054adca63ec773b21b2ac34da84abe6b093139f2d7",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_reg0_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_reg0_grid.json",
+      "sha256": "0cda61aee472dfceb41d6b2b9a1f28906aca062f9143afe9952fec1a0ec8a040",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_continuous_off_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_continuous_off_grid.json",
+      "sha256": "d73c0195522ac8ecbc961c1bb310c351b58a4a8a222883d3d877b10335dcb50c",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_categorical_off_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_categorical_off_grid.json",
+      "sha256": "0403baa1ae6da59b49b235a4c50c757e71e4998997fa69e21f1ca4b9dc620517",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_lambda1_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_lambda1_grid.json",
+      "sha256": "6d1d4473abe169210e07d5cb001376cc54269a47aac21d990c8714a155318e0d",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_lambda3_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_lambda3_grid.json",
+      "sha256": "60b84781ee49e11b1c1a15855a1ddaf67c068a129eaa2ce93bab8faaf0a3b837",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_same_environment_control3_grid.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_same_environment_control3_grid.json",
+      "sha256": "908e9ff942a58f343de8253bb1a740fb1d7b9c4324c3aa74a6f9ca5ac789a3f6",
+      "filtered": false
+    },
+    "evaluation/fresh/cpu_new100k_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_histogram.json",
+      "sha256": "89f42f2e14887b91c31bb5adeb6c9147531b19f80ffc2df986bed3c24c4ee23a",
+      "filtered": false
+    },
+    "evaluation/fresh/cpu_ton100k_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_histogram.json",
+      "sha256": "662b9e7c040f4a334c5dce2908325770df5c408f759e94c4dd958da911e47775",
+      "filtered": false
+    },
+    "evaluation/fresh/local_hidden256_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_hidden256_histogram.json",
+      "sha256": "888fc3b3290d644d93292e29b5574244e5178db69efcee6bd1262261e7a2d942",
+      "filtered": false
+    },
+    "evaluation/fresh/local_hidden1024_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_hidden1024_histogram.json",
+      "sha256": "50df78234c26ff0c94feb6bf8d2f5c31eba0e2d341b81b05a3477000b365cd88",
+      "filtered": false
+    },
+    "evaluation/fresh/local_diagonal_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_diagonal_histogram.json",
+      "sha256": "d433114f37a74ba271506e653dbbc3ce551c693579127fe7edd4a40503db8032",
+      "filtered": false
+    },
+    "evaluation/fresh/local_trajectory_50_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_trajectory_50_histogram.json",
+      "sha256": "a201cbf5920c36f430a7941db82030fee59e2fcd263d62bd13beb143135be206",
+      "filtered": false
+    },
+    "evaluation/fresh/local_trajectory_100_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_trajectory_100_histogram.json",
+      "sha256": "9cb259e54f5cf3b1592f05c2f84ae855d117d03049233594c708ba19d1fb1cf7",
+      "filtered": false
+    },
+    "evaluation/fresh/local_trajectory_200_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_trajectory_200_histogram.json",
+      "sha256": "b650df4b1f2b5d81c9ce90df0dbb41621f2a8ccf0a7e202f4f22f33c4352e5ec",
+      "filtered": false
+    },
+    "evaluation/fresh/local_trajectory_400_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_trajectory_400_histogram.json",
+      "sha256": "84ca8ebd493c431dd120410244692894282619eee788285bdda1b78cae9d094a",
+      "filtered": false
+    },
+    "evaluation/fresh/local_ctgan_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_ctgan_histogram.json",
+      "sha256": "c9de2a6fdc0420b37df753a5ca82288493ea8d3cdf3876c52c9882da469577fe",
+      "filtered": false
+    },
+    "evaluation/fresh/local_same_environment_control3_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/local_same_environment_control3_histogram.json",
+      "sha256": "f86c4f54fa9375c3e0e7b4dff056b80b5c4e73f3ef95150ac572d5fd879901fd",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_reg10_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_reg10_histogram.json",
+      "sha256": "5fc4ea29794fb45017c6b9e43764a6c2bc37dc3a276fc0b1165b9434383f3208",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_reg0_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_reg0_histogram.json",
+      "sha256": "cf6bee94e857455748daf4054df77ea593a1596aeedb228c3eead3089c6b9850",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_continuous_off_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_continuous_off_histogram.json",
+      "sha256": "20cc3c1bd784c4f92efb2eea22b59112a173279be9d9d112b2be4a728311d222",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_categorical_off_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_categorical_off_histogram.json",
+      "sha256": "b64b4c206590f9728b57629a9c6597cdf470cc4f915d66591b5318113486a100",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_lambda1_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_lambda1_histogram.json",
+      "sha256": "3ee4c5ed0770cb1131fc187742e5e42e2f037fae8453fec26de71cc4d2faaa1d",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_lambda3_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_lambda3_histogram.json",
+      "sha256": "537e8e4f268332a484bf812f919551e27e3f6c0db7f6f393d5983eedd76aa012",
+      "filtered": false
+    },
+    "evaluation/fresh/remote_same_environment_control3_histogram.json": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/remote_same_environment_control3_histogram.json",
+      "sha256": "54e82cc8a04a9fbd9b509e48184821b3f0c059a5b8881362cd1bb7bffd3ab26e",
+      "filtered": false
     }
   },
-  "snapshot_utc": "2026-12-06T12:56:30.236330+00:00",
+  "snapshot_utc": "2026-12-06T12:59:38.695757+00:00",
   "scope": "Completed-stage aggregate results only; no raw records, weights, banks, per-question scored outputs, or smoke artifacts.",
   "privacy_guarantee_claimed": false,
   "paper_numerical_reproduction_claimed": false,
