@@ -1,0 +1,790 @@
+{
+  "rows": [
+    {
+      "dataset": "new100k",
+      "workload": "aligned",
+      "budget": 65536,
+      "kind": "grid",
+      "available": false
+    },
+    {
+      "dataset": "new100k",
+      "workload": "aligned",
+      "budget": 65536,
+      "kind": "histogram",
+      "available": false
+    },
+    {
+      "dataset": "new100k",
+      "workload": "aligned",
+      "budget": 131072,
+      "kind": "grid",
+      "available": false
+    },
+    {
+      "dataset": "new100k",
+      "workload": "aligned",
+      "budget": 131072,
+      "kind": "histogram",
+      "available": false
+    },
+    {
+      "dataset": "new100k",
+      "workload": "aligned",
+      "budget": 262144,
+      "kind": "grid",
+      "available": true,
+      "candidate": {
+        "kind": "grid",
+        "level": 1,
+        "cells": 0,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/new100k/refinement1/grid",
+        "bytes": 194883
+      },
+      "all": {
+        "query_seed_pairs": 1656,
+        "numeric_answers": 687,
+        "numeric_coverage": 0.4148550724637681,
+        "defined_numeric_coverage": 0.9385245901639344,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 912,
+        "service_answers": 1599,
+        "service_coverage": 0.9655797101449275,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 270,
+        "numeric_answers": 225,
+        "numeric_coverage": 0.8333333333333334,
+        "defined_numeric_coverage": 0.8333333333333334,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 225,
+        "service_coverage": 0.8333333333333334,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "new100k",
+      "workload": "aligned",
+      "budget": 262144,
+      "kind": "histogram",
+      "available": true,
+      "candidate": {
+        "kind": "histogram",
+        "level": 1,
+        "cells": 1024,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/new100k/refinement1/hist_1024",
+        "bytes": 209108
+      },
+      "all": {
+        "query_seed_pairs": 1656,
+        "numeric_answers": 687,
+        "numeric_coverage": 0.4148550724637681,
+        "defined_numeric_coverage": 0.9385245901639344,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 912,
+        "service_answers": 1599,
+        "service_coverage": 0.9655797101449275,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 270,
+        "numeric_answers": 225,
+        "numeric_coverage": 0.8333333333333334,
+        "defined_numeric_coverage": 0.8333333333333334,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 225,
+        "service_coverage": 0.8333333333333334,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "new100k",
+      "workload": "aligned",
+      "budget": 1048576,
+      "kind": "grid",
+      "available": true,
+      "candidate": {
+        "kind": "grid",
+        "level": 3,
+        "cells": 0,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/new100k/refinement3/grid",
+        "bytes": 366662
+      },
+      "all": {
+        "query_seed_pairs": 1656,
+        "numeric_answers": 687,
+        "numeric_coverage": 0.4148550724637681,
+        "defined_numeric_coverage": 0.9385245901639344,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 924,
+        "service_answers": 1611,
+        "service_coverage": 0.9728260869565217,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 270,
+        "numeric_answers": 225,
+        "numeric_coverage": 0.8333333333333334,
+        "defined_numeric_coverage": 0.8333333333333334,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 225,
+        "service_coverage": 0.8333333333333334,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "new100k",
+      "workload": "aligned",
+      "budget": 1048576,
+      "kind": "histogram",
+      "available": true,
+      "candidate": {
+        "kind": "histogram",
+        "level": 3,
+        "cells": 56424,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/new100k/refinement3/hist_56424",
+        "bytes": 658156
+      },
+      "all": {
+        "query_seed_pairs": 1656,
+        "numeric_answers": 732,
+        "numeric_coverage": 0.4420289855072464,
+        "defined_numeric_coverage": 1.0,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 924,
+        "service_answers": 1656,
+        "service_coverage": 1.0,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 270,
+        "numeric_answers": 270,
+        "numeric_coverage": 1.0,
+        "defined_numeric_coverage": 1.0,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 270,
+        "service_coverage": 1.0,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "new100k",
+      "workload": "fresh",
+      "budget": 65536,
+      "kind": "grid",
+      "available": false
+    },
+    {
+      "dataset": "new100k",
+      "workload": "fresh",
+      "budget": 65536,
+      "kind": "histogram",
+      "available": false
+    },
+    {
+      "dataset": "new100k",
+      "workload": "fresh",
+      "budget": 131072,
+      "kind": "grid",
+      "available": false
+    },
+    {
+      "dataset": "new100k",
+      "workload": "fresh",
+      "budget": 131072,
+      "kind": "histogram",
+      "available": false
+    },
+    {
+      "dataset": "new100k",
+      "workload": "fresh",
+      "budget": 262144,
+      "kind": "grid",
+      "available": true,
+      "candidate": {
+        "kind": "grid",
+        "level": 1,
+        "cells": 0,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/new100k/refinement1/grid",
+        "bytes": 194883
+      },
+      "all": {
+        "query_seed_pairs": 864,
+        "numeric_answers": 459,
+        "numeric_coverage": 0.53125,
+        "defined_numeric_coverage": 0.6169354838709677,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 120,
+        "service_answers": 579,
+        "service_coverage": 0.6701388888888888,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 684,
+        "numeric_answers": 399,
+        "numeric_coverage": 0.5833333333333334,
+        "defined_numeric_coverage": 0.5833333333333334,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 399,
+        "service_coverage": 0.5833333333333334,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "new100k",
+      "workload": "fresh",
+      "budget": 262144,
+      "kind": "histogram",
+      "available": true,
+      "candidate": {
+        "kind": "histogram",
+        "level": 1,
+        "cells": 1024,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/new100k/refinement1/hist_1024",
+        "bytes": 209108
+      },
+      "all": {
+        "query_seed_pairs": 864,
+        "numeric_answers": 459,
+        "numeric_coverage": 0.53125,
+        "defined_numeric_coverage": 0.6169354838709677,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 120,
+        "service_answers": 579,
+        "service_coverage": 0.6701388888888888,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 684,
+        "numeric_answers": 399,
+        "numeric_coverage": 0.5833333333333334,
+        "defined_numeric_coverage": 0.5833333333333334,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 399,
+        "service_coverage": 0.5833333333333334,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "new100k",
+      "workload": "fresh",
+      "budget": 1048576,
+      "kind": "grid",
+      "available": true,
+      "candidate": {
+        "kind": "grid",
+        "level": 3,
+        "cells": 0,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/new100k/refinement3/grid",
+        "bytes": 366662
+      },
+      "all": {
+        "query_seed_pairs": 864,
+        "numeric_answers": 597,
+        "numeric_coverage": 0.6909722222222222,
+        "defined_numeric_coverage": 0.8024193548387096,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 120,
+        "service_answers": 717,
+        "service_coverage": 0.8298611111111112,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 684,
+        "numeric_answers": 537,
+        "numeric_coverage": 0.7850877192982456,
+        "defined_numeric_coverage": 0.7850877192982456,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 537,
+        "service_coverage": 0.7850877192982456,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "new100k",
+      "workload": "fresh",
+      "budget": 1048576,
+      "kind": "histogram",
+      "available": true,
+      "candidate": {
+        "kind": "histogram",
+        "level": 3,
+        "cells": 56424,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/new100k/refinement3/hist_56424",
+        "bytes": 658156
+      },
+      "all": {
+        "query_seed_pairs": 864,
+        "numeric_answers": 717,
+        "numeric_coverage": 0.8298611111111112,
+        "defined_numeric_coverage": 0.9637096774193549,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 120,
+        "service_answers": 837,
+        "service_coverage": 0.96875,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 684,
+        "numeric_answers": 657,
+        "numeric_coverage": 0.9605263157894737,
+        "defined_numeric_coverage": 0.9605263157894737,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 657,
+        "service_coverage": 0.9605263157894737,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "aligned",
+      "budget": 65536,
+      "kind": "grid",
+      "available": false
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "aligned",
+      "budget": 65536,
+      "kind": "histogram",
+      "available": false
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "aligned",
+      "budget": 131072,
+      "kind": "grid",
+      "available": false
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "aligned",
+      "budget": 131072,
+      "kind": "histogram",
+      "available": false
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "aligned",
+      "budget": 262144,
+      "kind": "grid",
+      "available": true,
+      "candidate": {
+        "kind": "grid",
+        "level": 2,
+        "cells": 0,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/ton100k/refinement2/grid",
+        "bytes": 258297
+      },
+      "all": {
+        "query_seed_pairs": 1656,
+        "numeric_answers": 804,
+        "numeric_coverage": 0.4855072463768116,
+        "defined_numeric_coverage": 0.881578947368421,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 732,
+        "service_answers": 1536,
+        "service_coverage": 0.927536231884058,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 540,
+        "numeric_answers": 432,
+        "numeric_coverage": 0.8,
+        "defined_numeric_coverage": 0.8,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 432,
+        "service_coverage": 0.8,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "aligned",
+      "budget": 262144,
+      "kind": "histogram",
+      "available": true,
+      "candidate": {
+        "kind": "histogram",
+        "level": 2,
+        "cells": 64,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/ton100k/refinement2/hist_64",
+        "bytes": 260989
+      },
+      "all": {
+        "query_seed_pairs": 1656,
+        "numeric_answers": 804,
+        "numeric_coverage": 0.4855072463768116,
+        "defined_numeric_coverage": 0.881578947368421,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 732,
+        "service_answers": 1536,
+        "service_coverage": 0.927536231884058,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 540,
+        "numeric_answers": 432,
+        "numeric_coverage": 0.8,
+        "defined_numeric_coverage": 0.8,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 432,
+        "service_coverage": 0.8,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "aligned",
+      "budget": 1048576,
+      "kind": "grid",
+      "available": true,
+      "candidate": {
+        "kind": "grid",
+        "level": 3,
+        "cells": 0,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/ton100k/refinement3/grid",
+        "bytes": 348428
+      },
+      "all": {
+        "query_seed_pairs": 1656,
+        "numeric_answers": 813,
+        "numeric_coverage": 0.49094202898550726,
+        "defined_numeric_coverage": 0.8914473684210527,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 732,
+        "service_answers": 1545,
+        "service_coverage": 0.9329710144927537,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 540,
+        "numeric_answers": 441,
+        "numeric_coverage": 0.8166666666666667,
+        "defined_numeric_coverage": 0.8166666666666667,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 441,
+        "service_coverage": 0.8166666666666667,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "aligned",
+      "budget": 1048576,
+      "kind": "histogram",
+      "available": true,
+      "candidate": {
+        "kind": "histogram",
+        "level": 3,
+        "cells": 68023,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/ton100k/refinement3/hist_68023",
+        "bytes": 681098
+      },
+      "all": {
+        "query_seed_pairs": 1656,
+        "numeric_answers": 903,
+        "numeric_coverage": 0.5452898550724637,
+        "defined_numeric_coverage": 0.9901315789473685,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 732,
+        "service_answers": 1635,
+        "service_coverage": 0.9873188405797102,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 540,
+        "numeric_answers": 531,
+        "numeric_coverage": 0.9833333333333333,
+        "defined_numeric_coverage": 0.9833333333333333,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 531,
+        "service_coverage": 0.9833333333333333,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "fresh",
+      "budget": 65536,
+      "kind": "grid",
+      "available": false
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "fresh",
+      "budget": 65536,
+      "kind": "histogram",
+      "available": false
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "fresh",
+      "budget": 131072,
+      "kind": "grid",
+      "available": false
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "fresh",
+      "budget": 131072,
+      "kind": "histogram",
+      "available": false
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "fresh",
+      "budget": 262144,
+      "kind": "grid",
+      "available": true,
+      "candidate": {
+        "kind": "grid",
+        "level": 2,
+        "cells": 0,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/ton100k/refinement2/grid",
+        "bytes": 258297
+      },
+      "all": {
+        "query_seed_pairs": 864,
+        "numeric_answers": 480,
+        "numeric_coverage": 0.5555555555555556,
+        "defined_numeric_coverage": 0.6451612903225806,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 108,
+        "service_answers": 588,
+        "service_coverage": 0.6805555555555556,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 684,
+        "numeric_answers": 420,
+        "numeric_coverage": 0.6140350877192983,
+        "defined_numeric_coverage": 0.6140350877192983,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 420,
+        "service_coverage": 0.6140350877192983,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "fresh",
+      "budget": 262144,
+      "kind": "histogram",
+      "available": true,
+      "candidate": {
+        "kind": "histogram",
+        "level": 2,
+        "cells": 64,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/ton100k/refinement2/hist_64",
+        "bytes": 260989
+      },
+      "all": {
+        "query_seed_pairs": 864,
+        "numeric_answers": 480,
+        "numeric_coverage": 0.5555555555555556,
+        "defined_numeric_coverage": 0.6451612903225806,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 108,
+        "service_answers": 588,
+        "service_coverage": 0.6805555555555556,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 684,
+        "numeric_answers": 420,
+        "numeric_coverage": 0.6140350877192983,
+        "defined_numeric_coverage": 0.6140350877192983,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 420,
+        "service_coverage": 0.6140350877192983,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "fresh",
+      "budget": 1048576,
+      "kind": "grid",
+      "available": true,
+      "candidate": {
+        "kind": "grid",
+        "level": 3,
+        "cells": 0,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/ton100k/refinement3/grid",
+        "bytes": 348428
+      },
+      "all": {
+        "query_seed_pairs": 864,
+        "numeric_answers": 564,
+        "numeric_coverage": 0.6527777777777778,
+        "defined_numeric_coverage": 0.7580645161290323,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 120,
+        "service_answers": 684,
+        "service_coverage": 0.7916666666666666,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 684,
+        "numeric_answers": 504,
+        "numeric_coverage": 0.7368421052631579,
+        "defined_numeric_coverage": 0.7368421052631579,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 504,
+        "service_coverage": 0.7368421052631579,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "dataset": "ton100k",
+      "workload": "fresh",
+      "budget": 1048576,
+      "kind": "histogram",
+      "available": true,
+      "candidate": {
+        "kind": "histogram",
+        "level": 3,
+        "cells": 68023,
+        "path": "runs/paper_cpu_extension_2026-12-06_v1/richer_synopses/ton100k/refinement3/hist_68023",
+        "bytes": 681098
+      },
+      "all": {
+        "query_seed_pairs": 864,
+        "numeric_answers": 705,
+        "numeric_coverage": 0.8159722222222222,
+        "defined_numeric_coverage": 0.9475806451612904,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 120,
+        "service_answers": 825,
+        "service_coverage": 0.9548611111111112,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 684,
+        "numeric_answers": 645,
+        "numeric_coverage": 0.9429824561403509,
+        "defined_numeric_coverage": 0.9429824561403509,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 645,
+        "service_coverage": 0.9429824561403509,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    }
+  ],
+  "all_certified_outputs_checked": true,
+  "query_independent_builders": true
+}

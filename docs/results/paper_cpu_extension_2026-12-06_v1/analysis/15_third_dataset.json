@@ -1,0 +1,102 @@
+{
+  "dataset": "NF-CSE-CIC-IDS2018-v2",
+  "official_page": "https://rdm.uq.edu.au/files/ce5161d0-ef9c-11ed-827d-e762de186848",
+  "license": {
+    "id": 2,
+    "externalId": 454104,
+    "title": "Permitted Re-Use with Commercial Use Restriction",
+    "description": "http://guides.library.uq.edu.au/deposit_your_data/terms_and_conditions",
+    "policy": "",
+    "isActive": true,
+    "createdAt": "2020-02-09T07:56:30.000Z",
+    "updatedAt": "2026-12-06T04:54:59.315Z"
+  },
+  "source_archive_sha256": "ad6307995d08ff8825d0193d5a1cfa61cf3dc4c6f223962ba3762a7775b5dc24",
+  "selected_archive": {
+    "path": "runs/paper_cpu_extension_2026-12-06_v1/external/selected.csv",
+    "sha256": "dfa9b060e9a645e4e63ea4c7c485f3c0d5202f03e8218edd16c0ca43e22660d4",
+    "rows": 100000,
+    "columns": [
+      "L4_SRC_PORT",
+      "L4_DST_PORT",
+      "PROTOCOL",
+      "IN_BYTES",
+      "OUT_BYTES",
+      "IN_PKTS",
+      "OUT_PKTS",
+      "FLOW_DURATION_MILLISECONDS"
+    ]
+  },
+  "source_rows_sha256": "c451dec6689f2161bf3bbdc0062bdff586414e8b0594ef0efc1fa9825b9da23f",
+  "independent_sql_checks": 2754,
+  "rows": [
+    {
+      "kind": "grid",
+      "all": {
+        "query_seed_pairs": 864,
+        "numeric_answers": 264,
+        "numeric_coverage": 0.3055555555555556,
+        "defined_numeric_coverage": 0.3283582089552239,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 48,
+        "service_answers": 312,
+        "service_coverage": 0.3611111111111111,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 774,
+        "numeric_answers": 234,
+        "numeric_coverage": 0.3023255813953488,
+        "defined_numeric_coverage": 0.3023255813953488,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 234,
+        "service_coverage": 0.3023255813953488,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    },
+    {
+      "kind": "histogram",
+      "all": {
+        "query_seed_pairs": 864,
+        "numeric_answers": 369,
+        "numeric_coverage": 0.4270833333333333,
+        "defined_numeric_coverage": 0.458955223880597,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 48,
+        "service_answers": 417,
+        "service_coverage": 0.4826388888888889,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      },
+      "nonempty": {
+        "query_seed_pairs": 774,
+        "numeric_answers": 339,
+        "numeric_coverage": 0.437984496124031,
+        "defined_numeric_coverage": 0.437984496124031,
+        "serious_errors": 0,
+        "numeric_risk": 0.0,
+        "invalid_numeric_on_undefined": 0,
+        "certified_empty_answers": 0,
+        "service_answers": 339,
+        "service_coverage": 0.437984496124031,
+        "unsafe_answers": 0,
+        "service_risk": 0.0
+      }
+    }
+  ],
+  "trained_models_evaluated": false,
+  "scope": "Third-source synopsis-only validation; no third-source trained-model or DP claim.",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

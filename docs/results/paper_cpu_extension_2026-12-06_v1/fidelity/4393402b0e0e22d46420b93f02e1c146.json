@@ -1,0 +1,223 @@
+{
+  "method": "copula",
+  "seed": 44,
+  "original_rows": 100000,
+  "synthetic_rows": 100000,
+  "upstream_entropy": {
+    "PROTOCOL": 0.006631816899530766,
+    "OUT_PKTS": 0.11775631572930653,
+    "IN_BYTES": 0.03445119797941355,
+    "OUT_BYTES": 0.09174127961029352,
+    "L4_DST_PORT": 2.3265050013737128e-05,
+    "IN_PKTS": 0.10919094659678409,
+    "L4_SRC_PORT": 0.00556480968294264,
+    "FLOW_DURATION_MILLISECONDS": 12.677495460729068
+  },
+  "entropy_unavailable": [],
+  "upstream_ks": {
+    "PROTOCOL": {
+      "Max-quantile-difference": 0.0020900000000000363
+    },
+    "OUT_PKTS": {
+      "Max-quantile-difference": 0.14807000000000003
+    },
+    "IN_BYTES": {
+      "Max-quantile-difference": 0.16634000000000004
+    },
+    "OUT_BYTES": {
+      "Max-quantile-difference": 0.22680999999999996
+    },
+    "L4_DST_PORT": {
+      "Max-quantile-difference": 0.0021200000000000108
+    },
+    "IN_PKTS": {
+      "Max-quantile-difference": 0.08308000000000004
+    },
+    "L4_SRC_PORT": {
+      "Max-quantile-difference": 0.00380999999999998
+    },
+    "FLOW_DURATION_MILLISECONDS": {
+      "Max-quantile-difference": 0.93904
+    }
+  },
+  "upstream_mean_cdf_distance": {
+    "PROTOCOL": {
+      "mean_quantile_error": 0.0016220944000000484
+    },
+    "OUT_PKTS": {
+      "mean_quantile_error": 0.05733251365000001
+    },
+    "IN_BYTES": {
+      "mean_quantile_error": 0.06530579235
+    },
+    "OUT_BYTES": {
+      "mean_quantile_error": 0.10194594470000001
+    },
+    "L4_DST_PORT": {
+      "mean_quantile_error": 0.001018875300000001
+    },
+    "IN_PKTS": {
+      "mean_quantile_error": 0.037905307299999996
+    },
+    "L4_SRC_PORT": {
+      "mean_quantile_error": 0.0016334664999999992
+    },
+    "FLOW_DURATION_MILLISECONDS": {
+      "mean_quantile_error": 0.6652004314500001
+    }
+  },
+  "upstream_cross_dim": {
+    "('PROTOCOL', 'OUT_PKTS')": {
+      "cardinality_err_rate": 0.6,
+      "l2_norm_error_2d": 0.16,
+      "freq_err_2d": 0.27
+    },
+    "('PROTOCOL', 'IN_BYTES')": {
+      "cardinality_err_rate": 6.91,
+      "l2_norm_error_2d": 0.01,
+      "freq_err_2d": 0.47
+    },
+    "('PROTOCOL', 'OUT_BYTES')": {
+      "cardinality_err_rate": 13.63,
+      "l2_norm_error_2d": 0.14,
+      "freq_err_2d": 0.48
+    },
+    "('PROTOCOL', 'L4_DST_PORT')": {
+      "cardinality_err_rate": 0.17,
+      "l2_norm_error_2d": 0.0,
+      "freq_err_2d": 0.05
+    },
+    "('PROTOCOL', 'IN_PKTS')": {
+      "cardinality_err_rate": 0.53,
+      "l2_norm_error_2d": 0.01,
+      "freq_err_2d": 0.23
+    },
+    "('PROTOCOL', 'L4_SRC_PORT')": {
+      "cardinality_err_rate": 0.15,
+      "l2_norm_error_2d": 0.0,
+      "freq_err_2d": 0.13
+    },
+    "('PROTOCOL', 'FLOW_DURATION_MILLISECONDS')": {
+      "cardinality_err_rate": 110.74,
+      "l2_norm_error_2d": 3.03,
+      "freq_err_2d": 0.5
+    },
+    "('OUT_PKTS', 'IN_BYTES')": {
+      "cardinality_err_rate": 14.3,
+      "l2_norm_error_2d": 0.35,
+      "freq_err_2d": 0.7
+    },
+    "('OUT_PKTS', 'OUT_BYTES')": {
+      "cardinality_err_rate": 19.16,
+      "l2_norm_error_2d": 0.43,
+      "freq_err_2d": 0.74
+    },
+    "('OUT_PKTS', 'L4_DST_PORT')": {
+      "cardinality_err_rate": 0.23,
+      "l2_norm_error_2d": 0.0,
+      "freq_err_2d": 0.32
+    },
+    "('OUT_PKTS', 'IN_PKTS')": {
+      "cardinality_err_rate": 9.11,
+      "l2_norm_error_2d": 0.35,
+      "freq_err_2d": 0.42
+    },
+    "('OUT_PKTS', 'L4_SRC_PORT')": {
+      "cardinality_err_rate": 0.02,
+      "l2_norm_error_2d": 0.0,
+      "freq_err_2d": 0.4
+    },
+    "('OUT_PKTS', 'FLOW_DURATION_MILLISECONDS')": {
+      "cardinality_err_rate": 51.61,
+      "l2_norm_error_2d": 3.0,
+      "freq_err_2d": 0.77
+    },
+    "('IN_BYTES', 'OUT_BYTES')": {
+      "cardinality_err_rate": 11.68,
+      "l2_norm_error_2d": 0.52,
+      "freq_err_2d": 0.93
+    },
+    "('IN_BYTES', 'L4_DST_PORT')": {
+      "cardinality_err_rate": 1.24,
+      "l2_norm_error_2d": 0.0,
+      "freq_err_2d": 0.5
+    },
+    "('IN_BYTES', 'IN_PKTS')": {
+      "cardinality_err_rate": 19.29,
+      "l2_norm_error_2d": 0.25,
+      "freq_err_2d": 0.66
+    },
+    "('IN_BYTES', 'L4_SRC_PORT')": {
+      "cardinality_err_rate": 0.03,
+      "l2_norm_error_2d": 0.0,
+      "freq_err_2d": 0.56
+    },
+    "('IN_BYTES', 'FLOW_DURATION_MILLISECONDS')": {
+      "cardinality_err_rate": 18.93,
+      "l2_norm_error_2d": 3.03,
+      "freq_err_2d": 0.96
+    },
+    "('OUT_BYTES', 'L4_DST_PORT')": {
+      "cardinality_err_rate": 1.62,
+      "l2_norm_error_2d": 0.0,
+      "freq_err_2d": 0.51
+    },
+    "('OUT_BYTES', 'IN_PKTS')": {
+      "cardinality_err_rate": 14.31,
+      "l2_norm_error_2d": 0.52,
+      "freq_err_2d": 0.68
+    },
+    "('OUT_BYTES', 'L4_SRC_PORT')": {
+      "cardinality_err_rate": 0.03,
+      "l2_norm_error_2d": 0.0,
+      "freq_err_2d": 0.56
+    },
+    "('OUT_BYTES', 'FLOW_DURATION_MILLISECONDS')": {
+      "cardinality_err_rate": 19.46,
+      "l2_norm_error_2d": 3.01,
+      "freq_err_2d": 0.97
+    },
+    "('L4_DST_PORT', 'IN_PKTS')": {
+      "cardinality_err_rate": 0.21,
+      "l2_norm_error_2d": 0.0,
+      "freq_err_2d": 0.28
+    },
+    "('L4_DST_PORT', 'L4_SRC_PORT')": {
+      "cardinality_err_rate": 0.0,
+      "l2_norm_error_2d": 0.0,
+      "freq_err_2d": 0.16
+    },
+    "('L4_DST_PORT', 'FLOW_DURATION_MILLISECONDS')": {
+      "cardinality_err_rate": 1.6,
+      "l2_norm_error_2d": 2.03,
+      "freq_err_2d": 0.54
+    },
+    "('IN_PKTS', 'L4_SRC_PORT')": {
+      "cardinality_err_rate": 0.01,
+      "l2_norm_error_2d": 0.0,
+      "freq_err_2d": 0.36
+    },
+    "('IN_PKTS', 'FLOW_DURATION_MILLISECONDS')": {
+      "cardinality_err_rate": 43.39,
+      "l2_norm_error_2d": 3.03,
+      "freq_err_2d": 0.73
+    },
+    "('L4_SRC_PORT', 'FLOW_DURATION_MILLISECONDS')": {
+      "cardinality_err_rate": 0.71,
+      "l2_norm_error_2d": 0.94,
+      "freq_err_2d": 0.62
+    },
+    "mean": {
+      "cardinality_err_rate": 12.85,
+      "l2_norm_error_2d": 0.74,
+      "freq_err_2d": 0.52
+    },
+    "std": {
+      "cardinality_err_rate": 22.78,
+      "l2_norm_error_2d": 1.14,
+      "freq_err_2d": 0.24
+    }
+  },
+  "bank_sha256": "d53eab1a7b1039a561cfa05e687318a7a9ef8c75b64bf140eadb4df7be8fd6a6",
+  "archive_sha256": "ced6577bad8a6a87514b2a2a144d72135b9b137af2d6ab8c132c8645951515c1"
+}

@@ -1,0 +1,116 @@
+\documentclass[conference,onecolumn]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,url,amsmath}
+\usepackage[hidelinks]{hyperref}
+\title{GuardTel: Supplementary Evaluation Tables}
+\author{\IEEEauthorblockN{Team BYteS}\IEEEauthorblockA{Draft 5---December 6, 2026}}
+\begin{document}\maketitle\renewcommand{\arraystretch}{0.96}
+\section{Scope and interpretation}
+All 18 configurations are reported, including shared controls and duplicate checkpoints. Cov./risk conditions on nonempty subsets, pooled over the indicated repeats, not independent networks. Model outputs preserve each cohort's primary point; certified summaries use separate points. This eight-field adaptation is non-private.
+\section{Fresh public-broad stress workload}
+\begin{center}\footnotesize
+\begin{tabular}{lrrrrr}\toprule Configuration & Repeats & Primary cov./risk & Grid+both cov./risk & Hist.+both cov./risk & Hist.+cal. additions\\\midrule
+UNSW reference & 5 & 94.74/56.48 & 44.12/4.71 & 54.88/2.98 & 0 \\
+ToN reference & 5 & 72.63/53.62 & 37.43/3.05 & 48.42/1.87 & 0 \\
+Hidden256 & 3 & 76.61/50.00 & 38.21/3.06 & 49.12/1.98 & 0 \\
+Hidden1024 & 3 & 74.27/53.54 & 37.43/3.26 & 48.64/2.30 & 0 \\
+Diagonal VAE & 3 & 94.74/42.75 & 45.52/7.07 & 53.51/5.74 & 0 \\
+Trajectory 50 & 3 & 78.36/54.29 & 38.26/3.18 & 48.49/1.91 & 0 \\
+Trajectory 100 & 3 & 78.36/54.29 & 38.26/3.18 & 48.49/1.91 & 0 \\
+Trajectory 200 & 3 & 73.68/53.97 & 37.28/2.09 & 47.81/1.02 & 0 \\
+Trajectory 400 & 3 & 69.59/53.57 & 35.87/2.45 & 47.56/1.23 & 0 \\
+CTGAN+UniformPorts & 3 & 97.08/47.94 & 49.22/10.50 & 55.46/7.21 & 0 \\
+Local control3 & 3 & 74.27/53.15 & 36.99/2.90 & 48.05/1.93 & 0 \\
+Remote coefficient10 & 5 & 72.63/53.62 & 37.43/3.05 & 48.42/1.87 & 0 \\
+Remote coefficient0 & 5 & 94.39/43.03 & 46.08/7.74 & 53.83/5.98 & 0 \\
+Continuous term off & 3 & 94.74/41.67 & 46.93/8.62 & 54.48/6.44 & 0 \\
+Categorical term off & 3 & 74.27/53.15 & 36.99/2.90 & 48.05/1.93 & 0 \\
+Both coefficients1 & 3 & 82.46/49.65 & 40.25/4.12 & 50.10/2.82 & 0 \\
+Both coefficients3 & 3 & 77.78/48.87 & 40.20/4.36 & 50.10/2.33 & 25 \\
+Remote control3 & 3 & 74.27/53.15 & 36.99/2.90 & 48.05/1.93 & 0 \\
+\bottomrule\end{tabular}\end{center}
+UNSW reference uses UNSW; other rows use ToN. Shared controls are not independent repeats. Three-seed groups cannot meet the three-other-peer eligibility rule.
+\section{Previously explored aligned workload}
+\begin{center}\footnotesize
+\begin{tabular}{lrrrrr}\toprule Configuration & Repeats & Primary cov./risk & Grid+both cov./risk & Hist.+both cov./risk & Hist.+cal. additions\\\midrule
+UNSW reference & 5 & 64.44/58.62 & 55.48/0.27 & 72.44/0.00 & 0 \\
+ToN reference & 5 & 47.11/22.17 & 69.41/0.16 & 94.44/0.00 & 0 \\
+Hidden256 & 3 & 49.63/19.03 & 69.88/0.97 & 94.44/0.00 & 0 \\
+Hidden1024 & 3 & 48.15/25.38 & 69.94/1.32 & 94.44/0.00 & 0 \\
+Diagonal VAE & 3 & 65.93/32.58 & 73.15/1.69 & 94.44/0.00 & 0 \\
+Trajectory 50 & 3 & 43.70/19.92 & 69.32/1.07 & 94.07/0.00 & 0 \\
+Trajectory 100 & 3 & 43.70/19.92 & 69.32/1.07 & 94.07/0.00 & 0 \\
+Trajectory 200 & 3 & 42.22/15.35 & 69.14/1.34 & 94.07/0.00 & 0 \\
+Trajectory 400 & 3 & 40.00/12.96 & 68.40/0.27 & 94.07/0.00 & 0 \\
+CTGAN+UniformPorts & 3 & 80.74/42.20 & 72.72/2.21 & 94.63/0.20 & 0 \\
+Local control3 & 3 & 48.89/21.21 & 69.57/0.27 & 94.44/0.00 & 0 \\
+Remote coefficient10 & 5 & 47.11/22.17 & 69.41/0.16 & 94.44/0.00 & 0 \\
+Remote coefficient0 & 5 & 61.33/23.73 & 71.85/0.46 & 94.52/0.08 & 0 \\
+Continuous term off & 3 & 57.78/16.99 & 71.67/0.34 & 94.44/0.00 & 0 \\
+Categorical term off & 3 & 48.89/21.21 & 69.57/0.27 & 94.44/0.00 & 0 \\
+Both coefficients1 & 3 & 48.89/20.45 & 69.63/0.35 & 94.44/0.00 & 0 \\
+Both coefficients3 & 3 & 51.85/29.29 & 71.17/1.73 & 94.44/0.00 & 0 \\
+Remote control3 & 3 & 48.89/21.21 & 69.57/0.27 & 94.44/0.00 & 0 \\
+\bottomrule\end{tabular}\end{center}
+\section{Primary-point-preserving auxiliary ablation}
+\begin{center}\footnotesize
+\begin{tabular}{lllrrr}\toprule Dataset & Base & Check & Nonempty coverage & Overall risk & Unsafe/additional\\\midrule
+UNSW & grid & tvae & 48.25 & 8.97 & 148/555 \\
+UNSW & grid & copula & 52.46 & 9.70 & 174/699 \\
+UNSW & grid & both & 44.12 & 4.71 & 71/414 \\
+UNSW & grid & calibrated & 41.17 & 1.63 & 23/313 \\
+UNSW & histogram & tvae & 58.36 & 6.36 & 127/241 \\
+UNSW & histogram & copula & 58.33 & 7.52 & 150/240 \\
+UNSW & histogram & both & 54.88 & 2.98 & 56/122 \\
+UNSW & histogram & calibrated & 51.32 & 0.00 & 0/0 \\
+ToN & grid & tvae & 40.61 & 6.98 & 97/444 \\
+ToN & grid & copula & 39.30 & 6.47 & 87/399 \\
+ToN & grid & both & 37.43 & 3.05 & 39/335 \\
+ToN & grid & calibrated & 34.59 & 1.27 & 15/238 \\
+ToN & histogram & tvae & 51.05 & 4.75 & 83/186 \\
+ToN & histogram & copula & 50.18 & 4.55 & 78/156 \\
+ToN & histogram & both & 48.42 & 1.87 & 31/96 \\
+ToN & histogram & calibrated & 45.61 & 0.00 & 0/0 \\
+\bottomrule\end{tabular}\end{center}
+\section{Retained representations}
+Original and refined candidate families are separately prespecified. Refined candidates exceed 64/128KiB, while the original histogram fits 64KiB. Selecting a finer grid can displace histograms and reduce coverage; this is not an optimal or monotone allocation curve.
+\begin{center}\footnotesize\begin{tabular}{lllrrr}\toprule Dataset & Workload & Representation & Bytes & Cov.(\%) & Errors\\\midrule
+UNSW & aligned & original grid & 19586 & 52.22 & 0 \\
+UNSW & aligned & original histogram & 51775 & 71.11 & 0 \\
+UNSW & aligned & refined 256 grid & 194883 & 83.33 & 0 \\
+UNSW & aligned & refined 256 histogram & 209108 & 83.33 & 0 \\
+UNSW & aligned & refined 1024 grid & 366662 & 83.33 & 0 \\
+UNSW & aligned & refined 1024 histogram & 658156 & 100.00 & 0 \\
+UNSW & fresh & original grid & 19586 & 32.02 & 0 \\
+UNSW & fresh & original histogram & 51775 & 51.32 & 0 \\
+UNSW & fresh & refined 256 grid & 194883 & 58.33 & 0 \\
+UNSW & fresh & refined 256 histogram & 209108 & 58.33 & 0 \\
+UNSW & fresh & refined 1024 grid & 366662 & 78.51 & 0 \\
+UNSW & fresh & refined 1024 histogram & 658156 & 96.05 & 0 \\
+ToN & aligned & original grid & 16288 & 66.67 & 0 \\
+ToN & aligned & original histogram & 55825 & 93.89 & 0 \\
+ToN & aligned & refined 256 grid & 258297 & 80.00 & 0 \\
+ToN & aligned & refined 256 histogram & 260989 & 80.00 & 0 \\
+ToN & aligned & refined 1024 grid & 348428 & 81.67 & 0 \\
+ToN & aligned & refined 1024 histogram & 681098 & 98.33 & 0 \\
+ToN & fresh & original grid & 16288 & 27.63 & 0 \\
+ToN & fresh & original histogram & 55825 & 45.61 & 0 \\
+ToN & fresh & refined 256 grid & 258297 & 61.40 & 0 \\
+ToN & fresh & refined 256 histogram & 260989 & 61.40 & 0 \\
+ToN & fresh & refined 1024 grid & 348428 & 73.68 & 0 \\
+ToN & fresh & refined 1024 histogram & 681098 & 94.30 & 0 \\
+\bottomrule\end{tabular}\end{center}
+\section{Seed variability and descriptive uncertainty}
+Fresh-workload intervals use 2,000 parent-context bootstrap draws, conditional on each archive. Overlapping predicates limit inference; these are not deployment guarantees. Seed order: 42,43,44,48,49.
+\begin{center}\footnotesize\begin{tabular}{llrrr}\toprule Dataset & Policy & Cov. interval (\%) & Risk interval (\%) & Additional unsafe/answers by seed\\\midrule
+UNSW & grid both & 28.95--59.18 & 2.26--7.99 & 8/65, 1/71, 15/77, 26/109, 21/92 \\
+UNSW & grid calibrated & 26.23--56.23 & 0.54--2.82 & 3/59, 0/63, 3/48, 7/67, 10/76 \\
+UNSW & histogram both & 36.64--71.89 & 0.96--5.88 & 8/20, 1/16, 14/21, 20/43, 13/22 \\
+ToN & grid both & 26.99--47.29 & 1.53--5.36 & 7/75, 5/69, 10/48, 3/71, 14/72 \\
+ToN & grid calibrated & 24.24--44.36 & 0.41--2.58 & 2/58, 1/46, 0/23, 0/45, 12/66 \\
+ToN & histogram both & 33.59--63.11 & 0.76--3.77 & 4/18, 5/20, 10/12, 3/24, 9/22 \\
+\bottomrule\end{tabular}\end{center}
+\section{Sampling and checkpoint caveats}
+Eighteen sampling banks use nine checkpoints, two start seeds each, and five 20k-row batches. Consecutive seeds share four batches: these correlated perturbations do not increase independent sample size or narrow uncertainty. Independent resampling requires disjoint batch seeds.
+All three trajectory seeds have identical 50/100 best-so-far weights; seeds 42/43 remain unchanged through 400. Snapshots share a 400-epoch beta schedule and are not endpoints. On 128 encoded rows per seed at beta 0.01, removing the active argmax-based categorical penalty changes loss but not gradients; continuous-term gradient changes are nonzero. This diagnoses the pinned implementation, not all PrvTel models.
+\end{document}
