@@ -41,6 +41,10 @@
 
 ## 3. 현재 상태와 다음 작업 (갱신 대상)
 
+CPU 후속 큐 공유(2026-12-06): 사용자 지정 CPU1~15를 `scripts/paper_cpu_extension_{common,queue,worker}.py`와 `configs/paper_cpu_extension_2026-12-06_v1`에 등록했다. 18개 설정, 기존7,776질의 정렬 비교와 새2,754개 공개상수 스트레스질의(상위문맥별 보정/평가 분리)다. 1개 직렬 작업/BLAS2스레드/Torch1스레드, GPU비활성, 실패1회재시도, 완료결과 재사용, 의존실패 표기를 적용했다. 실시간 상태는 `runs/paper_cpu_extension_2026-12-06_v1/state.json`; 공유 집계는 `scripts/paper_cpu_extension_publish.py`로 `docs/results/paper_cpu_extension_2026-12-06_v1`에 완료단계만 스냅샷으로 내보낸다. 스냅샷 시점과 전체완료 여부를 구분한다. 새 원본·가중치·생성은행·질의별정답·smoke는 Git에서 제외한다. 동결 코드15개와 보호193파일은 실행 중 수정하지 않는다. 추가GPU는 CPU 결과 검토 후 판단하며 자동제출하지 않는다. 관련17테스트와 소규모 연결시험을 통과했다. 사용자 요청으로 이 큐와 아래 GPU 코드/완료 집계를 Yejun 단독 신원으로 통합브랜치에 공유한다. 개인 발표/스터디/포스터 변경은 보존한다. 아래는 이전 이력이다.
+
+GPU 제출 배치 완료(2026-12-06): 로컬/원격의 본학습31+프로파일5 및 생성은행/독립 CPU 평가가 완료됐다. `scripts/submission_gpu_{queue,worker,evaluate}.py`, 등록설정, `docs/results/paper_submission_2026-12-05`의 완료집계를 공유한다. 서로 다른 환경의 통제군을 혼합하지 않으며 400epoch 궤적은 beta 스케줄과 best-so-far 체크포인트의 영향이 있어 순수 epoch 효과로 주장하지 않는다. Draft4에는 이 최신 전체 GPU 포트폴리오와 진행 중 CPU 후속 결과가 아직 반영되지 않았다. 아래는 이전 이력이다.
+
 Draft4 논문 공유(2026-12-05): 사용자가 최신 논문 commit/push를 명시 승인했다. 공유 대상은 Draft4/Compact PDF·Overleaf ZIP·LaTeX·벡터그림·집계/출처 검산과 관련 CPU 구현·테스트·등록이다. 작성자/committer는 기존 Yejun 단독이며 공동작성자 trailer는 추가하지 않는다. 통합 브랜치 `yejun/team-integration-2026-11-21`로 공유한다. 개인 발표/스터디/포스터 자료와 진행 중 GPU 대기열 구현은 이번 논문 커밋 범위에 포함하지 않는다. 원본·가중치·생성은행·질의별 채점표는 별도 의존성이다. 아래는 이전 이력이다.
 
 Draft4 compact 레이아웃(2026-12-05): 사용자 피드백으로 그림3개 내부·외부여백,노드/행간격,중복축제목,캡션간격만축소했다. 실제본문폭환산그림높이는구조도32.4%/coverage25.2%/추가모델risk30.6%감소, 폰트최소7.5pt유지, 겹침·화살표충돌·잘림0이다. 두결과그림이5쪽에함께배치된다. 기존6쪽Draft4 canonicalPDF/ZIP도갱신했고 명확한새이름 `paper/GuardTel Draft4 Compact.pdf`, `paper/GuardTel Draft4 Compact Overleaf.zip`을제공했다. 원본은 `paper/archive/draft4_before_compact_2026-12-05`에보존. `--reuse-evidence`로재조판했으며 원래JSON/CSV SHA동일, 캡션간격3개명령을제외한main.tex전체동일을검증했다. 109수치/22그래프행,별도ZIP컴파일동일성/6쪽렌더검사통과. `runs/paper_draft4_2026-12-05/compact_revision.json`참고. 데이터·실험·학습큐변경이나commit/push없음. 아래는이전이력이다.
