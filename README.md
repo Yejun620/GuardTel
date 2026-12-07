@@ -1,6 +1,6 @@
 # GuardTel
 
-CSE310 team project by **Jungu Kang, Yejun, Bilol and Sunghyun**. GuardTel studies per-query **Answer / Summary / Abstain** decisions when serving cannot read the original network flow records.
+CSE310 team project by **Yejun Lee, Sunghyun Choo, Bilol Meliboev, and Jungu Kang**. GuardTel studies per-query **Answer / Summary / Abstain** decisions when serving cannot read the original network flow records.
 
 ## Latest paper revision — December 6, 2026
 
