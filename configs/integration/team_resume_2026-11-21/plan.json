@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-21",
+  "status": "validated_inputs_only; training_not_started",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "input": {
+    "path": "data/processed/nf_unsw_nb15_v2/overnight_100k/selected.csv",
+    "rows": 100000,
+    "sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+    "columns": [
+      "L4_SRC_PORT",
+      "L4_DST_PORT",
+      "PROTOCOL",
+      "IN_BYTES",
+      "OUT_BYTES",
+      "IN_PKTS",
+      "OUT_PKTS",
+      "FLOW_DURATION_MILLISECONDS"
+    ],
+    "nested_includes_20k": true
+  },
+  "matched_settings": {
+    "baseline": "configs/nf_unsw_nb15_v2/native_reference_queue_v1/native_nonprivate_seed42.json",
+    "epochs": 200,
+    "batch_size": 128,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "transform": "GMM_log",
+    "hidden_dim": 512,
+    "latent_dim": 32,
+    "learning_rate": 0.0005,
+    "generation_rows_per_draw": 20000
+  },
+  "jobs": [
+    {
+      "seed": 42,
+      "config": "configs/integration/team_resume_2026-11-21/native_scale100k_seed42.json",
+      "out": "runs/team_scale100k_2026-11-21/native_seed42",
+      "validation": {
+        "input_path": "/home/yjlee/CSE310/data/processed/nf_unsw_nb15_v2/overnight_100k/selected.csv",
+        "mode": "nonprivate_reference",
+        "engine_sha256": "978895eef17e5136580025eb6f05b413bf184484c030328f298c4f650e973d92",
+        "training_started": false
+      }
+    },
+    {
+      "seed": 43,
+      "config": "configs/integration/team_resume_2026-11-21/native_scale100k_seed43.json",
+      "out": "runs/team_scale100k_2026-11-21/native_seed43",
+      "validation": {
+        "input_path": "/home/yjlee/CSE310/data/processed/nf_unsw_nb15_v2/overnight_100k/selected.csv",
+        "mode": "nonprivate_reference",
+        "engine_sha256": "978895eef17e5136580025eb6f05b413bf184484c030328f298c4f650e973d92",
+        "training_started": false
+      }
+    },
+    {
+      "seed": 44,
+      "config": "configs/integration/team_resume_2026-11-21/native_scale100k_seed44.json",
+      "out": "runs/team_scale100k_2026-11-21/native_seed44",
+      "validation": {
+        "input_path": "/home/yjlee/CSE310/data/processed/nf_unsw_nb15_v2/overnight_100k/selected.csv",
+        "mode": "nonprivate_reference",
+        "engine_sha256": "978895eef17e5136580025eb6f05b413bf184484c030328f298c4f650e973d92",
+        "training_started": false
+      }
+    }
+  ],
+  "prerequisites_before_training": [
+    "공개 질의 통합 비교에서 추가 효과가 작은 원인 분석",
+    "100k 개발·보정 분리와 향후 최종 질의 중복·노출 이력 감사",
+    "100k 요약의 clipping 편향과 노이즈를 구분해 집계 범위 고정",
+    "20k G2 임계값을 재사용하지 않고 100k 보정 질의로 별도 보정",
+    "GPU 여유 시점을 확인하고 자원을 관찰하며 한 seed씩 실행"
+  ],
+  "old_100k_run": {
+    "path": "runs/nf_unsw_nb15_v2/overnight_scale100k_seed42",
+    "reuse": "exploratory only; different log_minmax transform, model width, learning rate and 100 epochs"
+  },
+  "final_queries_executed": 0,
+  "cpu_progress": {
+    "integration_validation": "docs/results/team_resume_2026-11-21/validation.json",
+    "summary_100k": "runs/team_scale100k_2026-11-21/summary_table.json",
+    "summary_diagnostics": "docs/results/team_resume_2026-11-21/summary_100k.json",
+    "summary_pipeline_ready": true
+  }
+}

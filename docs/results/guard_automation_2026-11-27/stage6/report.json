@@ -1,0 +1,3124 @@
+{
+  "state": "completed",
+  "cases": {
+    "backoff_seed42": {
+      "conditional_validation": {
+        "raw_model": {
+          "tails": {
+            "count/all": {
+              "answered": 394,
+              "mae": 9372.996827411167,
+              "median": 5293.375,
+              "p95": 33491.099999999984,
+              "normalized_mae": 0.09372996827411167
+            },
+            "count/nonzero": {
+              "answered": 379,
+              "mae": 9739.804089709762,
+              "median": 5918.75,
+              "p95": 33849.575,
+              "normalized_mae": 0.09739804089709762
+            },
+            "count/rare_1_to_99": {
+              "answered": 77,
+              "mae": 2913.2012987012986,
+              "median": 724.5,
+              "p95": 10087.7,
+              "normalized_mae": 0.029132012987012987
+            },
+            "count/zero": {
+              "answered": 15,
+              "mae": 105.0,
+              "median": 11.5,
+              "p95": 457.82499999999885,
+              "normalized_mae": 0.00105
+            },
+            "sum/all": {
+              "answered": 394,
+              "mae": 83722155.45875634,
+              "median": 65538288.0,
+              "p95": 245223117.23749998,
+              "normalized_mae": 0.16764668259276425
+            },
+            "sum/nonzero": {
+              "answered": 379,
+              "mae": 86894948.84828496,
+              "median": 69572521.0,
+              "p95": 245905727.2,
+              "normalized_mae": 0.17399993859044047
+            },
+            "sum/rare_1_to_99": {
+              "answered": 77,
+              "mae": 36893995.18831169,
+              "median": 9668596.25,
+              "p95": 98903490.75,
+              "normalized_mae": 0.07387716987244584
+            },
+            "sum/zero": {
+              "answered": 15,
+              "mae": 3556242.4833333334,
+              "median": 95763.0,
+              "p95": 15761965.54999999,
+              "normalized_mae": 0.0071210810514785
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 788,
+              "serious_errors": 728,
+              "acceptable_answers": 60,
+              "coverage": 1.0,
+              "risk": 0.9238578680203046
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 788,
+              "serious_errors": 684,
+              "acceptable_answers": 104,
+              "coverage": 1.0,
+              "risk": 0.868020304568528
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 788,
+              "serious_errors": 537,
+              "acceptable_answers": 251,
+              "coverage": 1.0,
+              "risk": 0.6814720812182741
+            }
+          }
+        },
+        "summary": {
+          "tails": {
+            "count/all": {
+              "answered": 138,
+              "mae": 6465.920289855072,
+              "median": 6311.0,
+              "p95": 15329.8,
+              "normalized_mae": 0.06465920289855072
+            },
+            "count/nonzero": {
+              "answered": 128,
+              "mae": 6970.96875,
+              "median": 7161.0,
+              "p95": 15335.8,
+              "normalized_mae": 0.0697096875
+            },
+            "count/rare_1_to_99": {
+              "answered": 13,
+              "mae": 4.384615384615385,
+              "median": 2.0,
+              "p95": 14.399999999999984,
+              "normalized_mae": 4.384615384615385e-05
+            },
+            "count/zero": {
+              "answered": 10,
+              "mae": 1.3,
+              "median": 0.5,
+              "p95": 4.649999999999997,
+              "normalized_mae": 1.3000000000000001e-05
+            },
+            "sum/all": {
+              "answered": 138,
+              "mae": 18114800.449275363,
+              "median": 4513578.0,
+              "p95": 73447357.35000001,
+              "normalized_mae": 0.036273387665550216
+            },
+            "sum/nonzero": {
+              "answered": 136,
+              "mae": 18380567.38970588,
+              "median": 4888076.0,
+              "p95": 73535420.25,
+              "normalized_mae": 0.036805563953438
+            },
+            "sum/rare_1_to_99": {
+              "answered": 39,
+              "mae": 3539424.1025641025,
+              "median": 47564.0,
+              "p95": 17067515.700000003,
+              "normalized_mae": 0.007087403636855169
+            },
+            "sum/zero": {
+              "answered": 2,
+              "mae": 42648.5,
+              "median": 42648.5,
+              "p95": 47751.95,
+              "normalized_mae": 8.540008918045258e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 159,
+              "acceptable_answers": 117,
+              "coverage": 0.350253807106599,
+              "risk": 0.5760869565217391
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 54,
+              "acceptable_answers": 222,
+              "coverage": 0.350253807106599,
+              "risk": 0.1956521739130435
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 0,
+              "acceptable_answers": 276,
+              "coverage": 0.350253807106599,
+              "risk": 0.0
+            }
+          }
+        },
+        "projected_g2": {
+          "tails": {
+            "count/all": {
+              "answered": 236,
+              "mae": 5872.407838983051,
+              "median": 3957.5,
+              "p95": 16250.0,
+              "normalized_mae": 0.058724078389830514
+            },
+            "count/nonzero": {
+              "answered": 225,
+              "mae": 6159.445555555556,
+              "median": 4492.0,
+              "p95": 16250.0,
+              "normalized_mae": 0.06159445555555556
+            },
+            "count/rare_1_to_99": {
+              "answered": 30,
+              "mae": 663.7333333333333,
+              "median": 3.5,
+              "p95": 3405.012499999997,
+              "normalized_mae": 0.006637333333333334
+            },
+            "count/zero": {
+              "answered": 11,
+              "mae": 1.1818181818181819,
+              "median": 0.0,
+              "p95": 4.5,
+              "normalized_mae": 1.1818181818181819e-05
+            },
+            "sum/all": {
+              "answered": 286,
+              "mae": 24828753.051573426,
+              "median": 8230519.0,
+              "p95": 131595321.0,
+              "normalized_mae": 0.0497175217145692
+            },
+            "sum/nonzero": {
+              "answered": 278,
+              "mae": 25542846.213129498,
+              "median": 9002834.5,
+              "p95": 133634671.06249982,
+              "normalized_mae": 0.051147434130716075
+            },
+            "sum/rare_1_to_99": {
+              "answered": 51,
+              "mae": 3909619.7647058824,
+              "median": 124293.0,
+              "p95": 17425850.5,
+              "normalized_mae": 0.007828689791377009
+            },
+            "sum/zero": {
+              "answered": 8,
+              "mae": 14015.6875,
+              "median": 928.75,
+              "p95": 44349.649999999994,
+              "normalized_mae": 2.8065253465546372e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 522,
+              "serious_errors": 330,
+              "acceptable_answers": 192,
+              "coverage": 0.6624365482233503,
+              "risk": 0.632183908045977
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 522,
+              "serious_errors": 192,
+              "acceptable_answers": 330,
+              "coverage": 0.6624365482233503,
+              "risk": 0.367816091954023
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 522,
+              "serious_errors": 92,
+              "acceptable_answers": 430,
+              "coverage": 0.6624365482233503,
+              "risk": 0.17624521072796934
+            }
+          }
+        },
+        "g2": {
+          "tails": {
+            "count/all": {
+              "answered": 138,
+              "mae": 6465.920289855072,
+              "median": 6311.0,
+              "p95": 15329.8,
+              "normalized_mae": 0.06465920289855072
+            },
+            "count/nonzero": {
+              "answered": 128,
+              "mae": 6970.96875,
+              "median": 7161.0,
+              "p95": 15335.8,
+              "normalized_mae": 0.0697096875
+            },
+            "count/rare_1_to_99": {
+              "answered": 13,
+              "mae": 4.384615384615385,
+              "median": 2.0,
+              "p95": 14.399999999999984,
+              "normalized_mae": 4.384615384615385e-05
+            },
+            "count/zero": {
+              "answered": 10,
+              "mae": 1.3,
+              "median": 0.5,
+              "p95": 4.649999999999997,
+              "normalized_mae": 1.3000000000000001e-05
+            },
+            "sum/all": {
+              "answered": 138,
+              "mae": 18114800.449275363,
+              "median": 4513578.0,
+              "p95": 73447357.35000001,
+              "normalized_mae": 0.036273387665550216
+            },
+            "sum/nonzero": {
+              "answered": 136,
+              "mae": 18380567.38970588,
+              "median": 4888076.0,
+              "p95": 73535420.25,
+              "normalized_mae": 0.036805563953438
+            },
+            "sum/rare_1_to_99": {
+              "answered": 39,
+              "mae": 3539424.1025641025,
+              "median": 47564.0,
+              "p95": 17067515.700000003,
+              "normalized_mae": 0.007087403636855169
+            },
+            "sum/zero": {
+              "answered": 2,
+              "mae": 42648.5,
+              "median": 42648.5,
+              "p95": 47751.95,
+              "normalized_mae": 8.540008918045258e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 159,
+              "acceptable_answers": 117,
+              "coverage": 0.350253807106599,
+              "risk": 0.5760869565217391
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 54,
+              "acceptable_answers": 222,
+              "coverage": 0.350253807106599,
+              "risk": 0.1956521739130435
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 0,
+              "acceptable_answers": 276,
+              "coverage": 0.350253807106599,
+              "risk": 0.0
+            }
+          }
+        },
+        "interval_width": {
+          "tails": {
+            "count/all": {
+              "answered": 138,
+              "mae": 6465.920289855072,
+              "median": 6311.0,
+              "p95": 15329.8,
+              "normalized_mae": 0.06465920289855072
+            },
+            "count/nonzero": {
+              "answered": 128,
+              "mae": 6970.96875,
+              "median": 7161.0,
+              "p95": 15335.8,
+              "normalized_mae": 0.0697096875
+            },
+            "count/rare_1_to_99": {
+              "answered": 13,
+              "mae": 4.384615384615385,
+              "median": 2.0,
+              "p95": 14.399999999999984,
+              "normalized_mae": 4.384615384615385e-05
+            },
+            "count/zero": {
+              "answered": 10,
+              "mae": 1.3,
+              "median": 0.5,
+              "p95": 4.649999999999997,
+              "normalized_mae": 1.3000000000000001e-05
+            },
+            "sum/all": {
+              "answered": 138,
+              "mae": 18114800.449275363,
+              "median": 4513578.0,
+              "p95": 73447357.35000001,
+              "normalized_mae": 0.036273387665550216
+            },
+            "sum/nonzero": {
+              "answered": 136,
+              "mae": 18380567.38970588,
+              "median": 4888076.0,
+              "p95": 73535420.25,
+              "normalized_mae": 0.036805563953438
+            },
+            "sum/rare_1_to_99": {
+              "answered": 39,
+              "mae": 3539424.1025641025,
+              "median": 47564.0,
+              "p95": 17067515.700000003,
+              "normalized_mae": 0.007087403636855169
+            },
+            "sum/zero": {
+              "answered": 2,
+              "mae": 42648.5,
+              "median": 42648.5,
+              "p95": 47751.95,
+              "normalized_mae": 8.540008918045258e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 159,
+              "acceptable_answers": 117,
+              "coverage": 0.350253807106599,
+              "risk": 0.5760869565217391
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 54,
+              "acceptable_answers": 222,
+              "coverage": 0.350253807106599,
+              "risk": 0.1956521739130435
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 0,
+              "acceptable_answers": 276,
+              "coverage": 0.350253807106599,
+              "risk": 0.0
+            }
+          }
+        },
+        "postrepair_logit": {
+          "tails": {
+            "count/all": {
+              "answered": 138,
+              "mae": 6465.920289855072,
+              "median": 6311.0,
+              "p95": 15329.8,
+              "normalized_mae": 0.06465920289855072
+            },
+            "count/nonzero": {
+              "answered": 128,
+              "mae": 6970.96875,
+              "median": 7161.0,
+              "p95": 15335.8,
+              "normalized_mae": 0.0697096875
+            },
+            "count/rare_1_to_99": {
+              "answered": 13,
+              "mae": 4.384615384615385,
+              "median": 2.0,
+              "p95": 14.399999999999984,
+              "normalized_mae": 4.384615384615385e-05
+            },
+            "count/zero": {
+              "answered": 10,
+              "mae": 1.3,
+              "median": 0.5,
+              "p95": 4.649999999999997,
+              "normalized_mae": 1.3000000000000001e-05
+            },
+            "sum/all": {
+              "answered": 138,
+              "mae": 18114800.449275363,
+              "median": 4513578.0,
+              "p95": 73447357.35000001,
+              "normalized_mae": 0.036273387665550216
+            },
+            "sum/nonzero": {
+              "answered": 136,
+              "mae": 18380567.38970588,
+              "median": 4888076.0,
+              "p95": 73535420.25,
+              "normalized_mae": 0.036805563953438
+            },
+            "sum/rare_1_to_99": {
+              "answered": 39,
+              "mae": 3539424.1025641025,
+              "median": 47564.0,
+              "p95": 17067515.700000003,
+              "normalized_mae": 0.007087403636855169
+            },
+            "sum/zero": {
+              "answered": 2,
+              "mae": 42648.5,
+              "median": 42648.5,
+              "p95": 47751.95,
+              "normalized_mae": 8.540008918045258e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 159,
+              "acceptable_answers": 117,
+              "coverage": 0.350253807106599,
+              "risk": 0.5760869565217391
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 54,
+              "acceptable_answers": 222,
+              "coverage": 0.350253807106599,
+              "risk": 0.1956521739130435
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 0,
+              "acceptable_answers": 276,
+              "coverage": 0.350253807106599,
+              "risk": 0.0
+            }
+          }
+        }
+      },
+      "mixed_validation": {
+        "raw_model": {
+          "tails": {
+            "count/all": {
+              "answered": 512,
+              "mae": 4170.77587890625,
+              "median": 122.125,
+              "p95": 23691.925,
+              "normalized_mae": 0.0417077587890625
+            },
+            "count/nonzero": {
+              "answered": 356,
+              "mae": 5972.931179775281,
+              "median": 1694.0,
+              "p95": 27815.5625,
+              "normalized_mae": 0.05972931179775281
+            },
+            "count/rare_1_to_99": {
+              "answered": 98,
+              "mae": 658.0357142857143,
+              "median": 13.375,
+              "p95": 1910.312499999968,
+              "normalized_mae": 0.006580357142857143
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 58.1650641025641,
+              "median": 0.0,
+              "p95": 14.5,
+              "normalized_mae": 0.0005816506410256411
+            },
+            "sum/all": {
+              "answered": 512,
+              "mae": 47976411.837402344,
+              "median": 1307813.875,
+              "p95": 199868522.96249998,
+              "normalized_mae": 0.09606879138708936
+            },
+            "sum/nonzero": {
+              "answered": 356,
+              "mae": 68909549.9866573,
+              "median": 44031319.25,
+              "p95": 244555334.6875,
+              "normalized_mae": 0.13798566688735567
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 6127899.089285715,
+              "median": 96829.0,
+              "p95": 36487515.46249993,
+              "normalized_mae": 0.01227061042507507
+            },
+            "sum/zero": {
+              "answered": 156,
+              "mae": 205917.08653846153,
+              "median": 0.0,
+              "p95": 3420.0625,
+              "normalized_mae": 0.00041233191212266754
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 1024,
+              "serious_errors": 535,
+              "acceptable_answers": 489,
+              "coverage": 1.0,
+              "risk": 0.5224609375
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 1024,
+              "serious_errors": 447,
+              "acceptable_answers": 577,
+              "coverage": 1.0,
+              "risk": 0.4365234375
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 1024,
+              "serious_errors": 328,
+              "acceptable_answers": 696,
+              "coverage": 1.0,
+              "risk": 0.3203125
+            }
+          }
+        },
+        "summary": {
+          "tails": {
+            "count/all": {
+              "answered": 487,
+              "mae": 422.9548254620123,
+              "median": 0.0,
+              "p95": 2703.599999999993,
+              "normalized_mae": 0.004229548254620123
+            },
+            "count/nonzero": {
+              "answered": 331,
+              "mae": 622.2930513595167,
+              "median": 0.0,
+              "p95": 4489.5,
+              "normalized_mae": 0.006222930513595166
+            },
+            "count/rare_1_to_99": {
+              "answered": 88,
+              "mae": 0.6818181818181818,
+              "median": 0.0,
+              "p95": 2.6499999999999915,
+              "normalized_mae": 6.8181818181818174e-06
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 491,
+              "mae": 2039577.120162933,
+              "median": 0.0,
+              "p95": 8597343.0,
+              "normalized_mae": 0.004084084269137839
+            },
+            "sum/nonzero": {
+              "answered": 336,
+              "mae": 2980449.7916666665,
+              "median": 0.0,
+              "p95": 18389063.75,
+              "normalized_mae": 0.005968103872497148
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 46,
+              "acceptable_answers": 932,
+              "coverage": 0.955078125,
+              "risk": 0.04703476482617587
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 13,
+              "acceptable_answers": 965,
+              "coverage": 0.955078125,
+              "risk": 0.013292433537832311
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 0,
+              "acceptable_answers": 978,
+              "coverage": 0.955078125,
+              "risk": 0.0
+            }
+          }
+        },
+        "projected_g2": {
+          "tails": {
+            "count/all": {
+              "answered": 498,
+              "mae": 496.2535140562249,
+              "median": 0.0,
+              "p95": 3467.5999999999976,
+              "normalized_mae": 0.004962535140562249
+            },
+            "count/nonzero": {
+              "answered": 342,
+              "mae": 722.6147660818714,
+              "median": 0.0,
+              "p95": 5324.649999999996,
+              "normalized_mae": 0.007226147660818714
+            },
+            "count/rare_1_to_99": {
+              "answered": 94,
+              "mae": 1.9574468085106382,
+              "median": 0.0,
+              "p95": 10.799999999999955,
+              "normalized_mae": 1.9574468085106384e-05
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 503,
+              "mae": 2703080.3951292248,
+              "median": 0.0,
+              "p95": 15025573.199999997,
+              "normalized_mae": 0.00541269462714911
+            },
+            "sum/nonzero": {
+              "answered": 348,
+              "mae": 3907035.065373563,
+              "median": 0.0,
+              "p95": 22049608.512499996,
+              "normalized_mae": 0.007823514145024038
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 1001,
+              "serious_errors": 61,
+              "acceptable_answers": 940,
+              "coverage": 0.9775390625,
+              "risk": 0.060939060939060936
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 1001,
+              "serious_errors": 24,
+              "acceptable_answers": 977,
+              "coverage": 0.9775390625,
+              "risk": 0.023976023976023976
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 1001,
+              "serious_errors": 7,
+              "acceptable_answers": 994,
+              "coverage": 0.9775390625,
+              "risk": 0.006993006993006993
+            }
+          }
+        },
+        "g2": {
+          "tails": {
+            "count/all": {
+              "answered": 487,
+              "mae": 422.9548254620123,
+              "median": 0.0,
+              "p95": 2703.599999999993,
+              "normalized_mae": 0.004229548254620123
+            },
+            "count/nonzero": {
+              "answered": 331,
+              "mae": 622.2930513595167,
+              "median": 0.0,
+              "p95": 4489.5,
+              "normalized_mae": 0.006222930513595166
+            },
+            "count/rare_1_to_99": {
+              "answered": 88,
+              "mae": 0.6818181818181818,
+              "median": 0.0,
+              "p95": 2.6499999999999915,
+              "normalized_mae": 6.8181818181818174e-06
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 491,
+              "mae": 2039577.120162933,
+              "median": 0.0,
+              "p95": 8597343.0,
+              "normalized_mae": 0.004084084269137839
+            },
+            "sum/nonzero": {
+              "answered": 336,
+              "mae": 2980449.7916666665,
+              "median": 0.0,
+              "p95": 18389063.75,
+              "normalized_mae": 0.005968103872497148
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 46,
+              "acceptable_answers": 932,
+              "coverage": 0.955078125,
+              "risk": 0.04703476482617587
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 13,
+              "acceptable_answers": 965,
+              "coverage": 0.955078125,
+              "risk": 0.013292433537832311
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 0,
+              "acceptable_answers": 978,
+              "coverage": 0.955078125,
+              "risk": 0.0
+            }
+          }
+        },
+        "interval_width": {
+          "tails": {
+            "count/all": {
+              "answered": 487,
+              "mae": 422.9548254620123,
+              "median": 0.0,
+              "p95": 2703.599999999993,
+              "normalized_mae": 0.004229548254620123
+            },
+            "count/nonzero": {
+              "answered": 331,
+              "mae": 622.2930513595167,
+              "median": 0.0,
+              "p95": 4489.5,
+              "normalized_mae": 0.006222930513595166
+            },
+            "count/rare_1_to_99": {
+              "answered": 88,
+              "mae": 0.6818181818181818,
+              "median": 0.0,
+              "p95": 2.6499999999999915,
+              "normalized_mae": 6.8181818181818174e-06
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 491,
+              "mae": 2039577.120162933,
+              "median": 0.0,
+              "p95": 8597343.0,
+              "normalized_mae": 0.004084084269137839
+            },
+            "sum/nonzero": {
+              "answered": 336,
+              "mae": 2980449.7916666665,
+              "median": 0.0,
+              "p95": 18389063.75,
+              "normalized_mae": 0.005968103872497148
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 46,
+              "acceptable_answers": 932,
+              "coverage": 0.955078125,
+              "risk": 0.04703476482617587
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 13,
+              "acceptable_answers": 965,
+              "coverage": 0.955078125,
+              "risk": 0.013292433537832311
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 0,
+              "acceptable_answers": 978,
+              "coverage": 0.955078125,
+              "risk": 0.0
+            }
+          }
+        },
+        "postrepair_logit": {
+          "tails": {
+            "count/all": {
+              "answered": 487,
+              "mae": 422.9548254620123,
+              "median": 0.0,
+              "p95": 2703.599999999993,
+              "normalized_mae": 0.004229548254620123
+            },
+            "count/nonzero": {
+              "answered": 331,
+              "mae": 622.2930513595167,
+              "median": 0.0,
+              "p95": 4489.5,
+              "normalized_mae": 0.006222930513595166
+            },
+            "count/rare_1_to_99": {
+              "answered": 88,
+              "mae": 0.6818181818181818,
+              "median": 0.0,
+              "p95": 2.6499999999999915,
+              "normalized_mae": 6.8181818181818174e-06
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 491,
+              "mae": 2039577.120162933,
+              "median": 0.0,
+              "p95": 8597343.0,
+              "normalized_mae": 0.004084084269137839
+            },
+            "sum/nonzero": {
+              "answered": 336,
+              "mae": 2980449.7916666665,
+              "median": 0.0,
+              "p95": 18389063.75,
+              "normalized_mae": 0.005968103872497148
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 46,
+              "acceptable_answers": 932,
+              "coverage": 0.955078125,
+              "risk": 0.04703476482617587
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 13,
+              "acceptable_answers": 965,
+              "coverage": 0.955078125,
+              "risk": 0.013292433537832311
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 0,
+              "acceptable_answers": 978,
+              "coverage": 0.955078125,
+              "risk": 0.0
+            }
+          }
+        }
+      }
+    },
+    "backoff_seed43": {
+      "conditional_validation": {
+        "raw_model": {
+          "tails": {
+            "count/all": {
+              "answered": 394,
+              "mae": 8855.522208121827,
+              "median": 3129.0,
+              "p95": 31519.16249999998,
+              "normalized_mae": 0.08855522208121827
+            },
+            "count/nonzero": {
+              "answered": 379,
+              "mae": 9201.236807387862,
+              "median": 3313.25,
+              "p95": 31941.22499999999,
+              "normalized_mae": 0.09201236807387862
+            },
+            "count/rare_1_to_99": {
+              "answered": 77,
+              "mae": 827.1428571428571,
+              "median": 127.5,
+              "p95": 3477.35,
+              "normalized_mae": 0.008271428571428572
+            },
+            "count/zero": {
+              "answered": 15,
+              "mae": 120.46666666666667,
+              "median": 0.0,
+              "p95": 724.0499999999992,
+              "normalized_mae": 0.0012046666666666666
+            },
+            "sum/all": {
+              "answered": 394,
+              "mae": 53164240.45685279,
+              "median": 26922121.0,
+              "p95": 181544883.25,
+              "normalized_mae": 0.10645698855120939
+            },
+            "sum/nonzero": {
+              "answered": 379,
+              "mae": 55145146.406992085,
+              "median": 30999104.75,
+              "p95": 181716408.87499994,
+              "normalized_mae": 0.11042358866141219
+            },
+            "sum/rare_1_to_99": {
+              "answered": 77,
+              "mae": 30419441.961038962,
+              "median": 11444694.0,
+              "p95": 99485143.0,
+              "normalized_mae": 0.060912413245303554
+            },
+            "sum/zero": {
+              "answered": 15,
+              "mae": 3113350.1166666667,
+              "median": 0.0,
+              "p95": 18551437.625,
+              "normalized_mae": 0.0062342257667516035
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 788,
+              "serious_errors": 690,
+              "acceptable_answers": 98,
+              "coverage": 1.0,
+              "risk": 0.8756345177664975
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 788,
+              "serious_errors": 639,
+              "acceptable_answers": 149,
+              "coverage": 1.0,
+              "risk": 0.8109137055837563
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 788,
+              "serious_errors": 550,
+              "acceptable_answers": 238,
+              "coverage": 1.0,
+              "risk": 0.6979695431472082
+            }
+          }
+        },
+        "summary": {
+          "tails": {
+            "count/all": {
+              "answered": 138,
+              "mae": 6465.920289855072,
+              "median": 6311.0,
+              "p95": 15329.8,
+              "normalized_mae": 0.06465920289855072
+            },
+            "count/nonzero": {
+              "answered": 128,
+              "mae": 6970.96875,
+              "median": 7161.0,
+              "p95": 15335.8,
+              "normalized_mae": 0.0697096875
+            },
+            "count/rare_1_to_99": {
+              "answered": 13,
+              "mae": 4.384615384615385,
+              "median": 2.0,
+              "p95": 14.399999999999984,
+              "normalized_mae": 4.384615384615385e-05
+            },
+            "count/zero": {
+              "answered": 10,
+              "mae": 1.3,
+              "median": 0.5,
+              "p95": 4.649999999999997,
+              "normalized_mae": 1.3000000000000001e-05
+            },
+            "sum/all": {
+              "answered": 138,
+              "mae": 18114800.449275363,
+              "median": 4513578.0,
+              "p95": 73447357.35000001,
+              "normalized_mae": 0.036273387665550216
+            },
+            "sum/nonzero": {
+              "answered": 136,
+              "mae": 18380567.38970588,
+              "median": 4888076.0,
+              "p95": 73535420.25,
+              "normalized_mae": 0.036805563953438
+            },
+            "sum/rare_1_to_99": {
+              "answered": 39,
+              "mae": 3539424.1025641025,
+              "median": 47564.0,
+              "p95": 17067515.700000003,
+              "normalized_mae": 0.007087403636855169
+            },
+            "sum/zero": {
+              "answered": 2,
+              "mae": 42648.5,
+              "median": 42648.5,
+              "p95": 47751.95,
+              "normalized_mae": 8.540008918045258e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 159,
+              "acceptable_answers": 117,
+              "coverage": 0.350253807106599,
+              "risk": 0.5760869565217391
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 54,
+              "acceptable_answers": 222,
+              "coverage": 0.350253807106599,
+              "risk": 0.1956521739130435
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 0,
+              "acceptable_answers": 276,
+              "coverage": 0.350253807106599,
+              "risk": 0.0
+            }
+          }
+        },
+        "projected_g2": {
+          "tails": {
+            "count/all": {
+              "answered": 230,
+              "mae": 6045.332608695652,
+              "median": 4292.625,
+              "p95": 16114.499999999996,
+              "normalized_mae": 0.06045332608695652
+            },
+            "count/nonzero": {
+              "answered": 219,
+              "mae": 6348.920091324201,
+              "median": 4783.0,
+              "p95": 16213.1,
+              "normalized_mae": 0.063489200913242
+            },
+            "count/rare_1_to_99": {
+              "answered": 25,
+              "mae": 263.67,
+              "median": 3.0,
+              "p95": 142.99999999999966,
+              "normalized_mae": 0.0026367
+            },
+            "count/zero": {
+              "answered": 11,
+              "mae": 1.1818181818181819,
+              "median": 0.0,
+              "p95": 4.5,
+              "normalized_mae": 1.1818181818181819e-05
+            },
+            "sum/all": {
+              "answered": 267,
+              "mae": 22863148.61329588,
+              "median": 6518900.75,
+              "p95": 126157363.22499995,
+              "normalized_mae": 0.045781561614626744
+            },
+            "sum/nonzero": {
+              "answered": 259,
+              "mae": 23569016.921814673,
+              "median": 7197078.0,
+              "p95": 128085840.72499996,
+              "normalized_mae": 0.04719500444373352
+            },
+            "sum/rare_1_to_99": {
+              "answered": 52,
+              "mae": 4439390.947115385,
+              "median": 335167.0,
+              "p95": 17381058.649999995,
+              "normalized_mae": 0.008889512709486798
+            },
+            "sum/zero": {
+              "answered": 8,
+              "mae": 10662.125,
+              "median": 0.0,
+              "p95": 44349.649999999994,
+              "normalized_mae": 2.1350022295113144e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 497,
+              "serious_errors": 297,
+              "acceptable_answers": 200,
+              "coverage": 0.6307106598984772,
+              "risk": 0.5975855130784709
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 497,
+              "serious_errors": 163,
+              "acceptable_answers": 334,
+              "coverage": 0.6307106598984772,
+              "risk": 0.32796780684104626
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 497,
+              "serious_errors": 77,
+              "acceptable_answers": 420,
+              "coverage": 0.6307106598984772,
+              "risk": 0.15492957746478872
+            }
+          }
+        },
+        "g2": {
+          "tails": {
+            "count/all": {
+              "answered": 138,
+              "mae": 6465.920289855072,
+              "median": 6311.0,
+              "p95": 15329.8,
+              "normalized_mae": 0.06465920289855072
+            },
+            "count/nonzero": {
+              "answered": 128,
+              "mae": 6970.96875,
+              "median": 7161.0,
+              "p95": 15335.8,
+              "normalized_mae": 0.0697096875
+            },
+            "count/rare_1_to_99": {
+              "answered": 13,
+              "mae": 4.384615384615385,
+              "median": 2.0,
+              "p95": 14.399999999999984,
+              "normalized_mae": 4.384615384615385e-05
+            },
+            "count/zero": {
+              "answered": 10,
+              "mae": 1.3,
+              "median": 0.5,
+              "p95": 4.649999999999997,
+              "normalized_mae": 1.3000000000000001e-05
+            },
+            "sum/all": {
+              "answered": 138,
+              "mae": 18114800.449275363,
+              "median": 4513578.0,
+              "p95": 73447357.35000001,
+              "normalized_mae": 0.036273387665550216
+            },
+            "sum/nonzero": {
+              "answered": 136,
+              "mae": 18380567.38970588,
+              "median": 4888076.0,
+              "p95": 73535420.25,
+              "normalized_mae": 0.036805563953438
+            },
+            "sum/rare_1_to_99": {
+              "answered": 39,
+              "mae": 3539424.1025641025,
+              "median": 47564.0,
+              "p95": 17067515.700000003,
+              "normalized_mae": 0.007087403636855169
+            },
+            "sum/zero": {
+              "answered": 2,
+              "mae": 42648.5,
+              "median": 42648.5,
+              "p95": 47751.95,
+              "normalized_mae": 8.540008918045258e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 159,
+              "acceptable_answers": 117,
+              "coverage": 0.350253807106599,
+              "risk": 0.5760869565217391
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 54,
+              "acceptable_answers": 222,
+              "coverage": 0.350253807106599,
+              "risk": 0.1956521739130435
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 0,
+              "acceptable_answers": 276,
+              "coverage": 0.350253807106599,
+              "risk": 0.0
+            }
+          }
+        },
+        "interval_width": {
+          "tails": {
+            "count/all": {
+              "answered": 138,
+              "mae": 6465.920289855072,
+              "median": 6311.0,
+              "p95": 15329.8,
+              "normalized_mae": 0.06465920289855072
+            },
+            "count/nonzero": {
+              "answered": 128,
+              "mae": 6970.96875,
+              "median": 7161.0,
+              "p95": 15335.8,
+              "normalized_mae": 0.0697096875
+            },
+            "count/rare_1_to_99": {
+              "answered": 13,
+              "mae": 4.384615384615385,
+              "median": 2.0,
+              "p95": 14.399999999999984,
+              "normalized_mae": 4.384615384615385e-05
+            },
+            "count/zero": {
+              "answered": 10,
+              "mae": 1.3,
+              "median": 0.5,
+              "p95": 4.649999999999997,
+              "normalized_mae": 1.3000000000000001e-05
+            },
+            "sum/all": {
+              "answered": 138,
+              "mae": 18114800.449275363,
+              "median": 4513578.0,
+              "p95": 73447357.35000001,
+              "normalized_mae": 0.036273387665550216
+            },
+            "sum/nonzero": {
+              "answered": 136,
+              "mae": 18380567.38970588,
+              "median": 4888076.0,
+              "p95": 73535420.25,
+              "normalized_mae": 0.036805563953438
+            },
+            "sum/rare_1_to_99": {
+              "answered": 39,
+              "mae": 3539424.1025641025,
+              "median": 47564.0,
+              "p95": 17067515.700000003,
+              "normalized_mae": 0.007087403636855169
+            },
+            "sum/zero": {
+              "answered": 2,
+              "mae": 42648.5,
+              "median": 42648.5,
+              "p95": 47751.95,
+              "normalized_mae": 8.540008918045258e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 159,
+              "acceptable_answers": 117,
+              "coverage": 0.350253807106599,
+              "risk": 0.5760869565217391
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 54,
+              "acceptable_answers": 222,
+              "coverage": 0.350253807106599,
+              "risk": 0.1956521739130435
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 0,
+              "acceptable_answers": 276,
+              "coverage": 0.350253807106599,
+              "risk": 0.0
+            }
+          }
+        },
+        "postrepair_logit": {
+          "tails": {
+            "count/all": {
+              "answered": 138,
+              "mae": 6465.920289855072,
+              "median": 6311.0,
+              "p95": 15329.8,
+              "normalized_mae": 0.06465920289855072
+            },
+            "count/nonzero": {
+              "answered": 128,
+              "mae": 6970.96875,
+              "median": 7161.0,
+              "p95": 15335.8,
+              "normalized_mae": 0.0697096875
+            },
+            "count/rare_1_to_99": {
+              "answered": 13,
+              "mae": 4.384615384615385,
+              "median": 2.0,
+              "p95": 14.399999999999984,
+              "normalized_mae": 4.384615384615385e-05
+            },
+            "count/zero": {
+              "answered": 10,
+              "mae": 1.3,
+              "median": 0.5,
+              "p95": 4.649999999999997,
+              "normalized_mae": 1.3000000000000001e-05
+            },
+            "sum/all": {
+              "answered": 138,
+              "mae": 18114800.449275363,
+              "median": 4513578.0,
+              "p95": 73447357.35000001,
+              "normalized_mae": 0.036273387665550216
+            },
+            "sum/nonzero": {
+              "answered": 136,
+              "mae": 18380567.38970588,
+              "median": 4888076.0,
+              "p95": 73535420.25,
+              "normalized_mae": 0.036805563953438
+            },
+            "sum/rare_1_to_99": {
+              "answered": 39,
+              "mae": 3539424.1025641025,
+              "median": 47564.0,
+              "p95": 17067515.700000003,
+              "normalized_mae": 0.007087403636855169
+            },
+            "sum/zero": {
+              "answered": 2,
+              "mae": 42648.5,
+              "median": 42648.5,
+              "p95": 47751.95,
+              "normalized_mae": 8.540008918045258e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 159,
+              "acceptable_answers": 117,
+              "coverage": 0.350253807106599,
+              "risk": 0.5760869565217391
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 54,
+              "acceptable_answers": 222,
+              "coverage": 0.350253807106599,
+              "risk": 0.1956521739130435
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 0,
+              "acceptable_answers": 276,
+              "coverage": 0.350253807106599,
+              "risk": 0.0
+            }
+          }
+        }
+      },
+      "mixed_validation": {
+        "raw_model": {
+          "tails": {
+            "count/all": {
+              "answered": 512,
+              "mae": 6552.8056640625,
+              "median": 134.625,
+              "p95": 32992.15,
+              "normalized_mae": 0.065528056640625
+            },
+            "count/nonzero": {
+              "answered": 356,
+              "mae": 9410.509831460675,
+              "median": 1962.5,
+              "p95": 33398.125,
+              "normalized_mae": 0.09410509831460674
+            },
+            "count/rare_1_to_99": {
+              "answered": 98,
+              "mae": 195.1658163265306,
+              "median": 13.625,
+              "p95": 1154.2499999999975,
+              "normalized_mae": 0.001951658163265306
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 31.378205128205128,
+              "median": 0.0,
+              "p95": 12.5625,
+              "normalized_mae": 0.0003137820512820513
+            },
+            "sum/all": {
+              "answered": 512,
+              "mae": 33965109.60595703,
+              "median": 2061955.375,
+              "p95": 142027760.95,
+              "normalized_mae": 0.06801231905864397
+            },
+            "sum/nonzero": {
+              "answered": 356,
+              "mae": 48674054.04002809,
+              "median": 19852583.625,
+              "p95": 158073422.0625,
+              "normalized_mae": 0.09746576212041612
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 4070527.0178571427,
+              "median": 97440.0,
+              "p95": 15256844.012499992,
+              "normalized_mae": 0.008150893239772599
+            },
+            "sum/zero": {
+              "answered": 156,
+              "mae": 398544.10256410256,
+              "median": 0.0,
+              "p95": 1052.6875,
+              "normalized_mae": 0.0007980515587023647
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 1024,
+              "serious_errors": 541,
+              "acceptable_answers": 483,
+              "coverage": 1.0,
+              "risk": 0.5283203125
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 1024,
+              "serious_errors": 477,
+              "acceptable_answers": 547,
+              "coverage": 1.0,
+              "risk": 0.4658203125
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 1024,
+              "serious_errors": 356,
+              "acceptable_answers": 668,
+              "coverage": 1.0,
+              "risk": 0.34765625
+            }
+          }
+        },
+        "summary": {
+          "tails": {
+            "count/all": {
+              "answered": 487,
+              "mae": 422.9548254620123,
+              "median": 0.0,
+              "p95": 2703.599999999993,
+              "normalized_mae": 0.004229548254620123
+            },
+            "count/nonzero": {
+              "answered": 331,
+              "mae": 622.2930513595167,
+              "median": 0.0,
+              "p95": 4489.5,
+              "normalized_mae": 0.006222930513595166
+            },
+            "count/rare_1_to_99": {
+              "answered": 88,
+              "mae": 0.6818181818181818,
+              "median": 0.0,
+              "p95": 2.6499999999999915,
+              "normalized_mae": 6.8181818181818174e-06
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 491,
+              "mae": 2039577.120162933,
+              "median": 0.0,
+              "p95": 8597343.0,
+              "normalized_mae": 0.004084084269137839
+            },
+            "sum/nonzero": {
+              "answered": 336,
+              "mae": 2980449.7916666665,
+              "median": 0.0,
+              "p95": 18389063.75,
+              "normalized_mae": 0.005968103872497148
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 46,
+              "acceptable_answers": 932,
+              "coverage": 0.955078125,
+              "risk": 0.04703476482617587
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 13,
+              "acceptable_answers": 965,
+              "coverage": 0.955078125,
+              "risk": 0.013292433537832311
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 0,
+              "acceptable_answers": 978,
+              "coverage": 0.955078125,
+              "risk": 0.0
+            }
+          }
+        },
+        "projected_g2": {
+          "tails": {
+            "count/all": {
+              "answered": 497,
+              "mae": 525.83953722334,
+              "median": 0.0,
+              "p95": 3556.8,
+              "normalized_mae": 0.0052583953722334
+            },
+            "count/nonzero": {
+              "answered": 341,
+              "mae": 766.399560117302,
+              "median": 0.0,
+              "p95": 5613.0,
+              "normalized_mae": 0.00766399560117302
+            },
+            "count/rare_1_to_99": {
+              "answered": 92,
+              "mae": 1.673913043478261,
+              "median": 0.0,
+              "p95": 5.250000000000014,
+              "normalized_mae": 1.673913043478261e-05
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 501,
+              "mae": 2614207.49750499,
+              "median": 0.0,
+              "p95": 12795124.25,
+              "normalized_mae": 0.005234734009944873
+            },
+            "sum/nonzero": {
+              "answered": 346,
+              "mae": 3785308.4400289017,
+              "median": 0.0,
+              "p95": 21510620.0,
+              "normalized_mae": 0.007579766658944348
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 998,
+              "serious_errors": 57,
+              "acceptable_answers": 941,
+              "coverage": 0.974609375,
+              "risk": 0.05711422845691383
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 998,
+              "serious_errors": 23,
+              "acceptable_answers": 975,
+              "coverage": 0.974609375,
+              "risk": 0.023046092184368736
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 998,
+              "serious_errors": 6,
+              "acceptable_answers": 992,
+              "coverage": 0.974609375,
+              "risk": 0.006012024048096192
+            }
+          }
+        },
+        "g2": {
+          "tails": {
+            "count/all": {
+              "answered": 487,
+              "mae": 422.9548254620123,
+              "median": 0.0,
+              "p95": 2703.599999999993,
+              "normalized_mae": 0.004229548254620123
+            },
+            "count/nonzero": {
+              "answered": 331,
+              "mae": 622.2930513595167,
+              "median": 0.0,
+              "p95": 4489.5,
+              "normalized_mae": 0.006222930513595166
+            },
+            "count/rare_1_to_99": {
+              "answered": 88,
+              "mae": 0.6818181818181818,
+              "median": 0.0,
+              "p95": 2.6499999999999915,
+              "normalized_mae": 6.8181818181818174e-06
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 491,
+              "mae": 2039577.120162933,
+              "median": 0.0,
+              "p95": 8597343.0,
+              "normalized_mae": 0.004084084269137839
+            },
+            "sum/nonzero": {
+              "answered": 336,
+              "mae": 2980449.7916666665,
+              "median": 0.0,
+              "p95": 18389063.75,
+              "normalized_mae": 0.005968103872497148
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 46,
+              "acceptable_answers": 932,
+              "coverage": 0.955078125,
+              "risk": 0.04703476482617587
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 13,
+              "acceptable_answers": 965,
+              "coverage": 0.955078125,
+              "risk": 0.013292433537832311
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 0,
+              "acceptable_answers": 978,
+              "coverage": 0.955078125,
+              "risk": 0.0
+            }
+          }
+        },
+        "interval_width": {
+          "tails": {
+            "count/all": {
+              "answered": 487,
+              "mae": 422.9548254620123,
+              "median": 0.0,
+              "p95": 2703.599999999993,
+              "normalized_mae": 0.004229548254620123
+            },
+            "count/nonzero": {
+              "answered": 331,
+              "mae": 622.2930513595167,
+              "median": 0.0,
+              "p95": 4489.5,
+              "normalized_mae": 0.006222930513595166
+            },
+            "count/rare_1_to_99": {
+              "answered": 88,
+              "mae": 0.6818181818181818,
+              "median": 0.0,
+              "p95": 2.6499999999999915,
+              "normalized_mae": 6.8181818181818174e-06
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 491,
+              "mae": 2039577.120162933,
+              "median": 0.0,
+              "p95": 8597343.0,
+              "normalized_mae": 0.004084084269137839
+            },
+            "sum/nonzero": {
+              "answered": 336,
+              "mae": 2980449.7916666665,
+              "median": 0.0,
+              "p95": 18389063.75,
+              "normalized_mae": 0.005968103872497148
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 46,
+              "acceptable_answers": 932,
+              "coverage": 0.955078125,
+              "risk": 0.04703476482617587
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 13,
+              "acceptable_answers": 965,
+              "coverage": 0.955078125,
+              "risk": 0.013292433537832311
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 0,
+              "acceptable_answers": 978,
+              "coverage": 0.955078125,
+              "risk": 0.0
+            }
+          }
+        },
+        "postrepair_logit": {
+          "tails": {
+            "count/all": {
+              "answered": 487,
+              "mae": 422.9548254620123,
+              "median": 0.0,
+              "p95": 2703.599999999993,
+              "normalized_mae": 0.004229548254620123
+            },
+            "count/nonzero": {
+              "answered": 331,
+              "mae": 622.2930513595167,
+              "median": 0.0,
+              "p95": 4489.5,
+              "normalized_mae": 0.006222930513595166
+            },
+            "count/rare_1_to_99": {
+              "answered": 88,
+              "mae": 0.6818181818181818,
+              "median": 0.0,
+              "p95": 2.6499999999999915,
+              "normalized_mae": 6.8181818181818174e-06
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 491,
+              "mae": 2039577.120162933,
+              "median": 0.0,
+              "p95": 8597343.0,
+              "normalized_mae": 0.004084084269137839
+            },
+            "sum/nonzero": {
+              "answered": 336,
+              "mae": 2980449.7916666665,
+              "median": 0.0,
+              "p95": 18389063.75,
+              "normalized_mae": 0.005968103872497148
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 46,
+              "acceptable_answers": 932,
+              "coverage": 0.955078125,
+              "risk": 0.04703476482617587
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 13,
+              "acceptable_answers": 965,
+              "coverage": 0.955078125,
+              "risk": 0.013292433537832311
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 0,
+              "acceptable_answers": 978,
+              "coverage": 0.955078125,
+              "risk": 0.0
+            }
+          }
+        }
+      }
+    },
+    "backoff_seed44": {
+      "conditional_validation": {
+        "raw_model": {
+          "tails": {
+            "count/all": {
+              "answered": 394,
+              "mae": 7088.967005076142,
+              "median": 4074.625,
+              "p95": 25122.899999999994,
+              "normalized_mae": 0.07088967005076142
+            },
+            "count/nonzero": {
+              "answered": 379,
+              "mae": 7359.802110817942,
+              "median": 4676.0,
+              "p95": 25282.92499999997,
+              "normalized_mae": 0.07359802110817942
+            },
+            "count/rare_1_to_99": {
+              "answered": 77,
+              "mae": 1797.1298701298701,
+              "median": 180.25,
+              "p95": 7483.900000000004,
+              "normalized_mae": 0.0179712987012987
+            },
+            "count/zero": {
+              "answered": 15,
+              "mae": 245.86666666666667,
+              "median": 0.0,
+              "p95": 1104.7499999999961,
+              "normalized_mae": 0.0024586666666666667
+            },
+            "sum/all": {
+              "answered": 394,
+              "mae": 52782835.847715735,
+              "median": 16627543.875,
+              "p95": 205512847.39999992,
+              "normalized_mae": 0.10569325740863367
+            },
+            "sum/nonzero": {
+              "answered": 379,
+              "mae": 54839750.87862797,
+              "median": 17937414.75,
+              "p95": 210333003.52499893,
+              "normalized_mae": 0.10981205940815343
+            },
+            "sum/rare_1_to_99": {
+              "answered": 77,
+              "mae": 23324945.613636363,
+              "median": 2727011.5,
+              "p95": 99485143.0,
+              "normalized_mae": 0.046706271862638815
+            },
+            "sum/zero": {
+              "answered": 15,
+              "mae": 811449.4,
+              "median": 0.0,
+              "p95": 4267005.849999991,
+              "normalized_mae": 0.0016248602207680162
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 788,
+              "serious_errors": 688,
+              "acceptable_answers": 100,
+              "coverage": 1.0,
+              "risk": 0.8730964467005076
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 788,
+              "serious_errors": 628,
+              "acceptable_answers": 160,
+              "coverage": 1.0,
+              "risk": 0.7969543147208121
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 788,
+              "serious_errors": 499,
+              "acceptable_answers": 289,
+              "coverage": 1.0,
+              "risk": 0.633248730964467
+            }
+          }
+        },
+        "summary": {
+          "tails": {
+            "count/all": {
+              "answered": 138,
+              "mae": 6465.920289855072,
+              "median": 6311.0,
+              "p95": 15329.8,
+              "normalized_mae": 0.06465920289855072
+            },
+            "count/nonzero": {
+              "answered": 128,
+              "mae": 6970.96875,
+              "median": 7161.0,
+              "p95": 15335.8,
+              "normalized_mae": 0.0697096875
+            },
+            "count/rare_1_to_99": {
+              "answered": 13,
+              "mae": 4.384615384615385,
+              "median": 2.0,
+              "p95": 14.399999999999984,
+              "normalized_mae": 4.384615384615385e-05
+            },
+            "count/zero": {
+              "answered": 10,
+              "mae": 1.3,
+              "median": 0.5,
+              "p95": 4.649999999999997,
+              "normalized_mae": 1.3000000000000001e-05
+            },
+            "sum/all": {
+              "answered": 138,
+              "mae": 18114800.449275363,
+              "median": 4513578.0,
+              "p95": 73447357.35000001,
+              "normalized_mae": 0.036273387665550216
+            },
+            "sum/nonzero": {
+              "answered": 136,
+              "mae": 18380567.38970588,
+              "median": 4888076.0,
+              "p95": 73535420.25,
+              "normalized_mae": 0.036805563953438
+            },
+            "sum/rare_1_to_99": {
+              "answered": 39,
+              "mae": 3539424.1025641025,
+              "median": 47564.0,
+              "p95": 17067515.700000003,
+              "normalized_mae": 0.007087403636855169
+            },
+            "sum/zero": {
+              "answered": 2,
+              "mae": 42648.5,
+              "median": 42648.5,
+              "p95": 47751.95,
+              "normalized_mae": 8.540008918045258e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 159,
+              "acceptable_answers": 117,
+              "coverage": 0.350253807106599,
+              "risk": 0.5760869565217391
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 54,
+              "acceptable_answers": 222,
+              "coverage": 0.350253807106599,
+              "risk": 0.1956521739130435
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 0,
+              "acceptable_answers": 276,
+              "coverage": 0.350253807106599,
+              "risk": 0.0
+            }
+          }
+        },
+        "projected_g2": {
+          "tails": {
+            "count/all": {
+              "answered": 266,
+              "mae": 5094.624060150376,
+              "median": 2728.5,
+              "p95": 15309.0,
+              "normalized_mae": 0.05094624060150376
+            },
+            "count/nonzero": {
+              "answered": 254,
+              "mae": 5335.122047244095,
+              "median": 3320.0,
+              "p95": 15332.2,
+              "normalized_mae": 0.053351220472440945
+            },
+            "count/rare_1_to_99": {
+              "answered": 34,
+              "mae": 944.2279411764706,
+              "median": 8.5,
+              "p95": 5487.2249999999985,
+              "normalized_mae": 0.009442279411764705
+            },
+            "count/zero": {
+              "answered": 12,
+              "mae": 4.083333333333333,
+              "median": 0.5,
+              "p95": 19.49999999999998,
+              "normalized_mae": 4.083333333333333e-05
+            },
+            "sum/all": {
+              "answered": 241,
+              "mae": 15405684.802904565,
+              "median": 3506015.0,
+              "p95": 73315263.0,
+              "normalized_mae": 0.030848607947618154
+            },
+            "sum/nonzero": {
+              "answered": 234,
+              "mae": 15866173.39957265,
+              "median": 4164635.0,
+              "p95": 73623483.14999999,
+              "normalized_mae": 0.03177069822563581
+            },
+            "sum/rare_1_to_99": {
+              "answered": 49,
+              "mae": 3043276.2551020407,
+              "median": 200376.0,
+              "p95": 15441223.59999998,
+              "normalized_mae": 0.006093908662355488
+            },
+            "sum/zero": {
+              "answered": 7,
+              "mae": 12208.857142857143,
+              "median": 0.0,
+              "p95": 44916.69999999999,
+              "normalized_mae": 2.4447225313701664e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 507,
+              "serious_errors": 301,
+              "acceptable_answers": 206,
+              "coverage": 0.6434010152284264,
+              "risk": 0.5936883629191322
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 507,
+              "serious_errors": 172,
+              "acceptable_answers": 335,
+              "coverage": 0.6434010152284264,
+              "risk": 0.33925049309664695
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 507,
+              "serious_errors": 68,
+              "acceptable_answers": 439,
+              "coverage": 0.6434010152284264,
+              "risk": 0.1341222879684418
+            }
+          }
+        },
+        "g2": {
+          "tails": {
+            "count/all": {
+              "answered": 138,
+              "mae": 6465.920289855072,
+              "median": 6311.0,
+              "p95": 15329.8,
+              "normalized_mae": 0.06465920289855072
+            },
+            "count/nonzero": {
+              "answered": 128,
+              "mae": 6970.96875,
+              "median": 7161.0,
+              "p95": 15335.8,
+              "normalized_mae": 0.0697096875
+            },
+            "count/rare_1_to_99": {
+              "answered": 13,
+              "mae": 4.384615384615385,
+              "median": 2.0,
+              "p95": 14.399999999999984,
+              "normalized_mae": 4.384615384615385e-05
+            },
+            "count/zero": {
+              "answered": 10,
+              "mae": 1.3,
+              "median": 0.5,
+              "p95": 4.649999999999997,
+              "normalized_mae": 1.3000000000000001e-05
+            },
+            "sum/all": {
+              "answered": 138,
+              "mae": 18114800.449275363,
+              "median": 4513578.0,
+              "p95": 73447357.35000001,
+              "normalized_mae": 0.036273387665550216
+            },
+            "sum/nonzero": {
+              "answered": 136,
+              "mae": 18380567.38970588,
+              "median": 4888076.0,
+              "p95": 73535420.25,
+              "normalized_mae": 0.036805563953438
+            },
+            "sum/rare_1_to_99": {
+              "answered": 39,
+              "mae": 3539424.1025641025,
+              "median": 47564.0,
+              "p95": 17067515.700000003,
+              "normalized_mae": 0.007087403636855169
+            },
+            "sum/zero": {
+              "answered": 2,
+              "mae": 42648.5,
+              "median": 42648.5,
+              "p95": 47751.95,
+              "normalized_mae": 8.540008918045258e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 159,
+              "acceptable_answers": 117,
+              "coverage": 0.350253807106599,
+              "risk": 0.5760869565217391
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 54,
+              "acceptable_answers": 222,
+              "coverage": 0.350253807106599,
+              "risk": 0.1956521739130435
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 0,
+              "acceptable_answers": 276,
+              "coverage": 0.350253807106599,
+              "risk": 0.0
+            }
+          }
+        },
+        "interval_width": {
+          "tails": {
+            "count/all": {
+              "answered": 138,
+              "mae": 6465.920289855072,
+              "median": 6311.0,
+              "p95": 15329.8,
+              "normalized_mae": 0.06465920289855072
+            },
+            "count/nonzero": {
+              "answered": 128,
+              "mae": 6970.96875,
+              "median": 7161.0,
+              "p95": 15335.8,
+              "normalized_mae": 0.0697096875
+            },
+            "count/rare_1_to_99": {
+              "answered": 13,
+              "mae": 4.384615384615385,
+              "median": 2.0,
+              "p95": 14.399999999999984,
+              "normalized_mae": 4.384615384615385e-05
+            },
+            "count/zero": {
+              "answered": 10,
+              "mae": 1.3,
+              "median": 0.5,
+              "p95": 4.649999999999997,
+              "normalized_mae": 1.3000000000000001e-05
+            },
+            "sum/all": {
+              "answered": 138,
+              "mae": 18114800.449275363,
+              "median": 4513578.0,
+              "p95": 73447357.35000001,
+              "normalized_mae": 0.036273387665550216
+            },
+            "sum/nonzero": {
+              "answered": 136,
+              "mae": 18380567.38970588,
+              "median": 4888076.0,
+              "p95": 73535420.25,
+              "normalized_mae": 0.036805563953438
+            },
+            "sum/rare_1_to_99": {
+              "answered": 39,
+              "mae": 3539424.1025641025,
+              "median": 47564.0,
+              "p95": 17067515.700000003,
+              "normalized_mae": 0.007087403636855169
+            },
+            "sum/zero": {
+              "answered": 2,
+              "mae": 42648.5,
+              "median": 42648.5,
+              "p95": 47751.95,
+              "normalized_mae": 8.540008918045258e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 159,
+              "acceptable_answers": 117,
+              "coverage": 0.350253807106599,
+              "risk": 0.5760869565217391
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 54,
+              "acceptable_answers": 222,
+              "coverage": 0.350253807106599,
+              "risk": 0.1956521739130435
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 0,
+              "acceptable_answers": 276,
+              "coverage": 0.350253807106599,
+              "risk": 0.0
+            }
+          }
+        },
+        "postrepair_logit": {
+          "tails": {
+            "count/all": {
+              "answered": 138,
+              "mae": 6465.920289855072,
+              "median": 6311.0,
+              "p95": 15329.8,
+              "normalized_mae": 0.06465920289855072
+            },
+            "count/nonzero": {
+              "answered": 128,
+              "mae": 6970.96875,
+              "median": 7161.0,
+              "p95": 15335.8,
+              "normalized_mae": 0.0697096875
+            },
+            "count/rare_1_to_99": {
+              "answered": 13,
+              "mae": 4.384615384615385,
+              "median": 2.0,
+              "p95": 14.399999999999984,
+              "normalized_mae": 4.384615384615385e-05
+            },
+            "count/zero": {
+              "answered": 10,
+              "mae": 1.3,
+              "median": 0.5,
+              "p95": 4.649999999999997,
+              "normalized_mae": 1.3000000000000001e-05
+            },
+            "sum/all": {
+              "answered": 138,
+              "mae": 18114800.449275363,
+              "median": 4513578.0,
+              "p95": 73447357.35000001,
+              "normalized_mae": 0.036273387665550216
+            },
+            "sum/nonzero": {
+              "answered": 136,
+              "mae": 18380567.38970588,
+              "median": 4888076.0,
+              "p95": 73535420.25,
+              "normalized_mae": 0.036805563953438
+            },
+            "sum/rare_1_to_99": {
+              "answered": 39,
+              "mae": 3539424.1025641025,
+              "median": 47564.0,
+              "p95": 17067515.700000003,
+              "normalized_mae": 0.007087403636855169
+            },
+            "sum/zero": {
+              "answered": 2,
+              "mae": 42648.5,
+              "median": 42648.5,
+              "p95": 47751.95,
+              "normalized_mae": 8.540008918045258e-05
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 159,
+              "acceptable_answers": 117,
+              "coverage": 0.350253807106599,
+              "risk": 0.5760869565217391
+            },
+            "0.25": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 54,
+              "acceptable_answers": 222,
+              "coverage": 0.350253807106599,
+              "risk": 0.1956521739130435
+            },
+            "0.5": {
+              "queries": 788,
+              "answered": 276,
+              "serious_errors": 0,
+              "acceptable_answers": 276,
+              "coverage": 0.350253807106599,
+              "risk": 0.0
+            }
+          }
+        }
+      },
+      "mixed_validation": {
+        "raw_model": {
+          "tails": {
+            "count/all": {
+              "answered": 512,
+              "mae": 4347.52783203125,
+              "median": 202.75,
+              "p95": 18212.562499999996,
+              "normalized_mae": 0.0434752783203125
+            },
+            "count/nonzero": {
+              "answered": 356,
+              "mae": 6220.5224719101125,
+              "median": 1893.5,
+              "p95": 23673.4375,
+              "normalized_mae": 0.06220522471910112
+            },
+            "count/rare_1_to_99": {
+              "answered": 98,
+              "mae": 318.53316326530614,
+              "median": 10.75,
+              "p95": 1655.8749999999825,
+              "normalized_mae": 0.0031853316326530615
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 73.25801282051282,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0007325801282051282
+            },
+            "sum/all": {
+              "answered": 512,
+              "mae": 64655493.02001953,
+              "median": 924889.75,
+              "p95": 323636293.3625,
+              "normalized_mae": 0.1294672701247593
+            },
+            "sum/nonzero": {
+              "answered": 356,
+              "mae": 92919732.70716292,
+              "median": 13432133.0,
+              "p95": 326334274.0,
+              "normalized_mae": 0.18606406930643585
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 2907550.7219387754,
+              "median": 87572.125,
+              "p95": 11655595.612499982,
+              "normalized_mae": 0.005822129522732586
+            },
+            "sum/zero": {
+              "answered": 156,
+              "mae": 155048.60576923078,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0003104719922153685
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 1024,
+              "serious_errors": 556,
+              "acceptable_answers": 468,
+              "coverage": 1.0,
+              "risk": 0.54296875
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 1024,
+              "serious_errors": 509,
+              "acceptable_answers": 515,
+              "coverage": 1.0,
+              "risk": 0.4970703125
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 1024,
+              "serious_errors": 427,
+              "acceptable_answers": 597,
+              "coverage": 1.0,
+              "risk": 0.4169921875
+            }
+          }
+        },
+        "summary": {
+          "tails": {
+            "count/all": {
+              "answered": 487,
+              "mae": 422.9548254620123,
+              "median": 0.0,
+              "p95": 2703.599999999993,
+              "normalized_mae": 0.004229548254620123
+            },
+            "count/nonzero": {
+              "answered": 331,
+              "mae": 622.2930513595167,
+              "median": 0.0,
+              "p95": 4489.5,
+              "normalized_mae": 0.006222930513595166
+            },
+            "count/rare_1_to_99": {
+              "answered": 88,
+              "mae": 0.6818181818181818,
+              "median": 0.0,
+              "p95": 2.6499999999999915,
+              "normalized_mae": 6.8181818181818174e-06
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 491,
+              "mae": 2039577.120162933,
+              "median": 0.0,
+              "p95": 8597343.0,
+              "normalized_mae": 0.004084084269137839
+            },
+            "sum/nonzero": {
+              "answered": 336,
+              "mae": 2980449.7916666665,
+              "median": 0.0,
+              "p95": 18389063.75,
+              "normalized_mae": 0.005968103872497148
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 46,
+              "acceptable_answers": 932,
+              "coverage": 0.955078125,
+              "risk": 0.04703476482617587
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 13,
+              "acceptable_answers": 965,
+              "coverage": 0.955078125,
+              "risk": 0.013292433537832311
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 0,
+              "acceptable_answers": 978,
+              "coverage": 0.955078125,
+              "risk": 0.0
+            }
+          }
+        },
+        "projected_g2": {
+          "tails": {
+            "count/all": {
+              "answered": 500,
+              "mae": 513.7985,
+              "median": 0.0,
+              "p95": 3457.1999999999953,
+              "normalized_mae": 0.005137985
+            },
+            "count/nonzero": {
+              "answered": 344,
+              "mae": 746.8001453488372,
+              "median": 0.0,
+              "p95": 5285.949999999987,
+              "normalized_mae": 0.007468001453488372
+            },
+            "count/rare_1_to_99": {
+              "answered": 95,
+              "mae": 2.1789473684210527,
+              "median": 0.0,
+              "p95": 16.599999999999994,
+              "normalized_mae": 2.1789473684210526e-05
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 504,
+              "mae": 2061494.2797619049,
+              "median": 0.0,
+              "p95": 8673435.799999993,
+              "normalized_mae": 0.004127971566096335
+            },
+            "sum/nonzero": {
+              "answered": 349,
+              "mae": 2977054.100286533,
+              "median": 0.0,
+              "p95": 17693591.59999996,
+              "normalized_mae": 0.005961304281733283
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 1004,
+              "serious_errors": 59,
+              "acceptable_answers": 945,
+              "coverage": 0.98046875,
+              "risk": 0.05876494023904383
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 1004,
+              "serious_errors": 24,
+              "acceptable_answers": 980,
+              "coverage": 0.98046875,
+              "risk": 0.02390438247011952
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 1004,
+              "serious_errors": 6,
+              "acceptable_answers": 998,
+              "coverage": 0.98046875,
+              "risk": 0.00597609561752988
+            }
+          }
+        },
+        "g2": {
+          "tails": {
+            "count/all": {
+              "answered": 487,
+              "mae": 422.9548254620123,
+              "median": 0.0,
+              "p95": 2703.599999999993,
+              "normalized_mae": 0.004229548254620123
+            },
+            "count/nonzero": {
+              "answered": 331,
+              "mae": 622.2930513595167,
+              "median": 0.0,
+              "p95": 4489.5,
+              "normalized_mae": 0.006222930513595166
+            },
+            "count/rare_1_to_99": {
+              "answered": 88,
+              "mae": 0.6818181818181818,
+              "median": 0.0,
+              "p95": 2.6499999999999915,
+              "normalized_mae": 6.8181818181818174e-06
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 491,
+              "mae": 2039577.120162933,
+              "median": 0.0,
+              "p95": 8597343.0,
+              "normalized_mae": 0.004084084269137839
+            },
+            "sum/nonzero": {
+              "answered": 336,
+              "mae": 2980449.7916666665,
+              "median": 0.0,
+              "p95": 18389063.75,
+              "normalized_mae": 0.005968103872497148
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 46,
+              "acceptable_answers": 932,
+              "coverage": 0.955078125,
+              "risk": 0.04703476482617587
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 13,
+              "acceptable_answers": 965,
+              "coverage": 0.955078125,
+              "risk": 0.013292433537832311
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 0,
+              "acceptable_answers": 978,
+              "coverage": 0.955078125,
+              "risk": 0.0
+            }
+          }
+        },
+        "interval_width": {
+          "tails": {
+            "count/all": {
+              "answered": 487,
+              "mae": 422.9548254620123,
+              "median": 0.0,
+              "p95": 2703.599999999993,
+              "normalized_mae": 0.004229548254620123
+            },
+            "count/nonzero": {
+              "answered": 331,
+              "mae": 622.2930513595167,
+              "median": 0.0,
+              "p95": 4489.5,
+              "normalized_mae": 0.006222930513595166
+            },
+            "count/rare_1_to_99": {
+              "answered": 88,
+              "mae": 0.6818181818181818,
+              "median": 0.0,
+              "p95": 2.6499999999999915,
+              "normalized_mae": 6.8181818181818174e-06
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 491,
+              "mae": 2039577.120162933,
+              "median": 0.0,
+              "p95": 8597343.0,
+              "normalized_mae": 0.004084084269137839
+            },
+            "sum/nonzero": {
+              "answered": 336,
+              "mae": 2980449.7916666665,
+              "median": 0.0,
+              "p95": 18389063.75,
+              "normalized_mae": 0.005968103872497148
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 46,
+              "acceptable_answers": 932,
+              "coverage": 0.955078125,
+              "risk": 0.04703476482617587
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 13,
+              "acceptable_answers": 965,
+              "coverage": 0.955078125,
+              "risk": 0.013292433537832311
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 0,
+              "acceptable_answers": 978,
+              "coverage": 0.955078125,
+              "risk": 0.0
+            }
+          }
+        },
+        "postrepair_logit": {
+          "tails": {
+            "count/all": {
+              "answered": 487,
+              "mae": 422.9548254620123,
+              "median": 0.0,
+              "p95": 2703.599999999993,
+              "normalized_mae": 0.004229548254620123
+            },
+            "count/nonzero": {
+              "answered": 331,
+              "mae": 622.2930513595167,
+              "median": 0.0,
+              "p95": 4489.5,
+              "normalized_mae": 0.006222930513595166
+            },
+            "count/rare_1_to_99": {
+              "answered": 88,
+              "mae": 0.6818181818181818,
+              "median": 0.0,
+              "p95": 2.6499999999999915,
+              "normalized_mae": 6.8181818181818174e-06
+            },
+            "count/zero": {
+              "answered": 156,
+              "mae": 0.0,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 0.0
+            },
+            "sum/all": {
+              "answered": 491,
+              "mae": 2039577.120162933,
+              "median": 0.0,
+              "p95": 8597343.0,
+              "normalized_mae": 0.004084084269137839
+            },
+            "sum/nonzero": {
+              "answered": 336,
+              "mae": 2980449.7916666665,
+              "median": 0.0,
+              "p95": 18389063.75,
+              "normalized_mae": 0.005968103872497148
+            },
+            "sum/rare_1_to_99": {
+              "answered": 98,
+              "mae": 143257.51020408163,
+              "median": 0.0,
+              "p95": 47677.24999999999,
+              "normalized_mae": 0.00028686129986278924
+            },
+            "sum/zero": {
+              "answered": 155,
+              "mae": 7.974193548387097,
+              "median": 0.0,
+              "p95": 0.0,
+              "normalized_mae": 1.5967662172748107e-08
+            }
+          },
+          "relative_tolerance": {
+            "0.1": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 46,
+              "acceptable_answers": 932,
+              "coverage": 0.955078125,
+              "risk": 0.04703476482617587
+            },
+            "0.25": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 13,
+              "acceptable_answers": 965,
+              "coverage": 0.955078125,
+              "risk": 0.013292433537832311
+            },
+            "0.5": {
+              "queries": 1024,
+              "answered": 978,
+              "serious_errors": 0,
+              "acceptable_answers": 978,
+              "coverage": 0.955078125,
+              "risk": 0.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "scope": "Sensitivity diagnostics only; primary relative tolerance stays0.50 and original absolute floors are preserved",
+  "final_queries_executed": 0,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "automatic_promotion": false
+}

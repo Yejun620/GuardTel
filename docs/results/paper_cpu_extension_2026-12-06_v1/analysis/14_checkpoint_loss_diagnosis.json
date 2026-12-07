@@ -1,0 +1,134 @@
+{
+  "checkpoints": [
+    {
+      "seed": 42,
+      "checkpoint_sha256": {
+        "50": "9237e9c96ee8f49f60a38a6a90589ad7744dc58232c94e2be50908acfc8ae066",
+        "100": "9237e9c96ee8f49f60a38a6a90589ad7744dc58232c94e2be50908acfc8ae066",
+        "200": "9237e9c96ee8f49f60a38a6a90589ad7744dc58232c94e2be50908acfc8ae066",
+        "400": "9237e9c96ee8f49f60a38a6a90589ad7744dc58232c94e2be50908acfc8ae066"
+      },
+      "bank_sha256": {
+        "50": "c85d3c7a197abf8da9a1bf7695152c4907c287942b09df3ce62040d7137dc0fd",
+        "100": "c85d3c7a197abf8da9a1bf7695152c4907c287942b09df3ce62040d7137dc0fd",
+        "200": "c85d3c7a197abf8da9a1bf7695152c4907c287942b09df3ce62040d7137dc0fd",
+        "400": "c85d3c7a197abf8da9a1bf7695152c4907c287942b09df3ce62040d7137dc0fd"
+      },
+      "epoch50_100_identical_weights": true,
+      "epoch50_100_identical_bank": true,
+      "note": "Best-reconstruction-so-far checkpoints under a single 400-epoch beta schedule. Not exact endpoint states."
+    },
+    {
+      "seed": 43,
+      "checkpoint_sha256": {
+        "50": "cb7551272e92aec1961052e92934f4d1e74da514a975f0a27549eb313f5530c6",
+        "100": "cb7551272e92aec1961052e92934f4d1e74da514a975f0a27549eb313f5530c6",
+        "200": "cb7551272e92aec1961052e92934f4d1e74da514a975f0a27549eb313f5530c6",
+        "400": "cb7551272e92aec1961052e92934f4d1e74da514a975f0a27549eb313f5530c6"
+      },
+      "bank_sha256": {
+        "50": "94da7c70e012bfa83b352eaf4b8731c8a1bafb67d06438b8105439568eb37050",
+        "100": "94da7c70e012bfa83b352eaf4b8731c8a1bafb67d06438b8105439568eb37050",
+        "200": "94da7c70e012bfa83b352eaf4b8731c8a1bafb67d06438b8105439568eb37050",
+        "400": "94da7c70e012bfa83b352eaf4b8731c8a1bafb67d06438b8105439568eb37050"
+      },
+      "epoch50_100_identical_weights": true,
+      "epoch50_100_identical_bank": true,
+      "note": "Best-reconstruction-so-far checkpoints under a single 400-epoch beta schedule. Not exact endpoint states."
+    },
+    {
+      "seed": 44,
+      "checkpoint_sha256": {
+        "50": "4cc42300c983473aca637ce3fe3947d237dbbaf38547aeae338f9644be574d61",
+        "100": "4cc42300c983473aca637ce3fe3947d237dbbaf38547aeae338f9644be574d61",
+        "200": "804adc3f18ab418415b92ebc58fdfa4ca83e501c660ff1ae89e578766b20cf74",
+        "400": "4b584ff9307843dd9c460142a8999125010f0e2e7a81dcaa35bacebbe64fdfc5"
+      },
+      "bank_sha256": {
+        "50": "7107841f7fa23474d89f6ea1a71f0f5e10948d6480bc74079c6852250b3e54b6",
+        "100": "7107841f7fa23474d89f6ea1a71f0f5e10948d6480bc74079c6852250b3e54b6",
+        "200": "ba21f27bb3f78ad134669dd88f01ad7c51046f6aa7aa1f04ad4ab5cfe4efc1f9",
+        "400": "70b0894b333a0feafa87292c55f7c55223dbfbcc87acc93c058066e36005c00b"
+      },
+      "epoch50_100_identical_weights": true,
+      "epoch50_100_identical_bank": true,
+      "note": "Best-reconstruction-so-far checkpoints under a single 400-epoch beta schedule. Not exact endpoint states."
+    }
+  ],
+  "gradients": [
+    {
+      "seed": 42,
+      "batch_rows": 128,
+      "beta": 0.01,
+      "losses": {
+        "10_10": 15.217950820922852,
+        "10_0": 15.118498802185059,
+        "0_10": 3.873471260070801,
+        "0_0": 3.774019718170166
+      },
+      "num_continuous": 35,
+      "num_categories": [
+        8,
+        9,
+        9,
+        6,
+        2
+      ],
+      "categorical_penalty_branch_active": true,
+      "categorical_coefficient_gradient_delta_l2": 0.0,
+      "continuous_coefficient_gradient_delta_l2": 100.98568725585938,
+      "categorical_exactly_same_gradient": true,
+      "interpretation": "One fixed encoded batch per trained seed with matched RNG. No optimizer/checkpoint change. Check whether the categorical branch is active before attributing zero effect to its argmax-based nondifferentiability."
+    },
+    {
+      "seed": 43,
+      "batch_rows": 128,
+      "beta": 0.01,
+      "losses": {
+        "10_10": 2.2309892177581787,
+        "10_0": 2.1990108489990234,
+        "0_10": 0.9934028387069702,
+        "0_0": 0.9614245295524597
+      },
+      "num_continuous": 35,
+      "num_categories": [
+        8,
+        8,
+        9,
+        6,
+        2
+      ],
+      "categorical_penalty_branch_active": true,
+      "categorical_coefficient_gradient_delta_l2": 0.0,
+      "continuous_coefficient_gradient_delta_l2": 24.327171325683594,
+      "categorical_exactly_same_gradient": true,
+      "interpretation": "One fixed encoded batch per trained seed with matched RNG. No optimizer/checkpoint change. Check whether the categorical branch is active before attributing zero effect to its argmax-based nondifferentiability."
+    },
+    {
+      "seed": 44,
+      "batch_rows": 128,
+      "beta": 0.01,
+      "losses": {
+        "10_10": 75.92576599121094,
+        "10_0": 75.81935119628906,
+        "0_10": 7.967150688171387,
+        "0_0": 7.860739707946777
+      },
+      "num_continuous": 35,
+      "num_categories": [
+        8,
+        8,
+        9,
+        5,
+        2
+      ],
+      "categorical_penalty_branch_active": true,
+      "categorical_coefficient_gradient_delta_l2": 0.0,
+      "continuous_coefficient_gradient_delta_l2": 130.06881713867188,
+      "categorical_exactly_same_gradient": true,
+      "interpretation": "One fixed encoded batch per trained seed with matched RNG. No optimizer/checkpoint change. Check whether the categorical branch is active before attributing zero effect to its argmax-based nondifferentiability."
+    }
+  ],
+  "no_training": true,
+  "device": "cpu"
+}

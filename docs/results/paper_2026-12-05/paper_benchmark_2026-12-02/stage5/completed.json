@@ -1,0 +1,68 @@
+{
+  "status": "completed",
+  "copula": {
+    "status": "completed",
+    "fit_rows": 100000,
+    "fit_seconds": 14.070713688619435,
+    "total_seconds": 29.47583353612572,
+    "peak_rss_mib": 643.98828125,
+    "versions": {
+      "sdv": "1.22.1",
+      "copulas": "0.15.0",
+      "rdt": "1.17.0",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.12.0",
+      "torch": "2.5.1+cu121"
+    },
+    "model_sha256": "ab8ac6a1e1809376185b1a7efe71834994c2db01c9174b32184580919d13236c",
+    "model_bytes": 9441025,
+    "banks": [
+      {
+        "seed": 42,
+        "path": "runs/paper_benchmark_2026-12-02/copula/seed42.npz",
+        "sha256": "2da03695c6d609ff5e39c1f754c4830a2045519ffd06d882f1d92aa12a75e3a9",
+        "rows": 100000,
+        "sampling_seconds": 3.31898111756891
+      },
+      {
+        "seed": 43,
+        "path": "runs/paper_benchmark_2026-12-02/copula/seed43.npz",
+        "sha256": "a678cc7c657ab48642c3524fc9dcd9b1550a304f10e4959f15161ced7589499a",
+        "rows": 100000,
+        "sampling_seconds": 3.115316870622337
+      },
+      {
+        "seed": 44,
+        "path": "runs/paper_benchmark_2026-12-02/copula/seed44.npz",
+        "sha256": "ad8c3f0a6f115bd1a1d70d48e958944c01981eec631460e79a9298d718e1b20f",
+        "rows": 100000,
+        "sampling_seconds": 3.080834890715778
+      },
+      {
+        "seed": 48,
+        "path": "runs/paper_benchmark_2026-12-02/copula/seed48.npz",
+        "sha256": "d087e6bbb2ef916902a10e32989e8fa9b1ee0368efb52dd7011e624284e1b683",
+        "rows": 100000,
+        "sampling_seconds": 2.9509453922510147
+      },
+      {
+        "seed": 49,
+        "path": "runs/paper_benchmark_2026-12-02/copula/seed49.npz",
+        "sha256": "87dae8e084efa8f7ebb827b4dabee80bb80d16fc4036eb861bb8c4e81be42d6c",
+        "rows": 100000,
+        "sampling_seconds": 2.934217588044703
+      }
+    ],
+    "note": "Deterministic parameter fit; seeded generation replicates, not independent training seeds.",
+    "privacy_guarantee_claimed": false,
+    "paper_numerical_reproduction_claimed": false,
+    "legacy_final_queries_executed": 0,
+    "automatic_promotion": false
+  },
+  "probe_peak_rss_mib": 541.08203125,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

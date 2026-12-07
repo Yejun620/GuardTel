@@ -1,0 +1,779 @@
+{
+  "rows": [
+    {
+      "method": "copula_off",
+      "reference": "grid_certified",
+      "family": "ALL",
+      "coverage_change_ci95": [
+        -0.04171006944444451,
+        0.2482638888888889
+      ],
+      "risk_change_ci95": [
+        0.2620446069994263,
+        0.4575315721649483
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_midpoint",
+      "reference": "grid_certified",
+      "family": "ALL",
+      "coverage_change_ci95": [
+        0.38007812500000004,
+        0.609375
+      ],
+      "risk_change_ci95": [
+        0.22382812500000002,
+        0.4739583333333333
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_model_certificate",
+      "reference": "grid_certified",
+      "family": "ALL",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_calibrated",
+      "reference": "grid_certified",
+      "family": "ALL",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_native_veto",
+      "reference": "grid_certified",
+      "family": "ALL",
+      "coverage_change_ci95": [
+        0.01678240740740733,
+        0.0827546296296296
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.010601646492744901
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_tvae_veto",
+      "reference": "grid_certified",
+      "family": "ALL",
+      "coverage_change_ci95": [
+        0.01620370370370372,
+        0.09317129629629622
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.026098823210802247
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_off",
+      "reference": "grid_certified",
+      "family": "ALL",
+      "coverage_change_ci95": [
+        -0.16145833333333331,
+        0.13888888888888884
+      ],
+      "risk_change_ci95": [
+        0.13708732358870968,
+        0.3842316999395038
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_simple",
+      "reference": "grid_certified",
+      "family": "ALL",
+      "coverage_change_ci95": [
+        -0.46705729166666665,
+        -0.11458333333333337
+      ],
+      "risk_change_ci95": [
+        0.2948643410852713,
+        0.6917437825332561
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_veto",
+      "reference": "grid_certified",
+      "family": "ALL",
+      "coverage_change_ci95": [
+        -0.5567418981481482,
+        -0.3003472222222222
+      ],
+      "risk_change_ci95": [
+        0.07141369047619048,
+        0.3617681015998677
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "tvae_off",
+      "reference": "grid_certified",
+      "family": "ALL",
+      "coverage_change_ci95": [
+        -0.06597222222222221,
+        0.23440393518518507
+      ],
+      "risk_change_ci95": [
+        0.1790350760994683,
+        0.3625471886367799
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "tvae_veto",
+      "reference": "grid_certified",
+      "family": "ALL",
+      "coverage_change_ci95": [
+        -0.5168547453703703,
+        -0.2563512731481482
+      ],
+      "risk_change_ci95": [
+        0.045850896768327966,
+        0.24631883685023132
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "copula_off",
+      "reference": "grid_certified",
+      "family": "count",
+      "coverage_change_ci95": [
+        0.0625,
+        0.31328124999999574
+      ],
+      "risk_change_ci95": [
+        0.07291666666666667,
+        0.34375
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_midpoint",
+      "reference": "grid_certified",
+      "family": "count",
+      "coverage_change_ci95": [
+        0.0625,
+        0.31328124999999574
+      ],
+      "risk_change_ci95": [
+        0.0625,
+        0.31328124999999574
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_model_certificate",
+      "reference": "grid_certified",
+      "family": "count",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_calibrated",
+      "reference": "grid_certified",
+      "family": "count",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_native_veto",
+      "reference": "grid_certified",
+      "family": "count",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_tvae_veto",
+      "reference": "grid_certified",
+      "family": "count",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_off",
+      "reference": "grid_certified",
+      "family": "count",
+      "coverage_change_ci95": [
+        0.0625,
+        0.31328124999999574
+      ],
+      "risk_change_ci95": [
+        0.041666666666666664,
+        0.25
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_simple",
+      "reference": "grid_certified",
+      "family": "count",
+      "coverage_change_ci95": [
+        -0.8020833333333334,
+        -0.4375
+      ],
+      "risk_change_ci95": [
+        0.42857142857142855,
+        0.9285714285714286
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_veto",
+      "reference": "grid_certified",
+      "family": "count",
+      "coverage_change_ci95": [
+        -0.8646701388888889,
+        -0.5902777777777778
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.17767379679144338
+      ],
+      "defined_risk_replicates": 1992
+    },
+    {
+      "method": "tvae_off",
+      "reference": "grid_certified",
+      "family": "count",
+      "coverage_change_ci95": [
+        0.0625,
+        0.31328124999999574
+      ],
+      "risk_change_ci95": [
+        0.03125,
+        0.24305555555555555
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "tvae_veto",
+      "reference": "grid_certified",
+      "family": "count",
+      "coverage_change_ci95": [
+        -0.78125,
+        -0.5104166666666666
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0883021390374328
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "copula_off",
+      "reference": "grid_certified",
+      "family": "frequency",
+      "coverage_change_ci95": [
+        -0.28125,
+        0.17708333333333337
+      ],
+      "risk_change_ci95": [
+        0.35,
+        0.7879186602870811
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_midpoint",
+      "reference": "grid_certified",
+      "family": "frequency",
+      "coverage_change_ci95": [
+        0.34375,
+        0.6882812499999957
+      ],
+      "risk_change_ci95": [
+        0.28125,
+        0.59375
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_model_certificate",
+      "reference": "grid_certified",
+      "family": "frequency",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_calibrated",
+      "reference": "grid_certified",
+      "family": "frequency",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_native_veto",
+      "reference": "grid_certified",
+      "family": "frequency",
+      "coverage_change_ci95": [
+        0.00694444444444442,
+        0.09722222222222221
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_tvae_veto",
+      "reference": "grid_certified",
+      "family": "frequency",
+      "coverage_change_ci95": [
+        0.00694444444444442,
+        0.08680555555555558
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.04918032786885246
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_off",
+      "reference": "grid_certified",
+      "family": "frequency",
+      "coverage_change_ci95": [
+        -0.45833333333333337,
+        0.03125
+      ],
+      "risk_change_ci95": [
+        0.2857142857142857,
+        0.8
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_simple",
+      "reference": "grid_certified",
+      "family": "frequency",
+      "coverage_change_ci95": [
+        -0.47916666666666663,
+        -0.010416666666666685
+      ],
+      "risk_change_ci95": [
+        0.2857142857142857,
+        0.7777777777777778
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_veto",
+      "reference": "grid_certified",
+      "family": "frequency",
+      "coverage_change_ci95": [
+        -0.6042534722222221,
+        -0.2222222222222222
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 1994
+    },
+    {
+      "method": "tvae_off",
+      "reference": "grid_certified",
+      "family": "frequency",
+      "coverage_change_ci95": [
+        -0.30217013888888894,
+        0.14592013888888838
+      ],
+      "risk_change_ci95": [
+        0.1515063424947146,
+        0.4536316776007496
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "tvae_veto",
+      "reference": "grid_certified",
+      "family": "frequency",
+      "coverage_change_ci95": [
+        -0.6111111111111112,
+        -0.22569444444444445
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.36363636363636365
+      ],
+      "defined_risk_replicates": 1994
+    },
+    {
+      "method": "copula_off",
+      "reference": "grid_certified",
+      "family": "quantile",
+      "coverage_change_ci95": [
+        -0.10416666666666663,
+        0.34375
+      ],
+      "risk_change_ci95": [
+        0.45713403880070547,
+        0.7348680773249738
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_midpoint",
+      "reference": "grid_certified",
+      "family": "quantile",
+      "coverage_change_ci95": [
+        0.5520833333333333,
+        0.8541666666666666
+      ],
+      "risk_change_ci95": [
+        0.2916666666666667,
+        0.6145833333333334
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_model_certificate",
+      "reference": "grid_certified",
+      "family": "quantile",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_calibrated",
+      "reference": "grid_certified",
+      "family": "quantile",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_native_veto",
+      "reference": "grid_certified",
+      "family": "quantile",
+      "coverage_change_ci95": [
+        0.030034722222222195,
+        0.13773148148148148
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.03658816289997761
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_tvae_veto",
+      "reference": "grid_certified",
+      "family": "quantile",
+      "coverage_change_ci95": [
+        0.030092592592592615,
+        0.1585648148148148
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.07029246597514459
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_off",
+      "reference": "grid_certified",
+      "family": "quantile",
+      "coverage_change_ci95": [
+        -0.28125,
+        0.17708333333333334
+      ],
+      "risk_change_ci95": [
+        0.2666176470588235,
+        0.6428571428571429
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_simple",
+      "reference": "grid_certified",
+      "family": "quantile",
+      "coverage_change_ci95": [
+        -0.30911458333333336,
+        0.125
+      ],
+      "risk_change_ci95": [
+        0.13203445447087778,
+        0.5714285714285714
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_veto",
+      "reference": "grid_certified",
+      "family": "quantile",
+      "coverage_change_ci95": [
+        -0.38541666666666663,
+        -0.03819444444444445
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.34782608695652173
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "tvae_off",
+      "reference": "grid_certified",
+      "family": "quantile",
+      "coverage_change_ci95": [
+        -0.13897569444444444,
+        0.3229166666666667
+      ],
+      "risk_change_ci95": [
+        0.3754276315789474,
+        0.647070092404778
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "tvae_veto",
+      "reference": "grid_certified",
+      "family": "quantile",
+      "coverage_change_ci95": [
+        -0.38197337962962963,
+        -0.033564814814814825
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.2842481203007517
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "copula_off",
+      "reference": "grid_certified",
+      "family": "sum",
+      "coverage_change_ci95": [
+        0.03125,
+        0.25
+      ],
+      "risk_change_ci95": [
+        0.03125,
+        0.28125
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_midpoint",
+      "reference": "grid_certified",
+      "family": "sum",
+      "coverage_change_ci95": [
+        0.03125,
+        0.25
+      ],
+      "risk_change_ci95": [
+        0.03125,
+        0.25
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_model_certificate",
+      "reference": "grid_certified",
+      "family": "sum",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_calibrated",
+      "reference": "grid_certified",
+      "family": "sum",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_native_veto",
+      "reference": "grid_certified",
+      "family": "sum",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "grid_then_tvae_veto",
+      "reference": "grid_certified",
+      "family": "sum",
+      "coverage_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.0
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_off",
+      "reference": "grid_certified",
+      "family": "sum",
+      "coverage_change_ci95": [
+        0.03125,
+        0.25
+      ],
+      "risk_change_ci95": [
+        0.07291666666666667,
+        0.3229166666666667
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_simple",
+      "reference": "grid_certified",
+      "family": "sum",
+      "coverage_change_ci95": [
+        -0.78125,
+        -0.4583333333333333
+      ],
+      "risk_change_ci95": [
+        0.3547912713472486,
+        0.9474342105263154
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "native_veto",
+      "reference": "grid_certified",
+      "family": "sum",
+      "coverage_change_ci95": [
+        -0.8923611111111112,
+        -0.6354166666666667
+      ],
+      "risk_change_ci95": [
+        0.13333333333333333,
+        1.0
+      ],
+      "defined_risk_replicates": 1999
+    },
+    {
+      "method": "tvae_off",
+      "reference": "grid_certified",
+      "family": "sum",
+      "coverage_change_ci95": [
+        0.03125,
+        0.25
+      ],
+      "risk_change_ci95": [
+        0.03819444444444445,
+        0.2638888888888889
+      ],
+      "defined_risk_replicates": 2000
+    },
+    {
+      "method": "tvae_veto",
+      "reference": "grid_certified",
+      "family": "sum",
+      "coverage_change_ci95": [
+        -0.7708333333333334,
+        -0.5
+      ],
+      "risk_change_ci95": [
+        0.0,
+        0.47619047619047616
+      ],
+      "defined_risk_replicates": 2000
+    }
+  ],
+  "note": "Service-coverage/unsafe-risk block bootstrap; numeric and empty-status metrics reported separately",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

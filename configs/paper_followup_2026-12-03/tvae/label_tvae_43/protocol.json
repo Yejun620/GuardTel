@@ -1,0 +1,43 @@
+{
+  "archive": {
+    "path": "data/processed/nf_unsw_nb15_v2/overnight_100k/selected.csv",
+    "sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+    "rows": 100000,
+    "columns": [
+      "L4_SRC_PORT",
+      "L4_DST_PORT",
+      "PROTOCOL",
+      "IN_BYTES",
+      "OUT_BYTES",
+      "IN_PKTS",
+      "OUT_PKTS",
+      "FLOW_DURATION_MILLISECONDS"
+    ]
+  },
+  "epochs": 300,
+  "profile_epochs": 2,
+  "retained": {
+    "batches": 5,
+    "rows_per_batch": 20000,
+    "total_rows": 100000,
+    "latent_seed_base": 202612020
+  },
+  "code_files": {
+    "scripts/paper_followup_common.py": "f24fd903ef9036cb198fd092e132e91db077371cffb38b42501ca6e0bf9b0081",
+    "scripts/paper_followup_prepare.py": "0cf9cf84533aec99b4fbfc876fec4394b8b7a48caf160c3f266331282fe90b19",
+    "scripts/paper_followup_job.py": "fc02950c395509d40048054adee6883ba766b5684638f391dd9aec379b314731",
+    "scripts/paper_followup_queue.py": "c8c804808efd72b2520c30f7f5a93c34fb8b7c111026c760b52970c0fc7194ef",
+    "tests/test_app_paper_followup.py": "2ec39b30291b9d4db492c1df69ca8e75aa61b2846c21fcd182282df6542f30fc",
+    "scripts/paper_corr_ablation.py": "9cdd6867a3b9f782664c748b1c81da71796cff0b5291e9656bc954debdb3a950",
+    "scripts/paper_tvae_train.py": "60ad0ba8c3550babc758b77246b25b70af655ecf405f2d71b83eff86d2eba3e8",
+    "scripts/paper_serving_worker.py": "cce72949045c0ecab7cfe1f8fa3d63cb96ba6392467663cf6e0d7546f9bea195",
+    "scripts/paper_evaluate.py": "65538ee691ce3172354af7bf618c9259a07152322c0835b6ce6028e671f00e05",
+    "scripts/paper_upstream.py": "d9a3ba6f87befd54cd91c7d38a240f42b1052d25e6372c7949cca0239f95be33",
+    "scripts/paper_baselines.py": "d34f6b2fa0f904cefaef923c9ae1ff507597e5fe7789403b82f0238f03d62e44",
+    "scripts/run_prvtel_pilot.py": "978895eef17e5136580025eb6f05b413bf184484c030328f298c4f650e973d92",
+    "app/paper_stats.py": "501c464390396f90d87635f1419053c9600dea1ee74a192be97e4f838d786810",
+    "configs/paper_benchmark_2026-12-02/protocol.json": "94800825d2cd547bcc5fd34a23aae57b95ac0c582e98b3c26258d4cebadbaf79",
+    "runs/paper_extra_2026-12-03/correlation/results.json": "ba39401ed4fdbafa6203bb3c0022be0da103496b3f342ab346c96e9340962215"
+  },
+  "base_files": {}
+}

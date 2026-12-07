@@ -1,0 +1,85 @@
+{
+  "version": "bilol-selected-source-v1",
+  "files": {
+    "calibration/query_spec.py": {
+      "repository": "https://github.com/Yejun620/GuardTel",
+      "branch": "codex/bilol-guardtel-calibration",
+      "commit": "f9f3b0befa19506d10584eb5f4ab33d8cb63e2b5",
+      "path": "src/guardtel/query_spec.py",
+      "source_sha256": "92e0acda3b0a568358588ff20ce8cd5fbb24ea9953a591435bc44dcb8f0409c8",
+      "sha256": "92e0acda3b0a568358588ff20ce8cd5fbb24ea9953a591435bc44dcb8f0409c8",
+      "copy": "verbatim"
+    },
+    "calibration/gate_features.py": {
+      "repository": "https://github.com/Yejun620/GuardTel",
+      "branch": "codex/bilol-guardtel-calibration",
+      "commit": "f9f3b0befa19506d10584eb5f4ab33d8cb63e2b5",
+      "path": "src/guardtel/gate_features.py",
+      "source_sha256": "1f4a3d8820d8aede63ff3eabc0f7099af40ee11142420cd47dc3c7edac977bb9",
+      "sha256": "1f4a3d8820d8aede63ff3eabc0f7099af40ee11142420cd47dc3c7edac977bb9",
+      "copy": "verbatim"
+    },
+    "calibration/gating.py": {
+      "repository": "https://github.com/Yejun620/GuardTel",
+      "branch": "codex/bilol-guardtel-calibration",
+      "commit": "f9f3b0befa19506d10584eb5f4ab33d8cb63e2b5",
+      "path": "src/guardtel/gating.py",
+      "source_sha256": "01e2af2ce9b0dfcf9e2d108c250702c951dca8180277a2b8197f9917f60921db",
+      "sha256": "01e2af2ce9b0dfcf9e2d108c250702c951dca8180277a2b8197f9917f60921db",
+      "copy": "verbatim"
+    },
+    "calibration/retained_evidence.py": {
+      "repository": "https://github.com/Yejun620/GuardTel",
+      "branch": "codex/bilol-guardtel-calibration",
+      "commit": "f9f3b0befa19506d10584eb5f4ab33d8cb63e2b5",
+      "path": "src/guardtel/retained_evidence.py",
+      "source_sha256": "4073f10d7b96aa3806e0db9ebe5caa0b4f3372e708f5ce1bc6e7fed5d5949f53",
+      "sha256": "4073f10d7b96aa3806e0db9ebe5caa0b4f3372e708f5ce1bc6e7fed5d5949f53",
+      "copy": "verbatim"
+    },
+    "calibration/simple_evidence.py": {
+      "repository": "https://github.com/Yejun620/GuardTel",
+      "branch": "codex/bilol-guardtel-calibration",
+      "commit": "f9f3b0befa19506d10584eb5f4ab33d8cb63e2b5",
+      "path": "src/guardtel/simple_evidence.py",
+      "source_sha256": "c738ed28489934bffa19b69b61f877500fd6d3c9b8ca08f798c566d66ee7f801",
+      "sha256": "c738ed28489934bffa19b69b61f877500fd6d3c9b8ca08f798c566d66ee7f801",
+      "copy": "verbatim"
+    },
+    "retention/workload.py": {
+      "repository": "https://github.com/Yejun620/GuardTel",
+      "branch": "codex/bilol-query-workload",
+      "commit": "ef8f4fbfec48096edc250f5edc163f6aed2afc7e",
+      "path": "research/workload.py",
+      "source_sha256": "393905f5f52f246a1498445ed6f1f714741d1c90582bf63004b32d6a555da9e9",
+      "sha256": "393905f5f52f246a1498445ed6f1f714741d1c90582bf63004b32d6a555da9e9",
+      "copy": "verbatim; adapter invokes structural coverage only, not historical query construction"
+    },
+    "calibration/consensus_kernel.py": {
+      "repository": "https://github.com/Yejun620/GuardTel",
+      "branch": "codex/bilol-guardtel-calibration",
+      "commit": "f9f3b0befa19506d10584eb5f4ab33d8cb63e2b5",
+      "path": "src/guardtel/saved_zero_consensus.py",
+      "source_sha256": "ecddd0db14dd96ac92665431a797b7df9c3e163a9bd8db244b5c1ca79cb2383f",
+      "sha256": "6bef2055b142891c83e040c96255ece085bb1a5338a0c84e0ff00e6f67acd40a",
+      "copy": "Selected function bodies verbatim; dependencies reduced to serving-safe modules",
+      "function_sha256": {
+        "validate_auxiliary": "d41e41f9b1c7a6fd314edfb83b56c8b4f79dff11c8327bf2b6a0607d08d1266c",
+        "decide_consensus": "dd6158518259f7ab30dbce2d3c408510bd9a7c4f009d4284f8a8c81e75e7578f"
+      }
+    },
+    "__init__.py": {
+      "sha256": "4f1d2aaeb6ca7143888993092acf0d27e810a485144b181ed2468fc4cb2e2845",
+      "copy": "namespace initializer"
+    },
+    "calibration/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "copy": "namespace initializer"
+    },
+    "retention/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "copy": "namespace initializer"
+    }
+  },
+  "scope": "Selected serving-safe calibration policies and structural workload coverage; historical workloads, final evaluations, private releases and model weights are not imported."
+}

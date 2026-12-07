@@ -1,0 +1,1946 @@
+{
+  "cohorts": {
+    "original": {
+      "pooled": [
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "queries": 2325,
+          "answered": 1378,
+          "serious_errors": 5,
+          "coverage": 0.5926881720430107,
+          "risk": 0.00362844702467344
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "queries": 2325,
+          "answered": 1390,
+          "serious_errors": 9,
+          "coverage": 0.5978494623655914,
+          "risk": 0.006474820143884892
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "queries": 2325,
+          "answered": 1508,
+          "serious_errors": 107,
+          "coverage": 0.6486021505376344,
+          "risk": 0.0709549071618037
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "queries": 2325,
+          "answered": 2055,
+          "serious_errors": 0,
+          "coverage": 0.8838709677419355,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "queries": 2325,
+          "answered": 1508,
+          "serious_errors": 99,
+          "coverage": 0.6486021505376344,
+          "risk": 0.0656498673740053
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "queries": 2325,
+          "answered": 1325,
+          "serious_errors": 0,
+          "coverage": 0.5698924731182796,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "queries": 2325,
+          "answered": 1396,
+          "serious_errors": 14,
+          "coverage": 0.6004301075268818,
+          "risk": 0.01002865329512894
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "queries": 2325,
+          "answered": 1378,
+          "serious_errors": 5,
+          "coverage": 0.5926881720430107,
+          "risk": 0.00362844702467344
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "queries": 2325,
+          "answered": 1378,
+          "serious_errors": 5,
+          "coverage": 0.5926881720430107,
+          "risk": 0.00362844702467344
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "queries": 2325,
+          "answered": 1378,
+          "serious_errors": 19,
+          "coverage": 0.5926881720430107,
+          "risk": 0.013788098693759071
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "queries": 2325,
+          "answered": 1378,
+          "serious_errors": 22,
+          "coverage": 0.5926881720430107,
+          "risk": 0.015965166908563134
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "queries": 2325,
+          "answered": 1378,
+          "serious_errors": 5,
+          "coverage": 0.5926881720430107,
+          "risk": 0.00362844702467344
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "queries": 2325,
+          "answered": 1378,
+          "serious_errors": 3,
+          "coverage": 0.5926881720430107,
+          "risk": 0.0021770682148040637
+        }
+      ],
+      "by_family": [
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.6666666666666666,
+          "risk": 0.2
+        },
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 9,
+          "serious_errors": 0,
+          "coverage": 0.025,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 34,
+          "serious_errors": 3,
+          "coverage": 0.3238095238095238,
+          "risk": 0.08823529411764706
+        },
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "family": "sum",
+          "queries": 900,
+          "answered": 620,
+          "serious_errors": 0,
+          "coverage": 0.6888888888888889,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.6666666666666666,
+          "risk": 0.2
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 16,
+          "serious_errors": 4,
+          "coverage": 0.044444444444444446,
+          "risk": 0.25
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 39,
+          "serious_errors": 3,
+          "coverage": 0.37142857142857144,
+          "risk": 0.07692307692307693
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "family": "sum",
+          "queries": 900,
+          "answered": 620,
+          "serious_errors": 0,
+          "coverage": 0.6888888888888889,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 41,
+          "serious_errors": 34,
+          "coverage": 0.9111111111111111,
+          "risk": 0.8292682926829268
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 8,
+          "coverage": 0.7833333333333333,
+          "risk": 0.011347517730496455
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.6666666666666666,
+          "risk": 0.2
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 50,
+          "serious_errors": 23,
+          "coverage": 0.1388888888888889,
+          "risk": 0.46
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 82,
+          "serious_errors": 40,
+          "coverage": 0.780952380952381,
+          "risk": 0.4878048780487805
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "family": "sum",
+          "queries": 900,
+          "answered": 620,
+          "serious_errors": 0,
+          "coverage": 0.6888888888888889,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 45,
+          "serious_errors": 0,
+          "coverage": 1.0,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "family": "count",
+          "queries": 900,
+          "answered": 810,
+          "serious_errors": 0,
+          "coverage": 0.9,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 15,
+          "serious_errors": 0,
+          "coverage": 1.0,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 360,
+          "serious_errors": 0,
+          "coverage": 1.0,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 105,
+          "serious_errors": 0,
+          "coverage": 1.0,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "family": "sum",
+          "queries": 900,
+          "answered": 720,
+          "serious_errors": 0,
+          "coverage": 0.8,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 41,
+          "serious_errors": 34,
+          "coverage": 0.9111111111111111,
+          "risk": 0.8292682926829268
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.6666666666666666,
+          "risk": 0.2
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 50,
+          "serious_errors": 23,
+          "coverage": 0.1388888888888889,
+          "risk": 0.46
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 82,
+          "serious_errors": 40,
+          "coverage": 0.780952380952381,
+          "risk": 0.4878048780487805
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "family": "sum",
+          "queries": 900,
+          "answered": 620,
+          "serious_errors": 0,
+          "coverage": 0.6888888888888889,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "family": "sum",
+          "queries": 900,
+          "answered": 620,
+          "serious_errors": 0,
+          "coverage": 0.6888888888888889,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 3,
+          "serious_errors": 3,
+          "coverage": 0.06666666666666667,
+          "risk": 1.0
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 5,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0070921985815602835
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.6666666666666666,
+          "risk": 0.2
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 20,
+          "serious_errors": 1,
+          "coverage": 0.05555555555555555,
+          "risk": 0.05
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 38,
+          "serious_errors": 3,
+          "coverage": 0.3619047619047619,
+          "risk": 0.07894736842105263
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "family": "sum",
+          "queries": 900,
+          "answered": 620,
+          "serious_errors": 0,
+          "coverage": 0.6888888888888889,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.6666666666666666,
+          "risk": 0.2
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 9,
+          "serious_errors": 0,
+          "coverage": 0.025,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 34,
+          "serious_errors": 3,
+          "coverage": 0.3238095238095238,
+          "risk": 0.08823529411764706
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "family": "sum",
+          "queries": 900,
+          "answered": 620,
+          "serious_errors": 0,
+          "coverage": 0.6888888888888889,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.6666666666666666,
+          "risk": 0.2
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 9,
+          "serious_errors": 1,
+          "coverage": 0.025,
+          "risk": 0.1111111111111111
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 34,
+          "serious_errors": 2,
+          "coverage": 0.3238095238095238,
+          "risk": 0.058823529411764705
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "family": "sum",
+          "queries": 900,
+          "answered": 620,
+          "serious_errors": 0,
+          "coverage": 0.6888888888888889,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.6666666666666666,
+          "risk": 0.2
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 9,
+          "serious_errors": 1,
+          "coverage": 0.025,
+          "risk": 0.1111111111111111
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 34,
+          "serious_errors": 16,
+          "coverage": 0.3238095238095238,
+          "risk": 0.47058823529411764
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "family": "sum",
+          "queries": 900,
+          "answered": 620,
+          "serious_errors": 0,
+          "coverage": 0.6888888888888889,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.6666666666666666,
+          "risk": 0.2
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 9,
+          "serious_errors": 4,
+          "coverage": 0.025,
+          "risk": 0.4444444444444444
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 34,
+          "serious_errors": 16,
+          "coverage": 0.3238095238095238,
+          "risk": 0.47058823529411764
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "family": "sum",
+          "queries": 900,
+          "answered": 620,
+          "serious_errors": 0,
+          "coverage": 0.6888888888888889,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.6666666666666666,
+          "risk": 0.2
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 9,
+          "serious_errors": 0,
+          "coverage": 0.025,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 34,
+          "serious_errors": 3,
+          "coverage": 0.3238095238095238,
+          "risk": 0.08823529411764706
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "family": "sum",
+          "queries": 900,
+          "answered": 620,
+          "serious_errors": 0,
+          "coverage": 0.6888888888888889,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.6666666666666666,
+          "risk": 0.2
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 9,
+          "serious_errors": 0,
+          "coverage": 0.025,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 34,
+          "serious_errors": 1,
+          "coverage": 0.3238095238095238,
+          "risk": 0.029411764705882353
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "family": "sum",
+          "queries": 900,
+          "answered": 620,
+          "serious_errors": 0,
+          "coverage": 0.6888888888888889,
+          "risk": 0.0
+        }
+      ],
+      "costs": {
+        "native_peer_banks_bytes": 2875263,
+        "medium_summary_bytes": 39308,
+        "schema_summary_bytes": 237110,
+        "tvae_extra_bytes_by_seed": [
+          1355338,
+          1348595,
+          1376107,
+          1362468,
+          1343469
+        ],
+        "copula_extra_bytes_by_seed": [
+          1515484,
+          1514730,
+          1513122,
+          1514909,
+          1513984
+        ],
+        "deployment_bytes": {
+          "hybrid": [
+            2914571,
+            2914571,
+            2914571,
+            2914571,
+            2914571
+          ],
+          "summary_only": [
+            39308,
+            39308,
+            39308,
+            39308,
+            39308
+          ],
+          "tvae_veto": [
+            4269909,
+            4263166,
+            4290678,
+            4277039,
+            4258040
+          ],
+          "copula_veto": [
+            4430055,
+            4429301,
+            4427693,
+            4429480,
+            4428555
+          ],
+          "both_veto": [
+            5785393,
+            5777896,
+            5803800,
+            5791948,
+            5772024
+          ],
+          "schema_summary": [
+            237110,
+            237110,
+            237110,
+            237110,
+            237110
+          ]
+        },
+        "note": "Per deployment: all5 PrvTel peer banks, plus one corresponding TVAE/Copula bank; generator model files excluded as optional fixed-bank serving artifacts"
+      },
+      "schema_general_answers_independently_checked": 316,
+      "all_baseline_decisions_reproduced": true
+    },
+    "new100k": {
+      "pooled": [
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "queries": 2325,
+          "answered": 1454,
+          "serious_errors": 7,
+          "coverage": 0.6253763440860215,
+          "risk": 0.004814305364511692
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "queries": 2325,
+          "answered": 1461,
+          "serious_errors": 12,
+          "coverage": 0.6283870967741936,
+          "risk": 0.008213552361396304
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "queries": 2325,
+          "answered": 1582,
+          "serious_errors": 104,
+          "coverage": 0.6804301075268817,
+          "risk": 0.06573957016434892
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "queries": 2325,
+          "answered": 2110,
+          "serious_errors": 0,
+          "coverage": 0.9075268817204301,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "queries": 2325,
+          "answered": 1582,
+          "serious_errors": 102,
+          "coverage": 0.6804301075268817,
+          "risk": 0.06447534766118837
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "queries": 2325,
+          "answered": 1390,
+          "serious_errors": 0,
+          "coverage": 0.5978494623655914,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "queries": 2325,
+          "answered": 1478,
+          "serious_errors": 19,
+          "coverage": 0.6356989247311828,
+          "risk": 0.012855209742895805
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "queries": 2325,
+          "answered": 1454,
+          "serious_errors": 9,
+          "coverage": 0.6253763440860215,
+          "risk": 0.006189821182943604
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "queries": 2325,
+          "answered": 1454,
+          "serious_errors": 11,
+          "coverage": 0.6253763440860215,
+          "risk": 0.007565337001375516
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "queries": 2325,
+          "answered": 1454,
+          "serious_errors": 17,
+          "coverage": 0.6253763440860215,
+          "risk": 0.011691884456671253
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "queries": 2325,
+          "answered": 1454,
+          "serious_errors": 29,
+          "coverage": 0.6253763440860215,
+          "risk": 0.019944979367262722
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "queries": 2325,
+          "answered": 1454,
+          "serious_errors": 7,
+          "coverage": 0.6253763440860215,
+          "risk": 0.004814305364511692
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "queries": 2325,
+          "answered": 1454,
+          "serious_errors": 6,
+          "coverage": 0.6253763440860215,
+          "risk": 0.0041265474552957355
+        }
+      ],
+      "by_family": [
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 13,
+          "serious_errors": 1,
+          "coverage": 0.8666666666666667,
+          "risk": 0.07692307692307693
+        },
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.027777777777777776,
+          "risk": 0.2
+        },
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 41,
+          "serious_errors": 4,
+          "coverage": 0.3904761904761905,
+          "risk": 0.0975609756097561
+        },
+        {
+          "study": "cohorts",
+          "method": "both_veto",
+          "family": "sum",
+          "queries": 900,
+          "answered": 685,
+          "serious_errors": 0,
+          "coverage": 0.7611111111111111,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 13,
+          "serious_errors": 1,
+          "coverage": 0.8666666666666667,
+          "risk": 0.07692307692307693
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 14,
+          "serious_errors": 6,
+          "coverage": 0.03888888888888889,
+          "risk": 0.42857142857142855
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 44,
+          "serious_errors": 5,
+          "coverage": 0.41904761904761906,
+          "risk": 0.11363636363636363
+        },
+        {
+          "study": "cohorts",
+          "method": "copula_veto",
+          "family": "sum",
+          "queries": 900,
+          "answered": 685,
+          "serious_errors": 0,
+          "coverage": 0.7611111111111111,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 35,
+          "serious_errors": 30,
+          "coverage": 0.7777777777777778,
+          "risk": 0.8571428571428571
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "family": "count",
+          "queries": 900,
+          "answered": 710,
+          "serious_errors": 6,
+          "coverage": 0.7888888888888889,
+          "risk": 0.008450704225352112
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 14,
+          "serious_errors": 1,
+          "coverage": 0.9333333333333333,
+          "risk": 0.07142857142857142
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 46,
+          "serious_errors": 27,
+          "coverage": 0.12777777777777777,
+          "risk": 0.5869565217391305
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 88,
+          "serious_errors": 36,
+          "coverage": 0.8380952380952381,
+          "risk": 0.4090909090909091
+        },
+        {
+          "study": "cohorts",
+          "method": "hybrid",
+          "family": "sum",
+          "queries": 900,
+          "answered": 689,
+          "serious_errors": 4,
+          "coverage": 0.7655555555555555,
+          "risk": 0.005805515239477504
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 45,
+          "serious_errors": 0,
+          "coverage": 1.0,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "family": "count",
+          "queries": 900,
+          "answered": 810,
+          "serious_errors": 0,
+          "coverage": 0.9,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 15,
+          "serious_errors": 0,
+          "coverage": 1.0,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 360,
+          "serious_errors": 0,
+          "coverage": 1.0,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 105,
+          "serious_errors": 0,
+          "coverage": 1.0,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "schema_summary",
+          "family": "sum",
+          "queries": 900,
+          "answered": 775,
+          "serious_errors": 0,
+          "coverage": 0.8611111111111112,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 35,
+          "serious_errors": 30,
+          "coverage": 0.7777777777777778,
+          "risk": 0.8571428571428571
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "family": "count",
+          "queries": 900,
+          "answered": 710,
+          "serious_errors": 4,
+          "coverage": 0.7888888888888889,
+          "risk": 0.005633802816901409
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 14,
+          "serious_errors": 1,
+          "coverage": 0.9333333333333333,
+          "risk": 0.07142857142857142
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 46,
+          "serious_errors": 27,
+          "coverage": 0.12777777777777777,
+          "risk": 0.5869565217391305
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 88,
+          "serious_errors": 36,
+          "coverage": 0.8380952380952381,
+          "risk": 0.4090909090909091
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_first",
+          "family": "sum",
+          "queries": 900,
+          "answered": 689,
+          "serious_errors": 4,
+          "coverage": 0.7655555555555555,
+          "risk": 0.005805515239477504
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "cohorts",
+          "method": "summary_only",
+          "family": "sum",
+          "queries": 900,
+          "answered": 685,
+          "serious_errors": 0,
+          "coverage": 0.7611111111111111,
+          "risk": 0.0
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 3,
+          "serious_errors": 3,
+          "coverage": 0.06666666666666667,
+          "risk": 1.0
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "family": "count",
+          "queries": 900,
+          "answered": 709,
+          "serious_errors": 3,
+          "coverage": 0.7877777777777778,
+          "risk": 0.004231311706629055
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 13,
+          "serious_errors": 1,
+          "coverage": 0.8666666666666667,
+          "risk": 0.07692307692307693
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 19,
+          "serious_errors": 3,
+          "coverage": 0.05277777777777778,
+          "risk": 0.15789473684210525
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 45,
+          "serious_errors": 5,
+          "coverage": 0.42857142857142855,
+          "risk": 0.1111111111111111
+        },
+        {
+          "study": "cohorts",
+          "method": "tvae_veto",
+          "family": "sum",
+          "queries": 900,
+          "answered": 689,
+          "serious_errors": 4,
+          "coverage": 0.7655555555555555,
+          "risk": 0.005805515239477504
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 13,
+          "serious_errors": 1,
+          "coverage": 0.8666666666666667,
+          "risk": 0.07692307692307693
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 10,
+          "serious_errors": 3,
+          "coverage": 0.027777777777777776,
+          "risk": 0.3
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 41,
+          "serious_errors": 5,
+          "coverage": 0.3904761904761905,
+          "risk": 0.12195121951219512
+        },
+        {
+          "study": "matched",
+          "method": "both_disagreement",
+          "family": "sum",
+          "queries": 900,
+          "answered": 685,
+          "serious_errors": 0,
+          "coverage": 0.7611111111111111,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 13,
+          "serious_errors": 1,
+          "coverage": 0.8666666666666667,
+          "risk": 0.07692307692307693
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 10,
+          "serious_errors": 5,
+          "coverage": 0.027777777777777776,
+          "risk": 0.5
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 41,
+          "serious_errors": 5,
+          "coverage": 0.3904761904761905,
+          "risk": 0.12195121951219512
+        },
+        {
+          "study": "matched",
+          "method": "copula_disagreement",
+          "family": "sum",
+          "queries": 900,
+          "answered": 685,
+          "serious_errors": 0,
+          "coverage": 0.7611111111111111,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 13,
+          "serious_errors": 1,
+          "coverage": 0.8666666666666667,
+          "risk": 0.07692307692307693
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.027777777777777776,
+          "risk": 0.2
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 41,
+          "serious_errors": 14,
+          "coverage": 0.3904761904761905,
+          "risk": 0.34146341463414637
+        },
+        {
+          "study": "matched",
+          "method": "native_gate",
+          "family": "sum",
+          "queries": 900,
+          "answered": 685,
+          "serious_errors": 0,
+          "coverage": 0.7611111111111111,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 13,
+          "serious_errors": 1,
+          "coverage": 0.8666666666666667,
+          "risk": 0.07692307692307693
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 10,
+          "serious_errors": 5,
+          "coverage": 0.027777777777777776,
+          "risk": 0.5
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 41,
+          "serious_errors": 23,
+          "coverage": 0.3904761904761905,
+          "risk": 0.5609756097560976
+        },
+        {
+          "study": "matched",
+          "method": "native_variation",
+          "family": "sum",
+          "queries": 900,
+          "answered": 685,
+          "serious_errors": 0,
+          "coverage": 0.7611111111111111,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 13,
+          "serious_errors": 1,
+          "coverage": 0.8666666666666667,
+          "risk": 0.07692307692307693
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 10,
+          "serious_errors": 2,
+          "coverage": 0.027777777777777776,
+          "risk": 0.2
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 41,
+          "serious_errors": 4,
+          "coverage": 0.3904761904761905,
+          "risk": 0.0975609756097561
+        },
+        {
+          "study": "matched",
+          "method": "target_both_veto",
+          "family": "sum",
+          "queries": 900,
+          "answered": 685,
+          "serious_errors": 0,
+          "coverage": 0.7611111111111111,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "family": "cardinality",
+          "queries": 45,
+          "answered": 0,
+          "serious_errors": 0,
+          "coverage": 0.0,
+          "risk": null
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "family": "count",
+          "queries": 900,
+          "answered": 705,
+          "serious_errors": 0,
+          "coverage": 0.7833333333333333,
+          "risk": 0.0
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "family": "entropy",
+          "queries": 15,
+          "answered": 13,
+          "serious_errors": 1,
+          "coverage": 0.8666666666666667,
+          "risk": 0.07692307692307693
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "family": "frequency",
+          "queries": 360,
+          "answered": 10,
+          "serious_errors": 1,
+          "coverage": 0.027777777777777776,
+          "risk": 0.1
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "family": "quantile",
+          "queries": 105,
+          "answered": 41,
+          "serious_errors": 4,
+          "coverage": 0.3904761904761905,
+          "risk": 0.0975609756097561
+        },
+        {
+          "study": "matched",
+          "method": "tvae_disagreement",
+          "family": "sum",
+          "queries": 900,
+          "answered": 685,
+          "serious_errors": 0,
+          "coverage": 0.7611111111111111,
+          "risk": 0.0
+        }
+      ],
+      "costs": {
+        "native_peer_banks_bytes": 3161051,
+        "medium_summary_bytes": 39112,
+        "schema_summary_bytes": 236979,
+        "tvae_extra_bytes_by_seed": [
+          1347876,
+          1355377,
+          1353350,
+          1372467,
+          1363002
+        ],
+        "copula_extra_bytes_by_seed": [
+          1519985,
+          1518748,
+          1517420,
+          1519321,
+          1518261
+        ],
+        "deployment_bytes": {
+          "hybrid": [
+            3200163,
+            3200163,
+            3200163,
+            3200163,
+            3200163
+          ],
+          "summary_only": [
+            39112,
+            39112,
+            39112,
+            39112,
+            39112
+          ],
+          "tvae_veto": [
+            4548039,
+            4555540,
+            4553513,
+            4572630,
+            4563165
+          ],
+          "copula_veto": [
+            4720148,
+            4718911,
+            4717583,
+            4719484,
+            4718424
+          ],
+          "both_veto": [
+            6068024,
+            6074288,
+            6070933,
+            6091951,
+            6081426
+          ],
+          "schema_summary": [
+            236979,
+            236979,
+            236979,
+            236979,
+            236979
+          ]
+        },
+        "note": "Per deployment: all5 PrvTel peer banks, plus one corresponding TVAE/Copula bank; generator model files excluded as optional fixed-bank serving artifacts"
+      },
+      "schema_general_answers_independently_checked": 316,
+      "all_baseline_decisions_reproduced": true
+    }
+  },
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "Previously public development predicates; no correctness labels",
+  "questions": [
+    {
+      "text": "count where IN_BYTES < 65536 and L4_DST_PORT != 27017",
+      "en": "Count flows below 64 KiB outside destination port 27017",
+      "ko": "\ubaa9\uc801\uc9c0 \ud3ec\ud2b8\uac00 27017\uc774 \uc544\ub2cc 64 KiB \ubbf8\ub9cc \ud750\ub984 \uc218",
+      "expected_decision": "ANSWER"
+    },
+    {
+      "text": "count where L4_DST_PORT != 88 and PROTOCOL != 6",
+      "en": "Count non-TCP flows outside destination port 88",
+      "ko": "\ubaa9\uc801\uc9c0 \ud3ec\ud2b8\uac00 88\uc774 \uc544\ub2cc \ube44 TCP \ud750\ub984 \uc218",
+      "expected_decision": "SUMMARY"
+    },
+    {
+      "text": "sum IN_BYTES where L4_DST_PORT != 88 and PROTOCOL != 6",
+      "en": "Total bytes for the same non-TCP flows",
+      "ko": "\uac19\uc740 \ube44 TCP \ud750\ub984\ub4e4\uc758 \ucd1d \uc218\uc2e0 \ubc14\uc774\ud2b8",
+      "expected_decision": "ABSTAIN"
+    },
+    {
+      "text": "count where PROTOCOL = 17 and L4_DST_PORT = 53",
+      "en": "Count UDP flows to destination port 53",
+      "ko": "\ubaa9\uc801\uc9c0 \ud3ec\ud2b8 53\uc73c\ub85c \ud5a5\ud558\ub294 UDP \ud750\ub984 \uc218",
+      "expected_decision": "SUMMARY"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "state": "failed",
+  "pid": 2876515,
+  "started_at": "2026-11-27T09:12:31.590827+00:00",
+  "completed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "conditional": [
+    {
+      "stage": 9,
+      "run": true,
+      "diagnostics": {
+        "path": "runs/guard_automation_2026-11-27/gpu_diagnostics.json",
+        "sha256": "c3035bf3a50af6cc4f130711ee46b8ee7f1fa46189e7964d33da0f84699d9195"
+      },
+      "selection_partition": "tuning",
+      "final_queries_executed": 0,
+      "privacy_guarantee_claimed": false,
+      "paper_numerical_reproduction_claimed": false,
+      "automatic_promotion": false
+    },
+    {
+      "stage": 10,
+      "run": true,
+      "diagnostics": {
+        "path": "runs/guard_automation_2026-11-27/gpu_diagnostics.json",
+        "sha256": "c3035bf3a50af6cc4f130711ee46b8ee7f1fa46189e7964d33da0f84699d9195"
+      },
+      "selection_partition": "tuning",
+      "final_queries_executed": 0,
+      "privacy_guarantee_claimed": false,
+      "paper_numerical_reproduction_claimed": false,
+      "automatic_promotion": false
+    }
+  ],
+  "final_queries_executed": 0,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "automatic_promotion": false,
+  "stage": 10,
+  "phase": "failed",
+  "updated_at": "2026-11-27T09:20:24.397554+00:00",
+  "run": true,
+  "seed": 42,
+  "repeat_qualified": false,
+  "error": "CalledProcessError: Command '['/home/yjlee/miniforge3/envs/cse310/bin/python', '-B', 'scripts/guard_auto_generate.py', '--stage', '10', '--seed', '42']' returned non-zero exit status 1."
+}

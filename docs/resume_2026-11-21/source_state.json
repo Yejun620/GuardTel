@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-21",
+  "repository": "/home/yjlee/CSE310",
+  "branch": "yejun/team-integration-2026-11-21",
+  "head": "0db828ce4822d03239ccf4e68161ce18a2516040",
+  "upstream_configured": false,
+  "origin_refs": {
+    "origin/main": "5e360e649dc3e1ce2d9ad10d96dd292f20428e57",
+    "origin/jungu/readiness": "0db828ce4822d03239ccf4e68161ce18a2516040",
+    "origin/sunghyun/dev": "737c60ad20a2b5805ea2c0302830d9fdaed23cfb",
+    "origin/codex/bilol-guardtel-calibration": "f9f3b0befa19506d10584eb5f4ab33d8cb63e2b5",
+    "origin/codex/bilol-query-workload": "ef8f4fbfec48096edc250f5edc163f6aed2afc7e"
+  },
+  "integration": {
+    "base": "origin/jungu/readiness",
+    "squash_applied": "origin/sunghyun/dev",
+    "commit_created": false,
+    "pushed": false,
+    "isolated_worktrees": {
+      "team_workspaces/bilol-calibration": "f9f3b0befa19506d10584eb5f4ab33d8cb63e2b5",
+      "team_workspaces/bilol-retention": "ef8f4fbfec48096edc250f5edc163f6aed2afc7e"
+    },
+    "reason": "동결된 보정 manifest·평가 계약 경로 충돌 방지"
+  },
+  "personal_experiments": {
+    "path": "/home/yjlee/CSE310-yejun",
+    "head": "711bec818cc9b2056d1065bc790d0389e6af9ed3",
+    "modified_by_this_session": false
+  },
+  "presentation": {
+    "path": "docs/midpoint_2026-11-18/presented/GuardTel_Midpoint_Checkup1.pdf",
+    "sha256": "81346f6bcbec5ecd9ca104c3f90521432bd07c254c9f9fc30cb29bda55bc4aa2"
+  },
+  "backup": {
+    "archive": "backups/resume_2026-11-21/local_untracked_before_update.tar.gz",
+    "manifest": "backups/resume_2026-11-21/local_untracked_manifest.json"
+  },
+  "shared_final": {
+    "path": "configs/evaluation/query_split_v1/final_queries.json",
+    "git_blobs": {
+      "origin/main": "d4ecc2f66d7d78d9ba90045506ff9688764b3b55",
+      "origin/jungu/readiness": "d4ecc2f66d7d78d9ba90045506ff9688764b3b55",
+      "origin/codex/bilol-guardtel-calibration": "d4ecc2f66d7d78d9ba90045506ff9688764b3b55"
+    },
+    "status": "Bilol 브랜치에서 기존 채점 완료; 새 후보의 미사용 최종 검증으로 사용 금지",
+    "new_final_execution_count": 0,
+    "private_final144": "기존 미채점 기록은 보존; 독립 사용 전 전체 팀 노출·중복 감사 필요"
+  }
+}

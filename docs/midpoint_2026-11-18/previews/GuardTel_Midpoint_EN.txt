@@ -1,0 +1,511 @@
+GUARDTEL / CSE310                                                                                                                                                    MIDPOINT · 18 NOV 2026    01
+
+
+What we built. What the evidence says.
+Yejun’s GuardTel experiment track · Evidence for the team’s midpoint decision
+
+
+
+
+23.7%                                                                  92–93%                                                               144
+Lower development SUM error                                            Less storage with retained draws                                     FINAL queries still unscored
+Versus prior distribution head · Mean over 3 training seeds            Same fixed-draw answers, risk evidence and policy decisions          To evaluate after the method is frozen
+
+
+
+
+Implemented system                                                                                     Most important decision
+Implemented queries over models, generated tables and summaries; source                                Generator quality and storage controls yield concrete development findings.
+selection and abstention; separate reference evaluation; full retained-state                           Useful Gate reliability remains unproven, so this is a candidate for discussion,
+accounting.                                                                                            not an automatic team choice.
+
+
+   Scope: Yejun’s experiments only. This does not rank teammates’ alternatives. Prepared November 17 for the November 18 midpoint review.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                   S07 · S08 · S09                                                                  01 / 15
+GUARDTEL / CSE310                                                                                                                                         PROGRESS REVIEW    02
+
+
+Research question: what should we retain?
+Under a storage budget, can we preserve COUNT and SUM and identify risky answers?
+
+
+
+OFFLINE                      Raw archive + development labels    →    Build models, tables, summaries / fit policy     →    Freeze artifacts and policy
+
+
+
+
+ONLINE                       Query + retained information        →    Estimate, support and risk per source            →    Answer(source) or abstain
+
+
+
+
+COUNT and SUM can fail differently                                                      No raw-reference feedback online
+COUNT measures flows; SUM(IN_BYTES) measures total incoming bytes.                      Select among supported model, table and summary answers. A separate
+Missing a few large flows can preserve counts while severely distorting traffic         evaluator reads reference truth; truth never feeds back into risk features or
+volume.                                                                                 routing.
+
+
+   Observed early example: UDP / destination port 53 had a model estimate of about 15.49M bytes versus a 0.431M reference. The retained summary returned
+   430,535.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                      S00 · S01                                                                   02 / 15
+GUARDTEL / CSE310                                                                                                                                                        PROGRESS REVIEW        03
+
+
+How to read the experiments
+Do not combine changing samples, workloads and evaluation stages into one performance trend.
+
+
+  Item                                       Experimental contract
+
+  Data                                       NF-UNSW-NB15-v2, same 8 fields; recent comparisons use a 20,000-row archive
+
+  Repetition                                 Latest comparison: training seeds 42/43/44; three generation seeds × 20k rows each
+
+  Generator-quality queries                  Previously exposed v2 development set: 49 COUNT + 49 SUM queries, 25 positive predicate groups
+
+  New Gate / FINAL                           DEV 96 for fitting; CAL 144 for calibration; 48 development assessment queries; separate FINAL 144 unscored
+
+  Serious error                              Smoothed q-error > 2; smoothing is 1 flow for COUNT and 1,024 bytes for SUM
+
+  Mean SUM error                             Mean absolute query error divided by the archive’s total IN_BYTES. This is not MAPE.
+
+
+   All reported performance is non-private development evidence. Independent final performance, record-held-out generalization and statistical risk guarantees are not established. Raw-data
+   removal alone does not establish DP.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                S04 · S06 · S07                                                                      03 / 15
+GUARDTEL / CSE310                                                                                                                                                               PROGRESS REVIEW    04
+
+
+The experiment trail
+Observe failures, narrow the mechanism, compare a bounded change, then repeat across seeds.
+
+
+  Date / ID                         Question and intervention                                                             Result and decision
+
+  10/27–11/03 · E0                  Integrate PrvTel; train, save, reload and package a team model                        Working runtime and model handoff; certified DP path unresolved
+
+  11/12 · E1                        First integrated model/table/summary Gate                                             Gate added no coverage beyond exact summaries
+
+  11/13 · E2                        Balanced development questions; add byte-disagreement evidence                        No incremental gain at matched coverage; missing support
+
+  11/14 · E3                        Stage diagnosis and paired semantic-CE continuation                                   Calibration criterion failed; further seed continuations skipped
+
+  11/15 · E4                        Categorical outputs and conditioned byte head                                         Less missing support and fewer serious errors; worse mean SUM error
+
+  11/16 · E5                        Repair the byte distribution head; repeat 3 seeds                                     12.1% lower mean SUM error; all seeds failed full admission
+
+  11/16 · E6–E7                     Context-only head, summary correction, Gate and matched-draw storage                  23.7% lower SUM error; 92–93% less storage for the same fixed draws
+
+
+   12.1% compares the prior conditioned head to the distribution head; 23.7% compares that distribution head to the context-only head. These are separate comparisons, not additive gains or final-
+   test results.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                            S01 · S02 · S03 · S04 · S06 · S07                                                           04 / 15
+GUARDTEL / CSE310                                                                                                                                                         PROGRESS REVIEW    05
+
+
+Early Gate: operational, with no added utility
+Abstention worked mechanically. The hypothesis of more useful safe answers was not confirmed.
+
+
+  November 12 policy                                                Answered /123                            Serious errors                        Risk among answers
+
+  Model only                                                        89                                       18                                    20.2%
+
+  Summary only                                                      12                                       0                                     0.0%
+
+  Fixed summary → model                                             90                                       13                                    14.4%
+
+  Selection only                                                    90                                       13                                    14.4%
+
+  GuardTel                                                          12                                       0                                     0.0%
+
+
+November 13 byte-feature ablation                                                                    Why no gain appeared
+
+At the same 25 answered requests, count-only evidence and count-plus-byte                            Both synthetic sources had zero support on 82 of 94 summary-unsupported
+evidence each had 9 serious errors; at 49 answers, each had 17.                                      requests. The support guard fired before the new risk evidence could help.
+
+
+   The table compares different coverage levels; serious-error counts alone do not rank these policies. The next step was to diagnose why genuinely present conditions disappeared during
+   generation.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                   S01 · S02                                                                      05 / 15
+GUARDTEL / CSE310                                                                                                                                                                                PROGRESS REVIEW    06
+
+
+Where did the support disappear?
+Codec categories survived; conditions disappeared after the model. Explicit categorical outputs improved development support.
+
+                                 Number of groups / queries                         Missing positive groups /25     Serious COUNT errors /49       Serious SUM errors /49
+
+
+                                                                        21     22
+                                                              20   18                                                                                                                     17
+                                                                                                        15
+                                                                                              13                          13     13
+                                                                                                                                                                                   11
+                                                              10                                                                                        8      9
+
+                                                                                                                    4
+                                                                                      2                                                        2                              2
+                                                              0
+                                                                    Native dense          Categorical             Unconditioned byte           Conditioned byte             Frequency sampling
+
+November 15, same seed42 backbone · 3×20k rows per mode · Lower is better
+
+
+
+Stage diagnosis                                                                                                           Improvement and remaining tradeoff
+
+Codec roundtrip missed 0/25 positive groups for all three seeds. Fresh                                                    For seed42, conditioned bytes reduced missing groups 18→2, serious COUNT
+generation missed 18/25, 14/25 and 14/25, mostly from missing protocol/port                                               errors 21→8 and SUM errors 22→9. Mean normalized absolute SUM error still
+contexts.                                                                                                                 worsened by about 20.8%.
+
+
+   This is a single-training-seed development ablation. Restricting destination vocabulary alone did not recover support. Categorical and conditional heads are standard tools, not claimed as new
+   algorithms.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                                         S03 · S04                                                                       06 / 15
+GUARDTEL / CSE310                                                                                                                                                       PROGRESS REVIEW    07
+
+
+Repairing byte magnitude and distribution
+Fewer serious-error queries need not preserve total traffic. Admission checked multiple objectives.
+
+
+  November 16 first repair                                   COUNT errors /49                            SUM errors /49                          Mean SUM NAE ± SD
+
+  Native dense                                               17.33                                       18.67                                   0.018412 ± 0.005052
+
+  Previous conditioned                                       11.00                                       12.67                                   0.018825 ± 0.008342
+
+  Matched mean control                                       11.00                                       11.00                                   0.017695 ± 0.008578
+
+  Mixture mean                                               10.33                                       11.33                                   0.018539 ± 0.008468
+
+  Mixture sample                                             9.67                                        10.00                                   0.016549 ± 0.008203
+
+
+Intervention                                                                                         Decision
+Kept the categorical generator fixed and changed only IN_BYTES: per-                                 Mean SUM error fell 12.1% versus the previous conditioned head. No seed
+component location/scale, boundary likelihood and distribution sampling,                             passed every guardrail, including all/TCP/UDP totals, so default adoption was
+repeated over three training seeds.                                                                  rejected.
+
+
+   Means and sample SDs summarize three training seeds descriptively. At this stage the Gate used the older conditioned profiles because the repair failed admission.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                      S06                                                                       07 / 15
+GUARDTEL / CSE310                                                                                                                                                               PROGRESS REVIEW    08
+
+
+Context-only bytes improve SUM error
+At matched training effort, removing latent dependence reduced raw mean SUM error in all three seeds.
+
+                                Raw mean normalized SUM error
+                                                                .03                                                                 Prior distribution head       Context-only head
+                                                                      0.025971
+
+                                                                                     0.020171
+                                                                .02
+
+                                                                                                0.012681
+                                                                                                                                                 0.010995
+                                                                .01                                             0.008895                                         0.008820
+
+
+
+
+                                                                 0
+                                                                          Training seed 42         Training seed 43                                   Training seed 44
+
+Model outputs before correction or summary routing · Lower is better
+
+
+  Training seed                                                       Prior → new SUM NAE                  Serious SUM errors /49                                    Full admission
+
+  42                                                                  0.025971 → 0.020171                  11 → 10                                                   Fail
+
+  43                                                                  0.012681 → 0.008895                  12 → 10                                                   Pass
+
+  44                                                                  0.010995 → 0.008820                  7→8                                                       Fail
+
+
+
+   Matched initialization, 30 epochs, order, optimizer and likelihood. Training and generation both use latent=0 and destination/protocol context only. Mean raw
+   SUM NAE: 0.016549→0.012629 (−23.7%).
+
+
+   The categorical head is unchanged, so count collapse remains. This comparison does not establish a causal prior/posterior-shift explanation or final-test performance.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                            S07                                                                         08 / 15
+GUARDTEL / CSE310                                                                                                                                                          PROGRESS REVIEW     09
+
+
+What can simple retained-summary correction do?
+We compared new learning against simple frequency and moment corrections over the same rows.
+
+
+  Seed                                       Correction                 Serious SUM errors /49                                    SUM NAE                            ESS /60k
+
+  42                                         None                       9                                                         0.010315                           60,000
+
+  42                                         KL moments                 10                                                        0.012749                           43,463
+
+  43                                         None                       10                                                        0.007400                           60,000
+
+  43                                         KL moments                 8                                                         0.006743                           772
+
+  44                                         None                       7                                                         0.005301                           60,000
+
+  44                                         KL moments                 7                                                         0.003335                           46,787
+
+
+Route used in this table                                                                             What the control reveals
+Context-sample before/after correction with summary-first routing. Directly                          KL changes query weights to match retained summaries; it does not generate
+supported queries use the summary. This is a different route from the preceding                      new rows. Seed43’s ESS of 772/60k shows severe weight concentration.
+raw-model errors.                                                                                    Matching totals does not ensure correct conditional distributions.
+
+
+   Frequency-only and frequency-plus-byte-scaling were also tested. No correction improved every seed and objective consistently. ESS diagnoses weight concentration; it is not an accuracy
+   guarantee.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                    S07                                                                             09 / 15
+GUARDTEL / CSE310                                                                                                                                           PROGRESS REVIEW    10
+
+
+The revised Gate: coverage and risk
+Some configurations answered more, but useful safe coverage was still inconsistent.
+
+
+  Seed                                 Profile · context + KL         Answered /48                  Coverage                   Serious errors      Risk among answers
+
+  42                                   Model + table                  4                             8.3%                       1                   25.0%
+
+  42                                   Table only                     2                             4.2%                       0                   0.0%
+
+  43                                   Model + table                  0                             0.0%                       0                   N/A
+
+  43                                   Table only                     0                             0.0%                       0                   N/A
+
+  44                                   Model + table                  17                            35.4%                      3                   17.6%
+
+  44                                   Table only                     18                            37.5%                      3                   16.7%
+
+
+What changed                                                                                        Interpretation
+Source×COUNT/SUM risk models add query values, disagreement, ESS and raw                            Zero answers is not success. These 48 questions were already inspected; a few
+bias. DEV96/CAL144 and the 10% / minimum-8 rule are unchanged.                                      error-free answers do not guarantee safety. CAL 10% does not guarantee new-
+                                                                                                    family risk.
+
+
+   Separate ranking diagnostic at 12/48 answers: KL model+table had 2/5/1 serious errors (seeds42/43/44). This is not actual-cutoff performance.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                  S07 · S10                                                         10 / 15
+GUARDTEL / CSE310                                                                                                                                                                                               PROGRESS REVIEW    11
+
+
+Strongest cost result: retain the same draws
+For the current fixed-draw service, the same results fit in much less storage without the generator.
+
+
+                                                                                          Model + table + summary + policy         Matched draw bank + table + summary + policy
+                              Retained ﬁles (decimal MB)
+
+
+                                                           20
+                                                                17.263 MB                                            17.299 MB                                             17.306 MB
+
+                                                           15
+
+                                                           10
+
+                                                           5
+                                                                               1.234 MB                                               1.377 MB                                               1.362 MB    2 MiB budget
+                                                           0
+                                                                    Training seed 42                                     Training seed 43                                         Training seed 44
+
+Context + KL profiles · MB = 1,000,000 bytes · All persistent profile files counted
+
+
+  Seed                                                           Model-profile bytes                                         Matched draw-bank bytes                                                    Reduction
+
+  42                                                             17,262,861                                                  1,233,535                                                                  92.9%
+
+  43                                                             17,298,918                                                  1,376,573                                                                  92.0%
+
+  44                                                             17,306,159                                                  1,362,229                                                                  92.1%
+
+
+
+   Retained all three draws separately plus the independent table, summary and unchanged policy. Across 6 banks, answers, source evidence, risk features and
+   decisions matched for 48 queries × 5 modes. Every bank fit within 2 MiB.
+
+
+   The bank cannot generate new independent data for other seeds, row counts or modes. This does not replace arbitrary generation APIs or establish dominance at larger archive sizes. Training,
+   common runtime and temporary RAM are separate from disk budget.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                                                  S07 · S08                                                                             11 / 15
+GUARDTEL / CSE310                                                                                                                                                                  PROGRESS REVIEW    12
+
+
+What works in the implementation
+Training, generation, serving, evaluation and cost accounting are connected and reproducible.
+
+
+
+
+59                                                                       12 + 6                                                                48
+Relevant tests passed                                                    Neural profiles + draw banks                                          Generated CSV checksums verified
+Recorded in the November 16 validation                                   Boundary checks in separate serving processes                         Native source artifacts unchanged
+
+
+
+
+Model path                                                                                              Model-free path
+Load the model on CPU and generate three fresh 20k-row draws. Later session                             The draw bank reads retained rows without a neural model. It ran with
+queries reuse these draws. Summary-supported questions use the retained                                 raw/reference/FINAL/neural-weight reads blocked.
+summary.
+
+
+
+3-MIN DEMO                   Choose a query                                   →     Compare source answers and cost                        →      Show routing/abstention + separate reference
+
+
+
+
+   The bank CLI was rerun successfully on November 17; the full 59-test suite was not rerun. Read-denial checks validate these serving paths, not OS-level isolation.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                      S09 · S11                                                                            12 / 15
+GUARDTEL / CSE310                                                                                                                                                               PROGRESS REVIEW          13
+
+
+Which direction should the team consider?
+Separate the strongest evidence in this track from the conditions for a team-level choice.
+
+
+  Candidate direction                        Best current evidence                                                      Before team adoption
+
+  A · Retention tradeoffs                    Identical fixed-draw answers/risk/policy with 92–93% less storage          State the 20k scope; test 100k and the value of fresh-generation requirements
+
+  B · Generator output repair                Context-only head: lower raw mean SUM error in all three seeds             Only 1/3 seeds passed full admission; protocol and TCP-tail issues remain
+
+  C · Reliability Gate                       Working source selection/abstention and failure diagnosis                  Must beat strong simple policies at matched coverage
+
+
+
+   Suggested framing: lead with A as the clearest empirical result, connect B as a bounded improvement candidate, and report C as implemented but unresolved.
+   This judgment covers Yejun’s track only; the team should compare it with teammates’ results before choosing.
+
+
+   Potential contributions are reproducible conditional-statistic failure analysis, controlled output changes and their tradeoffs, and retention decisions with full-state costs. Standard heads, KL
+   correction and the UI are not claimed as novel algorithms.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                       S04 · S07 · S08                                                                        13 / 15
+GUARDTEL / CSE310                                                                                                                                               PROGRESS REVIEW    14
+
+
+What to say tomorrow, and what comes next
+The midpoint should explain completed work and evidence-based next decisions, not declare final success.
+
+
+Ready to report                                                                                     Question for the professor
+
+A working comparison/selection system, stagewise failure diagnosis, seed                            For this course, should the project center on improving the generator itself or on
+repetitions, a matched-draw storage control and an unscored FINAL evaluation                        an empirical model/table/summary comparison under matched retention costs?
+set.
+
+
+  When                                         Next exit criterion · planned
+
+  Nov 17 · Team discussion                     Compare teammates’ outputs on data, metrics, costs and reproducibility; choose a main direction
+
+  Nov 18 · Midpoint                            Report the question, completed experiments, strongest findings, limitations and next steps
+
+  Nov 19–24                                    Complete the chosen 20k/100k, 3-seed and cost comparisons; connect the demo
+
+  From Nov 25                                  Freeze method/policy/metrics → evaluate FINAL144 → prepare the Dec 7 presentation and demo
+
+
+   Planned items are not completed results. Dates follow the user’s November 18 midpoint date and the existing proposal’s December 7 final presentation date.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                                                S00 · S07 · S09                                                         14 / 15
+GUARDTEL / CSE310                                                                                                                                                APPENDIX · EVIDENCE    15
+
+
+Evidence and likely questions
+Results trace to existing reports and saved metrics. Preparing this review did not run new training or score FINAL.
+
+
+Is this a complete PrvTel reproduction?                                                                Is there a DP or safety guarantee?
+No. This is an eight-field NF-UNSW-NB15-v2 adaptation and comparison of                                The primary experiments are non-private. The CAL 10% target is an empirical
+specific execution paths, not a reproduction of every paper result.                                    rule, not a risk guarantee for new questions.
+
+
+
+Does this show generators are useless?                                                                 Is 23.7% a final-test gain?
+No. Retaining a generator showed no advantage for this 20k archive and fixed-                          No. It is mean raw SUM NAE on previously inspected development queries over
+draw service. New seeds, row counts and larger scales need separate controls.                          three training seeds. Only seed43 passed full admission.
+
+S00     Integrated proposal                                                                           S01       First integrated Gate
+S02     Byte-evidence ablation                                                                        S03       Support-loss diagnosis
+S04     Categorical/conditional outputs                                                               S05       COUNT/SUM loss decomposition
+S06     Three-seed distribution repair                                                                S07       Latest follow-up results
+S08     Matched-draw storage control                                                                  S09       Validation record
+S10     Gate-failure diagnosis                                                                        S11       Implementation entry point
+
+
+
+   Code: yejun/integrated-retention-pilot @ 711bec8 · Results through 2026-11-16 · Prepared 2026-11-17. Speaker notes and exact metrics are included in the package.
+
+
+
+
+Yejun · 17 NOV 2026 · Development evidence                                              S00 · S01 · S02 · S03 · S04 · S06 · S07 · S08 · S09 · S10 · S11                                15 / 15
+

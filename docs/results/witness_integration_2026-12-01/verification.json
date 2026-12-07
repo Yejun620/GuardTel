@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "verified_date_kst": "2026-12-02",
+  "upstream_commit": "c011dcb",
+  "historical_evaluation": {
+    "source_commit": "c011dcb",
+    "round": 9,
+    "archive_rows": 20000,
+    "questions_generated": 280,
+    "questions_evaluated": 255,
+    "research_shown_including_unconfirmed": 165,
+    "research_serious_errors": 16,
+    "research_shown_risk": 0.09696969696969697,
+    "research_shown_coverage_evaluated": 0.6470588235294118,
+    "research_shown_coverage_generated": 0.5892857142857143,
+    "zero_group": 152,
+    "zero_group_serious_errors": 8,
+    "unconfirmed_group": 13,
+    "unconfirmed_serious_errors": 8,
+    "chat_mapping": "zero -> ANSWER; non-zero unconfirmed -> ABSTAIN",
+    "error_limit": "max(0.5 * abs(estimate), aggregate floor)",
+    "new_chat_or_100k_evaluation": false
+  },
+  "historical_source": {
+    "path": "sunghyun_lab/nlq2/exp/graded_round9.json",
+    "sha256": "7b33936b12e6d5537f1e92e5d2e6bdd73851ede6882fb4d7ceaa2c9e6dba0b95"
+  },
+  "historical_aggregate_matches": true,
+  "unit_tests": {
+    "total": 237,
+    "passed": 229,
+    "skipped": 8,
+    "failed": 0
+  },
+  "numerical_policy_ast_parity_test": "tests.test_witness_integration.WitnessIntegrationTests.test_frozen_numerical_functions_and_constants_match_upstream",
+  "protected_files_verified": 193,
+  "contract_hash_verified": true,
+  "original_release_preexisting_missing": [
+    "runs/oracle/calibration_v1_truth.json",
+    "runs/pools/native_nonprivate_seed42_v1_k20_n20000.npz",
+    "runs/pools/native_nonprivate_seed42_v1_k20_n20000.json"
+  ],
+  "final_queries_executed": 0,
+  "gpu_training_runs": 0,
+  "gemini_calls": 0,
+  "default_engine": "hybrid",
+  "witness_opt_in": true,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false
+}

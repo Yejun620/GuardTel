@@ -1,0 +1,141 @@
+{
+  "version": "tvae-port-uniform-supplement-v1",
+  "created_utc": "2026-12-02T16:44:34.104100+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false,
+  "base_protocol_sha256": "94800825d2cd547bcc5fd34a23aae57b95ac0c582e98b3c26258d4cebadbaf79",
+  "base_evaluation_already_completed": true,
+  "evaluation_scope": "Supplemental model, fixed prior 796-query workload (498 evaluation queries); not a new blind test",
+  "policy_change": false,
+  "query_change": false,
+  "threshold_change": false,
+  "archive": {
+    "path": "data/processed/nf_unsw_nb15_v2/overnight_100k/selected.csv",
+    "sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+    "rows": 100000,
+    "columns": [
+      "L4_SRC_PORT",
+      "L4_DST_PORT",
+      "PROTOCOL",
+      "IN_BYTES",
+      "OUT_BYTES",
+      "IN_PKTS",
+      "OUT_PKTS",
+      "FLOW_DURATION_MILLISECONDS"
+    ]
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    48,
+    49
+  ],
+  "epochs": 300,
+  "profile_epochs": 2,
+  "retained": {
+    "batches": 5,
+    "rows_per_batch": 20000,
+    "total_rows": 100000,
+    "latent_seed_base": 202612020
+  },
+  "environment": {
+    "sdv": "1.22.1",
+    "ctgan": "0.13.0",
+    "rdt": "1.17.0",
+    "copulas": "0.15.0",
+    "torch": "2.5.1+cu121",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.12.0"
+  },
+  "implementation": {
+    "library": "SDV TVAESynthesizer + RDT UniformEncoder for high-cardinality ports",
+    "metadata_categorical": [
+      "L4_SRC_PORT",
+      "L4_DST_PORT",
+      "PROTOCOL"
+    ],
+    "port_transformer": "UniformEncoder(order_by=None); learned vocabularies and intervals retained and costed",
+    "protocol_transformer": "SDV default categorical (TVAE one-hot, 223 observed categories)",
+    "rationale": "Vanilla port one-hot would require >72k dimensions and ~58GB float64 transformed data; explicitly adapted baseline, not vanilla TVAE",
+    "parameters": {
+      "embedding_dim": 128,
+      "compress_dims": [
+        128,
+        128
+      ],
+      "decompress_dims": [
+        128,
+        128
+      ],
+      "l2scale": 1e-05,
+      "batch_size": 500,
+      "loss_factor": 2,
+      "enforce_min_max_values": true,
+      "enforce_rounding": true
+    },
+    "training": "Global NumPy/Python/PyTorch seeds set before preprocessing and fit; five independently fitted models",
+    "sampling": "Five new 20k draws per model; CPU after training; same total 100k generated rows as other generators",
+    "selection": "No quality-based early stopping, checkpoint selection, or result-based parameter tuning"
+  },
+  "scheduling": {
+    "max_tvae_jobs": 2,
+    "job_process_memory_limit_mib": 5120,
+    "reserve_mib": 2048,
+    "minimum_free_mib": 3072,
+    "own_exclusive_job_cap": 4,
+    "shared_gpu_own_job_cap": 2,
+    "authorization": "2026-12-03 user requests immediate additional concurrent small jobs while exclusively owning TITAN; other research queue settings unchanged",
+    "profile_must_pass_before_training": true
+  },
+  "scoring": {
+    "floors": {
+      "count": 10,
+      "sum": 49368.737,
+      "quantile": 1,
+      "entropy": 0.05,
+      "cardinality": 10,
+      "frequency": 0.001
+    },
+    "tau_rel": 0.5,
+    "independent": "All frozen truths and all TVAE estimates checked using a separate SQLite/stdlib implementation",
+    "comparison": "Reuse sealed original scores, append only this TVAE comparator; do not rescore or rerun original methods"
+  },
+  "analysis_code": "Separate immutable execution manifest required before generating any TVAE benchmark predictions",
+  "task_groups": {
+    "conditional": [
+      "count",
+      "sum"
+    ],
+    "general_statistics": [
+      "quantile",
+      "entropy",
+      "cardinality",
+      "frequency"
+    ],
+    "note": "Capability matrix required: summary supports conditional COUNT/SUM; sketches lack conditional COUNT/SUM and cardinality; never count unsupported as correct"
+  },
+  "primary_claim": "Assess whether protection improves reliability and at what coverage/storage cost; a negative result is valid",
+  "code_files": {
+    "scripts/paper_tvae_common.py": "87209c88a2b6699570e8cc3729b70a601b712873fd266e123ea89ba07491ecb5",
+    "scripts/paper_tvae_train.py": "5e96371b28171fbb9165fa5abae255238d2e30ad2f1a0d21976f0ea45cad6803",
+    "scripts/paper_tvae_queue.py": "66b406282df1739516949c1435eb47f6be54fdb3aa9a6fc838e60239edd95c82",
+    "tests/test_app_paper_tvae.py": "4ecc989af7c7f0657983ca88ae2bad544b7a4907daa153885fa4e6bcc1b50377",
+    "app/paper_stats.py": "501c464390396f90d87635f1419053c9600dea1ee74a192be97e4f838d786810"
+  },
+  "base_files": {
+    "configs/paper_benchmark_2026-12-02/protocol.json": "94800825d2cd547bcc5fd34a23aae57b95ac0c582e98b3c26258d4cebadbaf79",
+    "configs/paper_benchmark_2026-12-02/queries.json": "767692a3f5b095c3e2c4890d9b82b72d318ac4ba7386131d0927b538f1ec5afc",
+    "runs/paper_benchmark_2026-12-02/serving/predictions.json": "2e3877de184cf760219d071078bf797ef83135364f9093c448eaa94f2ea6bb6b",
+    "runs/paper_benchmark_2026-12-02/serving/seal.json": "b9d6abaa53b6520b9b78385164d6426b655fad553bac135832c3412a81424ed0",
+    "runs/paper_benchmark_2026-12-02/evaluation/graded.json": "e051dd6d39bd7ceb086805a54e1c2ef36dbbe2efbee18a23b7531e60f634901a",
+    "runs/paper_benchmark_2026-12-02/evaluation/metrics.json": "4f7956939b312bc2a241d59dddfe72d2f8219f0ca79ff809e9dec8d79b37834b",
+    "runs/paper_benchmark_2026-12-02/evaluation/official_fidelity.json": "2c94f2ac45cc9411e6969f5fab9bc9c07a43a789568b95bb500c37df6f41989d",
+    "runs/paper_benchmark_2026-12-02/statistics/results.json": "fe237d5e2d0e722fbc9e6f8ffc0aa385e06a964fe77a92c492dbe84662811400",
+    "runs/paper_benchmark_2026-12-02/offline_labels/truth.json": "6e82e80a7c73187c02d1a6f5bb72fdb31795b3cda4eb5130aea113fcc24d6997",
+    "runs/paper_benchmark_2026-12-02/stage9/completed.json": "c0db0362c4fd24d583cd3b684d91738f61ff59f4651f3a89f29145b8d1e56d35"
+  }
+}

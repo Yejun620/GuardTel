@@ -1,0 +1,172 @@
+{
+  "scope": "Read-only diagnosis of existing context+KL model_table policies. No refitting, new cutoff deployment, code changes or FINAL access.",
+  "seeds": [
+    {
+      "seed": 42,
+      "generator_admission": {
+        "bounds": {
+          "count_protection": 0.003098693181818182,
+          "missing_positive": 5,
+          "sum_gain_vs_previous": 0.003311979012818038,
+          "sum_native_protection": 0.0038354665579702248,
+          "unsafe_sum": 12
+        },
+        "checks": {
+          "count_protection": true,
+          "missing_positive": true,
+          "sum_gain_vs_previous": false,
+          "sum_native_protection": true,
+          "unsafe_sum": false
+        },
+        "no_formal_risk_guarantee": true,
+        "passed": false,
+        "retained_volume_guardrails": {
+          "all": true,
+          "tcp": true,
+          "udp": true
+        },
+        "selection_data": "previously exposed v2 calibration only"
+      },
+      "calibration": {
+        "accepted": 23,
+        "eligible_families": 14,
+        "eligible_queries": 112,
+        "empirical_risk": 0.08695652173913043,
+        "fallback_queries": 144,
+        "minimum_accepted_queries": 8,
+        "no_formal_risk_guarantee": true,
+        "target_empirical_risk": 0.1
+      },
+      "deployed_cutoff": 0.1695934148622877,
+      "lowest_descriptive_risk_among_existing_rule_prefixes": {
+        "accepted": 8,
+        "unsafe": 0,
+        "risk": 0.0
+      },
+      "assessment_answered": 4,
+      "assessment_reasons": {
+        "candidate did not pass the frozen empirical calibration cutoff": 32,
+        "frozen retained-evidence route": 4,
+        "no positive-support feasible retained candidate": 12
+      },
+      "udp": {
+        "target": 1274616.0,
+        "context_estimate": 1826448.3333333333,
+        "context_absolute_error": 551832.3333333333,
+        "previous_best_absolute_error": 665086.3333333333,
+        "protected_bound": 698341.6499999999
+      }
+    },
+    {
+      "seed": 43,
+      "generator_admission": {
+        "bounds": {
+          "count_protection": 0.003066477272727273,
+          "missing_positive": 6,
+          "sum_gain_vs_previous": 0.0021974697864874573,
+          "sum_native_protection": 0.010088455924499896,
+          "unsafe_sum": 15
+        },
+        "checks": {
+          "count_protection": true,
+          "missing_positive": true,
+          "sum_gain_vs_previous": true,
+          "sum_native_protection": true,
+          "unsafe_sum": true
+        },
+        "no_formal_risk_guarantee": true,
+        "passed": true,
+        "retained_volume_guardrails": {
+          "all": true,
+          "tcp": true,
+          "udp": true
+        },
+        "selection_data": "previously exposed v2 calibration only"
+      },
+      "calibration": {
+        "accepted": 0,
+        "eligible_families": 13,
+        "eligible_queries": 90,
+        "empirical_risk": null,
+        "fallback_queries": 144,
+        "minimum_accepted_queries": 8,
+        "no_formal_risk_guarantee": true,
+        "target_empirical_risk": 0.1
+      },
+      "deployed_cutoff": -1.0,
+      "lowest_descriptive_risk_among_existing_rule_prefixes": {
+        "accepted": 15,
+        "unsafe": 2,
+        "risk": 0.13333333333333333
+      },
+      "assessment_answered": 0,
+      "assessment_reasons": {
+        "candidate did not pass the frozen empirical calibration cutoff": 30,
+        "no positive-support feasible retained candidate": 18
+      },
+      "udp": {
+        "target": 1274616.0,
+        "context_estimate": 43072.333333333336,
+        "context_absolute_error": 1231543.6666666667,
+        "previous_best_absolute_error": 1194511.0,
+        "protected_bound": 1254237.55
+      }
+    },
+    {
+      "seed": 44,
+      "generator_admission": {
+        "bounds": {
+          "count_protection": 0.0011510227272727273,
+          "missing_positive": 3,
+          "sum_gain_vs_previous": 0.0013240067552848028,
+          "sum_native_protection": 0.011761783126858383,
+          "unsafe_sum": 6
+        },
+        "checks": {
+          "count_protection": true,
+          "missing_positive": true,
+          "sum_gain_vs_previous": true,
+          "sum_native_protection": true,
+          "unsafe_sum": true
+        },
+        "no_formal_risk_guarantee": true,
+        "passed": false,
+        "retained_volume_guardrails": {
+          "all": true,
+          "tcp": true,
+          "udp": false
+        },
+        "selection_data": "previously exposed v2 calibration only"
+      },
+      "calibration": {
+        "accepted": 32,
+        "eligible_families": 13,
+        "eligible_queries": 100,
+        "empirical_risk": 0.09375,
+        "fallback_queries": 144,
+        "minimum_accepted_queries": 8,
+        "no_formal_risk_guarantee": true,
+        "target_empirical_risk": 0.1
+      },
+      "deployed_cutoff": 0.09314414854554032,
+      "lowest_descriptive_risk_among_existing_rule_prefixes": {
+        "accepted": 8,
+        "unsafe": 0,
+        "risk": 0.0
+      },
+      "assessment_answered": 17,
+      "assessment_reasons": {
+        "candidate did not pass the frozen empirical calibration cutoff": 19,
+        "frozen retained-evidence route": 17,
+        "no positive-support feasible retained candidate": 12
+      },
+      "udp": {
+        "target": 1274616.0,
+        "context_estimate": 1077322.3333333333,
+        "context_absolute_error": 197293.66666666674,
+        "previous_best_absolute_error": 10123.666666666744,
+        "protected_bound": 10630.850000000082
+      }
+    }
+  ]
+}

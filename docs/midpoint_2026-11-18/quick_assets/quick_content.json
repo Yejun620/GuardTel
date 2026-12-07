@@ -1,0 +1,202 @@
+{
+  "goal": {
+    "ko": "원본 없이, 무엇을 남겨 답할까?",
+    "en": "What should we keep to answer queries?"
+  },
+  "goal_sub": {
+    "ko": "학습 모델 · 생성된 표 · 작은 요약 통계를 비교했다.",
+    "en": "I compared a trained model, generated tables and small summaries."
+  },
+  "model": {
+    "ko": "학습 모델",
+    "en": "Trained model"
+  },
+  "model_body": {
+    "ko": "필요할 때 새 표본 생성",
+    "en": "Generate new samples when needed"
+  },
+  "table": {
+    "ko": "생성된 표",
+    "en": "Generated tables"
+  },
+  "table_body": {
+    "ko": "미리 만든 표본 보관",
+    "en": "Keep samples generated earlier"
+  },
+  "summary": {
+    "ko": "작은 요약",
+    "en": "Small summaries"
+  },
+  "summary_body": {
+    "ko": "건수·byte 합계 등 보관",
+    "en": "Keep counts, byte totals, and similar statistics"
+  },
+  "gate": {
+    "ko": "GuardTel: 정보원을 선택하고, 위험하면 보류",
+    "en": "GuardTel: select a source, or abstain when risky"
+  },
+  "query": {
+    "ko": "질문: 통신은 몇 건이고, 데이터 양은 얼마인가?",
+    "en": "Query: how many flows, and how many bytes?"
+  },
+  "built": {
+    "ko": "구현한 것",
+    "en": "Built"
+  },
+  "built_body": {
+    "ko": "실제 생성 → 질의 실행 → 선택/보류 → 별도 정답 평가",
+    "en": "Fresh generation → queries → selection/abstention → separate reference evaluation"
+  },
+  "generator": {
+    "ko": "결과 1 · byte 예측을 바꾸자 오차가 줄었다",
+    "en": "Result 1 · Changing byte prediction reduced error"
+  },
+  "generator_sub": {
+    "ko": "같은 학습 조건으로 context-only byte head를 비교했다.",
+    "en": "I tested a context-only byte head under matched training conditions."
+  },
+  "lower": {
+    "ko": "SUM 평균오차 감소",
+    "en": "Lower mean SUM error"
+  },
+  "gain_scope": {
+    "ko": "세 학습 seed의 개발 결과 평균 · 이전 분포 head 대비",
+    "en": "Mean across three training seeds on development queries · Versus the prior distribution head"
+  },
+  "admission": {
+    "ko": "전체 채택 기준 통과",
+    "en": "Passed every admission check"
+  },
+  "partial": {
+    "ko": "개선은 유망하지만, 최종 모델은 아직 선택하지 않았다.",
+    "en": "Promising improvement; a final model has not been selected."
+  },
+  "generator_caption": {
+    "ko": "모델 출력만 비교 · 낮을수록 좋음 · 20k archive, seed별 생성 3×20k행",
+    "en": "Model outputs only · Lower is better · 20k archive, 3×20k generated rows per training seed"
+  },
+  "storage": {
+    "ko": "결과 2 · 같은 표본을 저장하면 훨씬 작았다",
+    "en": "Result 2 · The same retained samples cost much less"
+  },
+  "storage_sub": {
+    "ko": "모델이 쓰던 세 표본을 그대로 저장하고, 같은 정책으로 비교했다.",
+    "en": "I retained the same three draws and compared them with the unchanged policy."
+  },
+  "less_storage": {
+    "ko": "저장량 절감",
+    "en": "Less retained storage"
+  },
+  "equivalent": {
+    "ko": "같은 답 · 같은 위험 신호 · 같은 정책 결정",
+    "en": "Same answers · Same risk signals · Same policy decisions"
+  },
+  "storage_caption": {
+    "ko": "context + KL 구성 · 세 학습 seed의 평균 · MB = 1,000,000 bytes",
+    "en": "Context + KL profiles · Means over three training seeds · MB = 1,000,000 bytes"
+  },
+  "bank_limit": {
+    "ko": "제한: 저장 표본은 새 seed의 독립 데이터를 생성하지 못한다.",
+    "en": "Limit: retained draws cannot generate independent data for a new seed."
+  },
+  "storage_check": {
+    "ko": "6개 bank에서 프로필마다 개발 질문 48개 × 라우팅 5개 mode의 동등성 확인",
+    "en": "Equivalence checked for 48 development queries × 5 routing modes per profile across 6 banks"
+  },
+  "gate_title": {
+    "ko": "남은 문제 · Gate는 아직 일관되지 않다",
+    "en": "Open issue · The Gate is still inconsistent"
+  },
+  "gate_sub": {
+    "ko": "실제 고정 threshold에서 모델+표, context+KL 프로필을 실행한 결과다.",
+    "en": "Actual frozen-threshold results for the model+table, context+KL profile."
+  },
+  "within": {
+    "ko": "오차 기준 이내",
+    "en": "Within error limit"
+  },
+  "unsafe": {
+    "ko": "큰 오답",
+    "en": "Serious error"
+  },
+  "abstain": {
+    "ko": "보류",
+    "en": "Abstain"
+  },
+  "squares": {
+    "ko": "사각형 1개 = 질문 1개 · 결과별로 묶어 표시",
+    "en": "One square = one query · Grouped by outcome"
+  },
+  "gate_limit": {
+    "ko": "0개 응답은 성공이 아니다. 안전하면서 유용한 답변을 늘렸다는 근거는 아직 부족하다.",
+    "en": "Zero answers is not success. Useful, reliably safer coverage is not yet demonstrated."
+  },
+  "error_def": {
+    "ko": "큰 오답: smoothed q-error > 2 (COUNT +1, SUM +1,024 bytes). 이미 본 개발 질문이며 최종 성능이 아니다.",
+    "en": "Serious error: smoothed q-error > 2 (COUNT +1, SUM +1,024 bytes). These are previously inspected development queries, not final performance."
+  },
+  "conclusion": {
+    "ko": "내 실험의 결론과 팀 논의 제안",
+    "en": "My conclusion and proposal for the team"
+  },
+  "conclusion_sub": {
+    "ko": "“언제 모델을 남길 가치가 있는가?”를 중심으로 설명하자.",
+    "en": "Focus the discussion on: “When is retaining a model worth it?”"
+  },
+  "strong": {
+    "ko": "가장 명확한 근거",
+    "en": "Clearest evidence"
+  },
+  "strong_body": {
+    "ko": "같은 고정 표본과 정책의 저장 비용 비교",
+    "en": "Retention cost of the same fixed draws and policy"
+  },
+  "promising": {
+    "ko": "추가 검증 필요",
+    "en": "Promising, needs validation"
+  },
+  "promising_body": {
+    "ko": "byte 생성 개선은 일부 지표에서 확인",
+    "en": "Byte prediction improved on some metrics"
+  },
+  "open": {
+    "ko": "아직 미해결",
+    "en": "Still unresolved"
+  },
+  "open_body": {
+    "ko": "Gate의 일관된 신뢰성 개선",
+    "en": "Consistent reliability gains from the Gate"
+  },
+  "next": {
+    "ko": "다음 단계",
+    "en": "Next"
+  },
+  "choose": {
+    "ko": "팀 방향 선택",
+    "en": "Choose team direction"
+  },
+  "freeze": {
+    "ko": "방법·지표 고정",
+    "en": "Freeze method and metrics"
+  },
+  "final": {
+    "ko": "FINAL 144 평가",
+    "en": "Evaluate FINAL144"
+  },
+  "final_status": {
+    "ko": "FINAL 144문항은 아직 채점하지 않았다.",
+    "en": "FINAL144 is still unscored."
+  },
+  "scope": {
+    "ko": "Yejun 개인 실험 · non-private 개발 결과 · 2026-11-17",
+    "en": "Yejun’s track · Non-private development evidence · 2026-11-17"
+  },
+  "sources": {
+    "ko": "수치 근거",
+    "en": "Evidence"
+  },
+  "full": {
+    "ko": "상세 15장 보기",
+    "en": "Full 15-page report"
+  }
+}

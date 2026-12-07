@@ -1,0 +1,206 @@
+{
+  "status": "completed",
+  "elapsed_seconds": 103.70087887626141,
+  "summary": {
+    "status": "completed",
+    "pooled_evaluation": [
+      {
+        "split": "evaluation",
+        "method": "off",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 2325,
+        "serious_errors": 537,
+        "coverage": 1.0,
+        "risk": 0.23096774193548386
+      },
+      {
+        "split": "evaluation",
+        "method": "guard_quantile",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 241,
+        "serious_errors": 130,
+        "coverage": 0.10365591397849462,
+        "risk": 0.5394190871369294
+      },
+      {
+        "split": "evaluation",
+        "method": "hybrid",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 1508,
+        "serious_errors": 107,
+        "coverage": 0.6486021505376344,
+        "risk": 0.0709549071618037
+      },
+      {
+        "split": "evaluation",
+        "method": "summary_only",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 1325,
+        "serious_errors": 0,
+        "coverage": 0.5698924731182796,
+        "risk": 0.0
+      },
+      {
+        "split": "evaluation",
+        "method": "summary_first",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 1508,
+        "serious_errors": 99,
+        "coverage": 0.6486021505376344,
+        "risk": 0.0656498673740053
+      },
+      {
+        "split": "evaluation",
+        "method": "interval_certificate",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 1508,
+        "serious_errors": 99,
+        "coverage": 0.6486021505376344,
+        "risk": 0.0656498673740053
+      },
+      {
+        "split": "evaluation",
+        "method": "heterogeneous_veto",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 1378,
+        "serious_errors": 5,
+        "coverage": 0.5926881720430107,
+        "risk": 0.00362844702467344
+      },
+      {
+        "split": "evaluation",
+        "method": "calibrated_05",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 0,
+        "serious_errors": 0,
+        "coverage": 0.0,
+        "risk": null
+      },
+      {
+        "split": "evaluation",
+        "method": "calibrated_10",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 0,
+        "serious_errors": 0,
+        "coverage": 0.0,
+        "risk": null
+      },
+      {
+        "split": "evaluation",
+        "method": "calibrated_20",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 0,
+        "serious_errors": 0,
+        "coverage": 0.0,
+        "risk": null
+      },
+      {
+        "split": "evaluation",
+        "method": "calibrated_hetero_05",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 0,
+        "serious_errors": 0,
+        "coverage": 0.0,
+        "risk": null
+      },
+      {
+        "split": "evaluation",
+        "method": "calibrated_hetero_10",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 0,
+        "serious_errors": 0,
+        "coverage": 0.0,
+        "risk": null
+      },
+      {
+        "split": "evaluation",
+        "method": "calibrated_hetero_20",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 0,
+        "serious_errors": 0,
+        "coverage": 0.0,
+        "risk": null
+      },
+      {
+        "split": "evaluation",
+        "method": "combined_05",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 1325,
+        "serious_errors": 0,
+        "coverage": 0.5698924731182796,
+        "risk": 0.0
+      },
+      {
+        "split": "evaluation",
+        "method": "combined_10",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 1325,
+        "serious_errors": 0,
+        "coverage": 0.5698924731182796,
+        "risk": 0.0
+      },
+      {
+        "split": "evaluation",
+        "method": "combined_20",
+        "seed": null,
+        "family": "ALL",
+        "queries": 2325,
+        "answered": 1325,
+        "serious_errors": 0,
+        "coverage": 0.5698924731182796,
+        "risk": 0.0
+      }
+    ],
+    "unique_queries": 1516,
+    "seeds": [
+      42,
+      43,
+      44,
+      48,
+      49
+    ],
+    "independent_truths": 1516,
+    "independent_generated_estimates": 22740,
+    "independently_checked_error_flags": 121280,
+    "summary_intervals_checked": 1200,
+    "calibration_only_fit": true,
+    "all_decisions_sealed_before_evaluation_truth": true,
+    "scope": "Post-hoc policy hypotheses on the previously explored original100k archive; no new blind-dataset or distribution-free risk guarantee.",
+    "automatic_promotion": false
+  },
+  "utc": "2026-12-03T04:47:06.872747+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

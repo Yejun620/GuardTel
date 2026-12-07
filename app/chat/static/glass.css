@@ -1,0 +1,105 @@
+/* Mockup A · Glass — glassmorphism: frosted panels over drifting colour fields that follow the pointer. */
+:root {
+  --font: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Segoe UI', system-ui, sans-serif;
+  --blur: blur(26px) saturate(170%);
+  --r-xl: 28px;
+  --r-lg: 22px;
+}
+:root, :root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #e9ecf8;
+  --text: #121731; --text-2: #48506d; --text-3: #7c84a1;
+  --border: rgba(255, 255, 255, .7); --border-strong: rgba(255, 255, 255, .95);
+  --surface: rgba(255, 255, 255, .5); --hover: rgba(255, 255, 255, .55); --active: rgba(255, 255, 255, .75);
+  --sb-bg: rgba(255, 255, 255, .42); --sb-border: rgba(255, 255, 255, .6); --scrim: rgba(18, 22, 48, .18); --fade: rgba(233, 236, 248, .0);
+  --logo-bg: linear-gradient(135deg, #6d5efc, #3fb6ff); --logo-ink: #fff;
+  --seg-bg: rgba(255, 255, 255, .45); --seg-on: rgba(255, 255, 255, .95); --seg-shadow: 0 1px 2px rgba(30, 30, 80, .12), inset 0 1px 0 #fff;
+  --composer-bg: rgba(255, 255, 255, .55); --composer-border: rgba(255, 255, 255, .85); --composer-border-focus: #fff;
+  --composer-shadow: 0 18px 50px -18px rgba(54, 48, 160, .35), inset 0 1px 0 rgba(255, 255, 255, .9);
+  --composer-shadow-focus: 0 22px 60px -18px rgba(54, 48, 160, .45), inset 0 1px 0 #fff, 0 0 0 4px rgba(122, 108, 255, .18);
+  --accent: linear-gradient(135deg, #6d5efc, #3a8bff); --accent-ink: #fff; --accent-text: #5a4ff0; --ring: #7a6cff;
+  --send-glow: 0 8px 24px -6px rgba(90, 79, 240, .65);
+  --disabled-bg: rgba(255, 255, 255, .6);
+  --chip-bg: rgba(255, 255, 255, .42); --chip-border: rgba(255, 255, 255, .8);
+  --pop-bg: rgba(255, 255, 255, .9); --pop-border: rgba(255, 255, 255, .9); --pop-shadow: 0 24px 60px -16px rgba(40, 40, 110, .35);
+  --pi-bg: rgba(255, 255, 255, .8);
+  --soon-bg: rgba(122, 108, 255, .14); --soon-ink: #5a4ff0;
+  --answer: #0e9f6e; --answer-bg: rgba(16, 185, 129, .14); --answer-line: rgba(16, 185, 129, .35);
+  --summary: #2f6bff; --summary-bg: rgba(47, 107, 255, .13); --summary-line: rgba(47, 107, 255, .35);
+  --abstain: #6b7393; --abstain-bg: rgba(107, 115, 147, .15); --abstain-line: rgba(107, 115, 147, .35);
+  --reference: #d97706; --reference-bg: rgba(245, 158, 11, .14); --reference-line: rgba(217, 119, 6, .55);
+  --user-bubble: linear-gradient(135deg, rgba(109, 94, 252, .9), rgba(58, 139, 255, .9)); --user-ink: #fff;
+  --card-bg: rgba(255, 255, 255, .5); --card-border: rgba(255, 255, 255, .85); --card-bg-solid: #fff;
+  --card-shadow: 0 24px 60px -24px rgba(54, 48, 160, .35), inset 0 1px 0 rgba(255, 255, 255, .9);
+  --route-bg: rgba(255, 255, 255, .45); --qb-bg: rgba(255, 255, 255, .5); --qb-border: rgba(255, 255, 255, .8); --code: #4b3fd6;
+  --dialog-bg: rgba(255, 255, 255, .7); --switch-off: rgba(120, 128, 160, .35);
+  --toast-bg: rgba(20, 24, 50, .78); --toast-ink: #fff;
+  --spot: rgba(255, 255, 255, .75); --spot-size: 420px;
+  --selection: rgba(109, 94, 252, .25);
+  --b1: #a78bfa; --b2: #5eead4; --b3: #f9a8d4; --b-op: .8;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #070815;
+  --text: #eef0ff; --text-2: #aab0cf; --text-3: #6f7698;
+  --border: rgba(255, 255, 255, .1); --border-strong: rgba(255, 255, 255, .22);
+  --surface: rgba(255, 255, 255, .05); --hover: rgba(255, 255, 255, .08); --active: rgba(255, 255, 255, .12);
+  --sb-bg: rgba(14, 16, 36, .5); --sb-border: rgba(255, 255, 255, .08); --scrim: rgba(0, 0, 0, .45); --fade: rgba(7, 8, 21, 0);
+  --seg-bg: rgba(255, 255, 255, .06); --seg-on: rgba(255, 255, 255, .14); --seg-shadow: inset 0 1px 0 rgba(255, 255, 255, .12);
+  --composer-bg: rgba(255, 255, 255, .06); --composer-border: rgba(255, 255, 255, .14); --composer-border-focus: rgba(255, 255, 255, .28);
+  --composer-shadow: 0 20px 60px -20px rgba(0, 0, 0, .7), inset 0 1px 0 rgba(255, 255, 255, .1);
+  --composer-shadow-focus: 0 20px 60px -20px rgba(0, 0, 0, .7), inset 0 1px 0 rgba(255, 255, 255, .14), 0 0 0 4px rgba(140, 125, 255, .2);
+  --accent-text: #a99dff; --ring: #9d90ff;
+  --disabled-bg: rgba(255, 255, 255, .08);
+  --chip-bg: rgba(255, 255, 255, .04); --chip-border: rgba(255, 255, 255, .12);
+  --pop-bg: rgba(22, 24, 48, .93); --pop-border: rgba(255, 255, 255, .14); --pop-shadow: 0 30px 70px -20px rgba(0, 0, 0, .75);
+  --pi-bg: rgba(255, 255, 255, .08);
+  --soon-bg: rgba(157, 144, 255, .16); --soon-ink: #b9afff;
+  --answer: #34d399; --answer-bg: rgba(52, 211, 153, .13); --answer-line: rgba(52, 211, 153, .35);
+  --summary: #7aa2ff; --summary-bg: rgba(122, 162, 255, .14); --summary-line: rgba(122, 162, 255, .35);
+  --abstain: #a3a9c7; --abstain-bg: rgba(163, 169, 199, .12); --abstain-line: rgba(163, 169, 199, .3);
+  --reference: #fbbf24; --reference-bg: rgba(251, 191, 36, .12); --reference-line: rgba(251, 191, 36, .5);
+  --card-bg: rgba(255, 255, 255, .05); --card-border: rgba(255, 255, 255, .12); --card-bg-solid: #1a1c33;
+  --card-shadow: 0 30px 70px -30px rgba(0, 0, 0, .8), inset 0 1px 0 rgba(255, 255, 255, .08);
+  --route-bg: rgba(255, 255, 255, .05); --qb-bg: rgba(0, 0, 0, .2); --qb-border: rgba(255, 255, 255, .08); --code: #b9afff;
+  --dialog-bg: rgba(22, 24, 48, .72); --switch-off: rgba(255, 255, 255, .16);
+  --toast-bg: rgba(255, 255, 255, .9); --toast-ink: #121731;
+  --spot: rgba(160, 150, 255, .16);
+  --b1: #5b3fd6; --b2: #0e7490; --b3: #9d174d; --b-op: .55;
+}
+
+/* background colour fields */
+.blob { position: absolute; width: 56vmax; height: 56vmax; border-radius: 50%; filter: blur(80px); opacity: var(--b-op); will-change: transform, translate; }
+.b1 { background: var(--b1); top: -22vmax; left: -14vmax; animation: drift1 26s ease-in-out infinite alternate; }
+.b2 { background: var(--b2); top: 10vmax; right: -22vmax; animation: drift2 30s ease-in-out infinite alternate; }
+.b3 { background: var(--b3); bottom: -30vmax; left: 18vmax; animation: drift3 34s ease-in-out infinite alternate; }
+.grain { position: absolute; inset: -50%; opacity: .07; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+@keyframes drift1 { to { transform: translate(8vmax, 6vmax) scale(1.08); } }
+@keyframes drift2 { to { transform: translate(-6vmax, 8vmax) scale(.92); } }
+@keyframes drift3 { to { transform: translate(-8vmax, -5vmax) scale(1.1); } }
+html[data-motion="basic"] .blob { animation: none; }
+
+/* frosted surfaces */
+.sidebar, .composer, .card, .popover, .dialog, .chip, .toast, .qblock, .vswitch, .bubble, .mock-tag {
+  -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur);
+}
+.bubble { border-radius: 22px 22px 6px 22px; box-shadow: 0 12px 30px -12px rgba(80, 70, 220, .55); }
+.send-btn { background: var(--accent); }
+.send-btn:disabled { background: var(--disabled-bg); }
+.switch[aria-checked="true"] { background: #6d5efc; }
+.avatar { box-shadow: 0 6px 16px -6px rgba(90, 79, 240, .7); }
+.num { background: linear-gradient(120deg, var(--text) 30%, var(--accent-text)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.mock-tag { background: var(--surface); }
+
+/* while thinking, a light runs around the composer edge */
+.composer::after {
+  content: ''; position: absolute; inset: -1px; border-radius: inherit; padding: 1.5px; pointer-events: none; opacity: 0; transition: opacity .4s;
+  background: conic-gradient(from var(--ang, 0deg), transparent 0 70%, #8b7dff 80%, #5ee7ff 90%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
+}
+html[data-motion="rich"] .composer.busy::after { opacity: 1; animation: spin 2.2s linear infinite; }
+@property --ang { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+@keyframes spin { to { --ang: 360deg; } }
+
+.num.raw { background: none; color: var(--text-2); }

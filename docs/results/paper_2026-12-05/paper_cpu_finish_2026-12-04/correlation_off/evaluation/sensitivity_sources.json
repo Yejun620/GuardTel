@@ -1,0 +1,917 @@
+{
+  "sensitivity": [
+    {
+      "method": "off",
+      "tau": 0.1,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 2325,
+      "serious_errors": 641,
+      "coverage": 1.0,
+      "risk": 0.2756989247311828
+    },
+    {
+      "method": "off",
+      "tau": 0.1,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1525,
+      "serious_errors": 34,
+      "coverage": 1.0,
+      "risk": 0.022295081967213116
+    },
+    {
+      "method": "off",
+      "tau": 0.1,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 800,
+      "serious_errors": 607,
+      "coverage": 1.0,
+      "risk": 0.75875
+    },
+    {
+      "method": "off",
+      "tau": 0.25,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 2325,
+      "serious_errors": 573,
+      "coverage": 1.0,
+      "risk": 0.24645161290322581
+    },
+    {
+      "method": "off",
+      "tau": 0.25,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1525,
+      "serious_errors": 34,
+      "coverage": 1.0,
+      "risk": 0.022295081967213116
+    },
+    {
+      "method": "off",
+      "tau": 0.25,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 800,
+      "serious_errors": 539,
+      "coverage": 1.0,
+      "risk": 0.67375
+    },
+    {
+      "method": "off",
+      "tau": 0.5,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 2325,
+      "serious_errors": 463,
+      "coverage": 1.0,
+      "risk": 0.19913978494623655
+    },
+    {
+      "method": "off",
+      "tau": 0.5,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1525,
+      "serious_errors": 34,
+      "coverage": 1.0,
+      "risk": 0.022295081967213116
+    },
+    {
+      "method": "off",
+      "tau": 0.5,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 800,
+      "serious_errors": 429,
+      "coverage": 1.0,
+      "risk": 0.53625
+    },
+    {
+      "method": "off",
+      "tau": 1.0,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 2325,
+      "serious_errors": 317,
+      "coverage": 1.0,
+      "risk": 0.13634408602150538
+    },
+    {
+      "method": "off",
+      "tau": 1.0,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1525,
+      "serious_errors": 34,
+      "coverage": 1.0,
+      "risk": 0.022295081967213116
+    },
+    {
+      "method": "off",
+      "tau": 1.0,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 800,
+      "serious_errors": 283,
+      "coverage": 1.0,
+      "risk": 0.35375
+    },
+    {
+      "method": "guard_quantile",
+      "tau": 0.1,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 412,
+      "serious_errors": 288,
+      "coverage": 0.17720430107526883,
+      "risk": 0.6990291262135923
+    },
+    {
+      "method": "guard_quantile",
+      "tau": 0.1,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 28,
+      "serious_errors": 11,
+      "coverage": 0.018360655737704918,
+      "risk": 0.39285714285714285
+    },
+    {
+      "method": "guard_quantile",
+      "tau": 0.1,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 384,
+      "serious_errors": 277,
+      "coverage": 0.48,
+      "risk": 0.7213541666666666
+    },
+    {
+      "method": "guard_quantile",
+      "tau": 0.25,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 412,
+      "serious_errors": 232,
+      "coverage": 0.17720430107526883,
+      "risk": 0.5631067961165048
+    },
+    {
+      "method": "guard_quantile",
+      "tau": 0.25,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 28,
+      "serious_errors": 11,
+      "coverage": 0.018360655737704918,
+      "risk": 0.39285714285714285
+    },
+    {
+      "method": "guard_quantile",
+      "tau": 0.25,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 384,
+      "serious_errors": 221,
+      "coverage": 0.48,
+      "risk": 0.5755208333333334
+    },
+    {
+      "method": "guard_quantile",
+      "tau": 0.5,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 412,
+      "serious_errors": 149,
+      "coverage": 0.17720430107526883,
+      "risk": 0.3616504854368932
+    },
+    {
+      "method": "guard_quantile",
+      "tau": 0.5,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 28,
+      "serious_errors": 11,
+      "coverage": 0.018360655737704918,
+      "risk": 0.39285714285714285
+    },
+    {
+      "method": "guard_quantile",
+      "tau": 0.5,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 384,
+      "serious_errors": 138,
+      "coverage": 0.48,
+      "risk": 0.359375
+    },
+    {
+      "method": "guard_quantile",
+      "tau": 1.0,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 412,
+      "serious_errors": 92,
+      "coverage": 0.17720430107526883,
+      "risk": 0.22330097087378642
+    },
+    {
+      "method": "guard_quantile",
+      "tau": 1.0,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 28,
+      "serious_errors": 11,
+      "coverage": 0.018360655737704918,
+      "risk": 0.39285714285714285
+    },
+    {
+      "method": "guard_quantile",
+      "tau": 1.0,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 384,
+      "serious_errors": 81,
+      "coverage": 0.48,
+      "risk": 0.2109375
+    },
+    {
+      "method": "hybrid",
+      "tau": 0.1,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1604,
+      "serious_errors": 237,
+      "coverage": 0.6898924731182796,
+      "risk": 0.1477556109725686
+    },
+    {
+      "method": "hybrid",
+      "tau": 0.1,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1068,
+      "serious_errors": 11,
+      "coverage": 0.700327868852459,
+      "risk": 0.010299625468164793
+    },
+    {
+      "method": "hybrid",
+      "tau": 0.1,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 536,
+      "serious_errors": 226,
+      "coverage": 0.67,
+      "risk": 0.4216417910447761
+    },
+    {
+      "method": "hybrid",
+      "tau": 0.25,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1604,
+      "serious_errors": 167,
+      "coverage": 0.6898924731182796,
+      "risk": 0.1041147132169576
+    },
+    {
+      "method": "hybrid",
+      "tau": 0.25,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1068,
+      "serious_errors": 11,
+      "coverage": 0.700327868852459,
+      "risk": 0.010299625468164793
+    },
+    {
+      "method": "hybrid",
+      "tau": 0.25,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 536,
+      "serious_errors": 156,
+      "coverage": 0.67,
+      "risk": 0.291044776119403
+    },
+    {
+      "method": "hybrid",
+      "tau": 0.5,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1604,
+      "serious_errors": 84,
+      "coverage": 0.6898924731182796,
+      "risk": 0.05236907730673317
+    },
+    {
+      "method": "hybrid",
+      "tau": 0.5,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1068,
+      "serious_errors": 11,
+      "coverage": 0.700327868852459,
+      "risk": 0.010299625468164793
+    },
+    {
+      "method": "hybrid",
+      "tau": 0.5,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 536,
+      "serious_errors": 73,
+      "coverage": 0.67,
+      "risk": 0.13619402985074627
+    },
+    {
+      "method": "hybrid",
+      "tau": 1.0,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1604,
+      "serious_errors": 48,
+      "coverage": 0.6898924731182796,
+      "risk": 0.029925187032418952
+    },
+    {
+      "method": "hybrid",
+      "tau": 1.0,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1068,
+      "serious_errors": 11,
+      "coverage": 0.700327868852459,
+      "risk": 0.010299625468164793
+    },
+    {
+      "method": "hybrid",
+      "tau": 1.0,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 536,
+      "serious_errors": 37,
+      "coverage": 0.67,
+      "risk": 0.06902985074626866
+    },
+    {
+      "method": "summary_only",
+      "tau": 0.1,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1325,
+      "serious_errors": 20,
+      "coverage": 0.5698924731182796,
+      "risk": 0.01509433962264151
+    },
+    {
+      "method": "summary_only",
+      "tau": 0.1,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1045,
+      "serious_errors": 0,
+      "coverage": 0.6852459016393443,
+      "risk": 0.0
+    },
+    {
+      "method": "summary_only",
+      "tau": 0.1,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 280,
+      "serious_errors": 20,
+      "coverage": 0.35,
+      "risk": 0.07142857142857142
+    },
+    {
+      "method": "summary_only",
+      "tau": 0.25,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1325,
+      "serious_errors": 0,
+      "coverage": 0.5698924731182796,
+      "risk": 0.0
+    },
+    {
+      "method": "summary_only",
+      "tau": 0.25,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1045,
+      "serious_errors": 0,
+      "coverage": 0.6852459016393443,
+      "risk": 0.0
+    },
+    {
+      "method": "summary_only",
+      "tau": 0.25,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 280,
+      "serious_errors": 0,
+      "coverage": 0.35,
+      "risk": 0.0
+    },
+    {
+      "method": "summary_only",
+      "tau": 0.5,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1325,
+      "serious_errors": 0,
+      "coverage": 0.5698924731182796,
+      "risk": 0.0
+    },
+    {
+      "method": "summary_only",
+      "tau": 0.5,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1045,
+      "serious_errors": 0,
+      "coverage": 0.6852459016393443,
+      "risk": 0.0
+    },
+    {
+      "method": "summary_only",
+      "tau": 0.5,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 280,
+      "serious_errors": 0,
+      "coverage": 0.35,
+      "risk": 0.0
+    },
+    {
+      "method": "summary_only",
+      "tau": 1.0,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1325,
+      "serious_errors": 0,
+      "coverage": 0.5698924731182796,
+      "risk": 0.0
+    },
+    {
+      "method": "summary_only",
+      "tau": 1.0,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1045,
+      "serious_errors": 0,
+      "coverage": 0.6852459016393443,
+      "risk": 0.0
+    },
+    {
+      "method": "summary_only",
+      "tau": 1.0,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 280,
+      "serious_errors": 0,
+      "coverage": 0.35,
+      "risk": 0.0
+    },
+    {
+      "method": "summary_first",
+      "tau": 0.1,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1604,
+      "serious_errors": 185,
+      "coverage": 0.6898924731182796,
+      "risk": 0.11533665835411472
+    },
+    {
+      "method": "summary_first",
+      "tau": 0.1,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1068,
+      "serious_errors": 11,
+      "coverage": 0.700327868852459,
+      "risk": 0.010299625468164793
+    },
+    {
+      "method": "summary_first",
+      "tau": 0.1,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 536,
+      "serious_errors": 174,
+      "coverage": 0.67,
+      "risk": 0.3246268656716418
+    },
+    {
+      "method": "summary_first",
+      "tau": 0.25,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1604,
+      "serious_errors": 118,
+      "coverage": 0.6898924731182796,
+      "risk": 0.07356608478802992
+    },
+    {
+      "method": "summary_first",
+      "tau": 0.25,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1068,
+      "serious_errors": 11,
+      "coverage": 0.700327868852459,
+      "risk": 0.010299625468164793
+    },
+    {
+      "method": "summary_first",
+      "tau": 0.25,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 536,
+      "serious_errors": 107,
+      "coverage": 0.67,
+      "risk": 0.19962686567164178
+    },
+    {
+      "method": "summary_first",
+      "tau": 0.5,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1604,
+      "serious_errors": 75,
+      "coverage": 0.6898924731182796,
+      "risk": 0.046758104738154616
+    },
+    {
+      "method": "summary_first",
+      "tau": 0.5,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1068,
+      "serious_errors": 11,
+      "coverage": 0.700327868852459,
+      "risk": 0.010299625468164793
+    },
+    {
+      "method": "summary_first",
+      "tau": 0.5,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 536,
+      "serious_errors": 64,
+      "coverage": 0.67,
+      "risk": 0.11940298507462686
+    },
+    {
+      "method": "summary_first",
+      "tau": 1.0,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1604,
+      "serious_errors": 46,
+      "coverage": 0.6898924731182796,
+      "risk": 0.028678304239401497
+    },
+    {
+      "method": "summary_first",
+      "tau": 1.0,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1068,
+      "serious_errors": 11,
+      "coverage": 0.700327868852459,
+      "risk": 0.010299625468164793
+    },
+    {
+      "method": "summary_first",
+      "tau": 1.0,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 536,
+      "serious_errors": 35,
+      "coverage": 0.67,
+      "risk": 0.06529850746268656
+    },
+    {
+      "method": "interval_certificate",
+      "tau": 0.1,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1574,
+      "serious_errors": 159,
+      "coverage": 0.676989247311828,
+      "risk": 0.10101651842439645
+    },
+    {
+      "method": "interval_certificate",
+      "tau": 0.1,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1064,
+      "serious_errors": 7,
+      "coverage": 0.6977049180327869,
+      "risk": 0.006578947368421052
+    },
+    {
+      "method": "interval_certificate",
+      "tau": 0.1,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 510,
+      "serious_errors": 152,
+      "coverage": 0.6375,
+      "risk": 0.2980392156862745
+    },
+    {
+      "method": "interval_certificate",
+      "tau": 0.25,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1574,
+      "serious_errors": 100,
+      "coverage": 0.676989247311828,
+      "risk": 0.06353240152477764
+    },
+    {
+      "method": "interval_certificate",
+      "tau": 0.25,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1064,
+      "serious_errors": 7,
+      "coverage": 0.6977049180327869,
+      "risk": 0.006578947368421052
+    },
+    {
+      "method": "interval_certificate",
+      "tau": 0.25,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 510,
+      "serious_errors": 93,
+      "coverage": 0.6375,
+      "risk": 0.18235294117647058
+    },
+    {
+      "method": "interval_certificate",
+      "tau": 0.5,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1574,
+      "serious_errors": 62,
+      "coverage": 0.676989247311828,
+      "risk": 0.03939008894536213
+    },
+    {
+      "method": "interval_certificate",
+      "tau": 0.5,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1064,
+      "serious_errors": 7,
+      "coverage": 0.6977049180327869,
+      "risk": 0.006578947368421052
+    },
+    {
+      "method": "interval_certificate",
+      "tau": 0.5,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 510,
+      "serious_errors": 55,
+      "coverage": 0.6375,
+      "risk": 0.10784313725490197
+    },
+    {
+      "method": "interval_certificate",
+      "tau": 1.0,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1574,
+      "serious_errors": 37,
+      "coverage": 0.676989247311828,
+      "risk": 0.023506988564167726
+    },
+    {
+      "method": "interval_certificate",
+      "tau": 1.0,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1064,
+      "serious_errors": 7,
+      "coverage": 0.6977049180327869,
+      "risk": 0.006578947368421052
+    },
+    {
+      "method": "interval_certificate",
+      "tau": 1.0,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 510,
+      "serious_errors": 30,
+      "coverage": 0.6375,
+      "risk": 0.058823529411764705
+    },
+    {
+      "method": "heterogeneous_veto",
+      "tau": 0.1,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1475,
+      "serious_errors": 70,
+      "coverage": 0.6344086021505376,
+      "risk": 0.04745762711864407
+    },
+    {
+      "method": "heterogeneous_veto",
+      "tau": 0.1,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1056,
+      "serious_errors": 0,
+      "coverage": 0.6924590163934427,
+      "risk": 0.0
+    },
+    {
+      "method": "heterogeneous_veto",
+      "tau": 0.1,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 419,
+      "serious_errors": 70,
+      "coverage": 0.52375,
+      "risk": 0.16706443914081145
+    },
+    {
+      "method": "heterogeneous_veto",
+      "tau": 0.25,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1475,
+      "serious_errors": 22,
+      "coverage": 0.6344086021505376,
+      "risk": 0.014915254237288136
+    },
+    {
+      "method": "heterogeneous_veto",
+      "tau": 0.25,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1056,
+      "serious_errors": 0,
+      "coverage": 0.6924590163934427,
+      "risk": 0.0
+    },
+    {
+      "method": "heterogeneous_veto",
+      "tau": 0.25,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 419,
+      "serious_errors": 22,
+      "coverage": 0.52375,
+      "risk": 0.05250596658711217
+    },
+    {
+      "method": "heterogeneous_veto",
+      "tau": 0.5,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1475,
+      "serious_errors": 12,
+      "coverage": 0.6344086021505376,
+      "risk": 0.008135593220338983
+    },
+    {
+      "method": "heterogeneous_veto",
+      "tau": 0.5,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1056,
+      "serious_errors": 0,
+      "coverage": 0.6924590163934427,
+      "risk": 0.0
+    },
+    {
+      "method": "heterogeneous_veto",
+      "tau": 0.5,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 419,
+      "serious_errors": 12,
+      "coverage": 0.52375,
+      "risk": 0.028639618138424822
+    },
+    {
+      "method": "heterogeneous_veto",
+      "tau": 1.0,
+      "stratum": "ALL",
+      "queries": 2325,
+      "answered": 1475,
+      "serious_errors": 9,
+      "coverage": 0.6344086021505376,
+      "risk": 0.006101694915254237
+    },
+    {
+      "method": "heterogeneous_veto",
+      "tau": 1.0,
+      "stratum": "zero",
+      "queries": 1525,
+      "answered": 1056,
+      "serious_errors": 0,
+      "coverage": 0.6924590163934427,
+      "risk": 0.0
+    },
+    {
+      "method": "heterogeneous_veto",
+      "tau": 1.0,
+      "stratum": "nonzero",
+      "queries": 800,
+      "answered": 419,
+      "serious_errors": 9,
+      "coverage": 0.52375,
+      "risk": 0.021479713603818614
+    }
+  ],
+  "answer_sources": [
+    {
+      "method": "off",
+      "counts": {
+        "MODEL": 2325
+      },
+      "model_correct": 1862,
+      "model_wrong": 463
+    },
+    {
+      "method": "guard_quantile",
+      "counts": {
+        "ABSTAIN": 1913,
+        "MODEL": 412
+      },
+      "model_correct": 263,
+      "model_wrong": 149
+    },
+    {
+      "method": "hybrid",
+      "counts": {
+        "ABSTAIN": 721,
+        "MODEL": 347,
+        "SUMMARY": 1257
+      },
+      "model_correct": 263,
+      "model_wrong": 84
+    },
+    {
+      "method": "summary_only",
+      "counts": {
+        "ABSTAIN": 1000,
+        "SUMMARY": 1325
+      },
+      "model_correct": 0,
+      "model_wrong": 0
+    },
+    {
+      "method": "summary_first",
+      "counts": {
+        "ABSTAIN": 721,
+        "MODEL": 279,
+        "SUMMARY": 1325
+      },
+      "model_correct": 204,
+      "model_wrong": 75
+    },
+    {
+      "method": "interval_certificate",
+      "counts": {
+        "ABSTAIN": 751,
+        "MODEL": 249,
+        "MODEL_CERTIFIED": 1024,
+        "SUMMARY": 301
+      },
+      "model_correct": 1211,
+      "model_wrong": 62
+    },
+    {
+      "method": "heterogeneous_veto",
+      "counts": {
+        "ABSTAIN": 850,
+        "MODEL": 153,
+        "SUMMARY": 1322
+      },
+      "model_correct": 141,
+      "model_wrong": 12
+    }
+  ],
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

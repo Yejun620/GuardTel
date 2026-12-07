@@ -1,0 +1,32 @@
+{
+  "state": "completed",
+  "pilot_seed": 42,
+  "pilot": {
+    "verdict": {
+      "passed": true,
+      "sum_error_reduction": 0.6530718989084351,
+      "control": {
+        "sum_nae": 2.0297569111962694,
+        "serious_errors": 621,
+        "acceptable_answers": 189,
+        "queries": 810
+      },
+      "candidate": {
+        "sum_nae": 0.7041797108788019,
+        "serious_errors": 597,
+        "acceptable_answers": 213,
+        "queries": 810
+      }
+    },
+    "control": "independent",
+    "candidate": "joint"
+  },
+  "recovery_manifest": {
+    "path": "runs/guard_automation_2026-11-27/resume_2026-11-28/manifest.json",
+    "sha256": "aef2969d485948c98d3c5cf37b364dab046c305450b0013fb46c613d2d01dd30"
+  },
+  "final_queries_executed": 0,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "automatic_promotion": false
+}

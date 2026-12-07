@@ -1,0 +1,125 @@
+{
+  "version": "paired-correlation-penalty-off-v1",
+  "created_utc": "2026-12-02T17:24:23.681112+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 200,
+  "batch_size": 128,
+  "lr": 0.0005,
+  "hypothesis": "Ablate covariance-matching penalties in the unchanged PrvTel covariance decoder; not an independent vanilla VAE implementation.",
+  "changes": {
+    "numeric_correlation_coefficient": [
+      10,
+      0
+    ],
+    "categorical_correlation_coefficient": [
+      10,
+      0
+    ]
+  },
+  "unchanged": [
+    "Exact encoded training matrix",
+    "Frozen embedding/GMM preprocessors",
+    "Architecture and inference",
+    "Seed and initialization recipe",
+    "Batch order and optimizer",
+    "200 epochs",
+    "Upstream best-reconstruction checkpoint rule"
+  ],
+  "sample": {
+    "rows": 100000,
+    "draws": 5,
+    "rows_per_draw": 20000,
+    "seed_base": 202612020
+  },
+  "scope": "Supplemental component study registered after the base evaluation; no primary policy promotion or modification.",
+  "cpu_diagnostics": "Post-hoc explanation and performance profiling; no policy fitting and no fresh final accuracy claim.",
+  "sources": {
+    "42": {
+      "training": "runs/team_scale100k_2026-11-21/native_seed42",
+      "bundle": "runs/team_seed_stability_2026-11-21/100k/models/seed42",
+      "encoded_sha256": "2f87d25000b071b4e9b23cec4cedc2d36b472d227b70f02e541dabe12db043af",
+      "preprocessor_sha256": "cb30ac40ee27464652e1a0546e03497b2adf5211982fecc5ffa9a00612289841"
+    },
+    "43": {
+      "training": "runs/team_scale100k_2026-11-21/native_seed43",
+      "bundle": "runs/team_seed_stability_2026-11-21/100k/models/seed43",
+      "encoded_sha256": "3b03e1bf7ec089878762134f09fdbcea39db566c794dd3fc82f16069e386e040",
+      "preprocessor_sha256": "068df45cfbfedbb76f4cf687c492ee8e04979841a75a08c903e6c4950dd4cc5b"
+    },
+    "44": {
+      "training": "runs/team_scale100k_2026-11-21/native_seed44",
+      "bundle": "runs/team_seed_stability_2026-11-21/100k/models/seed44",
+      "encoded_sha256": "2cd147131b059ac2a57390ac08b131df0f980a97dcc659eacf5f5b2a66883156",
+      "preprocessor_sha256": "8cafda1e2f5eca9229aeefc7178ee81d5d4d2d96d0f6bae120a7f67d38ca8a91"
+    }
+  },
+  "profile_seed": 42,
+  "profile_epochs": 2,
+  "scheduling": {
+    "max_ablation_jobs": 2,
+    "max_before_tvae_training_completion": 1,
+    "own_exclusive_job_cap": 4,
+    "shared_own_job_cap": 2,
+    "min_free_mib": 2048,
+    "process_limit_mib": 1024
+  },
+  "files": {
+    "scripts/paper_extra_common.py": "a03eb1660e41657eb59fad047763099e883e7cb66e5a26386ed58c0c1811e68d",
+    "scripts/paper_extra_cpu.py": "7a93dc0d63edb1f4fa00b9d827bb44064e2858dacde20a6947ddc3cbcbaa610f",
+    "scripts/paper_corr_ablation.py": "9cdd6867a3b9f782664c748b1c81da71796cff0b5291e9656bc954debdb3a950",
+    "scripts/paper_extra_queue.py": "acc94d5e3edb8411c0558f7d99031b2726a5700e90206182023516e4b171a7be",
+    "tests/test_app_paper_extra.py": "b19e9d3da7ac8cffa4400010dbe9f72642fb23191f087d7611259aa2f32c03ba",
+    "external/PrvTel/prvtel/models/VAE_corr.py": "683ea0b1daa7c0c3197777e22dbc7fcbba12d608f19cfd853498ce51fdff1c10",
+    "external/PrvTel/prvtel/ml/training.py": "f7e9ed3c18890ac260e092cf6cf6bbb40c6fe657e1cf9f6e9682f514fc22eb59",
+    "runs/team_scale100k_2026-11-21/native_seed42/training.parquet": "2f87d25000b071b4e9b23cec4cedc2d36b472d227b70f02e541dabe12db043af",
+    "runs/team_scale100k_2026-11-21/native_seed42/model_init_params.pkl": "f9650b9621516965dd6510bdfdc8592badfd5d5a1da8e250166024fcc5311e07",
+    "runs/team_scale100k_2026-11-21/native_seed42/preprocessors.pkl": "cb30ac40ee27464652e1a0546e03497b2adf5211982fecc5ffa9a00612289841",
+    "runs/team_scale100k_2026-11-21/native_seed42/resolved_config.json": "987d41d6a5754bf92c4adaca0a32880e615d0ca69bbd5cfeee1526149411b28a",
+    "runs/team_scale100k_2026-11-21/native_seed42/summary.json": "00ead8964dba71b964b78ccd1222f5c96a599bd0ad010e959743dc7114f3eea9",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed42/manifest.json": "34ced02de3ab9eb37bc0f71bc1399e15c049e71a047461fa303b501346cf858f",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed42/model.pth": "3febbdfec61272b105c40dedf1383071ae251fb05c378631d84eceed2c9e0699",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed42/model_init_params.pkl": "f9650b9621516965dd6510bdfdc8592badfd5d5a1da8e250166024fcc5311e07",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed42/preprocessors.pkl": "cb30ac40ee27464652e1a0546e03497b2adf5211982fecc5ffa9a00612289841",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed42/resolved_config.json": "987d41d6a5754bf92c4adaca0a32880e615d0ca69bbd5cfeee1526149411b28a",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed42/PORT_dim10_trees100_ann.ann": "5c0d0f6e88c6c6d0003028c0158d49e9ac621a5f82ed21ad66057d4381476340",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed42/PORT_dim10_trees100_idx_map.json": "0ae72bb102e9313fe4b0848aa777c38aa6b74ef0799d2842adcc6adee35e00a3",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed42/PROTOCOL_dim10_trees100_ann.ann": "7d5dfb8bfe2df05badd9b5439a2f75e14d5e3964dc8a225470939d6811027640",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed42/PROTOCOL_dim10_trees100_idx_map.json": "2c83ef97eeba7bc8aa1b43b362b9ba67b1d19cfbc35c053c41afc4bb0c4dd68a",
+    "runs/team_scale100k_2026-11-21/native_seed43/training.parquet": "3b03e1bf7ec089878762134f09fdbcea39db566c794dd3fc82f16069e386e040",
+    "runs/team_scale100k_2026-11-21/native_seed43/model_init_params.pkl": "a837eb7a35f8112aa50d40cbeae745e3497a3ab3f618034a5a19ccb2f283b9df",
+    "runs/team_scale100k_2026-11-21/native_seed43/preprocessors.pkl": "068df45cfbfedbb76f4cf687c492ee8e04979841a75a08c903e6c4950dd4cc5b",
+    "runs/team_scale100k_2026-11-21/native_seed43/resolved_config.json": "d25b0e342e91c61a644c0dce96b37c812944e7b9293e81154bbf381be5cc0226",
+    "runs/team_scale100k_2026-11-21/native_seed43/summary.json": "0651478652318f2d9dac060e83fbd0b502349e0910b6382ebbf485c28a1b767b",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed43/manifest.json": "bf1c1f7a611c8bd1ae142a08c0c53a84d7f845e9443a91c678360a9cf2405b89",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed43/model.pth": "1a349e4bd6661a829de29116f8dfe1dfe695fb696153d6d6d8a8c5f7ac171438",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed43/model_init_params.pkl": "a837eb7a35f8112aa50d40cbeae745e3497a3ab3f618034a5a19ccb2f283b9df",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed43/preprocessors.pkl": "068df45cfbfedbb76f4cf687c492ee8e04979841a75a08c903e6c4950dd4cc5b",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed43/resolved_config.json": "d25b0e342e91c61a644c0dce96b37c812944e7b9293e81154bbf381be5cc0226",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed43/PORT_dim10_trees100_ann.ann": "68196a4375e640490f6bd3679f12f7ae9eaf7a6066ef6fea7d6e97764bb4f89a",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed43/PORT_dim10_trees100_idx_map.json": "0ae72bb102e9313fe4b0848aa777c38aa6b74ef0799d2842adcc6adee35e00a3",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed43/PROTOCOL_dim10_trees100_ann.ann": "1a0f48b11e4e42a887dcb84035168dde1e586ddd2b8156ef72c8cadf9a3b44d2",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed43/PROTOCOL_dim10_trees100_idx_map.json": "2c83ef97eeba7bc8aa1b43b362b9ba67b1d19cfbc35c053c41afc4bb0c4dd68a",
+    "runs/team_scale100k_2026-11-21/native_seed44/training.parquet": "2cd147131b059ac2a57390ac08b131df0f980a97dcc659eacf5f5b2a66883156",
+    "runs/team_scale100k_2026-11-21/native_seed44/model_init_params.pkl": "f9650b9621516965dd6510bdfdc8592badfd5d5a1da8e250166024fcc5311e07",
+    "runs/team_scale100k_2026-11-21/native_seed44/preprocessors.pkl": "8cafda1e2f5eca9229aeefc7178ee81d5d4d2d96d0f6bae120a7f67d38ca8a91",
+    "runs/team_scale100k_2026-11-21/native_seed44/resolved_config.json": "8cca5cd701674aed62078d231897fd216aa4e954509460b53b91f1ac9002bdd8",
+    "runs/team_scale100k_2026-11-21/native_seed44/summary.json": "1a25aabea51c61855f112d23eddd7b9f69a6fc86bf851409d7f406b28f4c6b3f",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed44/manifest.json": "d00fbc2aa72e8f00ae4e08cb94ef436f20df4fbbbca3e4879fa7f46c142daa59",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed44/model.pth": "c8668a1bd4013479793438317352c9357e2f323b9206df1875b8af49564d8a9b",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed44/model_init_params.pkl": "f9650b9621516965dd6510bdfdc8592badfd5d5a1da8e250166024fcc5311e07",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed44/preprocessors.pkl": "8cafda1e2f5eca9229aeefc7178ee81d5d4d2d96d0f6bae120a7f67d38ca8a91",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed44/resolved_config.json": "8cca5cd701674aed62078d231897fd216aa4e954509460b53b91f1ac9002bdd8",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed44/PORT_dim10_trees100_ann.ann": "4bd36124071ff0d1d079e9582f12ba97a7c4a3029ba6dc620e04ac0cc026aac2",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed44/PORT_dim10_trees100_idx_map.json": "0ae72bb102e9313fe4b0848aa777c38aa6b74ef0799d2842adcc6adee35e00a3",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed44/PROTOCOL_dim10_trees100_ann.ann": "9779eaf3d84017eded5411a8739df3126bb53539dbbc990f9e9f8d56d0aad827",
+    "runs/team_seed_stability_2026-11-21/100k/models/seed44/PROTOCOL_dim10_trees100_idx_map.json": "2c83ef97eeba7bc8aa1b43b362b9ba67b1d19cfbc35c053c41afc4bb0c4dd68a"
+  }
+}

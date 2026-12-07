@@ -1,0 +1,371 @@
+{
+  "status": "passed",
+  "gemini_calls": 0,
+  "actual_http_probes": [
+    {
+      "text": "count where PROTOCOL = 6",
+      "lang": "en",
+      "cards": [
+        {
+          "decision": "answer",
+          "raw": false,
+          "number": 78590.5,
+          "digits": 0,
+          "unit": "flows",
+          "caption": "TCP · flows · model estimate",
+          "dsl": "count where PROTOCOL = 6",
+          "evidence": [
+            [
+              "Model estimate (generated)",
+              "78,590.5"
+            ],
+            [
+              "Summary estimate",
+              "76,600.0 ± 49.0"
+            ],
+            [
+              "Matching generated rows",
+              "78,590.5"
+            ],
+            [
+              "Disagreement between seeds",
+              "0.894"
+            ],
+            [
+              "Response time",
+              "7 ms"
+            ],
+            [
+              "Bundle",
+              "final_demo_v1 · seed 42"
+            ]
+          ],
+          "score": -2.340582227093231,
+          "threshold": 0.0,
+          "sub": "Gate accepted the model",
+          "record": {
+            "schema_version": "guardtel-response-v1",
+            "query": {
+              "id": "chat",
+              "aggregate": {
+                "function": "count",
+                "column": null
+              },
+              "predicates": [
+                {
+                  "column": "PROTOCOL",
+                  "operator": "eq",
+                  "value": 6
+                }
+              ]
+            },
+            "mode": "hybrid",
+            "decision": "ANSWER",
+            "estimate": 78590.5,
+            "source": "generated_samples",
+            "reason": "legacy_gate_accepted",
+            "uncertainty": {
+              "interval": null,
+              "exact": null,
+              "within_tolerance_for_all_interval_values": false,
+              "qualification": null
+            },
+            "evidence": {
+              "summary_interval": null,
+              "g2_score": -2.340582227093231,
+              "g2_threshold": 0.0
+            },
+            "tolerance": {
+              "relative": 0.5,
+              "absolute": 10
+            },
+            "versions": {
+              "method": "guardtel-backend-v1",
+              "artifacts": {
+                "serving_index_sha256": "c15dc436bb7e0d3877dbc09f5aaf359d6638ac6275aa31d6d37ee6fc5c20d141"
+              },
+              "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d"
+            },
+            "experimental": false,
+            "privacy_guarantee_claimed": false,
+            "paper_numerical_reproduction_claimed": false
+          }
+        }
+      ],
+      "route": {
+        "parser": "dsl",
+        "model": null,
+        "fallback": false,
+        "ms": 10
+      }
+    },
+    {
+      "text": "sum IN_BYTES where L4_DST_PORT = 443",
+      "lang": "en",
+      "cards": [
+        {
+          "decision": "abstain",
+          "raw": true,
+          "number": 0.0,
+          "digits": 0,
+          "unit": "bytes",
+          "caption": "destination port = 443 (HTTPS / QUIC) · total incoming bytes · raw model estimate",
+          "dsl": "sum IN_BYTES where L4_DST_PORT = 443",
+          "evidence": [
+            [
+              "Original decision → demo rule",
+              "MODEL → ABSTAIN (zero matching rows)"
+            ],
+            [
+              "Model estimate (generated)",
+              "0"
+            ],
+            [
+              "Summary estimate",
+              "0 ± 1,529,262.5"
+            ],
+            [
+              "Matching generated rows",
+              "0"
+            ],
+            [
+              "Disagreement between seeds",
+              "0"
+            ],
+            [
+              "Response time",
+              "2 ms"
+            ],
+            [
+              "Bundle",
+              "final_demo_v1 · seed 42"
+            ]
+          ],
+          "score": 0.0,
+          "threshold": 0.0,
+          "sub": "Withheld by GuardTel · raw estimate",
+          "withheld": "GuardTel withheld this answer",
+          "warn": "GuardTel withheld this answer. You can open the raw estimate from PrvTel generated tables, but it may be wrong.",
+          "suggest": [
+            {
+              "label": "all flows · total incoming bytes",
+              "q": "sum IN_BYTES"
+            },
+            {
+              "label": "destination port = 443 (HTTPS / QUIC) · flows",
+              "q": "count where L4_DST_PORT = 443"
+            }
+          ],
+          "record": {
+            "schema_version": "guardtel-response-v1",
+            "query": {
+              "id": "chat",
+              "aggregate": {
+                "function": "sum",
+                "column": "IN_BYTES"
+              },
+              "predicates": [
+                {
+                  "column": "L4_DST_PORT",
+                  "operator": "eq",
+                  "value": 443
+                }
+              ]
+            },
+            "mode": "hybrid",
+            "decision": "ANSWER",
+            "estimate": 0.0,
+            "source": "generated_samples",
+            "reason": "legacy_gate_accepted",
+            "uncertainty": {
+              "interval": null,
+              "exact": null,
+              "within_tolerance_for_all_interval_values": false,
+              "qualification": null
+            },
+            "evidence": {
+              "summary_interval": null,
+              "g2_score": 0.0,
+              "g2_threshold": 0.0
+            },
+            "tolerance": {
+              "relative": 0.5,
+              "absolute": 49368.737
+            },
+            "versions": {
+              "method": "guardtel-backend-v1",
+              "artifacts": {
+                "serving_index_sha256": "c15dc436bb7e0d3877dbc09f5aaf359d6638ac6275aa31d6d37ee6fc5c20d141"
+              },
+              "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d"
+            },
+            "experimental": false,
+            "privacy_guarantee_claimed": false,
+            "paper_numerical_reproduction_claimed": false
+          }
+        }
+      ],
+      "route": {
+        "parser": "dsl",
+        "model": null,
+        "fallback": false,
+        "ms": 2
+      }
+    },
+    {
+      "text": "TCP 흐름은 몇 개야?",
+      "lang": "ko",
+      "cards": [
+        {
+          "decision": "answer",
+          "raw": false,
+          "number": 78590.5,
+          "digits": 0,
+          "unit": "흐름",
+          "caption": "TCP · 흐름 수 · 모델 추정",
+          "dsl": "count where PROTOCOL = 6",
+          "evidence": [
+            [
+              "모델 추정 (생성 표본)",
+              "78,590.5"
+            ],
+            [
+              "요약 추정",
+              "76,600.0 ± 49.0"
+            ],
+            [
+              "일치하는 생성 행",
+              "78,590.5"
+            ],
+            [
+              "학습 seed 간 불일치",
+              "0.894"
+            ],
+            [
+              "응답 시간",
+              "6 ms"
+            ],
+            [
+              "보관물",
+              "final_demo_v1 · seed 42"
+            ]
+          ],
+          "score": -2.340582227093231,
+          "threshold": 0.0,
+          "sub": "Gate가 모델 답을 채택",
+          "record": {
+            "schema_version": "guardtel-response-v1",
+            "query": {
+              "id": "chat",
+              "aggregate": {
+                "function": "count",
+                "column": null
+              },
+              "predicates": [
+                {
+                  "column": "PROTOCOL",
+                  "operator": "eq",
+                  "value": 6
+                }
+              ]
+            },
+            "mode": "hybrid",
+            "decision": "ANSWER",
+            "estimate": 78590.5,
+            "source": "generated_samples",
+            "reason": "legacy_gate_accepted",
+            "uncertainty": {
+              "interval": null,
+              "exact": null,
+              "within_tolerance_for_all_interval_values": false,
+              "qualification": null
+            },
+            "evidence": {
+              "summary_interval": null,
+              "g2_score": -2.340582227093231,
+              "g2_threshold": 0.0
+            },
+            "tolerance": {
+              "relative": 0.5,
+              "absolute": 10
+            },
+            "versions": {
+              "method": "guardtel-backend-v1",
+              "artifacts": {
+                "serving_index_sha256": "c15dc436bb7e0d3877dbc09f5aaf359d6638ac6275aa31d6d37ee6fc5c20d141"
+              },
+              "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d"
+            },
+            "experimental": false,
+            "privacy_guarantee_claimed": false,
+            "paper_numerical_reproduction_claimed": false
+          }
+        }
+      ],
+      "route": {
+        "parser": "rules",
+        "model": null,
+        "fallback": true,
+        "ms": 10
+      }
+    },
+    {
+      "text": "median IN_BYTES",
+      "lang": "en",
+      "cards": [
+        {
+          "decision": "abstain",
+          "raw": true,
+          "unvalidated": true,
+          "unit": "bytes",
+          "dsl": "median TOTAL_BYTES",
+          "warn": "GuardTel has not validated this question type (median). These values come straight from PrvTel generated tables, scaled to the full archive, and may be wrong.",
+          "withheld": "Unvalidated question type, so it was withheld",
+          "sub": "Unvalidated type · raw estimate",
+          "caption": "all flows · median total bytes · raw model estimate",
+          "digits": 1,
+          "percent": false,
+          "number": 1967.0,
+          "evidence": [
+            [
+              "Computed on",
+              "generated tables (seed-42 pools)"
+            ],
+            [
+              "Generated tables",
+              "20 × 20,000"
+            ],
+            [
+              "Scale factor",
+              "—"
+            ],
+            [
+              "Matching rows (pool mean)",
+              "20,000"
+            ],
+            [
+              "GuardTel decision",
+              "none (outside validated scope)"
+            ]
+          ]
+        }
+      ],
+      "route": {
+        "parser": "rules",
+        "model": null,
+        "fallback": true,
+        "ms": 25
+      }
+    }
+  ],
+  "actual_browser_languages": [
+    "en",
+    "ko"
+  ],
+  "browser_errors": [],
+  "server_stopped_after_capture": true,
+  "upstream_chat_commit": "a626cfa",
+  "scope": "Integration smoke check, not a final accuracy evaluation",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false
+}

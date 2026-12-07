@@ -1,0 +1,835 @@
+{
+  "prepared_date": "2026-11-17",
+  "midpoint_date": "2026-11-18",
+  "code_commit": "711bec8",
+  "scope": "Yejun track; non-private iterative development; no FINAL scoring",
+  "raw_sum": [
+    {
+      "seed": 42,
+      "prior_sum_nae": 0.02597091761453294,
+      "context_sum_nae": 0.02017141094034172,
+      "prior_unsafe": 11,
+      "context_unsafe": 10,
+      "raw_admission": {
+        "bounds": {
+          "count_protection": 0.003098693181818182,
+          "missing_positive": 5,
+          "sum_gain_vs_previous": 0.003311979012818038,
+          "sum_native_protection": 0.0038354665579702248,
+          "unsafe_sum": 12
+        },
+        "checks": {
+          "count_protection": true,
+          "missing_positive": true,
+          "sum_gain_vs_previous": false,
+          "sum_native_protection": true,
+          "unsafe_sum": false
+        },
+        "no_formal_risk_guarantee": true,
+        "passed": false,
+        "retained_volume_guardrails": {
+          "all": true,
+          "tcp": true,
+          "udp": true
+        },
+        "selection_data": "previously exposed v2 calibration only"
+      }
+    },
+    {
+      "seed": 43,
+      "prior_sum_nae": 0.012680574943364562,
+      "context_sum_nae": 0.00889516320397493,
+      "prior_unsafe": 12,
+      "context_unsafe": 10,
+      "raw_admission": {
+        "bounds": {
+          "count_protection": 0.003066477272727273,
+          "missing_positive": 6,
+          "sum_gain_vs_previous": 0.0021974697864874573,
+          "sum_native_protection": 0.010088455924499896,
+          "unsafe_sum": 15
+        },
+        "checks": {
+          "count_protection": true,
+          "missing_positive": true,
+          "sum_gain_vs_previous": true,
+          "sum_native_protection": true,
+          "unsafe_sum": true
+        },
+        "no_formal_risk_guarantee": true,
+        "passed": true,
+        "retained_volume_guardrails": {
+          "all": true,
+          "tcp": true,
+          "udp": true
+        },
+        "selection_data": "previously exposed v2 calibration only"
+      }
+    },
+    {
+      "seed": 44,
+      "prior_sum_nae": 0.010995293679576244,
+      "context_sum_nae": 0.008819536974594757,
+      "prior_unsafe": 7,
+      "context_unsafe": 8,
+      "raw_admission": {
+        "bounds": {
+          "count_protection": 0.0011510227272727273,
+          "missing_positive": 3,
+          "sum_gain_vs_previous": 0.0013240067552848028,
+          "sum_native_protection": 0.011761783126858383,
+          "unsafe_sum": 6
+        },
+        "checks": {
+          "count_protection": true,
+          "missing_positive": true,
+          "sum_gain_vs_previous": true,
+          "sum_native_protection": true,
+          "unsafe_sum": true
+        },
+        "no_formal_risk_guarantee": true,
+        "passed": false,
+        "retained_volume_guardrails": {
+          "all": true,
+          "tcp": true,
+          "udp": false
+        },
+        "selection_data": "previously exposed v2 calibration only"
+      }
+    }
+  ],
+  "raw_prior_mean": 0.016548928745824584,
+  "raw_context_mean": 0.012628703706303802,
+  "raw_mean_reduction_fraction": 0.23688693689673923,
+  "actual_gate_context_kl": [
+    {
+      "seed": 42,
+      "profile": "model_table",
+      "accepted": 4,
+      "aggregate_breakdown": {
+        "count": {
+          "accepted": 2,
+          "total": 24,
+          "unsafe": 1
+        },
+        "sum": {
+          "accepted": 2,
+          "total": 24,
+          "unsafe": 0
+        }
+      },
+      "coverage": 0.08333333333333333,
+      "risk": 0.25,
+      "total": 48,
+      "unsafe_answers": 1
+    },
+    {
+      "seed": 42,
+      "profile": "table_only",
+      "accepted": 2,
+      "aggregate_breakdown": {
+        "count": {
+          "accepted": 0,
+          "total": 24,
+          "unsafe": 0
+        },
+        "sum": {
+          "accepted": 2,
+          "total": 24,
+          "unsafe": 0
+        }
+      },
+      "coverage": 0.041666666666666664,
+      "risk": 0.0,
+      "total": 48,
+      "unsafe_answers": 0
+    },
+    {
+      "seed": 43,
+      "profile": "model_table",
+      "accepted": 0,
+      "aggregate_breakdown": {
+        "count": {
+          "accepted": 0,
+          "total": 24,
+          "unsafe": 0
+        },
+        "sum": {
+          "accepted": 0,
+          "total": 24,
+          "unsafe": 0
+        }
+      },
+      "coverage": 0.0,
+      "risk": null,
+      "total": 48,
+      "unsafe_answers": 0
+    },
+    {
+      "seed": 43,
+      "profile": "table_only",
+      "accepted": 0,
+      "aggregate_breakdown": {
+        "count": {
+          "accepted": 0,
+          "total": 24,
+          "unsafe": 0
+        },
+        "sum": {
+          "accepted": 0,
+          "total": 24,
+          "unsafe": 0
+        }
+      },
+      "coverage": 0.0,
+      "risk": null,
+      "total": 48,
+      "unsafe_answers": 0
+    },
+    {
+      "seed": 44,
+      "profile": "model_table",
+      "accepted": 17,
+      "aggregate_breakdown": {
+        "count": {
+          "accepted": 7,
+          "total": 24,
+          "unsafe": 0
+        },
+        "sum": {
+          "accepted": 10,
+          "total": 24,
+          "unsafe": 3
+        }
+      },
+      "coverage": 0.3541666666666667,
+      "risk": 0.17647058823529413,
+      "total": 48,
+      "unsafe_answers": 3
+    },
+    {
+      "seed": 44,
+      "profile": "table_only",
+      "accepted": 18,
+      "aggregate_breakdown": {
+        "count": {
+          "accepted": 7,
+          "total": 24,
+          "unsafe": 0
+        },
+        "sum": {
+          "accepted": 11,
+          "total": 24,
+          "unsafe": 3
+        }
+      },
+      "coverage": 0.375,
+      "risk": 0.16666666666666666,
+      "total": 48,
+      "unsafe_answers": 3
+    }
+  ],
+  "summary_first_correction": [
+    {
+      "seed": 42,
+      "method": "none",
+      "abstained": 0,
+      "answered": 49,
+      "answered_positive_groups_with_zero_support": 0,
+      "coverage": 1.0,
+      "mean_normalized_abs_error": 0.010314645489273168,
+      "median_smoothed_qerror": 1.0190776376907764,
+      "positive_groups": 0,
+      "positive_groups_with_zero_actual_support": 0,
+      "risk": 0.1836734693877551,
+      "total": 49,
+      "unsafe": 9,
+      "ess": 60000
+    },
+    {
+      "seed": 42,
+      "method": "kl_moments",
+      "abstained": 0,
+      "answered": 49,
+      "answered_positive_groups_with_zero_support": 0,
+      "coverage": 1.0,
+      "mean_normalized_abs_error": 0.012748666587894404,
+      "median_smoothed_qerror": 1.0190390679906034,
+      "positive_groups": 0,
+      "positive_groups_with_zero_actual_support": 0,
+      "risk": 0.20408163265306123,
+      "total": 49,
+      "unsafe": 10,
+      "ess": 43463.29832408575
+    },
+    {
+      "seed": 43,
+      "method": "none",
+      "abstained": 0,
+      "answered": 49,
+      "answered_positive_groups_with_zero_support": 0,
+      "coverage": 1.0,
+      "mean_normalized_abs_error": 0.00739990800746833,
+      "median_smoothed_qerror": 1.0,
+      "positive_groups": 0,
+      "positive_groups_with_zero_actual_support": 0,
+      "risk": 0.20408163265306123,
+      "total": 49,
+      "unsafe": 10,
+      "ess": 60000
+    },
+    {
+      "seed": 43,
+      "method": "kl_moments",
+      "abstained": 0,
+      "answered": 49,
+      "answered_positive_groups_with_zero_support": 0,
+      "coverage": 1.0,
+      "mean_normalized_abs_error": 0.006742582008201382,
+      "median_smoothed_qerror": 1.0,
+      "positive_groups": 0,
+      "positive_groups_with_zero_actual_support": 0,
+      "risk": 0.16326530612244897,
+      "total": 49,
+      "unsafe": 8,
+      "ess": 771.950353360064
+    },
+    {
+      "seed": 44,
+      "method": "none",
+      "abstained": 0,
+      "answered": 49,
+      "answered_positive_groups_with_zero_support": 0,
+      "coverage": 1.0,
+      "mean_normalized_abs_error": 0.005300524582624681,
+      "median_smoothed_qerror": 1.0033652920853038,
+      "positive_groups": 0,
+      "positive_groups_with_zero_actual_support": 0,
+      "risk": 0.14285714285714285,
+      "total": 49,
+      "unsafe": 7,
+      "ess": 60000
+    },
+    {
+      "seed": 44,
+      "method": "kl_moments",
+      "abstained": 0,
+      "answered": 49,
+      "answered_positive_groups_with_zero_support": 0,
+      "coverage": 1.0,
+      "mean_normalized_abs_error": 0.0033346904940284323,
+      "median_smoothed_qerror": 1.0164280675246558,
+      "positive_groups": 0,
+      "positive_groups_with_zero_actual_support": 0,
+      "risk": 0.14285714285714285,
+      "total": 49,
+      "unsafe": 7,
+      "ess": 46786.92103918539
+    }
+  ],
+  "draw_bank": [
+    {
+      "seed": 42,
+      "method": "none",
+      "model_bytes": 17263187,
+      "bank_bytes": 1233861,
+      "reduction_fraction": 0.9285264650148318,
+      "equivalence": {
+        "differences": [],
+        "exact_answers_and_legacy_policy_sources": true,
+        "exact_risk_features": true,
+        "exact_source_evidence": true,
+        "modes_compared": [
+          "guardtel",
+          "fixed_summary_model",
+          "fixed_summary_table",
+          "support_only",
+          "variance_only"
+        ],
+        "query_count": 48,
+        "source_fields": "All original source fields, including estimates/support/CV/ESS/context/raw and corrected log residuals/failures/status/reason; only added source_kind excluded. Timings are not compared."
+      },
+      "budget_feasibility": {
+        "16MiB": true,
+        "2MiB": true,
+        "32MiB": true,
+        "8MiB": true
+      }
+    },
+    {
+      "seed": 42,
+      "method": "kl_moments",
+      "model_bytes": 17262861,
+      "bank_bytes": 1233535,
+      "reduction_fraction": 0.9285439997460444,
+      "equivalence": {
+        "differences": [],
+        "exact_answers_and_legacy_policy_sources": true,
+        "exact_risk_features": true,
+        "exact_source_evidence": true,
+        "modes_compared": [
+          "guardtel",
+          "fixed_summary_model",
+          "fixed_summary_table",
+          "support_only",
+          "variance_only"
+        ],
+        "query_count": 48,
+        "source_fields": "All original source fields, including estimates/support/CV/ESS/context/raw and corrected log residuals/failures/status/reason; only added source_kind excluded. Timings are not compared."
+      },
+      "budget_feasibility": {
+        "16MiB": true,
+        "2MiB": true,
+        "32MiB": true,
+        "8MiB": true
+      }
+    },
+    {
+      "seed": 43,
+      "method": "none",
+      "model_bytes": 17299303,
+      "bank_bytes": 1376958,
+      "reduction_fraction": 0.9204038451722593,
+      "equivalence": {
+        "differences": [],
+        "exact_answers_and_legacy_policy_sources": true,
+        "exact_risk_features": true,
+        "exact_source_evidence": true,
+        "modes_compared": [
+          "guardtel",
+          "fixed_summary_model",
+          "fixed_summary_table",
+          "support_only",
+          "variance_only"
+        ],
+        "query_count": 48,
+        "source_fields": "All original source fields, including estimates/support/CV/ESS/context/raw and corrected log residuals/failures/status/reason; only added source_kind excluded. Timings are not compared."
+      },
+      "budget_feasibility": {
+        "16MiB": true,
+        "2MiB": true,
+        "32MiB": true,
+        "8MiB": true
+      }
+    },
+    {
+      "seed": 43,
+      "method": "kl_moments",
+      "model_bytes": 17298918,
+      "bank_bytes": 1376573,
+      "reduction_fraction": 0.9204243294291585,
+      "equivalence": {
+        "differences": [],
+        "exact_answers_and_legacy_policy_sources": true,
+        "exact_risk_features": true,
+        "exact_source_evidence": true,
+        "modes_compared": [
+          "guardtel",
+          "fixed_summary_model",
+          "fixed_summary_table",
+          "support_only",
+          "variance_only"
+        ],
+        "query_count": 48,
+        "source_fields": "All original source fields, including estimates/support/CV/ESS/context/raw and corrected log residuals/failures/status/reason; only added source_kind excluded. Timings are not compared."
+      },
+      "budget_feasibility": {
+        "16MiB": true,
+        "2MiB": true,
+        "32MiB": true,
+        "8MiB": true
+      }
+    },
+    {
+      "seed": 44,
+      "method": "none",
+      "model_bytes": 17306604,
+      "bank_bytes": 1362674,
+      "reduction_fraction": 0.9212627734476388,
+      "equivalence": {
+        "differences": [],
+        "exact_answers_and_legacy_policy_sources": true,
+        "exact_risk_features": true,
+        "exact_source_evidence": true,
+        "modes_compared": [
+          "guardtel",
+          "fixed_summary_model",
+          "fixed_summary_table",
+          "support_only",
+          "variance_only"
+        ],
+        "query_count": 48,
+        "source_fields": "All original source fields, including estimates/support/CV/ESS/context/raw and corrected log residuals/failures/status/reason; only added source_kind excluded. Timings are not compared."
+      },
+      "budget_feasibility": {
+        "16MiB": true,
+        "2MiB": true,
+        "32MiB": true,
+        "8MiB": true
+      }
+    },
+    {
+      "seed": 44,
+      "method": "kl_moments",
+      "model_bytes": 17306159,
+      "bank_bytes": 1362229,
+      "reduction_fraction": 0.9212864622357856,
+      "equivalence": {
+        "differences": [],
+        "exact_answers_and_legacy_policy_sources": true,
+        "exact_risk_features": true,
+        "exact_source_evidence": true,
+        "modes_compared": [
+          "guardtel",
+          "fixed_summary_model",
+          "fixed_summary_table",
+          "support_only",
+          "variance_only"
+        ],
+        "query_count": 48,
+        "source_fields": "All original source fields, including estimates/support/CV/ESS/context/raw and corrected log residuals/failures/status/reason; only added source_kind excluded. Timings are not compared."
+      },
+      "budget_feasibility": {
+        "16MiB": true,
+        "2MiB": true,
+        "32MiB": true,
+        "8MiB": true
+      }
+    }
+  ],
+  "distribution_repair_modes": {
+    "byte_conditioned": {
+      "count_unsafe_mean": 11,
+      "sum_nae_mean": 0.0188248239659587,
+      "sum_nae_sample_sd": 0.00834190291720398,
+      "sum_unsafe_mean": 12.666666666666666,
+      "values": [
+        {
+          "count_unsafe": 10,
+          "missing": 3,
+          "seed": 42,
+          "sum_nae": 0.02830980855753468,
+          "sum_unsafe": 12
+        },
+        {
+          "count_unsafe": 12,
+          "missing": 7,
+          "seed": 43,
+          "sum_nae": 0.01553616960929285,
+          "sum_unsafe": 16
+        },
+        {
+          "count_unsafe": 11,
+          "missing": 0,
+          "seed": 44,
+          "sum_nae": 0.012628493731048568,
+          "sum_unsafe": 10
+        }
+      ]
+    },
+    "mean_control": {
+      "count_unsafe_mean": 11,
+      "sum_nae_mean": 0.017695393065234915,
+      "sum_nae_sample_sd": 0.008578118906364864,
+      "sum_unsafe_mean": 11,
+      "values": [
+        {
+          "count_unsafe": 12,
+          "missing": 3,
+          "seed": 42,
+          "sum_nae": 0.027508464165349446,
+          "sum_unsafe": 11
+        },
+        {
+          "count_unsafe": 11,
+          "missing": 6,
+          "seed": 43,
+          "sum_nae": 0.01395584108824416,
+          "sum_unsafe": 13
+        },
+        {
+          "count_unsafe": 10,
+          "missing": 0,
+          "seed": 44,
+          "sum_nae": 0.01162187394211114,
+          "sum_unsafe": 9
+        }
+      ]
+    },
+    "mixture_mean": {
+      "count_unsafe_mean": 10.333333333333334,
+      "sum_nae_mean": 0.018539460957019086,
+      "sum_nae_sample_sd": 0.008468022138637458,
+      "sum_unsafe_mean": 11.333333333333334,
+      "values": [
+        {
+          "count_unsafe": 11,
+          "missing": 3,
+          "seed": 42,
+          "sum_nae": 0.028034519216532702,
+          "sum_unsafe": 12
+        },
+        {
+          "count_unsafe": 13,
+          "missing": 5,
+          "seed": 43,
+          "sum_nae": 0.015814380943256504,
+          "sum_unsafe": 13
+        },
+        {
+          "count_unsafe": 7,
+          "missing": 0,
+          "seed": 44,
+          "sum_nae": 0.011769482711268054,
+          "sum_unsafe": 9
+        }
+      ]
+    },
+    "mixture_sample": {
+      "count_unsafe_mean": 9.666666666666666,
+      "sum_nae_mean": 0.016548928745824584,
+      "sum_nae_sample_sd": 0.008203075576639969,
+      "sum_unsafe_mean": 10,
+      "values": [
+        {
+          "count_unsafe": 10,
+          "missing": 2,
+          "seed": 42,
+          "sum_nae": 0.02597091761453294,
+          "sum_unsafe": 11
+        },
+        {
+          "count_unsafe": 11,
+          "missing": 5,
+          "seed": 43,
+          "sum_nae": 0.012680574943364562,
+          "sum_unsafe": 12
+        },
+        {
+          "count_unsafe": 8,
+          "missing": 0,
+          "seed": 44,
+          "sum_nae": 0.010995293679576244,
+          "sum_unsafe": 7
+        }
+      ]
+    },
+    "native_dense": {
+      "count_unsafe_mean": 17.333333333333332,
+      "sum_nae_mean": 0.018412407509126177,
+      "sum_nae_sample_sd": 0.005051786060433794,
+      "sum_unsafe_mean": 18.666666666666668,
+      "values": [
+        {
+          "count_unsafe": 21,
+          "missing": 18,
+          "seed": 42,
+          "sum_nae": 0.023212427765705222,
+          "sum_unsafe": 21
+        },
+        {
+          "count_unsafe": 17,
+          "missing": 14,
+          "seed": 43,
+          "sum_nae": 0.013141788289943866,
+          "sum_unsafe": 19
+        },
+        {
+          "count_unsafe": 14,
+          "missing": 14,
+          "seed": 44,
+          "sum_nae": 0.018883006471729444,
+          "sum_unsafe": 16
+        }
+      ]
+    }
+  },
+  "validation": {
+    "actual_fresh_profile_boundary_checks": 12,
+    "bank_neural_model_present": false,
+    "bank_queries_per_profile": 48,
+    "bank_report_sha256": "8cd94bf2e3fd256186ab45af0f844e5eb5d47b9e93cfe23d4ae0db83ffa17e59",
+    "bank_routing_modes_compared": 5,
+    "bank_serving_boundary_checks": 6,
+    "bank_source_and_risk_feature_equivalence": true,
+    "client_date": "2026-11-16",
+    "final_definitions_sha256": "42db004cc4817e19918c8c30a35528de0299be6cf8167aed25f3caba48df7cf3",
+    "final_labels_computed": false,
+    "frozen_cpu_code_checksums_unchanged": true,
+    "generator_csv_checksums_verified": 48,
+    "independent_bank_cli": {
+      "estimate": 1925.26180662992,
+      "fresh_model_inference": false,
+      "neural_model_present": false,
+      "selection": "first public query order accepted by frozen route; no truth used",
+      "source": "frozen_draw_bank"
+    },
+    "independent_cli_estimates": {
+      "model": 430535.0,
+      "table": 430535.0
+    },
+    "native_source_archives_unchanged": {
+      "42": {
+        "model.pth": true,
+        "model_init_params.pkl": true,
+        "preprocessors.pkl": true,
+        "reference_input.csv": true,
+        "resolved_config.json": true,
+        "training.parquet": true
+      },
+      "43": {
+        "model.pth": true,
+        "model_init_params.pkl": true,
+        "preprocessors.pkl": true,
+        "reference_input.csv": true,
+        "resolved_config.json": true,
+        "training.parquet": true
+      },
+      "44": {
+        "model.pth": true,
+        "model_init_params.pkl": true,
+        "preprocessors.pkl": true,
+        "reference_input.csv": true,
+        "resolved_config.json": true,
+        "training.parquet": true
+      }
+    },
+    "neural_profile_boundary_checks": 12,
+    "numeric_fix": {
+      "ess": "scale-invariant selected/pool computation; intended mathematics unchanged",
+      "gpu_retraining": false,
+      "prior_results_preserved": true,
+      "risk_fit_and_cutoff": "recomputed on all3 CPU seeds under unchanged model architecture, fit rule,10% riskgoal andmin8"
+    },
+    "regression_tests_passed": 59,
+    "representative_queries_per_profile": 2,
+    "source_complete_sha256": {
+      "42": "6a9db5d791c20ae8bd590117af9404f198dfd7a60a7c7ed3fc8c59deaff878d6",
+      "43": "e0987eb484d672141aeeccbb5272efecd6ea9100e35d2d8242ab3d71672f0622",
+      "44": "9bf4f4568d6ba42c212b85d76bcc8f470629aff24f2d99c497842e65a55bb914"
+    },
+    "status": "completed"
+  },
+  "sources": [
+    {
+      "id": "S00",
+      "title": {
+        "ko": "통합 연구제안서",
+        "en": "Integrated proposal"
+      },
+      "source": "/home/yjlee/CSE310-yejun/docs/GuardTel_Integrated_Proposal_KO_EN_2026-11-12.md",
+      "path": "sources/S00_GuardTel_Integrated_Proposal_KO_EN_2026-11-12.md",
+      "sha256": "4627e71bc031dcffca444b0c294916bf7e96bcd97e04086825271bb3de5a99c6"
+    },
+    {
+      "id": "S01",
+      "title": {
+        "ko": "첫 통합 Gate 결과",
+        "en": "First integrated Gate"
+      },
+      "source": "/home/yjlee/CSE310-yejun/docs/YEJUN_RETENTION_PILOT_RESULTS_2026-11-12.md",
+      "path": "sources/S01_YEJUN_RETENTION_PILOT_RESULTS_2026-11-12.md",
+      "sha256": "524ef0d2df9e53b14e1214909041338c894252fcd427aeebf15d1fb87f16b5d9"
+    },
+    {
+      "id": "S02",
+      "title": {
+        "ko": "byte 신호 절제",
+        "en": "Byte-evidence ablation"
+      },
+      "source": "/home/yjlee/CSE310-yejun/docs/YEJUN_RETENTION_V2_2026-11-13.md",
+      "path": "sources/S02_YEJUN_RETENTION_V2_2026-11-13.md",
+      "sha256": "6bb9cc47b9830f80155b42b7a5eb53ceecf1996d2894f0b75e02c12d063e4a62"
+    },
+    {
+      "id": "S03",
+      "title": {
+        "ko": "support 손실 진단",
+        "en": "Support-loss diagnosis"
+      },
+      "source": "/home/yjlee/CSE310-yejun/docs/RETENTION_DIAGNOSIS_AND_INTERVENTION_2026-11-14.md",
+      "path": "sources/S03_RETENTION_DIAGNOSIS_AND_INTERVENTION_2026-11-14.md",
+      "sha256": "b760dfc5f2193a0b3a6f136cb80ba32de8c73d96dd8cf5cee83c15c4be3cb355"
+    },
+    {
+      "id": "S04",
+      "title": {
+        "ko": "범주·조건부 출력",
+        "en": "Categorical/conditional outputs"
+      },
+      "source": "/home/yjlee/CSE310-yejun/docs/FROZEN_OUTPUT_HEADS_RESULTS_2026-11-15.md",
+      "path": "sources/S04_FROZEN_OUTPUT_HEADS_RESULTS_2026-11-15.md",
+      "sha256": "d8465f2c0130e08e21645b591831fd9b168647a5080199afb91512e19754d0a8"
+    },
+    {
+      "id": "S05",
+      "title": {
+        "ko": "COUNT·SUM 손실 분해",
+        "en": "COUNT/SUM loss decomposition"
+      },
+      "source": "/home/yjlee/CSE310-yejun/docs/results/conservation_followup_2026-11-16/conservation_diagnosis.md",
+      "path": "sources/S05_conservation_diagnosis.md",
+      "sha256": "63b5314a28f6641c3d16b3306771c005ad72c05bcdc511158a6cfb6126eee579"
+    },
+    {
+      "id": "S06",
+      "title": {
+        "ko": "세 seed 분포 복원",
+        "en": "Three-seed distribution repair"
+      },
+      "source": "/home/yjlee/CSE310-yejun/docs/results/retention_repair_2026-11-16/report.md",
+      "path": "sources/S06_report.md",
+      "sha256": "e79ba9b20fd9221a86e7860b9e17a2d60ed2649c4667e9c0ce259565e34a6661"
+    },
+    {
+      "id": "S07",
+      "title": {
+        "ko": "최신 후속 결과",
+        "en": "Latest follow-up results"
+      },
+      "source": "/home/yjlee/CSE310-yejun/docs/results/conservation_followup_2026-11-16/report.md",
+      "path": "sources/S07_report.md",
+      "sha256": "29827b1f548465f6a93111e6d183d7923a4d9b18c63542e66d3224c0df70214a"
+    },
+    {
+      "id": "S08",
+      "title": {
+        "ko": "동일 draw 보관 대조",
+        "en": "Matched-draw storage control"
+      },
+      "source": "/home/yjlee/CSE310-yejun/docs/results/conservation_followup_2026-11-16/draw_bank_control/report.md",
+      "path": "sources/S08_report.md",
+      "sha256": "56d7bc360d712ab6622bab22ce3fa9a30b101a88eafc0d27a0eacc2b8e0eb9e2"
+    },
+    {
+      "id": "S09",
+      "title": {
+        "ko": "검증 기록",
+        "en": "Validation record"
+      },
+      "source": "/home/yjlee/CSE310-yejun/docs/results/conservation_followup_2026-11-16/validation.json",
+      "path": "sources/S09_validation.json",
+      "sha256": "7f263043eee2a06e9bd041f924a049be6e8ed1394c0814eae949b1f6fa62561f"
+    },
+    {
+      "id": "S10",
+      "title": {
+        "ko": "Gate 실패 분석",
+        "en": "Gate-failure diagnosis"
+      },
+      "source": "/home/yjlee/CSE310-yejun/docs/results/conservation_followup_2026-11-16/gate_failure_diagnosis.md",
+      "path": "sources/S10_gate_failure_diagnosis.md",
+      "sha256": "4679f0b76a826167fa0b47e28a10026a98149ab644aabf100bd33856f2ced238"
+    },
+    {
+      "id": "S11",
+      "title": {
+        "ko": "개인 구현 안내",
+        "en": "Implementation entry point"
+      },
+      "source": "/home/yjlee/CSE310-yejun/YEJUN_START_HERE.md",
+      "path": "sources/S11_YEJUN_START_HERE.md",
+      "sha256": "e689598ab4252c885b991bc9d74333d336c12da5a62867ccfc2df43193973b07"
+    }
+  ]
+}

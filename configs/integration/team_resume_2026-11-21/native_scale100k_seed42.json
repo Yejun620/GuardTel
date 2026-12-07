@@ -1,0 +1,54 @@
+{
+  "name": "team_native_scale100k_seed42",
+  "input": "data/processed/nf_unsw_nb15_v2/overnight_100k/selected.csv",
+  "seed": 42,
+  "privacy": "none",
+  "embedding_columns": [
+    "L4_SRC_PORT",
+    "L4_DST_PORT",
+    "PROTOCOL"
+  ],
+  "embedding_size": 10,
+  "transforms": {
+    "default": [
+      {
+        "method": "standard"
+      }
+    ],
+    "custom": [
+      {
+        "method": "GMM_log",
+        "columns": [
+          "IN_BYTES",
+          "OUT_BYTES",
+          "IN_PKTS",
+          "OUT_PKTS",
+          "FLOW_DURATION_MILLISECONDS"
+        ]
+      }
+    ]
+  },
+  "model": {
+    "type": "vae_corr",
+    "model_kwargs": {
+      "hidden_dim": 512,
+      "latent_dim": 32,
+      "use_beta": true,
+      "regularizer_type": "kl",
+      "lr": 0.0005
+    }
+  },
+  "training": {
+    "epochs": 200,
+    "batch_size": 128,
+    "gpu_memory_gib": 1.0
+  },
+  "generation": {
+    "rows": 20000,
+    "batch_size": 512
+  },
+  "scope": "100k matched non-private native reference; same transform, model, epochs and per-draw sample budget as the 20k native baseline. Development only; not paper numerical reproduction.",
+  "reference_mode": "nonprivate_reference",
+  "engine_sha256": "978895eef17e5136580025eb6f05b413bf184484c030328f298c4f650e973d92",
+  "input_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d"
+}

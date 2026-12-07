@@ -1,0 +1,768 @@
+{
+  "schema_version": "bilol-integration-evidence-v1",
+  "cases": {
+    "native_seed42": {
+      "versions": {
+        "method": "bilol-integration-v1",
+        "upstream_manifest_sha256": "175af9c18247b9c02a34631189311fcbaf275640b519f98523959f4f78abe4ad",
+        "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+        "integration_manifest_sha256": "954d041ec7bf7a43eed79a874f2eba22810653e4be41fc7a2d7fd44a7ae6bc28",
+        "runtime_index_sha256": "40c6f8b64f60c6dcdc6f0142da12c3c46b45422c0643c071a7b930a64126a9b2",
+        "actual_peer_roles": {
+          "43": "seed43",
+          "44": "seed44"
+        },
+        "model_weights_modified": false
+      },
+      "suites": {
+        "tuning": {
+          "legacy": {
+            "queries": 810,
+            "answered": 433,
+            "serious_errors": 270,
+            "acceptable_answers": 163,
+            "coverage": 0.5345679012345679,
+            "risk": 0.6235565819861432
+          },
+          "fine": {
+            "queries": 810,
+            "answered": 294,
+            "serious_errors": 0,
+            "acceptable_answers": 294,
+            "coverage": 0.362962962962963,
+            "risk": 0.0
+          },
+          "bilol_variance": {
+            "queries": 810,
+            "answered": 669,
+            "serious_errors": 482,
+            "acceptable_answers": 187,
+            "coverage": 0.825925925925926,
+            "risk": 0.7204783258594918
+          },
+          "bilol_consensus": {
+            "queries": 810,
+            "answered": 649,
+            "serious_errors": 468,
+            "acceptable_answers": 181,
+            "coverage": 0.8012345679012346,
+            "risk": 0.7211093990755008
+          },
+          "bilol_coarse": {
+            "queries": 810,
+            "answered": 507,
+            "serious_errors": 320,
+            "acceptable_answers": 187,
+            "coverage": 0.6259259259259259,
+            "risk": 0.631163708086785
+          },
+          "bilol_fine": {
+            "queries": 810,
+            "answered": 480,
+            "serious_errors": 75,
+            "acceptable_answers": 405,
+            "coverage": 0.5925925925925926,
+            "risk": 0.15625
+          },
+          "fine_extension": {
+            "added_answers": 186,
+            "added_serious_errors": 75,
+            "consensus_changed_decisions": 20
+          }
+        },
+        "mixed_validation": {
+          "legacy": {
+            "queries": 1024,
+            "answered": 808,
+            "serious_errors": 193,
+            "acceptable_answers": 615,
+            "coverage": 0.7890625,
+            "risk": 0.23886138613861385
+          },
+          "fine": {
+            "queries": 1024,
+            "answered": 978,
+            "serious_errors": 0,
+            "acceptable_answers": 978,
+            "coverage": 0.955078125,
+            "risk": 0.0
+          },
+          "bilol_variance": {
+            "queries": 1024,
+            "answered": 932,
+            "serious_errors": 341,
+            "acceptable_answers": 591,
+            "coverage": 0.91015625,
+            "risk": 0.36587982832618027
+          },
+          "bilol_consensus": {
+            "queries": 1024,
+            "answered": 908,
+            "serious_errors": 319,
+            "acceptable_answers": 589,
+            "coverage": 0.88671875,
+            "risk": 0.3513215859030837
+          },
+          "bilol_coarse": {
+            "queries": 1024,
+            "answered": 789,
+            "serious_errors": 196,
+            "acceptable_answers": 593,
+            "coverage": 0.7705078125,
+            "risk": 0.24841571609632446
+          },
+          "bilol_fine": {
+            "queries": 1024,
+            "answered": 1000,
+            "serious_errors": 9,
+            "acceptable_answers": 991,
+            "coverage": 0.9765625,
+            "risk": 0.009
+          },
+          "fine_extension": {
+            "added_answers": 22,
+            "added_serious_errors": 9,
+            "consensus_changed_decisions": 24
+          }
+        }
+      }
+    },
+    "native_seed43": {
+      "versions": {
+        "method": "bilol-integration-v1",
+        "upstream_manifest_sha256": "175af9c18247b9c02a34631189311fcbaf275640b519f98523959f4f78abe4ad",
+        "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+        "integration_manifest_sha256": "954d041ec7bf7a43eed79a874f2eba22810653e4be41fc7a2d7fd44a7ae6bc28",
+        "runtime_index_sha256": "f56c9c3df95ae8d5be47aba823aabc05b7585d51480d05f9abce2a0e7745b7cf",
+        "actual_peer_roles": {
+          "43": "seed42",
+          "44": "seed44"
+        },
+        "model_weights_modified": false
+      },
+      "suites": {
+        "tuning": {
+          "legacy": {
+            "queries": 810,
+            "answered": 377,
+            "serious_errors": 218,
+            "acceptable_answers": 159,
+            "coverage": 0.4654320987654321,
+            "risk": 0.5782493368700266
+          },
+          "fine": {
+            "queries": 810,
+            "answered": 294,
+            "serious_errors": 0,
+            "acceptable_answers": 294,
+            "coverage": 0.362962962962963,
+            "risk": 0.0
+          },
+          "bilol_variance": {
+            "queries": 810,
+            "answered": 703,
+            "serious_errors": 470,
+            "acceptable_answers": 233,
+            "coverage": 0.8679012345679012,
+            "risk": 0.6685633001422475
+          },
+          "bilol_consensus": {
+            "queries": 810,
+            "answered": 621,
+            "serious_errors": 416,
+            "acceptable_answers": 205,
+            "coverage": 0.7666666666666667,
+            "risk": 0.6698872785829307
+          },
+          "bilol_coarse": {
+            "queries": 810,
+            "answered": 681,
+            "serious_errors": 448,
+            "acceptable_answers": 233,
+            "coverage": 0.8407407407407408,
+            "risk": 0.657856093979442
+          },
+          "bilol_fine": {
+            "queries": 810,
+            "answered": 551,
+            "serious_errors": 119,
+            "acceptable_answers": 432,
+            "coverage": 0.6802469135802469,
+            "risk": 0.2159709618874773
+          },
+          "fine_extension": {
+            "added_answers": 257,
+            "added_serious_errors": 119,
+            "consensus_changed_decisions": 82
+          }
+        },
+        "mixed_validation": {
+          "legacy": {
+            "queries": 1024,
+            "answered": 758,
+            "serious_errors": 153,
+            "acceptable_answers": 605,
+            "coverage": 0.740234375,
+            "risk": 0.20184696569920843
+          },
+          "fine": {
+            "queries": 1024,
+            "answered": 978,
+            "serious_errors": 0,
+            "acceptable_answers": 978,
+            "coverage": 0.955078125,
+            "risk": 0.0
+          },
+          "bilol_variance": {
+            "queries": 1024,
+            "answered": 943,
+            "serious_errors": 375,
+            "acceptable_answers": 568,
+            "coverage": 0.9208984375,
+            "risk": 0.39766702014846234
+          },
+          "bilol_consensus": {
+            "queries": 1024,
+            "answered": 893,
+            "serious_errors": 331,
+            "acceptable_answers": 562,
+            "coverage": 0.8720703125,
+            "risk": 0.3706606942889138
+          },
+          "bilol_coarse": {
+            "queries": 1024,
+            "answered": 895,
+            "serious_errors": 325,
+            "acceptable_answers": 570,
+            "coverage": 0.8740234375,
+            "risk": 0.36312849162011174
+          },
+          "bilol_fine": {
+            "queries": 1024,
+            "answered": 1007,
+            "serious_errors": 14,
+            "acceptable_answers": 993,
+            "coverage": 0.9833984375,
+            "risk": 0.013902681231380337
+          },
+          "fine_extension": {
+            "added_answers": 29,
+            "added_serious_errors": 14,
+            "consensus_changed_decisions": 50
+          }
+        }
+      }
+    },
+    "native_seed44": {
+      "versions": {
+        "method": "bilol-integration-v1",
+        "upstream_manifest_sha256": "175af9c18247b9c02a34631189311fcbaf275640b519f98523959f4f78abe4ad",
+        "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+        "integration_manifest_sha256": "954d041ec7bf7a43eed79a874f2eba22810653e4be41fc7a2d7fd44a7ae6bc28",
+        "runtime_index_sha256": "ab8da0232aed857abdd90bfa2dd8c3eaa604cc8e491034e05f7aa1c626ed99a5",
+        "actual_peer_roles": {
+          "43": "seed42",
+          "44": "seed43"
+        },
+        "model_weights_modified": false
+      },
+      "suites": {
+        "tuning": {
+          "legacy": {
+            "queries": 810,
+            "answered": 450,
+            "serious_errors": 246,
+            "acceptable_answers": 204,
+            "coverage": 0.5555555555555556,
+            "risk": 0.5466666666666666
+          },
+          "fine": {
+            "queries": 810,
+            "answered": 294,
+            "serious_errors": 0,
+            "acceptable_answers": 294,
+            "coverage": 0.362962962962963,
+            "risk": 0.0
+          },
+          "bilol_variance": {
+            "queries": 810,
+            "answered": 739,
+            "serious_errors": 473,
+            "acceptable_answers": 266,
+            "coverage": 0.9123456790123456,
+            "risk": 0.6400541271989174
+          },
+          "bilol_consensus": {
+            "queries": 810,
+            "answered": 643,
+            "serious_errors": 403,
+            "acceptable_answers": 240,
+            "coverage": 0.7938271604938272,
+            "risk": 0.6267496111975117
+          },
+          "bilol_coarse": {
+            "queries": 810,
+            "answered": 726,
+            "serious_errors": 460,
+            "acceptable_answers": 266,
+            "coverage": 0.8962962962962963,
+            "risk": 0.6336088154269972
+          },
+          "bilol_fine": {
+            "queries": 810,
+            "answered": 530,
+            "serious_errors": 86,
+            "acceptable_answers": 444,
+            "coverage": 0.654320987654321,
+            "risk": 0.16226415094339622
+          },
+          "fine_extension": {
+            "added_answers": 236,
+            "added_serious_errors": 86,
+            "consensus_changed_decisions": 96
+          }
+        },
+        "mixed_validation": {
+          "legacy": {
+            "queries": 1024,
+            "answered": 771,
+            "serious_errors": 151,
+            "acceptable_answers": 620,
+            "coverage": 0.7529296875,
+            "risk": 0.19584954604409857
+          },
+          "fine": {
+            "queries": 1024,
+            "answered": 978,
+            "serious_errors": 0,
+            "acceptable_answers": 978,
+            "coverage": 0.955078125,
+            "risk": 0.0
+          },
+          "bilol_variance": {
+            "queries": 1024,
+            "answered": 938,
+            "serious_errors": 293,
+            "acceptable_answers": 645,
+            "coverage": 0.916015625,
+            "risk": 0.31236673773987206
+          },
+          "bilol_consensus": {
+            "queries": 1024,
+            "answered": 886,
+            "serious_errors": 250,
+            "acceptable_answers": 636,
+            "coverage": 0.865234375,
+            "risk": 0.28216704288939054
+          },
+          "bilol_coarse": {
+            "queries": 1024,
+            "answered": 894,
+            "serious_errors": 247,
+            "acceptable_answers": 647,
+            "coverage": 0.873046875,
+            "risk": 0.27628635346756153
+          },
+          "bilol_fine": {
+            "queries": 1024,
+            "answered": 1006,
+            "serious_errors": 11,
+            "acceptable_answers": 995,
+            "coverage": 0.982421875,
+            "risk": 0.010934393638170975
+          },
+          "fine_extension": {
+            "added_answers": 28,
+            "added_serious_errors": 11,
+            "consensus_changed_decisions": 52
+          }
+        }
+      }
+    },
+    "backoff_seed42": {
+      "versions": {
+        "method": "bilol-integration-v1",
+        "upstream_manifest_sha256": "175af9c18247b9c02a34631189311fcbaf275640b519f98523959f4f78abe4ad",
+        "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+        "integration_manifest_sha256": "954d041ec7bf7a43eed79a874f2eba22810653e4be41fc7a2d7fd44a7ae6bc28",
+        "runtime_index_sha256": "94a7e7669deeab8890c0eacac848a2e8c7bb4ad6ddeb82f973e0ac9622ee32b8",
+        "actual_peer_roles": {
+          "43": "seed43",
+          "44": "seed44"
+        },
+        "model_weights_modified": false
+      },
+      "suites": {
+        "tuning": {
+          "legacy": {
+            "queries": 810,
+            "answered": 412,
+            "serious_errors": 249,
+            "acceptable_answers": 163,
+            "coverage": 0.508641975308642,
+            "risk": 0.6043689320388349
+          },
+          "fine": {
+            "queries": 810,
+            "answered": 294,
+            "serious_errors": 0,
+            "acceptable_answers": 294,
+            "coverage": 0.362962962962963,
+            "risk": 0.0
+          },
+          "bilol_variance": {
+            "queries": 810,
+            "answered": 602,
+            "serious_errors": 376,
+            "acceptable_answers": 226,
+            "coverage": 0.7432098765432099,
+            "risk": 0.6245847176079734
+          },
+          "bilol_consensus": {
+            "queries": 810,
+            "answered": 582,
+            "serious_errors": 362,
+            "acceptable_answers": 220,
+            "coverage": 0.7185185185185186,
+            "risk": 0.6219931271477663
+          },
+          "bilol_coarse": {
+            "queries": 810,
+            "answered": 586,
+            "serious_errors": 360,
+            "acceptable_answers": 226,
+            "coverage": 0.7234567901234568,
+            "risk": 0.6143344709897611
+          },
+          "bilol_fine": {
+            "queries": 810,
+            "answered": 530,
+            "serious_errors": 110,
+            "acceptable_answers": 420,
+            "coverage": 0.654320987654321,
+            "risk": 0.20754716981132076
+          },
+          "fine_extension": {
+            "added_answers": 236,
+            "added_serious_errors": 110,
+            "consensus_changed_decisions": 20
+          }
+        },
+        "mixed_validation": {
+          "legacy": {
+            "queries": 1024,
+            "answered": 787,
+            "serious_errors": 146,
+            "acceptable_answers": 641,
+            "coverage": 0.7685546875,
+            "risk": 0.1855146124523507
+          },
+          "fine": {
+            "queries": 1024,
+            "answered": 978,
+            "serious_errors": 0,
+            "acceptable_answers": 978,
+            "coverage": 0.955078125,
+            "risk": 0.0
+          },
+          "bilol_variance": {
+            "queries": 1024,
+            "answered": 888,
+            "serious_errors": 218,
+            "acceptable_answers": 670,
+            "coverage": 0.8671875,
+            "risk": 0.24549549549549549
+          },
+          "bilol_consensus": {
+            "queries": 1024,
+            "answered": 862,
+            "serious_errors": 195,
+            "acceptable_answers": 667,
+            "coverage": 0.841796875,
+            "risk": 0.22621809744779584
+          },
+          "bilol_coarse": {
+            "queries": 1024,
+            "answered": 862,
+            "serious_errors": 190,
+            "acceptable_answers": 672,
+            "coverage": 0.841796875,
+            "risk": 0.22041763341067286
+          },
+          "bilol_fine": {
+            "queries": 1024,
+            "answered": 1007,
+            "serious_errors": 8,
+            "acceptable_answers": 999,
+            "coverage": 0.9833984375,
+            "risk": 0.007944389275074478
+          },
+          "fine_extension": {
+            "added_answers": 29,
+            "added_serious_errors": 8,
+            "consensus_changed_decisions": 26
+          }
+        }
+      }
+    },
+    "backoff_seed43": {
+      "versions": {
+        "method": "bilol-integration-v1",
+        "upstream_manifest_sha256": "175af9c18247b9c02a34631189311fcbaf275640b519f98523959f4f78abe4ad",
+        "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+        "integration_manifest_sha256": "954d041ec7bf7a43eed79a874f2eba22810653e4be41fc7a2d7fd44a7ae6bc28",
+        "runtime_index_sha256": "aa58ac9cb683a3c0e7f7c09de2d5c05d3c94ca421bcb76f89f0eedb030d1490c",
+        "actual_peer_roles": {
+          "43": "seed42",
+          "44": "seed44"
+        },
+        "model_weights_modified": false
+      },
+      "suites": {
+        "tuning": {
+          "legacy": {
+            "queries": 810,
+            "answered": 405,
+            "serious_errors": 225,
+            "acceptable_answers": 180,
+            "coverage": 0.5,
+            "risk": 0.5555555555555556
+          },
+          "fine": {
+            "queries": 810,
+            "answered": 294,
+            "serious_errors": 0,
+            "acceptable_answers": 294,
+            "coverage": 0.362962962962963,
+            "risk": 0.0
+          },
+          "bilol_variance": {
+            "queries": 810,
+            "answered": 664,
+            "serious_errors": 447,
+            "acceptable_answers": 217,
+            "coverage": 0.8197530864197531,
+            "risk": 0.6731927710843374
+          },
+          "bilol_consensus": {
+            "queries": 810,
+            "answered": 640,
+            "serious_errors": 430,
+            "acceptable_answers": 210,
+            "coverage": 0.7901234567901234,
+            "risk": 0.671875
+          },
+          "bilol_coarse": {
+            "queries": 810,
+            "answered": 642,
+            "serious_errors": 425,
+            "acceptable_answers": 217,
+            "coverage": 0.7925925925925926,
+            "risk": 0.661993769470405
+          },
+          "bilol_fine": {
+            "queries": 810,
+            "answered": 538,
+            "serious_errors": 128,
+            "acceptable_answers": 410,
+            "coverage": 0.6641975308641975,
+            "risk": 0.2379182156133829
+          },
+          "fine_extension": {
+            "added_answers": 244,
+            "added_serious_errors": 128,
+            "consensus_changed_decisions": 24
+          }
+        },
+        "mixed_validation": {
+          "legacy": {
+            "queries": 1024,
+            "answered": 786,
+            "serious_errors": 136,
+            "acceptable_answers": 650,
+            "coverage": 0.767578125,
+            "risk": 0.17302798982188294
+          },
+          "fine": {
+            "queries": 1024,
+            "answered": 978,
+            "serious_errors": 0,
+            "acceptable_answers": 978,
+            "coverage": 0.955078125,
+            "risk": 0.0
+          },
+          "bilol_variance": {
+            "queries": 1024,
+            "answered": 889,
+            "serious_errors": 254,
+            "acceptable_answers": 635,
+            "coverage": 0.8681640625,
+            "risk": 0.2857142857142857
+          },
+          "bilol_consensus": {
+            "queries": 1024,
+            "answered": 875,
+            "serious_errors": 240,
+            "acceptable_answers": 635,
+            "coverage": 0.8544921875,
+            "risk": 0.2742857142857143
+          },
+          "bilol_coarse": {
+            "queries": 1024,
+            "answered": 838,
+            "serious_errors": 201,
+            "acceptable_answers": 637,
+            "coverage": 0.818359375,
+            "risk": 0.2398568019093079
+          },
+          "bilol_fine": {
+            "queries": 1024,
+            "answered": 1001,
+            "serious_errors": 12,
+            "acceptable_answers": 989,
+            "coverage": 0.9775390625,
+            "risk": 0.011988011988011988
+          },
+          "fine_extension": {
+            "added_answers": 23,
+            "added_serious_errors": 12,
+            "consensus_changed_decisions": 14
+          }
+        }
+      }
+    },
+    "backoff_seed44": {
+      "versions": {
+        "method": "bilol-integration-v1",
+        "upstream_manifest_sha256": "175af9c18247b9c02a34631189311fcbaf275640b519f98523959f4f78abe4ad",
+        "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+        "integration_manifest_sha256": "954d041ec7bf7a43eed79a874f2eba22810653e4be41fc7a2d7fd44a7ae6bc28",
+        "runtime_index_sha256": "f4498ff2d4ce066757a1f1a1ea7f9ffdc258bf9aa7dc3be118a51453f4e599b7",
+        "actual_peer_roles": {
+          "43": "seed42",
+          "44": "seed43"
+        },
+        "model_weights_modified": false
+      },
+      "suites": {
+        "tuning": {
+          "legacy": {
+            "queries": 810,
+            "answered": 424,
+            "serious_errors": 217,
+            "acceptable_answers": 207,
+            "coverage": 0.5234567901234568,
+            "risk": 0.5117924528301887
+          },
+          "fine": {
+            "queries": 810,
+            "answered": 294,
+            "serious_errors": 0,
+            "acceptable_answers": 294,
+            "coverage": 0.362962962962963,
+            "risk": 0.0
+          },
+          "bilol_variance": {
+            "queries": 810,
+            "answered": 670,
+            "serious_errors": 410,
+            "acceptable_answers": 260,
+            "coverage": 0.8271604938271605,
+            "risk": 0.6119402985074627
+          },
+          "bilol_consensus": {
+            "queries": 810,
+            "answered": 646,
+            "serious_errors": 389,
+            "acceptable_answers": 257,
+            "coverage": 0.7975308641975308,
+            "risk": 0.6021671826625387
+          },
+          "bilol_coarse": {
+            "queries": 810,
+            "answered": 669,
+            "serious_errors": 409,
+            "acceptable_answers": 260,
+            "coverage": 0.825925925925926,
+            "risk": 0.6113602391629297
+          },
+          "bilol_fine": {
+            "queries": 810,
+            "answered": 539,
+            "serious_errors": 84,
+            "acceptable_answers": 455,
+            "coverage": 0.6654320987654321,
+            "risk": 0.15584415584415584
+          },
+          "fine_extension": {
+            "added_answers": 245,
+            "added_serious_errors": 84,
+            "consensus_changed_decisions": 24
+          }
+        },
+        "mixed_validation": {
+          "legacy": {
+            "queries": 1024,
+            "answered": 740,
+            "serious_errors": 131,
+            "acceptable_answers": 609,
+            "coverage": 0.72265625,
+            "risk": 0.17702702702702702
+          },
+          "fine": {
+            "queries": 1024,
+            "answered": 978,
+            "serious_errors": 0,
+            "acceptable_answers": 978,
+            "coverage": 0.955078125,
+            "risk": 0.0
+          },
+          "bilol_variance": {
+            "queries": 1024,
+            "answered": 881,
+            "serious_errors": 299,
+            "acceptable_answers": 582,
+            "coverage": 0.8603515625,
+            "risk": 0.33938706015891035
+          },
+          "bilol_consensus": {
+            "queries": 1024,
+            "answered": 859,
+            "serious_errors": 284,
+            "acceptable_answers": 575,
+            "coverage": 0.8388671875,
+            "risk": 0.33061699650756693
+          },
+          "bilol_coarse": {
+            "queries": 1024,
+            "answered": 858,
+            "serious_errors": 274,
+            "acceptable_answers": 584,
+            "coverage": 0.837890625,
+            "risk": 0.31934731934731936
+          },
+          "bilol_fine": {
+            "queries": 1024,
+            "answered": 1001,
+            "serious_errors": 5,
+            "acceptable_answers": 996,
+            "coverage": 0.9775390625,
+            "risk": 0.004995004995004995
+          },
+          "fine_extension": {
+            "added_answers": 23,
+            "added_serious_errors": 5,
+            "consensus_changed_decisions": 22
+          }
+        }
+      }
+    }
+  },
+  "scope": "Exploratory matched current-bank transfer; not original-branch final results",
+  "manifest_sha256": "e079414ab0d56aafc84dc5a66c404b78aea16b155616bb56e0ab1717769c0f48",
+  "final_queries_executed": 0,
+  "automatic_promotion": false,
+  "privacy_guarantee_claimed": false,
+  "threshold_refitted": false,
+  "model_weights_modified": false
+}

@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "full_unit_tests": {
+    "total": 203,
+    "passed": 195,
+    "skipped": 8,
+    "failed": 0
+  },
+  "selected_source_and_adapter_tests": {
+    "total": 9,
+    "passed": 9,
+    "failed": 0
+  },
+  "test_log_sha256": "1a9a119c5021a37160bb4a1364e94a25fa551e6122a147fc2286434081e15f5a",
+  "actual_audited_cli_probes": [
+    {
+      "text": "count where PROTOCOL = 6",
+      "decision": "SUMMARY",
+      "estimate": 76654,
+      "source": "joint_grid_summary",
+      "scored": false,
+      "versions": {
+        "method": "bilol-integration-v1",
+        "upstream_manifest_sha256": "175af9c18247b9c02a34631189311fcbaf275640b519f98523959f4f78abe4ad",
+        "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+        "integration_manifest_sha256": "954d041ec7bf7a43eed79a874f2eba22810653e4be41fc7a2d7fd44a7ae6bc28",
+        "runtime_index_sha256": "c15dc436bb7e0d3877dbc09f5aaf359d6638ac6275aa31d6d37ee6fc5c20d141",
+        "actual_peer_roles": {
+          "43": "seed43",
+          "44": "seed44"
+        },
+        "model_weights_modified": false
+      }
+    },
+    {
+      "text": "sum IN_BYTES where L4_DST_PORT = 443",
+      "decision": "SUMMARY",
+      "estimate": 9780,
+      "source": "joint_grid_summary",
+      "scored": false,
+      "versions": {
+        "method": "bilol-integration-v1",
+        "upstream_manifest_sha256": "175af9c18247b9c02a34631189311fcbaf275640b519f98523959f4f78abe4ad",
+        "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+        "integration_manifest_sha256": "954d041ec7bf7a43eed79a874f2eba22810653e4be41fc7a2d7fd44a7ae6bc28",
+        "runtime_index_sha256": "c15dc436bb7e0d3877dbc09f5aaf359d6638ac6275aa31d6d37ee6fc5c20d141",
+        "actual_peer_roles": {
+          "43": "seed43",
+          "44": "seed44"
+        },
+        "model_weights_modified": false
+      }
+    }
+  ],
+  "coarse_binary_bytes": 139410,
+  "final_queries_executed": 0,
+  "gpu_training_jobs": 0,
+  "model_weights_modified": false,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "commit_or_push_performed": false
+}

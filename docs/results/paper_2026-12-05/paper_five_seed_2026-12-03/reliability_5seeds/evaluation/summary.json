@@ -1,0 +1,197 @@
+{
+  "status": "completed",
+  "pooled_evaluation": [
+    {
+      "split": "evaluation",
+      "method": "off",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 2325,
+      "serious_errors": 522,
+      "coverage": 1.0,
+      "risk": 0.22451612903225807
+    },
+    {
+      "split": "evaluation",
+      "method": "guard_quantile",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 204,
+      "serious_errors": 112,
+      "coverage": 0.08774193548387096,
+      "risk": 0.5490196078431373
+    },
+    {
+      "split": "evaluation",
+      "method": "hybrid",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1582,
+      "serious_errors": 104,
+      "coverage": 0.6804301075268817,
+      "risk": 0.06573957016434892
+    },
+    {
+      "split": "evaluation",
+      "method": "summary_only",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1390,
+      "serious_errors": 0,
+      "coverage": 0.5978494623655914,
+      "risk": 0.0
+    },
+    {
+      "split": "evaluation",
+      "method": "summary_first",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1582,
+      "serious_errors": 102,
+      "coverage": 0.6804301075268817,
+      "risk": 0.06447534766118837
+    },
+    {
+      "split": "evaluation",
+      "method": "interval_certificate",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1573,
+      "serious_errors": 94,
+      "coverage": 0.6765591397849462,
+      "risk": 0.059758423394787034
+    },
+    {
+      "split": "evaluation",
+      "method": "heterogeneous_veto",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1454,
+      "serious_errors": 7,
+      "coverage": 0.6253763440860215,
+      "risk": 0.004814305364511692
+    },
+    {
+      "split": "evaluation",
+      "method": "calibrated_05",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null
+    },
+    {
+      "split": "evaluation",
+      "method": "calibrated_10",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null
+    },
+    {
+      "split": "evaluation",
+      "method": "calibrated_20",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null
+    },
+    {
+      "split": "evaluation",
+      "method": "calibrated_hetero_05",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null
+    },
+    {
+      "split": "evaluation",
+      "method": "calibrated_hetero_10",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null
+    },
+    {
+      "split": "evaluation",
+      "method": "calibrated_hetero_20",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 0,
+      "serious_errors": 0,
+      "coverage": 0.0,
+      "risk": null
+    },
+    {
+      "split": "evaluation",
+      "method": "combined_05",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1390,
+      "serious_errors": 0,
+      "coverage": 0.5978494623655914,
+      "risk": 0.0
+    },
+    {
+      "split": "evaluation",
+      "method": "combined_10",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1390,
+      "serious_errors": 0,
+      "coverage": 0.5978494623655914,
+      "risk": 0.0
+    },
+    {
+      "split": "evaluation",
+      "method": "combined_20",
+      "seed": null,
+      "family": "ALL",
+      "queries": 2325,
+      "answered": 1390,
+      "serious_errors": 0,
+      "coverage": 0.5978494623655914,
+      "risk": 0.0
+    }
+  ],
+  "unique_queries": 1516,
+  "seeds": [
+    42,
+    43,
+    44,
+    48,
+    49
+  ],
+  "independent_truths": 1516,
+  "independent_generated_estimates": 22740,
+  "independently_checked_error_flags": 121280,
+  "summary_intervals_checked": 1200,
+  "calibration_only_fit": true,
+  "all_decisions_sealed_before_evaluation_truth": true,
+  "scope": "Prospective frozen-policy validation on a source-row-disjoint100k archive from the same trace, five seeds and four PrvTel peers matching the original reliability experiment; no distribution-free risk guarantee",
+  "automatic_promotion": false
+}

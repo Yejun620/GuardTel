@@ -1,0 +1,590 @@
+{
+ "questions_sha256": "1e27b5c4677efa1278eb05d8b14a9945a3fcf9586107b356d81a8c23e61b7fe0",
+ "n_questions": 456,
+ "old_20k": {
+  "model alone": {
+   "questions": 396,
+   "shown": 396,
+   "shown_share": 1.0,
+   "serious": 75,
+   "serious_rate": 0.1893939393939394,
+   "ci95": [
+    0.15385632939076976,
+    0.23090003412918408
+   ]
+  },
+  "K3*": {
+   "questions": 396,
+   "shown": 335,
+   "shown_share": 0.8459595959595959,
+   "serious": 29,
+   "serious_rate": 0.08656716417910448,
+   "ci95": [
+    0.06094833221804079,
+    0.12156054508628077
+   ]
+  },
+  "K6": {
+   "questions": 396,
+   "shown": 36,
+   "shown_share": 0.09090909090909091,
+   "serious": 8,
+   "serious_rate": 0.2222222222222222,
+   "ci95": [
+    0.11716192974839595,
+    0.38085019827859085
+   ]
+  },
+  "K6_by_family": {
+   "bytes_sum": {
+    "questions": 26,
+    "shown": 2,
+    "shown_share": 0.07692307692307693,
+    "serious": 0,
+    "serious_rate": 0.0,
+    "ci95": [
+     0.0,
+     0.6576280471103807
+    ]
+   },
+   "count1": {
+    "questions": 26,
+    "shown": 2,
+    "shown_share": 0.07692307692307693,
+    "serious": 1,
+    "serious_rate": 0.5,
+    "ci95": [
+     0.09452865480086614,
+     0.9054713451991339
+    ]
+   },
+   "count2": {
+    "questions": 50,
+    "shown": 4,
+    "shown_share": 0.08,
+    "serious": 1,
+    "serious_rate": 0.25,
+    "ci95": [
+     0.045586062644636216,
+     0.6993639475573634
+    ]
+   },
+   "inbytes_size": {
+    "questions": 50,
+    "shown": 7,
+    "shown_share": 0.14,
+    "serious": 2,
+    "serious_rate": 0.2857142857142857,
+    "ci95": [
+     0.0822171657090155,
+     0.6410709098517873
+    ]
+   },
+   "inbytes_sum": {
+    "questions": 26,
+    "shown": 2,
+    "shown_share": 0.07692307692307693,
+    "serious": 0,
+    "serious_rate": 0.0,
+    "ci95": [
+     0.0,
+     0.6576280471103807
+    ]
+   },
+   "packets": {
+    "questions": 50,
+    "shown": 3,
+    "shown_share": 0.06,
+    "serious": 0,
+    "serious_rate": 0.0,
+    "ci95": [
+     0.0,
+     0.5615060804490177
+    ]
+   },
+   "pkts_sum": {
+    "questions": 26,
+    "shown": 2,
+    "shown_share": 0.07692307692307693,
+    "serious": 1,
+    "serious_rate": 0.5,
+    "ci95": [
+     0.09452865480086614,
+     0.9054713451991339
+    ]
+   },
+   "reply": {
+    "questions": 26,
+    "shown": 2,
+    "shown_share": 0.07692307692307693,
+    "serious": 1,
+    "serious_rate": 0.5,
+    "ci95": [
+     0.09452865480086614,
+     0.9054713451991339
+    ]
+   },
+   "share": {
+    "questions": 50,
+    "shown": 4,
+    "shown_share": 0.08,
+    "serious": 0,
+    "serious_rate": 0.0,
+    "ci95": [
+     0.0,
+     0.48990002040399916
+    ]
+   },
+   "size": {
+    "questions": 50,
+    "shown": 8,
+    "shown_share": 0.16,
+    "serious": 2,
+    "serious_rate": 0.25,
+    "ci95": [
+     0.07147768885802763,
+     0.5907301208974108
+    ]
+   },
+   "stat": {
+    "questions": 16,
+    "shown": 0,
+    "shown_share": 0.0,
+    "serious": 0,
+    "serious_rate": null,
+    "ci95": [
+     null,
+     null
+    ]
+   }
+  },
+  "alone_by_family": {
+   "bytes_sum": {
+    "questions": 26,
+    "shown": 26,
+    "shown_share": 1.0,
+    "serious": 1,
+    "serious_rate": 0.038461538461538464,
+    "ci95": [
+     0.0068218089769898765,
+     0.18893176991958405
+    ]
+   },
+   "count1": {
+    "questions": 26,
+    "shown": 26,
+    "shown_share": 1.0,
+    "serious": 3,
+    "serious_rate": 0.11538461538461539,
+    "ci95": [
+     0.04003171821149494,
+     0.28976293086898336
+    ]
+   },
+   "count2": {
+    "questions": 50,
+    "shown": 50,
+    "shown_share": 1.0,
+    "serious": 2,
+    "serious_rate": 0.04,
+    "ci95": [
+     0.011038652660826577,
+     0.13460337877954667
+    ]
+   },
+   "inbytes_size": {
+    "questions": 50,
+    "shown": 50,
+    "shown_share": 1.0,
+    "serious": 16,
+    "serious_rate": 0.32,
+    "ci95": [
+     0.20758044093999403,
+     0.45810557136276076
+    ]
+   },
+   "inbytes_sum": {
+    "questions": 26,
+    "shown": 26,
+    "shown_share": 1.0,
+    "serious": 1,
+    "serious_rate": 0.038461538461538464,
+    "ci95": [
+     0.0068218089769898765,
+     0.18893176991958405
+    ]
+   },
+   "packets": {
+    "questions": 50,
+    "shown": 50,
+    "shown_share": 1.0,
+    "serious": 14,
+    "serious_rate": 0.28,
+    "ci95": [
+     0.17474014357680362,
+     0.4166538714598967
+    ]
+   },
+   "pkts_sum": {
+    "questions": 26,
+    "shown": 26,
+    "shown_share": 1.0,
+    "serious": 9,
+    "serious_rate": 0.34615384615384615,
+    "ci95": [
+     0.19412014972852126,
+     0.5377977099036699
+    ]
+   },
+   "reply": {
+    "questions": 26,
+    "shown": 26,
+    "shown_share": 1.0,
+    "serious": 1,
+    "serious_rate": 0.038461538461538464,
+    "ci95": [
+     0.0068218089769898765,
+     0.18893176991958405
+    ]
+   },
+   "share": {
+    "questions": 50,
+    "shown": 50,
+    "shown_share": 1.0,
+    "serious": 0,
+    "serious_rate": 0.0,
+    "ci95": [
+     0.0,
+     0.07135003417431873
+    ]
+   },
+   "size": {
+    "questions": 50,
+    "shown": 50,
+    "shown_share": 1.0,
+    "serious": 16,
+    "serious_rate": 0.32,
+    "ci95": [
+     0.20758044093999403,
+     0.45810557136276076
+    ]
+   },
+   "stat": {
+    "questions": 16,
+    "shown": 16,
+    "shown_share": 1.0,
+    "serious": 12,
+    "serious_rate": 0.75,
+    "ci95": [
+     0.5050123107060135,
+     0.8981809801576265
+    ]
+   }
+  },
+  "K6_zero_notices": 299
+ },
+ "new_100k": {
+  "model alone": {
+   "questions": 385,
+   "shown": 385,
+   "shown_share": 1.0,
+   "serious": 58,
+   "serious_rate": 0.15064935064935064,
+   "ci95": [
+    0.11837897880972907,
+    0.18982261278952367
+   ]
+  },
+  "K3*": {
+   "questions": 385,
+   "shown": 330,
+   "shown_share": 0.8571428571428571,
+   "serious": 28,
+   "serious_rate": 0.08484848484848485,
+   "ci95": [
+    0.059354441621915145,
+    0.11989703572542562
+   ]
+  },
+  "K6": {
+   "questions": 385,
+   "shown": 34,
+   "shown_share": 0.08831168831168831,
+   "serious": 7,
+   "serious_rate": 0.20588235294117646,
+   "ci95": [
+    0.1034939602235132,
+    0.3679871610821398
+   ]
+  },
+  "K6_by_family": {
+   "bytes_sum": {
+    "questions": 26,
+    "shown": 2,
+    "shown_share": 0.07692307692307693,
+    "serious": 0,
+    "serious_rate": 0.0,
+    "ci95": [
+     0.0,
+     0.6576280471103807
+    ]
+   },
+   "count1": {
+    "questions": 26,
+    "shown": 2,
+    "shown_share": 0.07692307692307693,
+    "serious": 1,
+    "serious_rate": 0.5,
+    "ci95": [
+     0.09452865480086614,
+     0.9054713451991339
+    ]
+   },
+   "count2": {
+    "questions": 50,
+    "shown": 4,
+    "shown_share": 0.08,
+    "serious": 1,
+    "serious_rate": 0.25,
+    "ci95": [
+     0.045586062644636216,
+     0.6993639475573634
+    ]
+   },
+   "inbytes_mean": {
+    "questions": 1,
+    "shown": 0,
+    "shown_share": 0.0,
+    "serious": 0,
+    "serious_rate": null,
+    "ci95": [
+     null,
+     null
+    ]
+   },
+   "inbytes_size": {
+    "questions": 50,
+    "shown": 7,
+    "shown_share": 0.14,
+    "serious": 2,
+    "serious_rate": 0.2857142857142857,
+    "ci95": [
+     0.0822171657090155,
+     0.6410709098517873
+    ]
+   },
+   "inbytes_sum": {
+    "questions": 26,
+    "shown": 2,
+    "shown_share": 0.07692307692307693,
+    "serious": 0,
+    "serious_rate": 0.0,
+    "ci95": [
+     0.0,
+     0.6576280471103807
+    ]
+   },
+   "packets": {
+    "questions": 50,
+    "shown": 3,
+    "shown_share": 0.06,
+    "serious": 0,
+    "serious_rate": 0.0,
+    "ci95": [
+     0.0,
+     0.5615060804490177
+    ]
+   },
+   "pkts_sum": {
+    "questions": 26,
+    "shown": 2,
+    "shown_share": 0.07692307692307693,
+    "serious": 1,
+    "serious_rate": 0.5,
+    "ci95": [
+     0.09452865480086614,
+     0.9054713451991339
+    ]
+   },
+   "reply": {
+    "questions": 26,
+    "shown": 2,
+    "shown_share": 0.07692307692307693,
+    "serious": 1,
+    "serious_rate": 0.5,
+    "ci95": [
+     0.09452865480086614,
+     0.9054713451991339
+    ]
+   },
+   "share": {
+    "questions": 50,
+    "shown": 4,
+    "shown_share": 0.08,
+    "serious": 0,
+    "serious_rate": 0.0,
+    "ci95": [
+     0.0,
+     0.48990002040399916
+    ]
+   },
+   "size": {
+    "questions": 50,
+    "shown": 6,
+    "shown_share": 0.12,
+    "serious": 1,
+    "serious_rate": 0.16666666666666666,
+    "ci95": [
+     0.03005258587173032,
+     0.563509436563646
+    ]
+   },
+   "stat": {
+    "questions": 4,
+    "shown": 0,
+    "shown_share": 0.0,
+    "serious": 0,
+    "serious_rate": null,
+    "ci95": [
+     null,
+     null
+    ]
+   }
+  },
+  "alone_by_family": {
+   "bytes_sum": {
+    "questions": 26,
+    "shown": 26,
+    "shown_share": 1.0,
+    "serious": 2,
+    "serious_rate": 0.07692307692307693,
+    "ci95": [
+     0.02135463918337556,
+     0.24141947480515052
+    ]
+   },
+   "count1": {
+    "questions": 26,
+    "shown": 26,
+    "shown_share": 1.0,
+    "serious": 2,
+    "serious_rate": 0.07692307692307693,
+    "ci95": [
+     0.02135463918337556,
+     0.24141947480515052
+    ]
+   },
+   "count2": {
+    "questions": 50,
+    "shown": 50,
+    "shown_share": 1.0,
+    "serious": 1,
+    "serious_rate": 0.02,
+    "ci95": [
+     0.0035391680889764604,
+     0.10495686471836953
+    ]
+   },
+   "inbytes_mean": {
+    "questions": 1,
+    "shown": 1,
+    "shown_share": 1.0,
+    "serious": 0,
+    "serious_rate": 0.0,
+    "ci95": [
+     0.0,
+     0.7934567085261071
+    ]
+   },
+   "inbytes_size": {
+    "questions": 50,
+    "shown": 50,
+    "shown_share": 1.0,
+    "serious": 16,
+    "serious_rate": 0.32,
+    "ci95": [
+     0.20758044093999403,
+     0.45810557136276076
+    ]
+   },
+   "inbytes_sum": {
+    "questions": 26,
+    "shown": 26,
+    "shown_share": 1.0,
+    "serious": 1,
+    "serious_rate": 0.038461538461538464,
+    "ci95": [
+     0.0068218089769898765,
+     0.18893176991958405
+    ]
+   },
+   "packets": {
+    "questions": 50,
+    "shown": 50,
+    "shown_share": 1.0,
+    "serious": 11,
+    "serious_rate": 0.22,
+    "ci95": [
+     0.12753786224302288,
+     0.35241815689459555
+    ]
+   },
+   "pkts_sum": {
+    "questions": 26,
+    "shown": 26,
+    "shown_share": 1.0,
+    "serious": 9,
+    "serious_rate": 0.34615384615384615,
+    "ci95": [
+     0.19412014972852126,
+     0.5377977099036699
+    ]
+   },
+   "reply": {
+    "questions": 26,
+    "shown": 26,
+    "shown_share": 1.0,
+    "serious": 1,
+    "serious_rate": 0.038461538461538464,
+    "ci95": [
+     0.0068218089769898765,
+     0.18893176991958405
+    ]
+   },
+   "share": {
+    "questions": 50,
+    "shown": 50,
+    "shown_share": 1.0,
+    "serious": 0,
+    "serious_rate": 0.0,
+    "ci95": [
+     0.0,
+     0.07135003417431873
+    ]
+   },
+   "size": {
+    "questions": 50,
+    "shown": 50,
+    "shown_share": 1.0,
+    "serious": 13,
+    "serious_rate": 0.26,
+    "ci95": [
+     0.15871379651367384,
+     0.3955342198899992
+    ]
+   },
+   "stat": {
+    "questions": 4,
+    "shown": 4,
+    "shown_share": 1.0,
+    "serious": 2,
+    "serious_rate": 0.5,
+    "ci95": [
+     0.15003570882017148,
+     0.8499642911798285
+    ]
+   }
+  },
+  "K6_zero_notices": 296
+ }
+}

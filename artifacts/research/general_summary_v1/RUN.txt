@@ -1,0 +1,7 @@
+Validated with Python3.12 and the pinned NumPy dependency.
+Install requirements in your chosen environment, then:
+python -B run.py --self-check
+python -B run.py --query "count where L4_SRC_PORT = 80 and OUT_PKTS >= 8"
+The payload is exact NON-PRIVATE binned counts/sums, not a DP release.
+Conservative intervals can cause abstention. A zero serious-error count does not imply every estimate equals truth.
+The figures exclude the shared Python/NumPy installed environment.

@@ -1,0 +1,8880 @@
+{
+ "seed": 20261117,
+ "note": "Sunghyun GuardTel-3 workload; calibration-grid values only; final suite never read. Questions identical to any v1 question removed before scoring.",
+ "questions": [
+  {
+   "id": "g3v2_0002",
+   "template": 0,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0003",
+   "template": 0,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0004",
+   "template": 1,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 5353
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0005",
+   "template": 1,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 80
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0006",
+   "template": 1,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 67
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0007",
+   "template": 1,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 123
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0008",
+   "template": 2,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1024
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0009",
+   "template": 2,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0011",
+   "template": 2,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 8192
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0013",
+   "template": 3,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0014",
+   "template": 3,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0015",
+   "template": 3,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0019",
+   "template": 5,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 8443
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0020",
+   "template": 5,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 123
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0021",
+   "template": 5,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 111
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0022",
+   "template": 5,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3306
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0024",
+   "template": 6,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0026",
+   "template": 6,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0027",
+   "template": 7,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0028",
+   "template": 7,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32768
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0030",
+   "template": 7,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1024
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0032",
+   "template": 8,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 137
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0033",
+   "template": 8,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 123
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0035",
+   "template": 9,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0037",
+   "template": 9,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0038",
+   "template": 9,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0039",
+   "template": 10,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0041",
+   "template": 10,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0046",
+   "template": 12,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 443
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0047",
+   "template": 12,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 8443
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0048",
+   "template": 12,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 67
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0049",
+   "template": 12,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 69
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0050",
+   "template": 13,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0052",
+   "template": 13,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0053",
+   "template": 13,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0054",
+   "template": 14,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1024
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0055",
+   "template": 14,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0056",
+   "template": 14,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0057",
+   "template": 14,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0058",
+   "template": 15,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 67
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0059",
+   "template": 15,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 1900
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0060",
+   "template": 15,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0061",
+   "template": 15,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 1900
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0063",
+   "template": 16,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0065",
+   "template": 16,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 8192
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0066",
+   "template": 17,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0068",
+   "template": 17,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0069",
+   "template": 17,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0073",
+   "template": 19,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 137
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0074",
+   "template": 19,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 20
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0075",
+   "template": 19,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 143
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0076",
+   "template": 19,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 514
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0077",
+   "template": 20,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0079",
+   "template": 20,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0080",
+   "template": 20,
+   "pile": "test",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0081",
+   "template": 21,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 2048
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0083",
+   "template": 21,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0084",
+   "template": 21,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1048576
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0085",
+   "template": 22,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 20
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0087",
+   "template": 22,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 80
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0089",
+   "template": 23,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 2048
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0090",
+   "template": 23,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0094",
+   "template": 26,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 110
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0095",
+   "template": 26,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3389
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0099",
+   "template": 27,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0100",
+   "template": 27,
+   "pile": "practice",
+   "complexity": 1,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0101",
+   "template": 28,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 20
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32768
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0102",
+   "template": 28,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 20
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0103",
+   "template": 28,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 123
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 8192
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0104",
+   "template": 28,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 137
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 32768
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0105",
+   "template": 29,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0106",
+   "template": 29,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0107",
+   "template": 29,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0108",
+   "template": 29,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0109",
+   "template": 30,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 443
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 67
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0110",
+   "template": 30,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 8080
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 1900
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0111",
+   "template": 30,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 445
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 123
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0112",
+   "template": 30,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 69
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 67
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0113",
+   "template": 31,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 139
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0114",
+   "template": 31,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 88
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0115",
+   "template": 31,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 3389
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0116",
+   "template": 31,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0117",
+   "template": 32,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 111
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 32768
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0118",
+   "template": 32,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 0
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0119",
+   "template": 32,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 389
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 2048
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0120",
+   "template": 32,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 67
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 8192
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0122",
+   "template": 33,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 128
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0123",
+   "template": 33,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 1
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0124",
+   "template": 33,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 1
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0125",
+   "template": 34,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 3306
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0126",
+   "template": 34,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 23
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32768
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0127",
+   "template": 34,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 8443
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 2048
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0128",
+   "template": 34,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 69
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 8192
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0129",
+   "template": 35,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 23
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0130",
+   "template": 35,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 21
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0131",
+   "template": 35,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 20
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0132",
+   "template": 35,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 88
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0133",
+   "template": 36,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 137
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0134",
+   "template": 36,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0135",
+   "template": 36,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 123
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0136",
+   "template": 36,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0137",
+   "template": 37,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 137
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0138",
+   "template": 37,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0139",
+   "template": 37,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0140",
+   "template": 37,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 20
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0141",
+   "template": 38,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0142",
+   "template": 38,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1024
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0143",
+   "template": 38,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 16384
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0144",
+   "template": 38,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 16384
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0145",
+   "template": 39,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0146",
+   "template": 39,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 2048
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0147",
+   "template": 39,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1048576
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0148",
+   "template": 39,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0149",
+   "template": 40,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 80
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0150",
+   "template": 40,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 67
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0151",
+   "template": 40,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 1900
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0152",
+   "template": 40,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 137
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0153",
+   "template": 41,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 67
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0154",
+   "template": 41,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 20
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0155",
+   "template": 41,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 20
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0156",
+   "template": 41,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 137
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0157",
+   "template": 42,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 8192
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0158",
+   "template": 42,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1024
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0159",
+   "template": 42,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 131072
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0160",
+   "template": 42,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1024
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0162",
+   "template": 43,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 1048576
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0163",
+   "template": 43,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0164",
+   "template": 43,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0165",
+   "template": 44,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0166",
+   "template": 44,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0167",
+   "template": 44,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0168",
+   "template": 44,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0169",
+   "template": 45,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 8192
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0170",
+   "template": 45,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 16384
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0171",
+   "template": 45,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0172",
+   "template": 45,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1024
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0173",
+   "template": 46,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 53
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0174",
+   "template": 46,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 5190
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0175",
+   "template": 46,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 1900
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0176",
+   "template": 46,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 161
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0177",
+   "template": 47,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32768
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0178",
+   "template": 47,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32768
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0179",
+   "template": 47,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0180",
+   "template": 47,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 2048
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0181",
+   "template": 48,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0182",
+   "template": 48,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 1048576
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0183",
+   "template": 48,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0184",
+   "template": 48,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0185",
+   "template": 49,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 1048576
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0186",
+   "template": 49,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 80
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 8192
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0187",
+   "template": 49,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 123
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0188",
+   "template": 49,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 1900
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0189",
+   "template": 50,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0190",
+   "template": 50,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0191",
+   "template": 50,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0192",
+   "template": 50,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0193",
+   "template": 51,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 22
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 137
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0194",
+   "template": 51,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 3389
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 123
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0195",
+   "template": 51,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 135
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 1900
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0196",
+   "template": 51,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 69
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 1900
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0197",
+   "template": 52,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3389
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0198",
+   "template": 52,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 80
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0199",
+   "template": 52,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0200",
+   "template": 52,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 53
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0201",
+   "template": 53,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3389
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0202",
+   "template": 53,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 135
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0203",
+   "template": 53,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 53
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 2048
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0204",
+   "template": 53,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 137
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0205",
+   "template": 54,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 16
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0206",
+   "template": 54,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 4
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0207",
+   "template": 54,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 128
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0208",
+   "template": 54,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0209",
+   "template": 55,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 5060
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0210",
+   "template": 55,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 993
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 2048
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0211",
+   "template": 55,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 139
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 8192
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0212",
+   "template": 55,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 443
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0213",
+   "template": 56,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 67
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0214",
+   "template": 56,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 110
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0215",
+   "template": 56,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0216",
+   "template": 56,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 123
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0217",
+   "template": 57,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 80
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0218",
+   "template": 57,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 123
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0219",
+   "template": 57,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 67
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0220",
+   "template": 57,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 137
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 32768
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0221",
+   "template": 58,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 137
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0222",
+   "template": 58,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 1900
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0223",
+   "template": 58,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 67
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0224",
+   "template": 58,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0225",
+   "template": 59,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32768
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0226",
+   "template": 59,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0227",
+   "template": 59,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0228",
+   "template": 59,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0229",
+   "template": 60,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 8192
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0230",
+   "template": 60,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0231",
+   "template": 60,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 2048
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0232",
+   "template": 60,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 128
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 1048576
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0233",
+   "template": 61,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0234",
+   "template": 61,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0235",
+   "template": 61,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 67
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0236",
+   "template": 61,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 5353
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0237",
+   "template": 62,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 80
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0238",
+   "template": 62,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 123
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0239",
+   "template": 62,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 67
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0240",
+   "template": 62,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 67
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0241",
+   "template": 63,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1048576
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0242",
+   "template": 63,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 131072
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0243",
+   "template": 63,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1024
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0244",
+   "template": 63,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0245",
+   "template": 64,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0246",
+   "template": 64,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0247",
+   "template": 64,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 128
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0248",
+   "template": 64,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0249",
+   "template": 65,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0252",
+   "template": 65,
+   "pile": "test",
+   "complexity": 2,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0253",
+   "template": 66,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0254",
+   "template": 66,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 16384
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0255",
+   "template": 66,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1024
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0256",
+   "template": 66,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 32768
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0257",
+   "template": 67,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 88
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0258",
+   "template": 67,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 389
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0259",
+   "template": 67,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 21
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0260",
+   "template": 67,
+   "pile": "practice",
+   "complexity": 2,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 514
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0261",
+   "template": 68,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 256
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0262",
+   "template": 68,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1048576
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 128
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0263",
+   "template": 68,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 2048
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 1
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0264",
+   "template": 68,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 8192
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 4
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0265",
+   "template": 69,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 2048
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 8192
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0266",
+   "template": 69,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0267",
+   "template": 69,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 131072
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0268",
+   "template": 69,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0269",
+   "template": 70,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 2048
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0270",
+   "template": 70,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 2048
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0271",
+   "template": 70,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 16384
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 131072
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0272",
+   "template": 70,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 32
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0273",
+   "template": 71,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 445
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 5353
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0274",
+   "template": 71,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 8080
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 5353
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 2048
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0275",
+   "template": 71,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 143
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 67
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 2048
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0276",
+   "template": 71,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0277",
+   "template": 72,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 53
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0278",
+   "template": 72,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 21
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 80
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0279",
+   "template": 72,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 389
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0280",
+   "template": 72,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 143
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 5353
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0281",
+   "template": 73,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1024
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0282",
+   "template": 73,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 20
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0283",
+   "template": 73,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 128
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0284",
+   "template": 73,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 137
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32768
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0285",
+   "template": 74,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 88
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 80
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0286",
+   "template": 74,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 389
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 20
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0287",
+   "template": 74,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 389
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 80
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0288",
+   "template": 74,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 1433
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0289",
+   "template": 75,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 5353
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 2048
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0290",
+   "template": 75,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 67
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 128
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0291",
+   "template": 75,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0292",
+   "template": 75,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 137
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 8192
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0293",
+   "template": 76,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 1900
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 16384
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1024
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0294",
+   "template": 76,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 8443
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 32
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0295",
+   "template": 76,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 135
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 8192
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 2048
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0296",
+   "template": 76,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 135
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1048576
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32768
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0297",
+   "template": 77,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 389
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0298",
+   "template": 77,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 88
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0299",
+   "template": 77,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 514
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0300",
+   "template": 77,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 993
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0301",
+   "template": 78,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0302",
+   "template": 78,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 131072
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 4
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0303",
+   "template": 78,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 2048
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0304",
+   "template": 78,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 32768
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 4
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0305",
+   "template": 79,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 0
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 64
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0306",
+   "template": 79,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 514
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 4
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0307",
+   "template": 79,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 110
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 16
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0308",
+   "template": 79,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 161
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 64
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0309",
+   "template": 80,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0310",
+   "template": 80,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0311",
+   "template": 80,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 16384
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0312",
+   "template": 80,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0313",
+   "template": 81,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 137
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0314",
+   "template": 81,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 123
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0315",
+   "template": 81,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 123
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1024
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0316",
+   "template": 81,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 80
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32768
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0317",
+   "template": 82,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 2048
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0318",
+   "template": 82,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 131072
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0319",
+   "template": 82,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 32
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0320",
+   "template": 82,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 131072
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0321",
+   "template": 83,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 389
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1024
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0322",
+   "template": 83,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 20
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0323",
+   "template": 83,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 135
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0324",
+   "template": 83,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 1433
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 131072
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0325",
+   "template": 84,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 20
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 8192
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0326",
+   "template": 84,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 2048
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0327",
+   "template": 84,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 131072
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0328",
+   "template": 84,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 8080
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0329",
+   "template": 85,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 3306
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 32768
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0330",
+   "template": 85,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0331",
+   "template": 85,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 88
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0332",
+   "template": 85,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 80
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 32768
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0333",
+   "template": 86,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0334",
+   "template": 86,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0335",
+   "template": 86,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 1900
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0336",
+   "template": 86,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0337",
+   "template": 87,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 161
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 67
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0338",
+   "template": 87,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 445
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 137
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0339",
+   "template": 87,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 69
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 20
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0340",
+   "template": 87,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 143
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 137
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0341",
+   "template": 88,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3306
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0342",
+   "template": 88,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 139
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1024
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0343",
+   "template": 88,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 3389
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0344",
+   "template": 88,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 6881
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0345",
+   "template": 89,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 22
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 128
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0346",
+   "template": 89,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 111
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0347",
+   "template": 89,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 110
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 1048576
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0348",
+   "template": 89,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 137
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 8192
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0349",
+   "template": 90,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 1
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0350",
+   "template": 90,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 128
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0351",
+   "template": 90,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 4
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0352",
+   "template": 90,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 128
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0353",
+   "template": 91,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0354",
+   "template": 91,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 131072
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0355",
+   "template": 91,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 16384
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0356",
+   "template": 91,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0357",
+   "template": 92,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 0
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 137
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 16384
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0358",
+   "template": 92,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 69
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 1900
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0359",
+   "template": 92,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 993
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 1900
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 8192
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0360",
+   "template": 92,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 995
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 1900
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 16384
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0361",
+   "template": 93,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 67
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1024
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0362",
+   "template": 93,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 137
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0363",
+   "template": 93,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 445
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 16384
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0364",
+   "template": 93,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 8192
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0365",
+   "template": 94,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 111
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32768
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0366",
+   "template": 94,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 995
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0367",
+   "template": 94,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 67
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0368",
+   "template": 94,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 8443
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0369",
+   "template": 95,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 131072
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0370",
+   "template": 95,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 20
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 32768
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0371",
+   "template": 95,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 2048
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0372",
+   "template": 95,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 2048
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0373",
+   "template": 96,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 1900
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0374",
+   "template": 96,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 123
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0375",
+   "template": 96,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 1900
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0376",
+   "template": 96,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 137
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0377",
+   "template": 97,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 2048
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0378",
+   "template": 97,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 1900
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1024
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0379",
+   "template": 97,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 8192
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0380",
+   "template": 97,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 20
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0381",
+   "template": 98,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 69
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0382",
+   "template": 98,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 135
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0383",
+   "template": 98,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 111
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0384",
+   "template": 98,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 67
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0385",
+   "template": 99,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 128
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0386",
+   "template": 99,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 32768
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0387",
+   "template": 99,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0388",
+   "template": 99,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 8192
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0389",
+   "template": 100,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 128
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0390",
+   "template": 100,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 137
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 1
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0391",
+   "template": 100,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 123
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 64
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0392",
+   "template": 100,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 123
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0393",
+   "template": 101,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 8080
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0394",
+   "template": 101,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 20
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1048576
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0395",
+   "template": 101,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 6
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 8192
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0396",
+   "template": 101,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "count",
+    "column": null
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 1900
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 2048
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0397",
+   "template": 102,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 131072
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 1024
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0398",
+   "template": 102,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 2048
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0399",
+   "template": 102,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 128
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 131072
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0400",
+   "template": 102,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 256
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 16
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0401",
+   "template": 103,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 131072
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0402",
+   "template": 103,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 4
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 128
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0403",
+   "template": 103,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 1048576
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "ge",
+     "value": 1
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0404",
+   "template": 103,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "sum",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1024
+    },
+    {
+     "column": "IN_PKTS",
+     "operator": "lt",
+     "value": 64
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0405",
+   "template": 104,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 1
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 256
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0406",
+   "template": 104,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 2048
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0407",
+   "template": 104,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 32768
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0408",
+   "template": 104,
+   "pile": "test",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "PROTOCOL",
+     "operator": "eq",
+     "value": 17
+    },
+    {
+     "column": "IN_BYTES",
+     "operator": "lt",
+     "value": 2048
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 131072
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0409",
+   "template": 105,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 2048
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 131072
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0410",
+   "template": 105,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 131072
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 131072
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 256
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0411",
+   "template": 105,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 128
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32768
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0412",
+   "template": 105,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "IN_BYTES",
+     "operator": "ge",
+     "value": 1024
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 2048
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0413",
+   "template": 106,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 22
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "lt",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0414",
+   "template": 106,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "ne",
+     "value": 53
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 1900
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 32
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0415",
+   "template": 106,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 135
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 137
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 1024
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0416",
+   "template": 106,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 445
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "ne",
+     "value": 137
+    },
+    {
+     "column": "OUT_BYTES",
+     "operator": "ge",
+     "value": 8192
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0417",
+   "template": 107,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 110
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 8080
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0418",
+   "template": 107,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 110
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 67
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0419",
+   "template": 107,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 20
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 137
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "ge",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "id": "g3v2_0420",
+   "template": 107,
+   "pile": "practice",
+   "complexity": 3,
+   "aggregate": {
+    "function": "mean",
+    "column": "IN_BYTES"
+   },
+   "predicates": [
+    {
+     "column": "L4_DST_PORT",
+     "operator": "eq",
+     "value": 5060
+    },
+    {
+     "column": "L4_SRC_PORT",
+     "operator": "eq",
+     "value": 5353
+    },
+    {
+     "column": "OUT_PKTS",
+     "operator": "lt",
+     "value": 64
+    }
+   ]
+  }
+ ]
+}

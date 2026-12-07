@@ -1,0 +1,89 @@
+{
+  "state": "completed",
+  "controller_pid": 160276,
+  "started_utc": "2026-12-02T16:45:29.112584+00:00",
+  "completed_seeds": [
+    "profile",
+    "seed42",
+    "seed43",
+    "seed44",
+    "seed48"
+  ],
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false,
+  "snapshot": {
+    "free_mib": 14560,
+    "used_mib": 9463,
+    "own_gpu_processes": {
+      "127828": 3936,
+      "143297": 5194,
+      "229595": 322
+    },
+    "all_gpu_memory": {
+      "127828": 3936,
+      "143297": 5194,
+      "229595": 322
+    },
+    "own_job_limit": 2
+  },
+  "active": {},
+  "updated_utc": "2026-12-02T17:30:01.388380+00:00",
+  "profile": {
+    "status": "passed",
+    "seed": 20261203,
+    "profile": true,
+    "peak_process_mib": 342,
+    "gpu_samples": 99,
+    "elapsed_seconds": 110.03103931900114,
+    "training": {
+      "status": "completed",
+      "seed": 20261203,
+      "profile": true,
+      "epochs": 2,
+      "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+      "archive_rows": 100000,
+      "generated_rows": 200,
+      "generation_seeds": [
+        405224050
+      ],
+      "preprocess_seconds": 4.801692310720682,
+      "fit_seconds": 95.41623585857451,
+      "sampling_seconds": 0.2912329575046897,
+      "total_seconds": 102.4530738722533,
+      "peak_rss_mib": 1400.78515625,
+      "torch_peak_allocated_mib": 127.8583984375,
+      "transformed_width": 272,
+      "discrete_columns": [
+        "PROTOCOL"
+      ],
+      "transformers": {
+        "L4_SRC_PORT": "UniformEncoder",
+        "L4_DST_PORT": "UniformEncoder",
+        "PROTOCOL": null,
+        "IN_BYTES": "FloatFormatter",
+        "OUT_BYTES": "FloatFormatter",
+        "IN_PKTS": "FloatFormatter",
+        "OUT_PKTS": "FloatFormatter",
+        "FLOW_DURATION_MILLISECONDS": "FloatFormatter"
+      },
+      "model_sha256": "67bda5f53d909323abacf0401ba3bdafd2700ad89596dd62ff829cc91002404a",
+      "bank_sha256": "4ff77ee1e7d3741d11437b2c60681faf721c2516426b2243ec13c3a2ee79c1c1",
+      "model_bytes": 9785055,
+      "bank_bytes": 3215,
+      "protocol_sha256": "0b988d301a7a1e318b3ae17a2be08063195976529258e4c5416c01796ae883e9",
+      "privacy_guarantee_claimed": false,
+      "paper_numerical_reproduction_claimed": false,
+      "legacy_final_queries_executed": 0,
+      "automatic_promotion": false
+    },
+    "privacy_guarantee_claimed": false,
+    "paper_numerical_reproduction_claimed": false,
+    "legacy_final_queries_executed": 0,
+    "automatic_promotion": false
+  },
+  "finished_utc": "2026-12-02T17:30:04.908120+00:00",
+  "ready_for_draft": true,
+  "paper_draft": "/home/yjlee/CSE310/runs/paper_tvae_2026-12-03/paper/main.tex"
+}

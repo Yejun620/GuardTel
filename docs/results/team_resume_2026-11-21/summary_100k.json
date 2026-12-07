@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-21",
+  "scope": "100k summary-only public development diagnostics",
+  "archive_rows": 100000,
+  "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+  "summary_sha256": "70334a95b8ec68a811756331ff20f15b1104e923ae16eaceb350d1b927812128",
+  "builder_sha256": "b67b9c26395acd5493f178edf06d0ef722540d122e8a27305b6b480457e8f35b",
+  "checker_sha256": "150681b2562d314b43486b43c896d3263ec3c7c57f2badf205d7b0f80791bc2b",
+  "retained_summary_bytes": 35460,
+  "boxes": 1200,
+  "model_or_gate_evaluated": false,
+  "final_queries_executed": 0,
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "serious_error_rate": null,
+  "note": "100k calibration contract not yet frozen. No reliability claim; noise SD excludes clipping bias.",
+  "results": [
+    {
+      "query_id": "all_flows",
+      "summary_estimate": 99871.60999999978,
+      "noise_sd": 97.97958971132712,
+      "raw_target": 100000.0,
+      "clipped_target": 100000.0,
+      "absolute_error_to_raw": 128.3900000002177,
+      "relative_error_to_raw": 0.001283900000002177,
+      "absolute_error_to_clipped": 128.3900000002177,
+      "clipping_bias": 0.0
+    },
+    {
+      "query_id": "tcp",
+      "summary_estimate": 76599.99000000002,
+      "noise_sd": 48.98979485566356,
+      "raw_target": 76654.0,
+      "clipped_target": 76654.0,
+      "absolute_error_to_raw": 54.00999999998021,
+      "relative_error_to_raw": 0.0007045946721629687,
+      "absolute_error_to_clipped": 54.00999999998021,
+      "clipping_bias": 0.0
+    },
+    {
+      "query_id": "udp",
+      "summary_estimate": 22704.729999999996,
+      "noise_sd": 48.98979485566356,
+      "raw_target": 22761.0,
+      "clipped_target": 22761.0,
+      "absolute_error_to_raw": 56.270000000004075,
+      "relative_error_to_raw": 0.002472211238522212,
+      "absolute_error_to_clipped": 56.270000000004075,
+      "clipping_bias": 0.0
+    },
+    {
+      "query_id": "destination_port_443",
+      "summary_estimate": 0.0,
+      "noise_sd": 12.649110640673518,
+      "raw_target": 5.0,
+      "clipped_target": 5.0,
+      "absolute_error_to_raw": 5.0,
+      "relative_error_to_raw": 1.0,
+      "absolute_error_to_clipped": 5.0,
+      "clipping_bias": 0.0
+    },
+    {
+      "query_id": "udp_destination_53",
+      "summary_estimate": 15375.6,
+      "noise_sd": 6.324555320336759,
+      "raw_target": 15368.0,
+      "clipped_target": 15368.0,
+      "absolute_error_to_raw": 7.600000000000364,
+      "relative_error_to_raw": 0.0004945340968245942,
+      "absolute_error_to_clipped": 7.600000000000364,
+      "clipping_bias": 0.0
+    },
+    {
+      "query_id": "tcp_destination_443",
+      "summary_estimate": 5.42,
+      "noise_sd": 6.324555320336759,
+      "raw_target": 5.0,
+      "clipped_target": 5.0,
+      "absolute_error_to_raw": 0.41999999999999993,
+      "relative_error_to_raw": 0.08399999999999999,
+      "absolute_error_to_clipped": 0.41999999999999993,
+      "clipping_bias": 0.0
+    },
+    {
+      "query_id": "udp_in_bytes_under_1024",
+      "summary_estimate": 22577.829999999994,
+      "noise_sd": 30.983866769659336,
+      "raw_target": 22626.0,
+      "clipped_target": 22626.0,
+      "absolute_error_to_raw": 48.17000000000553,
+      "relative_error_to_raw": 0.0021289666755062993,
+      "absolute_error_to_clipped": 48.17000000000553,
+      "clipping_bias": 0.0
+    },
+    {
+      "query_id": "sum_in_bytes",
+      "summary_estimate": 408485297.69999945,
+      "noise_sd": 11845616.331939846,
+      "raw_target": 499396434.0,
+      "clipped_target": 406284861.0,
+      "absolute_error_to_raw": 90911136.30000055,
+      "relative_error_to_raw": 0.18204202134931655,
+      "absolute_error_to_clipped": 2200436.6999994516,
+      "clipping_bias": -93111573.0
+    }
+  ]
+}

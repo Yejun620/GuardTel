@@ -1,0 +1,24 @@
+{
+  "registered_utc": "2026-12-06T12:42:58.872469+00:00",
+  "query_count": 2754,
+  "splits": {
+    "evaluation": 864,
+    "calibration": 1890
+  },
+  "contexts": 51,
+  "context_splits_disjoint": true,
+  "query_sha256": "dc738a32961fc88aa732d345002110b2734968b6763de82c44ef21206a6f9699",
+  "cohorts": {
+    "new100k": {
+      "calibration_questions": 1890,
+      "calibration_nonempty": 1278,
+      "positive_calibration_contexts": 31
+    },
+    "ton100k": {
+      "calibration_questions": 1890,
+      "calibration_nonempty": 1188,
+      "positive_calibration_contexts": 26
+    }
+  },
+  "note": "Fixed public-broad stress distribution; not a substitute for the original workload or an unseen-data claim."
+}

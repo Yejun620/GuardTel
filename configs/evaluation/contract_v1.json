@@ -1,0 +1,547 @@
+{
+  "version": "1.0",
+  "document": "docs/reports/10_EVAL_CONTRACT.md",
+  "privacy_guarantee_claimed": false,
+  "archive": {
+    "path": "data/processed/nf_unsw_nb15_v2/pilot_selected.csv",
+    "sha256": "f88246d65cc48dbb704a37c7aacebcb7a73c06e0bc5209b4aad875d6ec067d30",
+    "rows": 20000,
+    "columns": [
+      "L4_SRC_PORT",
+      "L4_DST_PORT",
+      "PROTOCOL",
+      "IN_BYTES",
+      "OUT_BYTES",
+      "IN_PKTS",
+      "OUT_PKTS",
+      "FLOW_DURATION_MILLISECONDS"
+    ]
+  },
+  "suites": {
+    "development": {
+      "path": "configs/evaluation/query_split_v1/development.json",
+      "sha256": "ecbdda787af252bdbbfc2ceba530e50cdf3b2e1c7a20153597f6a7295568288f",
+      "size": 8
+    },
+    "calibration": {
+      "path": "configs/evaluation/calibration_v1/queries.json",
+      "size": 384,
+      "sha256": "0d23e24f478ffa3307e913e2ded37d0b7e27e4c32e89bf37aaf86d181ca19b38",
+      "truth_sha256": "2f52acdcd7703e6b64d7a9b7448883258e98fbebac6df0b55fd268c3b6afb225"
+    },
+    "final": {
+      "path": "configs/evaluation/query_split_v1/final_queries.json",
+      "sha256": "5b61f84e8e708395482a04a1603590d7b645d306a7673fcf4ebc1628af8f8941",
+      "size": 96
+    }
+  },
+  "serious_error": {
+    "tau_rel": 0.5,
+    "tau_abs": {
+      "count": 10,
+      "sum:IN_BYTES": 49368.737,
+      "mean:FLOW_DURATION_MILLISECONDS": 10
+    },
+    "tau_abs_sum_derivation": "10 * 98737474 / 20000 (development answer sum_in_bytes / archive rows)",
+    "sensitivity_tau_rel": [
+      0.25,
+      1.0
+    ]
+  },
+  "support_bins": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      10,
+      99
+    ],
+    [
+      100,
+      null
+    ]
+  ],
+  "calibration": {
+    "seed": 20261108,
+    "per_complexity": {
+      "count": 64,
+      "sum:IN_BYTES": 32,
+      "mean:FLOW_DURATION_MILLISECONDS": 32
+    },
+    "complexity1_operators": {
+      "numeric": "lt",
+      "port": "ne"
+    },
+    "complexity23_operator_probabilities": {
+      "numeric": {
+        "ge": 0.5,
+        "lt": 0.5
+      },
+      "categorical": {
+        "eq": 0.8,
+        "ne": 0.2
+      }
+    },
+    "numeric_columns": [
+      "IN_PKTS",
+      "OUT_PKTS",
+      "IN_BYTES",
+      "OUT_BYTES",
+      "FLOW_DURATION_MILLISECONDS"
+    ],
+    "port_columns": [
+      "L4_DST_PORT",
+      "L4_SRC_PORT"
+    ],
+    "min_threshold_ratio": 2,
+    "grids": {
+      "IN_PKTS": [
+        1,
+        4,
+        16,
+        64,
+        128,
+        256
+      ],
+      "OUT_PKTS": [
+        2,
+        8,
+        32,
+        64,
+        128,
+        256
+      ],
+      "IN_BYTES": [
+        32,
+        128,
+        256,
+        1024,
+        2048,
+        8192,
+        16384,
+        32768,
+        131072,
+        1048576
+      ],
+      "OUT_BYTES": [
+        32,
+        128,
+        256,
+        1024,
+        2048,
+        8192,
+        32768,
+        131072,
+        1048576
+      ],
+      "FLOW_DURATION_MILLISECONDS": [
+        1,
+        5,
+        20,
+        50,
+        100,
+        200,
+        500,
+        2000,
+        5000,
+        10000,
+        30000,
+        120000,
+        600000
+      ],
+      "L4_DST_PORT": [
+        0,
+        23,
+        69,
+        111,
+        135,
+        137,
+        139,
+        143,
+        161,
+        179,
+        389,
+        993,
+        995,
+        1433,
+        1900,
+        3306,
+        5060,
+        5353,
+        8080,
+        8443
+      ],
+      "L4_SRC_PORT": [
+        20,
+        67,
+        80,
+        123,
+        137,
+        1900,
+        5353,
+        8080
+      ],
+      "PROTOCOL": [
+        1,
+        6,
+        17
+      ]
+    },
+    "final_pool": {
+      "L4_DST_PORT": [
+        21,
+        22,
+        25,
+        53,
+        80,
+        110,
+        123,
+        443,
+        445,
+        3389
+      ],
+      "L4_SRC_PORT": [
+        0,
+        53,
+        443
+      ],
+      "PROTOCOL": [
+        1,
+        6,
+        17
+      ],
+      "IN_PKTS": [
+        2,
+        8,
+        32
+      ],
+      "OUT_PKTS": [
+        1,
+        4,
+        16
+      ],
+      "IN_BYTES": [
+        64,
+        512,
+        4096,
+        65536
+      ],
+      "OUT_BYTES": [
+        64,
+        512,
+        4096
+      ],
+      "FLOW_DURATION_MILLISECONDS": [
+        10,
+        1000,
+        60000
+      ]
+    },
+    "free_column_sets": [
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "IN_BYTES"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "IN_BYTES",
+        "IN_PKTS"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "IN_BYTES",
+        "L4_SRC_PORT"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "IN_BYTES",
+        "OUT_PKTS"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "IN_BYTES",
+        "PROTOCOL"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "IN_PKTS",
+        "OUT_BYTES"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "L4_DST_PORT"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "L4_DST_PORT",
+        "L4_SRC_PORT"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "L4_DST_PORT",
+        "PROTOCOL"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "L4_SRC_PORT"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "L4_SRC_PORT",
+        "OUT_BYTES"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "L4_SRC_PORT",
+        "OUT_PKTS"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "L4_SRC_PORT",
+        "PROTOCOL"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "OUT_BYTES",
+        "OUT_PKTS"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "OUT_BYTES",
+        "PROTOCOL"
+      ],
+      [
+        "FLOW_DURATION_MILLISECONDS",
+        "OUT_PKTS",
+        "PROTOCOL"
+      ],
+      [
+        "IN_BYTES",
+        "IN_PKTS",
+        "L4_SRC_PORT"
+      ],
+      [
+        "IN_BYTES",
+        "IN_PKTS",
+        "PROTOCOL"
+      ],
+      [
+        "IN_BYTES",
+        "L4_DST_PORT",
+        "L4_SRC_PORT"
+      ],
+      [
+        "IN_BYTES",
+        "L4_DST_PORT",
+        "OUT_BYTES"
+      ],
+      [
+        "IN_BYTES",
+        "L4_SRC_PORT"
+      ],
+      [
+        "IN_BYTES",
+        "L4_SRC_PORT",
+        "OUT_BYTES"
+      ],
+      [
+        "IN_BYTES",
+        "L4_SRC_PORT",
+        "OUT_PKTS"
+      ],
+      [
+        "IN_BYTES",
+        "L4_SRC_PORT",
+        "PROTOCOL"
+      ],
+      [
+        "IN_BYTES",
+        "OUT_BYTES",
+        "OUT_PKTS"
+      ],
+      [
+        "IN_BYTES",
+        "OUT_BYTES",
+        "PROTOCOL"
+      ],
+      [
+        "IN_BYTES",
+        "OUT_PKTS"
+      ],
+      [
+        "IN_PKTS",
+        "L4_DST_PORT",
+        "L4_SRC_PORT"
+      ],
+      [
+        "IN_PKTS",
+        "L4_SRC_PORT",
+        "OUT_PKTS"
+      ],
+      [
+        "IN_PKTS",
+        "L4_SRC_PORT",
+        "PROTOCOL"
+      ],
+      [
+        "IN_PKTS",
+        "OUT_BYTES",
+        "PROTOCOL"
+      ],
+      [
+        "IN_PKTS",
+        "OUT_PKTS"
+      ],
+      [
+        "IN_PKTS",
+        "OUT_PKTS",
+        "PROTOCOL"
+      ],
+      [
+        "IN_PKTS",
+        "PROTOCOL"
+      ],
+      [
+        "L4_DST_PORT",
+        "L4_SRC_PORT",
+        "OUT_PKTS"
+      ],
+      [
+        "L4_DST_PORT",
+        "L4_SRC_PORT",
+        "PROTOCOL"
+      ],
+      [
+        "L4_DST_PORT",
+        "OUT_BYTES",
+        "PROTOCOL"
+      ],
+      [
+        "L4_DST_PORT",
+        "PROTOCOL"
+      ],
+      [
+        "L4_SRC_PORT",
+        "OUT_BYTES"
+      ],
+      [
+        "L4_SRC_PORT",
+        "OUT_BYTES",
+        "OUT_PKTS"
+      ],
+      [
+        "L4_SRC_PORT",
+        "OUT_BYTES",
+        "PROTOCOL"
+      ],
+      [
+        "L4_SRC_PORT",
+        "PROTOCOL"
+      ],
+      [
+        "OUT_BYTES",
+        "OUT_PKTS",
+        "PROTOCOL"
+      ],
+      [
+        "OUT_PKTS",
+        "PROTOCOL"
+      ]
+    ],
+    "revision_trigger": {
+      "max_zero_support_share": 0.6,
+      "min_support100_share": 0.15
+    }
+  },
+  "estimation": {
+    "deployed_model": "native_nonprivate_seed42_v1",
+    "pools": 20,
+    "pool_rows": 20000,
+    "pool_seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019
+    ],
+    "reference_outputs": [
+      "native_nonprivate_seed43",
+      "native_nonprivate_seed44",
+      "stage5_main_seed42_e100",
+      "stage6_repeat43_seed43_e100",
+      "stage6_repeat44_seed44_e100"
+    ],
+    "seed_references": [
+      "native_nonprivate_seed43",
+      "native_nonprivate_seed44"
+    ]
+  },
+  "gate": {
+    "infinite_cap": 1000,
+    "G1": {
+      "C": [
+        0.01,
+        0.1,
+        1,
+        10
+      ]
+    },
+    "G2": {
+      "disagreement": [
+        "d_seed",
+        "d_all"
+      ],
+      "lambda": [
+        0,
+        0.25,
+        0.5,
+        1,
+        2,
+        4
+      ]
+    },
+    "cv_folds": 5,
+    "cv_seed": 310,
+    "selection": "mean out-of-fold SR@coverage, one-standard-error rule preferring G2 then smaller C/lambda"
+  },
+  "metrics": {
+    "coverage": 0.7,
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 310,
+    "min_stratum_for_rates": 10
+  },
+  "decision": {
+    "h2_min_relative_reduction": 0.3,
+    "ci_level": 0.95,
+    "checkpoint": {
+      "auroc_ci_above": 0.5,
+      "min_base_rate": 0.05,
+      "max_base_rate": 0.95
+    },
+    "h3_planning": {
+      "p95_decision_seconds": 1.0,
+      "max_added_retained_bytes": 41000000
+    }
+  },
+  "frozen_at": "2026-11-08"
+}

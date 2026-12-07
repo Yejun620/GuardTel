@@ -1,0 +1,496 @@
+{
+  "scope": "Exploratory CPU/GPU diagnostics and actual-browser checks, separate from all prior final-test claims",
+  "claims": [
+    {
+      "id": "followup2026.queries",
+      "text": "queries",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "cpu",
+        "unique_queries"
+      ],
+      "value": 3400,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.groups",
+      "text": "groups",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "cpu",
+        "query_groups"
+      ],
+      "value": 1700,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.gate_groups",
+      "text": "gate_groups",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "cpu",
+        "calibration_groups"
+      ],
+      "value": 18,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.accepted_gate_groups",
+      "text": "accepted_gate_groups",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "cpu",
+        "accepted_model_gate_groups"
+      ],
+      "value": 0,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.trained_heads",
+      "text": "trained_heads",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "gpu",
+        "trained_head_arms"
+      ],
+      "value": 8,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.head_epochs",
+      "text": "head_epochs",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "gpu",
+        "epochs_per_arm"
+      ],
+      "value": 30,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.new_final_queries",
+      "text": "new_final_queries",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "final_queries_executed"
+      ],
+      "value": 0,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.backbone_retrained",
+      "text": "backbone_retrained",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "gpu",
+        "backbone_retrained"
+      ],
+      "value": false,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.fine_0.1_queries",
+      "text": "fine_0.1_queries",
+      "file": "docs/results/guard_followup_2026-11-28/stage2/report.json",
+      "path": [
+        "policies",
+        "fine",
+        "0.1",
+        "mixed_validation",
+        "queries"
+      ],
+      "value": 1024,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.fine_0.1_answered",
+      "text": "fine_0.1_answered",
+      "file": "docs/results/guard_followup_2026-11-28/stage2/report.json",
+      "path": [
+        "policies",
+        "fine",
+        "0.1",
+        "mixed_validation",
+        "answered"
+      ],
+      "value": 906,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.fine_0.1_serious_errors",
+      "text": "fine_0.1_serious_errors",
+      "file": "docs/results/guard_followup_2026-11-28/stage2/report.json",
+      "path": [
+        "policies",
+        "fine",
+        "0.1",
+        "mixed_validation",
+        "serious_errors"
+      ],
+      "value": 0,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.fine_0.25_queries",
+      "text": "fine_0.25_queries",
+      "file": "docs/results/guard_followup_2026-11-28/stage2/report.json",
+      "path": [
+        "policies",
+        "fine",
+        "0.25",
+        "mixed_validation",
+        "queries"
+      ],
+      "value": 1024,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.fine_0.25_answered",
+      "text": "fine_0.25_answered",
+      "file": "docs/results/guard_followup_2026-11-28/stage2/report.json",
+      "path": [
+        "policies",
+        "fine",
+        "0.25",
+        "mixed_validation",
+        "answered"
+      ],
+      "value": 952,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.fine_0.25_serious_errors",
+      "text": "fine_0.25_serious_errors",
+      "file": "docs/results/guard_followup_2026-11-28/stage2/report.json",
+      "path": [
+        "policies",
+        "fine",
+        "0.25",
+        "mixed_validation",
+        "serious_errors"
+      ],
+      "value": 0,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.fine_0.5_queries",
+      "text": "fine_0.5_queries",
+      "file": "docs/results/guard_followup_2026-11-28/stage2/report.json",
+      "path": [
+        "policies",
+        "fine",
+        "0.5",
+        "mixed_validation",
+        "queries"
+      ],
+      "value": 1024,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.fine_0.5_answered",
+      "text": "fine_0.5_answered",
+      "file": "docs/results/guard_followup_2026-11-28/stage2/report.json",
+      "path": [
+        "policies",
+        "fine",
+        "0.5",
+        "mixed_validation",
+        "answered"
+      ],
+      "value": 978,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.fine_0.5_serious_errors",
+      "text": "fine_0.5_serious_errors",
+      "file": "docs/results/guard_followup_2026-11-28/stage2/report.json",
+      "path": [
+        "policies",
+        "fine",
+        "0.5",
+        "mixed_validation",
+        "serious_errors"
+      ],
+      "value": 0,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.joint_sum_error",
+      "text": "joint_sum_error",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "gpu",
+        "joint_output",
+        "mixed_validation",
+        "mean_per_seed",
+        "joint_sum_nae"
+      ],
+      "value": 0.25328164657884017,
+      "tol": 1e-12
+    },
+    {
+      "id": "followup2026.existing_sum_error",
+      "text": "existing_sum_error",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "gpu",
+        "joint_output",
+        "mixed_validation",
+        "mean_per_seed",
+        "existing_backoff_sum_nae"
+      ],
+      "value": 0.09784946019016422,
+      "tol": 1e-12
+    },
+    {
+      "id": "followup2026.joint_vs_control_seed42",
+      "text": "joint_vs_control_seed42",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "gpu",
+        "joint_output",
+        "mixed_validation",
+        "seeds",
+        "42",
+        "relative_sum_error_reduction_vs_independent"
+      ],
+      "value": 0.6578354028938553,
+      "tol": 1e-12
+    },
+    {
+      "id": "followup2026.joint_vs_control_seed43",
+      "text": "joint_vs_control_seed43",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "gpu",
+        "joint_output",
+        "mixed_validation",
+        "seeds",
+        "43",
+        "relative_sum_error_reduction_vs_independent"
+      ],
+      "value": -0.10390889766283062,
+      "tol": 1e-12
+    },
+    {
+      "id": "followup2026.joint_vs_control_seed44",
+      "text": "joint_vs_control_seed44",
+      "file": "docs/results/guard_automation_2026-11-27/completion_analysis_2026-11-28.json",
+      "path": [
+        "gpu",
+        "joint_output",
+        "mixed_validation",
+        "seeds",
+        "44",
+        "relative_sum_error_reduction_vs_independent"
+      ],
+      "value": 0.1239776720667577,
+      "tol": 1e-12
+    },
+    {
+      "id": "followup2026.joint42_top1_byte_mass",
+      "text": "joint42_top1_byte_mass",
+      "file": "docs/results/guard_followup_2026-11-28/stage3/report.json",
+      "path": [
+        "cases",
+        "joint_seed42",
+        "profile",
+        "tail_mass",
+        "0.01",
+        "byte_fraction"
+      ],
+      "value": 0.6978791523008305,
+      "tol": 1e-12
+    },
+    {
+      "id": "followup2026.joint42_unseen_pair_byte_mass",
+      "text": "joint42_unseen_pair_byte_mass",
+      "file": "docs/results/guard_followup_2026-11-28/stage3/report.json",
+      "path": [
+        "cases",
+        "joint_seed42",
+        "strata",
+        "unseen_pair",
+        "byte_mass_fraction"
+      ],
+      "value": 0.9159713679961755,
+      "tol": 1e-12
+    },
+    {
+      "id": "followup2026.ranking_auc_checks",
+      "text": "ranking_auc_checks",
+      "file": "docs/results/guard_followup_2026-11-28/independent_verification.json",
+      "path": [
+        "ranking_auc_checks"
+      ],
+      "value": 144,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.risk_curve_points",
+      "text": "risk_curve_points",
+      "file": "docs/results/guard_followup_2026-11-28/independent_verification.json",
+      "path": [
+        "risk_curve_points"
+      ],
+      "value": 17906,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.independent_tolerance_decisions",
+      "text": "independent_tolerance_decisions",
+      "file": "docs/results/guard_followup_2026-11-28/independent_verification.json",
+      "path": [
+        "independent_tolerance_decisions"
+      ],
+      "value": 16308,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.tail_inventories",
+      "text": "tail_inventories",
+      "file": "docs/results/guard_followup_2026-11-28/independent_verification.json",
+      "path": [
+        "tail_inventories"
+      ],
+      "value": 9,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.browser_checks",
+      "text": "browser_checks",
+      "file": "docs/results/guard_followup_2026-11-28/independent_verification.json",
+      "path": [
+        "browser_checks"
+      ],
+      "value": 23,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.ui_fix_checks",
+      "text": "ui_fix_checks",
+      "file": "docs/results/guard_followup_2026-11-28/independent_verification.json",
+      "path": [
+        "ui_fix_checks"
+      ],
+      "value": 5,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.gpu_independent_policy_metrics",
+      "text": "gpu_independent_policy_metrics",
+      "file": "docs/results/guard_automation_2026-11-27/gpu_independent_verification_2026-11-28.json",
+      "path": [
+        "independent_policy_metrics"
+      ],
+      "value": 192,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.gpu_independent_raw_metrics",
+      "text": "gpu_independent_raw_metrics",
+      "file": "docs/results/guard_automation_2026-11-27/gpu_independent_verification_2026-11-28.json",
+      "path": [
+        "independent_raw_metrics"
+      ],
+      "value": 32,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.local_total",
+      "text": "local_total",
+      "file": "docs/results/guard_publication_2026-11-28.json",
+      "path": [
+        "tests",
+        "local",
+        "total"
+      ],
+      "value": 194,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.local_passed",
+      "text": "local_passed",
+      "file": "docs/results/guard_publication_2026-11-28.json",
+      "path": [
+        "tests",
+        "local",
+        "passed"
+      ],
+      "value": 186,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.local_skipped",
+      "text": "local_skipped",
+      "file": "docs/results/guard_publication_2026-11-28.json",
+      "path": [
+        "tests",
+        "local",
+        "skipped"
+      ],
+      "value": 8,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.local_failed",
+      "text": "local_failed",
+      "file": "docs/results/guard_publication_2026-11-28.json",
+      "path": [
+        "tests",
+        "local",
+        "failed"
+      ],
+      "value": 0,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.clean_source_total",
+      "text": "clean_source_total",
+      "file": "docs/results/guard_publication_2026-11-28.json",
+      "path": [
+        "tests",
+        "clean_source",
+        "total"
+      ],
+      "value": 194,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.clean_source_passed",
+      "text": "clean_source_passed",
+      "file": "docs/results/guard_publication_2026-11-28.json",
+      "path": [
+        "tests",
+        "clean_source",
+        "passed"
+      ],
+      "value": 186,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.clean_source_skipped",
+      "text": "clean_source_skipped",
+      "file": "docs/results/guard_publication_2026-11-28.json",
+      "path": [
+        "tests",
+        "clean_source",
+        "skipped"
+      ],
+      "value": 8,
+      "tol": 0
+    },
+    {
+      "id": "followup2026.clean_source_failed",
+      "text": "clean_source_failed",
+      "file": "docs/results/guard_publication_2026-11-28.json",
+      "path": [
+        "tests",
+        "clean_source",
+        "failed"
+      ],
+      "value": 0,
+      "tol": 0
+    }
+  ]
+}

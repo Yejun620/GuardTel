@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "fit_rows": 2000,
+  "fit_seconds": 0.7503807237371802,
+  "total_seconds": 0.8072182703763247,
+  "peak_rss_mib": 541.08203125,
+  "versions": {
+    "sdv": "1.22.1",
+    "copulas": "0.15.0",
+    "rdt": "1.17.0",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.12.0",
+    "torch": "2.5.1+cu121"
+  },
+  "model_sha256": "ecc01730cf1df7460a8aaaba65747f8f7e2c64c4f5ae13eeb792bf47ac49ea4a",
+  "model_bytes": 391597,
+  "banks": [
+    {
+      "seed": 42,
+      "path": "runs/paper_benchmark_2026-12-02/copula_probe/seed42.npz",
+      "sha256": "0bdfe9d104a73aa32152c62bafa9717332262dd1b6ac5d15f760b9687ee264db",
+      "rows": 200,
+      "sampling_seconds": 0.05327753257006407
+    }
+  ],
+  "note": "Deterministic parameter fit; seeded generation replicates, not independent training seeds.",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}
