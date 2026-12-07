@@ -1,6 +1,6 @@
 # GuardTel
 
-CSE310 team project by **Yejun, Bilol and Sunghyun**. GuardTel studies whether a lightweight **Answer / Abstain** gate can reduce serious query errors from a retained PrvTel telemetry generator when serving cannot read raw records.
+CSE310 team project by **Yejun, Bilol, Sunghyun, and Jungu**. GuardTel studies whether a lightweight **Answer / Abstain** gate can reduce serious query errors from a retained PrvTel telemetry generator when serving cannot read raw records.
 
 ## Run the trained model
 
