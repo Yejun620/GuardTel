@@ -204,14 +204,15 @@ def render(e):
     write(PAPER/'results/draft5_claims.json',dict(source='results/draft5_evidence.json',source_sha256=sha(PAPER/'results/draft5_evidence.json'),claims=CLAIMS,
         note='All percentages are formatted from fraction-valued aggregates. Main and supplemental table entries share this evidence snapshot.',**FLAGS))
     write(PAPER/'draft5_generation.json',dict(main_tex_sha256=sha(PAPER/'main.tex'),supplement_tex_sha256=sha(PAPER/'supplement.tex'),
+        authors_tex_sha256=sha(PAPER/'authors.tex'),
         evidence_sha256=sha(PAPER/'results/draft5_evidence.json'),builder_sha256=sha(Path(__file__)),
         previous_draft='paper/archive/draft4_2026-12-06',utc=now(),**FLAGS))
 
 
 def supplement(e):
     lines=[r'\documentclass[conference,onecolumn]{IEEEtran}',r'\usepackage[T1]{fontenc}',r'\usepackage{booktabs,url,amsmath}',
-        r'\usepackage[hidelinks]{hyperref}',r'\title{GuardTel: Supplementary Evaluation Tables}',
-        r'\author{\IEEEauthorblockN{Team BYteS}\IEEEauthorblockA{Draft 5---December 6, 2026}}',
+        r'\usepackage[hidelinks]{hyperref}',r'\IEEEoverridecommandlockouts',r'\title{GuardTel: Supplementary Evaluation Tables}',
+        r'\input{authors}',
         r'\begin{document}\maketitle\renewcommand{\arraystretch}{0.96}',r'\section{Scope and interpretation}',
         'All 18 configurations are reported, including shared controls and duplicate checkpoints. Cov./risk conditions on nonempty subsets, pooled over the indicated repeats, not independent networks. Model outputs preserve each cohort\'s primary point; certified summaries use separate points. This eight-field adaptation is non-private.',
         ]
@@ -273,13 +274,13 @@ def compile_pdf():
 
 
 def package():
-    files=['main.tex','supplement.tex','draft5_generation.json','figures/build_figures_v5.py']
+    files=['main.tex','supplement.tex','authors.tex','draft5_generation.json','figures/build_figures_v5.py']
     files += [str(p.relative_to(PAPER)) for p in (PAPER/'results').glob('draft5*') if p.is_file()]
     for stem in ('architecture_v5','coverage_v5','residual_v5','retention_v5'):
         files += ['figures/'+stem+'.'+suffix for suffix in ('pdf','svg')]
     with zipfile.ZipFile(PAPER/'GuardTel Draft5 Overleaf.zip','w',zipfile.ZIP_DEFLATED) as z:
         for name in sorted(set(files)):z.write(PAPER/name,name)
-        z.writestr('README.txt','Set main.tex as the main file in Overleaf and use pdfLaTeX. Compile supplement.tex separately for complete cohort/budget tables. Vector PDF figures have editable SVG copies. Rebuild locally with Python, NumPy and Matplotlib: python figures/build_figures_v5.py. Evidence and claims are fixed aggregate snapshots from completed experiments, not raw archives, weights, generated banks or scored question labels. External input dependencies are recorded by SHA256. The sampling perturbation banks overlap in four of five batch seeds and do not support independent-replicate inference. Author names/affiliations and venue page limits still need confirmation.\n')
+        z.writestr('README.txt','Set main.tex as the main file in Overleaf and use pdfLaTeX. Compile supplement.tex separately for complete cohort/budget tables. Edit authors.tex to update the shared author block. The ordered authors are Yejun Lee, Sunghyun Choo, Bilol Meliboev and Jungu Kang; all share first authorship. Affiliation: Stony Brook University, Stony Brook, NY, USA. Vector PDF figures have editable SVG copies. Rebuild locally with Python, NumPy and Matplotlib: python figures/build_figures_v5.py. Evidence and claims are fixed aggregate snapshots from completed experiments, not raw archives, weights, generated banks or scored question labels. External input dependencies are recorded by SHA256. The sampling perturbation banks overlap in four of five batch seeds and do not support independent-replicate inference. Venue page limits still need confirmation.\n')
 
 
 if __name__=='__main__':

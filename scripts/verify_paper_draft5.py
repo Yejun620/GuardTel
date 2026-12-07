@@ -8,6 +8,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import unicodedata
 import xml.etree.ElementTree as ET
 import zipfile
 
@@ -26,6 +27,7 @@ def validate(visual_reviewed):
     e=read(PAPER/'results/draft5_evidence.json');marker=read(PAPER/'draft5_generation.json')
     assert sha(PAPER/'main.tex')==marker['main_tex_sha256']
     assert sha(PAPER/'supplement.tex')==marker['supplement_tex_sha256']
+    assert sha(PAPER/'authors.tex')==marker['authors_tex_sha256']
     assert sha(PAPER/'results/draft5_evidence.json')==marker['evidence_sha256'];verify(e['sources'])
     assert e['completed_cpu_stages']==15 and e['registered_cohorts']==18
     claims=read(PAPER/'results/draft5_claims.json');assert claims['source_sha256']==sha(PAPER/claims['source'])
@@ -61,6 +63,14 @@ def validate(visual_reviewed):
     pdf_checks=[]
     for stem,filename in [('main','GuardTel Draft5.pdf'),('supplement','GuardTel Draft5 Supplement.pdf')]:
         tex=(PAPER/(stem+'.tex')).read_text();log=(PAPER/(stem+'.log')).read_text();plain=(RUN/(stem+'_text.txt')).read_text()
+        normalized=' '.join(unicodedata.normalize('NFKC',plain).split())
+        authors=['Yejun Lee','Sunghyun Choo','Bilol Meliboev','Jungu Kang']
+        positions=[normalized.index(name) for name in authors]
+        assert positions==sorted(positions),'Author order differs in '+stem
+        for email in ['yejun.lee@stonybrook.edu','sunghyun.choo@stonybrook.edu','bilol.meliboev@stonybrook.edu','jungu.kang@stonybrook.edu']:
+            assert email in normalized,(stem,email)
+        assert 'Stony Brook University' in normalized and 'Stony Brook, NY, USA' in normalized
+        assert 'All authors contributed equally and share first authorship.' in normalized
         assert not re.search(r'Overfull \\[hv]box|Undefined control sequence|Citation .* undefined|Reference .* undefined',log),stem
         assert '@@' not in tex and '??' not in plain
         labels=set(re.findall(r'\\label\{([^}]+)\}',tex));refs=set(re.findall(r'\\ref\{([^}]+)\}',tex));assert refs<=labels
@@ -84,6 +94,8 @@ def validate(visual_reviewed):
         with zipfile.ZipFile(PAPER/'GuardTel Draft5 Overleaf.zip') as z:
             names=z.namelist()
             assert not any(name.startswith(('runs/','data/')) or name.endswith(('.npz','.pth','.pkl')) for name in names)
+            for name in ('main.tex','supplement.tex','authors.tex','draft5_generation.json','results/draft5_evidence.json','results/draft5_claims.json'):
+                assert z.read(name)==(PAPER/name).read_bytes(),'Source ZIP is stale: '+name
             z.extractall(tmp)
         env=dict(CPU_ENV,XDG_CACHE_HOME='/tmp/guard-paper-tex-20261203/cache')
         subprocess.run([PYTHON,'-B','figures/build_figures_v5.py'],cwd=tmp,env=env,check=True,capture_output=True,text=True)
@@ -99,6 +111,8 @@ def validate(visual_reviewed):
         figure_text_overlaps=0,figure_arrow_collisions=0,figure_clipping=0,isolated_figure_rebuild=True,
         isolated_main_and_supplement_compile=True,isolated_pdf_text_identical=True,previous_draft_preserved=True,
         all_15_cpu_stages_complete=True,third_source_scope='synopsis only',sampling_overlap_explicitly_disclosed=True,
+        authors=['Yejun Lee','Sunghyun Choo','Bilol Meliboev','Jungu Kang'],author_order_and_emails_verified=True,
+        equal_first_authorship=True,affiliation='Stony Brook University, Stony Brook, NY, USA',
         manual_visual_review='All main/supplement pages and four standalone figures inspected; captions, table edges, node labels, legends and whitespace checked.',
         utc=now(),**FLAGS)
     write(PAPER/'results/draft5_validation.json',record)

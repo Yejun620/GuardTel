@@ -41,6 +41,8 @@
 
 ## 3. 현재 상태와 다음 작업 (갱신 대상)
 
+저자 수정(2026-12-07): 사용자 지정 순서 Yejun Lee, Sunghyun Choo, Bilol Meliboev, Jungu Kang 및 각 stonybrook.edu 이메일을 `paper/authors.tex`에 공통화해 본문/보충자료에 반영했다. 소속은 Stony Brook University, Stony Brook, NY, USA이며 네 명 모두 별표와 "All authors contributed equally and share first authorship." 각주를 쓴다. 본문6쪽/보충2쪽/Overleaf ZIP 재생성, 저자 순서·이메일·공동제1저자·ZIP 동기화 검사와 기존 수치 검산을 수행했다. 과학 근거/주장/그림/CSV 해시는 동일하다. 이전 Git fetch 시도는 자동 승인 검토 서비스의 사용량 한도 오류로 실행되지 않았다. 사용자 재요청 후 정상 승인 경로의 원격 확인을 완료했고, Yejun 단독 신원으로 저자 수정의 commit/push를 진행한다. 실험 CPU15/15와 GPU31본학습+5프로파일은 완료·실패0이며 추가 GuardTel 학습은 예약하지 않았다. 아래는 이전 이력이다.
+
 Draft5 공유 요청(2026-12-06): 사용자가 논문 수정 완료 후 commit/push를 명시 승인했다. 공유 범위는 Draft5 본문6쪽·보충2쪽 PDF, Overleaf ZIP·편집tex·벡터그림·재생성/검산코드, 완료CPU11~15 집계와63은행fidelity, Draft4 보관본이다. Yejun 단독 author/committer이며 공동작성자 trailer는 넣지 않는다. 개인 발표·스터디·복구자료와smoke 산출물은 기존 상태로 보존한다. 원본·가중치·생성은행·질의별정답은 별도 의존성이다. 658수치포인터·2,448집계산술·84그림값·171출처해시·고립ZIP재생성 및 컴파일 검증을 통과했다. 아래는 이전 이력이다.
 
 논문 Draft5 갱신(2026-12-06): 사용자 요청으로 완료 CPU1~15/GPU 포트폴리오를 반영했다. `paper/GuardTel Draft5.pdf`, `GuardTel Draft5 Supplement.pdf`, `GuardTel Draft5 Overleaf.zip`; 생성기 `scripts/paper_write_draft5.py`, 검산기 `scripts/verify_paper_draft5.py`, 템플릿 `paper/draft5_template.tex`, 그림생성기 `paper/figures/build_figures_v5.py`다. Draft4 원본은 `paper/archive/draft4_2026-12-06`에 보존한다. 새2,754질의/평가864/비어있지않은684·15문맥(각2archive),18등록설정,강한hist이후모델추가/규제·CTGAN·용량,독립63은행fidelity,정제요약저장량,제3출처CIC의요약전용339/774를명시했다. 1MiB상한의실제요약642.7/665.1KiB,새질의coverage96.05/94.30%,허용오차내관측심각오류0이다. 5%경험보정목표는보장이아니며model추가위험을별도보고한다. CPU재표본18은행은쌍마다5배치중4RNGseed공유로독립반복이아니고CI확대근거에서제외했다. 표본/질문/모델추론재실행없이완료집계만사용,동결코드/보호193파일보존. 공개집계는완료15단계스냅샷으로갱신했다. 저자·소속/학회상한과팀독립검토는남는다. 이번사용자요청은논문수정이며새commit/push는하지않는다. 아래는이전이력이다.
