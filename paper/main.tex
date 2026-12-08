@@ -57,7 +57,7 @@ and unavailable to serving.
 
 \begin{figure*}[t]
 
-\centering\includegraphics[width=\textwidth]{figures/architecture_v9.pdf}
+\centering\includegraphics[width=\textwidth]{figures/architecture_final2.pdf}
 \caption{Archive-dependent offline construction, retained-only serving, and
 offline evaluation are separate. Solid arrows show construction or serving;
 dashed arrows feed the evaluator only. Generators produce stored tables offline,
@@ -263,8 +263,8 @@ CIC & 0.280/0.145 & 0.107/0.063 & 0.176/0.093 \\
 
 Fig.~\ref{fig:coverage} summarizes the fixed-input protection comparison.
 \begin{figure*}[t]\centering
-\includegraphics[width=\textwidth]{figures/coverage_v9.pdf}
-\caption{Numeric coverage on nonempty requests (684 each for UNSW/ToN; 774 for CIC), pooled over five repeats. Red shows serious errors divided by all nonempty requests; Table~\ref{tab:performance} uses shown numbers for risk. Synopses are seed-independent.}
+\includegraphics[width=\textwidth]{figures/coverage_final2.pdf}
+\caption{Numeric coverage on nonempty requests (684 each for UNSW/ToN; 774 for CIC), pooled over five repeats. Red shows serious errors divided by all nonempty requests; Table~\ref{tab:performance} uses shown numbers for risk. Synopses are seed-independent. Labels are pooled coverage; whiskers show repeat min--max, not confidence intervals.}
 \label{fig:coverage}\end{figure*}
 
 \subsection{Scoring, uncertainty, and cost accounting}
@@ -340,7 +340,7 @@ prespecified refined candidates at a 256KiB cap use 204.2 and
 errors. The stored representations, not extra training, provide these gains.
 
 \begin{figure}[t]\centering
-\includegraphics[width=\columnwidth]{figures/retention_v9.pdf}
+\includegraphics[width=\columnwidth]{figures/retention_final2.pdf}
 \caption{Certificate coverage against actual histogram bytes for the original and selected 256KiB/1MiB-cap representations. Lines connect fixed candidates; they are not optimal-allocation or monotonicity guarantees. All shown certificate outputs meet the primary error budget.}
 \label{fig:retention}\end{figure}
 
@@ -384,8 +384,8 @@ their much higher residual risk. Agreement across different generator families
 is insufficient for a certificate.
 
 \begin{figure*}[t]\centering
-\includegraphics[width=\textwidth]{figures/residual_v9.pdf}
-\caption{Model-answer risk beyond each synopsis. Labels give unsafe/added counts pooled over five repeats, not independent Bernoulli trials. ``0 added'' has undefined risk. Each accepted model point is unchanged.}
+\includegraphics[width=\textwidth]{figures/residual_final2.pdf}
+\caption{Model-answer risk beyond each synopsis. Labels give percentages and unsafe/added counts pooled over five repeats, not independent Bernoulli trials. ``N/A (0 added)'' has undefined risk. Each accepted model point is unchanged.}
 \label{fig:residual}\end{figure*}
 
 Grid-first calibration gives 23/313 and
