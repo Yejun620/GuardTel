@@ -15,45 +15,50 @@
 \raggedbottom
 \maketitle
 \begin{abstract}
-Synthetic flow records permit retrospective network-statistics queries without
-online access to original rows, but plausible estimates can be seriously wrong.
-GuardTel separates answers certified by retained bounds, empirical model
-estimates, certified emptiness, and abstention. We evaluate conditional counts,
-byte sums, quantiles, and joint-bin frequencies on three 100k-record archives,
-using an eight-field, non-private adaptation of PrvTel, independent generators,
-and compact synopses. On ToN-IoT, fixed-primary grid-first verification reduces
-serious-error risk among shown numbers from 53.62\% to
-3.05\%, while coverage falls from 72.63\% to
-37.43\%. Stronger public-grid histograms answer
-96.05\%, 94.30\%, and 90.31\% of
-nonempty UNSW, ToN, and CIC requests at 642.7,
-665.1, and 481.3KiB, without observed serious
-errors under a primary 50\% relative-error budget with absolute floors. We isolate model additions beyond those
-synopses, repeat sampling with disjoint random seeds, and measure serving costs.
-The evidence supports explicit certificates and strong retention baselines;
-it does not establish universal model necessity, privacy, or a finite-sample
-risk guarantee for empirical gates.
+An operator asks how many UDP flows to a service port carried at least 1KiB,
+but the original flow records can no longer be read. Retained summaries and
+synthetic tables from a telemetry generator can both answer, and plausible
+synthetic estimates can be seriously wrong. GuardTel labels each output as a
+verifiable answer implied by retained bounds, an empirical model estimate, or an
+abstention, and scores model-added answers separately. On three 100k-record
+NetFlow archives with an eight-field, non-private PrvTel adaptation,
+large public-grid histograms alone answer 96.05\%, 94.30\%, and 90.31\% of
+nonempty UNSW, ToN, and CIC requests at 642.7, 665.1, and 481.3KiB, without
+observed serious errors under a 50\% relative-error budget with absolute floors.
+Model checks then add little: UNSW rises to 97.37\% with 6 of 45 added answers
+unsafe, ToN to 94.44\%, and CIC not at all. After a smaller summary, UNSW
+shown-answer risk is only 2.98\%, yet 56 of 122 model-added answers
+(45.9\%) are unsafe. Fixed-input verification lowers ToN PrvTel risk from
+53.62\% to 3.05\% as coverage falls from 72.63\% to 37.43\%.
+We claim no privacy, universal model necessity, or finite-sample risk guarantee.
 \end{abstract}
 \begin{IEEEkeywords}
 network telemetry, data retention, conditional queries, synopses, selective prediction
 \end{IEEEkeywords}
 
 \section{Introduction}
-Operators ask retrospective questions such as the incoming-byte 95th percentile
-among UDP flows to a service port. When retention or access policies prevent
-reading original rows, the service must use previously generated tables,
-compact statistics, or both.
+Operators ask retrospective questions such as: how many UDP flows to a service
+port carried at least 1KiB, and what was their 95th-percentile incoming byte
+count? A flow record summarizes packets sharing addresses, ports, and protocol,
+with byte, packet, and duration counters~\cite{netflow}. When retention or
+access policies prevent reading original records, a service can use only what
+was kept: compact statistics, generated tables, or both.
 
 PrvTel learns a compact telemetry generator~\cite{prvtel}. Realistic-looking
 records do not establish that an individual query answer is accurate. Conversely,
 a retained synopsis can sometimes answer the query without a generator.
 Comparing only model variants would miss that alternative.
 
-GuardTel returns a number certified against retained bounds, identifies an
-empty subset, shows a labeled empirical estimate, or abstains
-(Fig.~\ref{fig:architecture}). Model agreement is not a certificate. Original
-rows are available for offline construction, calibration, and evaluation,
-and unavailable to serving.
+\begin{samepage}
+GuardTel makes the kind of each claim explicit (Fig.~\ref{fig:architecture}).
+A \emph{verifiable answer} is a number or empty result implied by retained
+bounds; given exact retained aggregates it meets the error budget by
+construction and can be rechecked without original rows. An \emph{empirical
+estimate} comes from generated tables and passes a configured check; its
+reliability is only an observed rate on our workloads. Otherwise GuardTel
+abstains. Model agreement is not a certificate. Original rows serve offline
+construction, calibration, and evaluation, never query serving.\par
+\end{samepage}
 
 \begin{figure*}[t]
 
@@ -67,19 +72,21 @@ distinct from answers certified by retained bounds.}
 \end{figure*}
 
 \begin{samepage}
-Our contributions are (i) an auditable conditional-query contract separating
-certified numbers, empirical estimates, empty results, and abstention;
-(ii) a certificate-first serving procedure using conservative joint-grid and
-conditional-histogram bounds; and (iii) fixed-input protection comparisons
-across three archives, independent generators, and stronger retention baselines,
-including the error and cost of model answers added beyond a synopsis.
-Certification and abstention are established principles; the contribution is
-their implementation and controlled assessment for retained telemetry.\par
+Our contributions are (i) a conditional-query contract separating verifiable
+answers, empirical estimates, and abstention; (ii) a certificate-first serving
+procedure using conservative joint-grid and conditional-histogram bounds; and
+(iii) a controlled assessment across three archives, independent generators,
+and stronger retention baselines that scores the answers a model adds beyond a
+synopsis separately from the service total. Certification and abstention are
+established principles; the contribution is their implementation and
+controlled assessment for retained telemetry.\par
 \end{samepage}
 
-Verification reduces misleading outputs at a coverage cost, but summaries are
-strong competitors. Model additions beyond a strong summary can have high
-error rates hidden by the service's lower aggregate rate.
+The central finding concerns that separate score. Retained summaries alone
+answer most nonempty requests without observed serious errors, and models add
+few answers beyond a strong summary. Where models add more, a low service-level
+error rate can hide a high error rate among the added answers
+(Section~\ref{sec:residual}).
 
 \section{Background and Scope}
 PrvTel combines telemetry encodings, a correlation-aware variational
@@ -122,14 +129,17 @@ COUNT, 49,368.737 bytes for SUM, 1 native unit for quantiles, and 0.001 for
 frequencies. These are experimental settings, not universal requirements.
 Zero serious errors does not imply exact answers.
 
-The API separates \emph{certified number}, \emph{empirical estimate},
-\emph{certified empty}, and \emph{abstain}. Numeric coverage counts numbers;
+\begin{samepage}
+The API labels outputs \emph{certified number} or \emph{certified empty}
+(verifiable answers), \emph{empirical estimate}, or \emph{abstain}. Numeric coverage counts numbers;
 service coverage also includes certified emptiness. Unsafe service risk counts
 numerical errors, numbers on undefined subsets, and false empty claims.
 Main results condition coverage and shown-answer risk on nonempty queries. Numeric coverage is shown numbers divided by requests;
 shown-answer risk is serious errors divided by shown numbers. Counts are
 pooled over the fixed repeats without treating them as independent questions.
-\emph{Additional model-answer risk} is reported separately.
+\emph{Model-added risk} is the unsafe fraction among the model answers that a
+policy adds to what the same synopsis certifies; we report it separately.\par
+\end{samepage}
 
 \section{Retained Evidence and Decision Procedure}
 \subsection{Query-independent synopses}
@@ -149,21 +159,25 @@ whole-cell histogram prefix. Finer grids can displace useful histograms;
 coverage need not increase across candidate choices.
 
 \subsection{Conditional bounds and certification}
+\begin{samepage}
 Let $[N_L,N_U]$ bound matching-row count and $[H_L,H_U]$ bound joint-bin hits.
 For $N_L>0$, conditional frequency lies within
 \begin{equation}
  [H_L/N_U,\;\min(1,H_U/N_L)].
-\end{equation}
+\end{equation}\par
+\end{samepage}
 For $N_U=0$, the subset is certified empty. If $N_L=0<N_U$, nonemptiness is
 unproven; no conditional quantile or frequency gets a numerical certificate.
 
+\begin{samepage}
 For quantile $q$, a lower bound is the possible-cell lower-value weighted
 order statistic at rank $\lfloor(N_L-1)q\rfloor$. The upper bound is the
 certain-cell upper-value statistic at rank $\lceil(N_U-1)q\rceil$, if that
 rank exists in certain mass, otherwise the possible maximum. These cover
 the ranks needed for linear interpolation. Histograms substitute retained
 value masses for cell ranges; other cells retain their bounds. Partial-cell
-predicates need no independence assumption.
+predicates need no independence assumption.\par
+\end{samepage}
 
 Given sound $[L,U]$, a point $a$ obeys the error budget for every $t\in[L,U]$
 exactly when
@@ -272,11 +286,15 @@ Fig.~\ref{fig:coverage} summarizes the fixed-input protection comparison.
 Serving outputs and input hashes are sealed before offline scoring.
 Strong-synopsis and CIC comparisons reuse examined questions and saved
 references and are post-hoc. A separate SQLite implementation cross-checks
-masks, counts, sums, quantiles, and frequencies; it is not external replication.\par
+masks, counts, sums, quantiles, and frequencies; this is an engineering check,
+not external replication or formal verification.\par
 \end{samepage}
 
 Audit hooks deny raw/oracle/grading paths but provide no OS isolation.
 Chat and language-model parsing are outside this structured-query benchmark.
+An opt-in chat route for time-binned counts and peaks applies the same order
+(retained bounds, labeled cross-family agreement, abstention); it is
+unit-tested, not evaluated.
 
 Pooled results do not treat model seeds as independent queries. The supplement
 provides 2,000-draw parent-context bootstrap diagnostics for UNSW/ToN; artifacts
@@ -325,8 +343,7 @@ Large + calibrated & 96.05/0.00 & 94.30/0.00 & 90.31/0.00 \\
 Simple variability and cross-seed gates do not uniformly eliminate errors. Better
 unconditional fidelity also does not ensure reliable conditional answers:
 TVAE's and diagonal VAE's smaller mean KS distances do not certify a particular
-query. The supplement reports the training portfolio and principal policy variants;
-the bundled evidence includes all policy and auxiliary-ablation aggregates.\par
+query. The bundled evidence includes all policy and ablation aggregates.\par
 \end{samepage}
 
 \subsection{Richer summaries provide a strong retention alternative}
@@ -344,6 +361,7 @@ errors. The stored representations, not extra training, provide these gains.
 \caption{Certificate coverage against actual histogram bytes for the original and selected 256KiB/1MiB-cap representations. Lines connect fixed candidates; they are not optimal-allocation or monotonicity guarantees. All shown certificate outputs meet the primary error budget.}
 \label{fig:retention}\end{figure}
 
+% SLOT: equal-budget
 \begin{samepage}
 For UNSW and ToN, no refined candidate fits 64 or 128KiB; their original families already fit 64KiB.
 At the intermediate cap, a finer grid with fewer retained histogram cells can
@@ -368,20 +386,24 @@ With $\rho=0.1$ and floors 1, 1,024 bytes, 1, and 0.0001, its certificate covera
 82.17\%, with zero observed serious errors. This recertification
 uses retained intervals; empirical model cutoffs are not retrospectively tuned.\par
 \end{samepage}
+% SLOT: strict-tolerance
 
-\subsection{The residual after a strong summary is harder}
+\subsection{Model-added answers carry the residual risk}
+\label{sec:residual}
 Under the declared budget, the small histogram has no serious errors:
 coverage is 71.11\%/93.89\% on aligned UNSW/ToN queries and
 51.32\%/45.61\% on fresh queries. This reflects a workload change.
 
+\begin{samepage}
 Adding both model checks after that histogram raises fresh coverage to
-54.88\% and 48.42\%, with overall shown-answer risk
-2.98\% and 1.87\%. However, the added model answers
-include 56 unsafe outputs among 122 additions on
-UNSW, and 31 among 96 on ToN
-(Fig.~\ref{fig:residual}). Pooling these outputs with certified answers masks
-their much higher residual risk. Agreement across different generator families
-is insufficient for a certificate.
+54.88\% and 48.42\%, with overall shown-answer risk of only
+2.98\% and 1.87\%. Scored separately, however, the added model answers
+include 56 unsafe outputs among 122 additions on UNSW (45.9\%) and 31 among
+96 on ToN (32.3\%), pooled over five repeats (Fig.~\ref{fig:residual}).
+Pooling these outputs with verifiable answers masks this risk, which is why we
+report it apart from the service total. Agreement across different generator
+families is insufficient for a certificate.\par
+\end{samepage}
 
 \begin{figure*}[t]\centering
 \includegraphics[width=\textwidth]{figures/residual_final2.pdf}
@@ -403,45 +425,33 @@ We keep the target and minima fixed rather than loosening them to obtain answers
 
 \begin{samepage}
 With the larger histograms fixed, both model checks add 45 answers on UNSW
-(6 unsafe), 5 on ToN (0 unsafe), and none on CIC. Overall coverage becomes
-97.37\%, 94.44\%, and 90.31\%. The recalibrated rules add no model answers.
+(6 unsafe, 13.3\%), 5 on ToN (0 unsafe), and none on CIC. Coverage moves from
+96.05\% to 97.37\% on UNSW and from 94.30\% to 94.44\% on ToN, and stays at
+90.31\% on CIC. The recalibrated rules add no model answers.
 The measured model contribution is therefore limited on these queries;
 other workloads and uses of a generator may differ.\par
 \end{samepage}
 
 \subsection{Additional generators and training diagnostics}
 \begin{samepage}
-The supplement reports the full completed ToN GPU portfolio under the same CPU serving policies. Removing correlation penalties
-can improve raw-model error, but does not uniformly improve combined-service
-reliability. Increased capacity and additional training do not replace evidence
-checks. We report every registered configuration in the supplement, including
-unfavorable outcomes and shared controls.\par
+The supplement reports the full ToN GPU portfolio under the same CPU serving
+policies, including every registered configuration, unfavorable outcomes, and
+shared controls. Removing correlation penalties can improve raw-model error
+without uniformly improving combined-service reliability; capacity and training
+length do not replace evidence checks. In the pinned implementation, removing
+the active hard-argmax categorical penalty leaves fixed-batch gradients
+unchanged; the continuous term changes them. A separate diagnostic draws 24
+banks from 12 fixed checkpoints with 120 disjoint batch RNG seeds; these draws
+do not add independent training runs, networks, or query trials.\par
 \end{samepage}
 
+\subsection{Serving costs}
 \begin{samepage}
-Fixed-batch diagnostics find zero gradient difference from removing the
-active hard-argmax categorical penalty; the continuous term changes gradients.
-This finding applies to the pinned implementation. Shared beta schedules and
-checkpoint selection preclude an epoch-only interpretation. The supplement
-reports the trajectories and the overlapping earlier sampling draws.\par
-\end{samepage}
-
-\begin{samepage}
-A separate diagnostic uses 24 banks from 12 fixed checkpoints with 120
-disjoint batch RNG seeds. Auxiliary tables, peers, and calibration stay fixed;
-these draws do not add independent training runs, networks, or query trials.\par
-\end{samepage}
-
-\subsection{Serving costs and consistency checks}
-\begin{samepage}
-Table~\ref{tab:cost} reports serving measurements: 45 fresh GNU-time Python children,
-all 864 evaluation questions per corpus, fixed seed 42 and three repeats. Before
-reusing early measurements after the seed extension, every measured path's
-points and statuses are checked against the final sealed decisions. The
-policy-specific both-check path needs one primary table and two auxiliary
-tables; peer disagreement is not part of this measured variant. Initial load,
-first-query and warm measurements are retained in the artifacts. OS caches are
-not flushed, and shared CPU/GPU load prevents isolated latency guarantees.\par
+Table~\ref{tab:cost} reports serving measurements from 45 fresh GNU-time Python
+children: all 864 evaluation questions per corpus, seed 42, three repeats.
+Reused measurements match the final sealed points and statuses. The both-check
+path needs one primary and two auxiliary tables. OS caches are not flushed, and
+shared CPU/GPU load prevents isolated latency guarantees.\par
 \end{samepage}
 
 % Keep the resource table after its first serving-cost discussion.
@@ -459,12 +469,6 @@ CIC, PrvTel & 544.8 & 6.155 & 52.2 \\
 CIC, Large hist. & 481.3 & 3.532 & 59.4 \\
 CIC, Large + checks & 3120.7 & 6.401 & 84.7 \\\bottomrule\end{tabular}\end{table}
 
-\begin{samepage}
-Independent SQLite masks/aggregates and sorted-quantile references check the
-sealed answers. Source hashes, retained bounds, protected files, corruption
-rejection and earlier certificate/property/replay checks remain part of the
-audit. These are engineering checks, not formal verification or privacy proofs.\par
-\end{samepage}
 
 % Finish result floats before starting the limitations section.
 \FloatBarrier
@@ -477,6 +481,7 @@ observations. Fresh queries were frozen before scoring but designed after
 exploration; aligned comparisons are post-hoc. Neither workload measures user
 demand.\par
 \end{samepage}
+% SLOT: fresh-split
 
 \begin{samepage}
 The two-corpus bootstrap is conditional on those archives. Zero serious
@@ -493,21 +498,23 @@ Models are evaluated as fixed tables, not every use of a retained generator.\par
 \end{samepage}
 
 \begin{samepage}
-The package includes complete cohort tables, editable vectors, plot data,
-claim pointers, and SHA256 links. Raw archives, weights, encoded inputs,
-generated banks, and per-question labels remain separate dependencies;
-Overleaf sources and the serving replay do not reproduce training from a
-fresh clone; reconstructing the complete study requires those dependencies.\par
+The package includes cohort tables, editable vectors, plot data, claim
+pointers, and SHA256 links. Raw archives, weights, generated banks, and
+per-question labels are separate dependencies; the Overleaf sources do not
+reproduce training from a fresh clone.\par
 \end{samepage}
+% SLOT: reproduce
 
 \begin{samepage}
 \section{Conclusion}
-GuardTel separates certified evidence, empirical estimates, and abstention.
-Fixed-input protection reduces errors at a coverage cost, while stronger
-summaries change the comparison and expose unreliable or very small residual model contributions.
+GuardTel separates verifiable answers, empirical estimates, and abstention.
+On our workloads, retained summaries answered most requests on their own;
+models added few answers beyond a strong summary, and where they added more,
+those additions were far riskier than the service-level rate suggested.
 The evidence supports explicit provenance, strong retention baselines, and
-residual-risk reporting, not universal model necessity or reliability from
-agreement alone.\par
+separate reporting of model-added risk, not universal model necessity or
+reliability from agreement alone. How many further questions models help with,
+and how often those additions are wrong, remains the open empirical question.\par
 \end{samepage}
 
 \begin{thebibliography}{8}

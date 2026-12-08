@@ -1,0 +1,106 @@
+{
+  "derived_claims": [
+    {
+      "text": "96.05\\%",
+      "value": 0.9605263157894737,
+      "pointer": "/metrics/fresh/cpu_new100k/large_histogram_summary/nonempty/numeric_coverage"
+    },
+    {
+      "text": "97.37\\%",
+      "value": 0.9736842105263158,
+      "pointer": "/metrics/fresh/cpu_new100k/large_histogram_both/nonempty/numeric_coverage"
+    },
+    {
+      "text": "94.30\\%",
+      "value": 0.9429824561403509,
+      "pointer": "/metrics/fresh/cpu_ton100k/large_histogram_summary/nonempty/numeric_coverage"
+    },
+    {
+      "text": "94.44\\%",
+      "value": 0.9444444444444444,
+      "pointer": "/metrics/fresh/cpu_ton100k/large_histogram_both/nonempty/numeric_coverage"
+    },
+    {
+      "text": "90.31\\%",
+      "value": 0.9031007751937985,
+      "pointer": "/metrics/fresh/cpu_cic100k/large_histogram_summary/nonempty/numeric_coverage"
+    },
+    {
+      "text": "90.31\\%",
+      "value": 0.9031007751937985,
+      "pointer": "/metrics/fresh/cpu_cic100k/large_histogram_both/nonempty/numeric_coverage"
+    },
+    {
+      "text": "with 6 of 45 added answers",
+      "value": [
+        6,
+        45
+      ],
+      "pointer": "/metrics/fresh/cpu_new100k/large_histogram_both/nonempty/model_added_{unsafe,answers}"
+    },
+    {
+      "text": "add 45 answers on UNSW\n(6 unsafe, 13.3\\%)",
+      "value": 0.13333333333333333,
+      "pointer": "large_histogram_both UNSW unsafe/added"
+    },
+    {
+      "text": "5 on ToN (0 unsafe)",
+      "value": [
+        0,
+        5
+      ],
+      "pointer": "large_histogram_both ToN unsafe/added"
+    },
+    {
+      "text": "and none on CIC",
+      "value": 0,
+      "pointer": "/metrics/fresh/cpu_cic100k/large_histogram_both/nonempty/model_added_answers"
+    },
+    {
+      "text": "risk is only 2.98\\%",
+      "value": 0.02983484283431007,
+      "pointer": "/metrics/fresh/cpu_new100k/histogram_both/nonempty/numeric_risk"
+    },
+    {
+      "text": "56 of 122 model-added answers\n(45.9\\%)",
+      "value": 0.45901639344262296,
+      "pointer": "histogram_both UNSW unsafe/added (abstract)"
+    },
+    {
+      "text": "56 unsafe outputs among 122 additions on UNSW (45.9\\%)",
+      "value": 0.45901639344262296,
+      "pointer": "histogram_both UNSW unsafe/added (results)"
+    },
+    {
+      "text": "31 among\n96 on ToN (32.3\\%)",
+      "value": 0.3229166666666667,
+      "pointer": "histogram_both ToN unsafe/added"
+    },
+    {
+      "text": "from\n53.62\\% to 3.05\\% as coverage falls from 72.63\\% to 37.43\\%",
+      "value": [
+        0.5362318840579711,
+        0.03046875
+      ],
+      "pointer": "ToN primary_off -> grid_both"
+    }
+  ],
+  "new_number_tokens": [
+    "13.3",
+    "32.3",
+    "45.9"
+  ],
+  "total_number_tokens": 253,
+  "untraceable": 0,
+  "slots": [
+    "equal-budget",
+    "strict-tolerance",
+    "fresh-split",
+    "reproduce"
+  ],
+  "utc": "2026-12-08T15:17:25.431285+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}
