@@ -89,3 +89,9 @@ class TemporalGuardTests(unittest.TestCase):
         # Consistent partial evidence keeps the labelled model estimate.
         agree = archive([[70, 90], None], mixed, (80, 20))
         self.assertEqual(agree.ask('count', 'tcp', START, END)['decision'], 'UNCONFIRMED')
+
+    def test_seed_suffixes_do_not_create_new_model_families(self):
+        seeds = archive([None, None], ['tvae-seed11', 'tvae_22', 'TVAE33'])
+        self.assertEqual(seeds.ask('count', 'tcp', START, END)['reason'], 'one_family')
+        two = archive([None, None], ['tvae-seed11', 'tvae-seed22', 'PrvTel-MMD'])
+        self.assertEqual(two.ask('count', 'tcp', START, END)['decision'], 'UNCONFIRMED')

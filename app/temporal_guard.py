@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from fractions import Fraction
 import json
+import re
 from math import isfinite
 from pathlib import Path
 from statistics import median
@@ -84,10 +85,15 @@ def load_witness(item):
     ident, family = item['id'], item['family']
     if not all(isinstance(value, str) and value.strip() == value and value for value in (ident, family)):
         raise ValueError('Witness id and pipeline family must be nonempty')
-    family = family.lower()
-    if family.startswith(('prvtel', 'prv_')):
-        family = 'prvtel'
-    return Witness(ident, family, tuple(map(clean_count, item['counts'])))
+    return Witness(ident, pipeline_family(family), tuple(map(clean_count, item['counts'])))
+
+
+def pipeline_family(label):
+    """Seed or variant suffixes ('tvae-seed11', 'ctgan_22', 'PrvTel-MMD') stay in one pipeline family."""
+    token = re.match(r'[a-z]*', label.lower()).group()
+    if token.startswith('prv'):
+        return 'prvtel'
+    return token or label.lower()
 
 
 class TemporalArchive:
