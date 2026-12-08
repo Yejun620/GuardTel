@@ -258,6 +258,7 @@ Push your branch and open a PR into `main`. Use development queries for implemen
 
 ## Documentation
 
+- [GuardTel paper writing guide](docs/reports/GUARDTEL_PAPER_WRITING_GUIDE.md)
 - [Team handoff and immediate next tasks](docs/TEAM_HANDOFF.md)
 - [Python/GPU environment](docs/ENVIRONMENT.md)
 - [Pinned official PrvTel source](docs/UPSTREAM.md)
