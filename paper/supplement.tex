@@ -95,6 +95,29 @@ ToN coefficient0 & histogram both & 6 & 54.48 & 7.11 \\
 \bottomrule\end{tabular}\end{center}
 \section{Strict CIC synopsis contract}
 The stricter contract simultaneously changes relative tolerance to 10 percent and absolute floors to 1 count, 1,024 bytes, 1 native quantile unit, and 0.0001 frequency. The retained-only certificate is recomputed; empirical gates are not retuned on evaluation outcomes. The 481.3KiB histogram answers 82.17 percent with no observed serious error on this previously examined workload. This is not exact equality or a deployment guarantee.
+\section{Reference and selected portfolio fidelity summaries}
+The upstream KS/CDF distances are averaged over eight fields and the listed
+banks; lower is better. They are not conditional query-error rates. Additional
+fidelity results and source hashes are retained in the bundled evidence.
+
+\begin{center}\footnotesize
+
+
+\begin{tabular}{lrrr}\toprule Dataset, generator & Banks & Mean KS & Mean CDF\\\midrule
+UNSW, PrvTel & 5 & 0.267 & 0.146 \\
+UNSW, TVAE & 5 & 0.128 & 0.081 \\
+UNSW, Copula & 5 & 0.197 & 0.117 \\
+ToN, PrvTel & 5 & 0.266 & 0.134 \\
+ToN, TVAE & 5 & 0.113 & 0.066 \\
+ToN, Copula & 5 & 0.140 & 0.052 \\
+ToN, CTGAN & 3 & 0.213 & 0.130 \\
+ToN, diagonal VAE & 3 & 0.125 & 0.062 \\
+ToN, coefficient0 & 5 & 0.139 & 0.064 \\
+CIC, PrvTel & 5 & 0.280 & 0.145 \\
+CIC, TVAE & 5 & 0.107 & 0.063 \\
+CIC, Copula & 5 & 0.176 & 0.093 \\
+\bottomrule\end{tabular}
+\end{center}
 \section{Fresh public-broad stress workload}
 \begin{center}\footnotesize
 \begin{tabular}{lrrrrr}\toprule Configuration & Repeats & Primary cov./risk & Grid+both cov./risk & Hist.+both cov./risk & Hist.+cal. additions\\\midrule

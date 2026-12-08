@@ -1,0 +1,48 @@
+{
+  "status": "reviewed",
+  "main_pdf_sha256": "0cedf4d0ab153c50c3970048c5986a33bf7e3bdb38f5b9253b2a1244742fbe1e",
+  "main_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "render_dpi": 105,
+  "figure_pages": {
+    "1": 2,
+    "2": 4,
+    "3": 5,
+    "4": 6
+  },
+  "table_pages": {
+    "I": 3,
+    "II": 3,
+    "III": 4,
+    "IV": 6
+  },
+  "content_checks": [
+    "Problem, contribution, method, protocol, results, limitations and conclusion form a complete narrative",
+    "Primary protection trade-off keeps the same model weights and generated tables",
+    "Stronger retained summaries precede discussion of residual model contribution",
+    "CIC synopsis results are grouped with the other synopsis results; exploratory scope is preserved",
+    "Calibration targets and observed evaluation risk remain distinct",
+    "Training seeds, fixed-table batches, sampling repeats and related queries are not counted as independent trials",
+    "Fidelity is distinguished from conditional answer error; compact table preserves all reference values",
+    "Privacy, unequal resource budgets, permissive tolerance and reproduction limits remain explicit",
+    "Internal progress notes removed; no new experiment or empirical guarantee introduced"
+  ],
+  "visual_checks": [
+    "One result chart per page on pages 4, 5, 6",
+    "Captions and model/summary sources are clear",
+    "Results figures and resource table precede limitations",
+    "No clipped, overlapping or <8pt vector figure labels",
+    "Printed column openings/endings checked; no split word at column boundaries",
+    "Conclusion is kept together and final-page columns read left to right"
+  ],
+  "new_training_runs": 0,
+  "new_query_executions": 0,
+  "numerical_evidence_unchanged": true,
+  "utc": "2026-12-08T13:46:32.930115+00:00"
+}
