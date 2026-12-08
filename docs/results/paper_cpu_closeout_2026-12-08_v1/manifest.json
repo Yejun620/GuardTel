@@ -1,0 +1,62 @@
+{
+  "version": "aggregate-only-export-v2",
+  "status": "completed",
+  "files": {
+    "01_independent_audit.json": "183bda3d4c6cd9c3b64c31363d83225da9128ee2887863fbcb986c3bc9252c31",
+    "02_seed_family_failures.json": "ac4499be8e71ff73c86e46ef7448bdfc847805e59be656744609f3a855a1b1ac",
+    "03_matched_stability.json": "696e33dcac6d7f7114baaaa9789ca9c7935521ff4a8465afad539e07eda31b24",
+    "04_cic_richer_synopses.json": "63c747b4096ad0c52d1be169d6fb6f0af808d51a2d70898e0528cc179fe3d119",
+    "05_cic_official_fidelity.json": "51b04e94fccbfb0f726167d77813d4edb0b54f629206febdff558115c3e9eb6f",
+    "06_disjoint_sampling.json": "ecd8fd35cf588f63ee4363d79317df2ef6eac8d257effc3a83c9141d944e8d0e",
+    "07_error_sensitivity.json": "210f77d9f8d526ce948f1fdac1d2392ad9e0d0b0d5e2bfc297d93c22631aa3c8",
+    "cic_method_summary.csv": "80d411bcad2aba489d9d36fd6dc58ab1cd3295f1fc0e654aad1760b90a7a18ee"
+  },
+  "sources": {
+    "01_independent_audit.json": {
+      "source": "runs/paper_cpu_closeout_2026-12-08_v1/analysis/01_independent_audit.json",
+      "source_sha256": "183bda3d4c6cd9c3b64c31363d83225da9128ee2887863fbcb986c3bc9252c31",
+      "transformation": "None"
+    },
+    "02_seed_family_failures.json": {
+      "source": "runs/paper_cpu_closeout_2026-12-08_v1/analysis/02_seed_family_failures.json",
+      "source_sha256": "79eb991d358890ff6ac3d11de7c4bba41a4eef4387c07a17bdafeeedb3c2abcc",
+      "transformation": "Drop scored examples"
+    },
+    "03_matched_stability.json": {
+      "source": "runs/paper_cpu_closeout_2026-12-08_v1/analysis/03_matched_stability.json",
+      "source_sha256": "696e33dcac6d7f7114baaaa9789ca9c7935521ff4a8465afad539e07eda31b24",
+      "transformation": "None"
+    },
+    "04_cic_richer_synopses.json": {
+      "source": "runs/paper_cpu_closeout_2026-12-08_v1/analysis/04_cic_richer_synopses.json",
+      "source_sha256": "63c747b4096ad0c52d1be169d6fb6f0af808d51a2d70898e0528cc179fe3d119",
+      "transformation": "None"
+    },
+    "05_cic_official_fidelity.json": {
+      "source": "runs/paper_cpu_closeout_2026-12-08_v1/analysis/05_cic_official_fidelity.json",
+      "source_sha256": "51b04e94fccbfb0f726167d77813d4edb0b54f629206febdff558115c3e9eb6f",
+      "transformation": "None"
+    },
+    "06_disjoint_sampling.json": {
+      "source": "runs/paper_cpu_closeout_2026-12-08_v1/analysis/06_disjoint_sampling.json",
+      "source_sha256": "ecd8fd35cf588f63ee4363d79317df2ef6eac8d257effc3a83c9141d944e8d0e",
+      "transformation": "None"
+    },
+    "07_error_sensitivity.json": {
+      "source": "runs/paper_cpu_closeout_2026-12-08_v1/analysis/07_error_sensitivity.json",
+      "source_sha256": "210f77d9f8d526ce948f1fdac1d2392ad9e0d0b0d5e2bfc297d93c22631aa3c8",
+      "transformation": "None"
+    }
+  },
+  "protocol_sha256": "bfa0c61435fc56b18bf42aabff7c2f21447e420974909cae68f62ad7372514c2",
+  "scope": "Post-hoc CPU diagnostics on previously scored questions and explored archives. No new holdout, changed frozen method, evaluation-based promotion, independent-network or DP claim.",
+  "sampling_scope": "24 new banks from 12 fixed checkpoints, with 120 distinct batch RNG seeds. Fixed auxiliary banks, peers and calibrated rules. These are sampling repeats, not new training runs or independent datasets.",
+  "per_question_labels_included": false,
+  "raw_archives_included": false,
+  "weights_included": false,
+  "utc": "2026-12-08T01:48:08.883514+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

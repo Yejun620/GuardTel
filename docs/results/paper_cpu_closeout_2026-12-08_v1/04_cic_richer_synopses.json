@@ -1,0 +1,157 @@
+{
+  "rows": [
+    {
+      "candidate": "131072_grid",
+      "bytes": 82348,
+      "query_seed_pairs": 774,
+      "numeric_answers": 411,
+      "numeric_coverage": 0.5310077519379846,
+      "defined_numeric_coverage": 0.5310077519379846,
+      "serious_errors": 0,
+      "numeric_risk": 0.0,
+      "invalid_numeric_on_undefined": 0,
+      "certified_empty_answers": 0,
+      "service_answers": 411,
+      "service_coverage": 0.5310077519379846,
+      "unsafe_answers": 0,
+      "service_risk": 0.0
+    },
+    {
+      "candidate": "131072_histogram",
+      "bytes": 119273,
+      "query_seed_pairs": 774,
+      "numeric_answers": 417,
+      "numeric_coverage": 0.5387596899224806,
+      "defined_numeric_coverage": 0.5387596899224806,
+      "serious_errors": 0,
+      "numeric_risk": 0.0,
+      "invalid_numeric_on_undefined": 0,
+      "certified_empty_answers": 0,
+      "service_answers": 417,
+      "service_coverage": 0.5387596899224806,
+      "unsafe_answers": 0,
+      "service_risk": 0.0
+    },
+    {
+      "candidate": "262144_grid",
+      "bytes": 246159,
+      "query_seed_pairs": 774,
+      "numeric_answers": 561,
+      "numeric_coverage": 0.7248062015503876,
+      "defined_numeric_coverage": 0.7248062015503876,
+      "serious_errors": 0,
+      "numeric_risk": 0.0,
+      "invalid_numeric_on_undefined": 0,
+      "certified_empty_answers": 0,
+      "service_answers": 561,
+      "service_coverage": 0.7248062015503876,
+      "unsafe_answers": 0,
+      "service_risk": 0.0
+    },
+    {
+      "candidate": "262144_histogram",
+      "bytes": 257041,
+      "query_seed_pairs": 774,
+      "numeric_answers": 564,
+      "numeric_coverage": 0.7286821705426356,
+      "defined_numeric_coverage": 0.7286821705426356,
+      "serious_errors": 0,
+      "numeric_risk": 0.0,
+      "invalid_numeric_on_undefined": 0,
+      "certified_empty_answers": 0,
+      "service_answers": 564,
+      "service_coverage": 0.7286821705426356,
+      "unsafe_answers": 0,
+      "service_risk": 0.0
+    },
+    {
+      "candidate": "1048576_grid",
+      "bytes": 246159,
+      "query_seed_pairs": 774,
+      "numeric_answers": 561,
+      "numeric_coverage": 0.7248062015503876,
+      "defined_numeric_coverage": 0.7248062015503876,
+      "serious_errors": 0,
+      "numeric_risk": 0.0,
+      "invalid_numeric_on_undefined": 0,
+      "certified_empty_answers": 0,
+      "service_answers": 561,
+      "service_coverage": 0.7248062015503876,
+      "unsafe_answers": 0,
+      "service_risk": 0.0
+    },
+    {
+      "candidate": "1048576_histogram",
+      "bytes": 492842,
+      "query_seed_pairs": 774,
+      "numeric_answers": 699,
+      "numeric_coverage": 0.9031007751937985,
+      "defined_numeric_coverage": 0.9031007751937985,
+      "serious_errors": 0,
+      "numeric_risk": 0.0,
+      "invalid_numeric_on_undefined": 0,
+      "certified_empty_answers": 0,
+      "service_answers": 699,
+      "service_coverage": 0.9031007751937985,
+      "unsafe_answers": 0,
+      "service_risk": 0.0
+    }
+  ],
+  "selected_inventory": {
+    "65536": {
+      "grid": null,
+      "histogram": null
+    },
+    "131072": {
+      "grid": {
+        "kind": "grid",
+        "level": 1,
+        "cells": 0,
+        "path": "runs/paper_cpu_closeout_2026-12-08_v1/rich_synopses/refinement1/grid",
+        "bytes": 82348
+      },
+      "histogram": {
+        "kind": "histogram",
+        "level": 1,
+        "cells": 1024,
+        "path": "runs/paper_cpu_closeout_2026-12-08_v1/rich_synopses/refinement1/hist_1024",
+        "bytes": 119273
+      }
+    },
+    "262144": {
+      "grid": {
+        "kind": "grid",
+        "level": 3,
+        "cells": 0,
+        "path": "runs/paper_cpu_closeout_2026-12-08_v1/rich_synopses/refinement3/grid",
+        "bytes": 246159
+      },
+      "histogram": {
+        "kind": "histogram",
+        "level": 3,
+        "cells": 256,
+        "path": "runs/paper_cpu_closeout_2026-12-08_v1/rich_synopses/refinement3/hist_256",
+        "bytes": 257041
+      }
+    },
+    "1048576": {
+      "grid": {
+        "kind": "grid",
+        "level": 3,
+        "cells": 0,
+        "path": "runs/paper_cpu_closeout_2026-12-08_v1/rich_synopses/refinement3/grid",
+        "bytes": 246159
+      },
+      "histogram": {
+        "kind": "histogram",
+        "level": 3,
+        "cells": 37059,
+        "path": "runs/paper_cpu_closeout_2026-12-08_v1/rich_synopses/refinement3/hist_37059",
+        "bytes": 492842
+      }
+    }
+  },
+  "original_histogram_bytes": 49850,
+  "scope": "Post-hoc transfer of the already fixed public-refinement candidate family; all feasible budgets reported, no optimized allocation or new holdout claim.",
+  "utc": "2026-12-07T17:07:58.726481+00:00"
+}

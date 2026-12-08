@@ -1,13 +1,100 @@
-\documentclass[conference,onecolumn]{IEEEtran}
+\documentclass[10pt,conference,onecolumn]{IEEEtran}
 \usepackage[T1]{fontenc}
 \usepackage{booktabs,url,amsmath}
 \usepackage[hidelinks]{hyperref}
 \IEEEoverridecommandlockouts
 \title{GuardTel: Supplementary Evaluation Tables}
 \input{authors}
-\begin{document}\maketitle\renewcommand{\arraystretch}{0.96}
+\begin{document}\maketitle
 \section{Scope and interpretation}
-All 18 configurations are reported, including shared controls and duplicate checkpoints. Cov./risk conditions on nonempty subsets, pooled over the indicated repeats, not independent networks. Model outputs preserve each cohort's primary point; certified summaries use separate points. This eight-field adaptation is non-private.
+All 18 configurations are reported, including shared controls and duplicate checkpoints. Coverage and risk are conditional on nonempty subsets, pooled over the indicated repeats, not independent networks. Model outputs preserve each cohort's primary point; certified summaries use separate points. This eight-field adaptation is non-private.
+\section{Updated three-corpus policies and strong-synopsis residuals}
+Coverage and risk are percentages on nonempty questions, pooled over five
+repeats per archive. Added/unsafe added are model-answer counts; no additions
+means undefined added risk. Each accepted empirical point is unchanged.
+CIC is exploratory on previously examined data; Copula repeats sample one fit.
+The bundled evidence also retains all method/stratum and auxiliary ablations.
+\begin{center}\footnotesize\begin{tabular}{llrrrrr}\toprule Dataset & Policy & Coverage & Overall risk & Added & Unsafe added & Added risk\\\midrule
+UNSW & primary off & 94.74 & 56.48 & 0 & 0 & -- \\
+UNSW & tvae off & 97.31 & 57.24 & 0 & 0 & -- \\
+UNSW & copula off & 100.00 & 53.95 & 0 & 0 & -- \\
+UNSW & simple gate & 68.16 & 52.25 & 0 & 0 & -- \\
+UNSW & cross seed gate & 69.56 & 48.05 & 0 & 0 & -- \\
+UNSW & grid summary & 32.02 & 0.00 & 0 & 0 & -- \\
+UNSW & grid both & 44.12 & 4.71 & 414 & 71 & 17.15 \\
+UNSW & grid calibrated & 41.17 & 1.63 & 313 & 23 & 7.35 \\
+UNSW & histogram summary & 51.32 & 0.00 & 0 & 0 & -- \\
+UNSW & histogram both & 54.88 & 2.98 & 122 & 56 & 45.90 \\
+UNSW & histogram calibrated & 51.32 & 0.00 & 0 & 0 & -- \\
+UNSW & large histogram summary & 96.05 & 0.00 & 0 & 0 & -- \\
+UNSW & large histogram both & 97.37 & 0.18 & 45 & 6 & 13.33 \\
+UNSW & large histogram calibrated & 96.05 & 0.00 & 0 & 0 & -- \\
+ToN & primary off & 72.63 & 53.62 & 0 & 0 & -- \\
+ToN & tvae off & 91.81 & 41.11 & 0 & 0 & -- \\
+ToN & copula off & 94.74 & 50.00 & 0 & 0 & -- \\
+ToN & simple gate & 48.86 & 52.96 & 0 & 0 & -- \\
+ToN & cross seed gate & 40.88 & 48.50 & 0 & 0 & -- \\
+ToN & grid summary & 27.63 & 0.00 & 0 & 0 & -- \\
+ToN & grid both & 37.43 & 3.05 & 335 & 39 & 11.64 \\
+ToN & grid calibrated & 34.59 & 1.27 & 238 & 15 & 6.30 \\
+ToN & histogram summary & 45.61 & 0.00 & 0 & 0 & -- \\
+ToN & histogram both & 48.42 & 1.87 & 96 & 31 & 32.29 \\
+ToN & histogram calibrated & 45.61 & 0.00 & 0 & 0 & -- \\
+ToN & large histogram summary & 94.30 & 0.00 & 0 & 0 & -- \\
+ToN & large histogram both & 94.44 & 0.00 & 5 & 0 & 0.00 \\
+ToN & large histogram calibrated & 94.30 & 0.00 & 0 & 0 & -- \\
+CIC & primary off & 75.50 & 61.91 & 0 & 0 & -- \\
+CIC & tvae off & 97.00 & 40.38 & 0 & 0 & -- \\
+CIC & copula off & 100.00 & 55.58 & 0 & 0 & -- \\
+CIC & simple gate & 53.02 & 55.70 & 0 & 0 & -- \\
+CIC & cross seed gate & 37.91 & 54.19 & 0 & 0 & -- \\
+CIC & grid summary & 30.23 & 0.00 & 0 & 0 & -- \\
+CIC & grid both & 36.85 & 0.35 & 256 & 5 & 1.95 \\
+CIC & grid calibrated & 36.69 & 0.21 & 250 & 3 & 1.20 \\
+CIC & histogram summary & 43.80 & 0.00 & 0 & 0 & -- \\
+CIC & histogram both & 44.08 & 0.29 & 11 & 5 & 45.45 \\
+CIC & histogram calibrated & 43.80 & 0.00 & 0 & 0 & -- \\
+CIC & large histogram summary & 90.31 & 0.00 & 0 & 0 & -- \\
+CIC & large histogram both & 90.31 & 0.00 & 0 & 0 & -- \\
+CIC & large histogram calibrated & 90.31 & 0.00 & 0 & 0 & -- \\
+\bottomrule\end{tabular}\end{center}
+\section{Serving-resource measurements}
+All 45 fresh GNU-time children execute all 864 evaluation questions. Three repetitions per corpus/method use fixed seed 42. Conditional on the shared host, report the median within-run p95; OS caches are not flushed. Code, configuration, query payloads and optional generator weights are excluded from retained bytes. Whole-process RSS includes Python/libraries and decoded arrays. The calibrated path eagerly loads its auxiliary tables; an all-abstaining empirical branch could avoid that cost. These are measured implementation costs, not intrinsic overhead bounds.
+\begin{center}\footnotesize\begin{tabular}{llrrrr}\toprule Dataset & Path & KiB & Init. ms & p95 ms & RSS MiB\\\midrule
+UNSW & PrvTel table & 546.0 & 30.73 & 7.562 & 52.2 \\
+UNSW & Small histogram & 50.6 & 19.66 & 0.331 & 46.6 \\
+UNSW & Large histogram & 642.7 & 75.47 & 3.314 & 66.1 \\
+UNSW & Large histogram + both & 3989.4 & 128.79 & 3.426 & 121.3 \\
+UNSW & Large histogram + calibrated & 3989.4 & 153.37 & 4.532 & 121.4 \\
+ToN & PrvTel table & 566.9 & 35.78 & 8.543 & 59.7 \\
+ToN & Small histogram & 54.5 & 16.35 & 0.317 & 46.6 \\
+ToN & Large histogram & 665.1 & 83.59 & 4.241 & 71.1 \\
+ToN & Large histogram + both & 3200.5 & 142.03 & 4.525 & 89.7 \\
+ToN & Large histogram + calibrated & 3200.5 & 144.78 & 3.986 & 90.0 \\
+CIC & PrvTel table & 544.8 & 30.86 & 6.155 & 52.2 \\
+CIC & Small histogram & 48.7 & 16.40 & 0.323 & 46.5 \\
+CIC & Large histogram & 481.3 & 44.04 & 3.532 & 59.4 \\
+CIC & Large histogram + both & 3120.7 & 113.61 & 6.401 & 84.7 \\
+CIC & Large histogram + calibrated & 3120.7 & 109.32 & 6.250 & 84.7 \\
+\bottomrule\end{tabular}\end{center}
+\section{Disjoint sampling diagnostic}
+The 24 new banks use 120 non-overlapping batch RNG seeds on 12 fixed checkpoints: three training seeds for each listed family, two sample repeats per checkpoint, five 20k-row batches per bank. The original CIC 42/43/44 checkpoints are included; its newly added 48/49 models are not part of this diagnostic. Auxiliary tables, other peers and calibrated rules remain fixed. Pooled results below do not create independent training runs, networks, or binomial trials.
+\begin{center}\footnotesize\begin{tabular}{llrrr}\toprule Fixed checkpoints & Policy & Repeats & Coverage & Risk\\\midrule
+CIC original3 & primary off & 6 & 73.13 & 61.40 \\
+CIC original3 & grid both & 6 & 37.19 & 0.87 \\
+CIC original3 & histogram both & 6 & 44.44 & 0.73 \\
+ToN reference & primary off & 6 & 74.85 & 51.76 \\
+ToN reference & grid both & 6 & 36.82 & 3.18 \\
+ToN reference & histogram both & 6 & 47.95 & 2.13 \\
+ToN hidden256 & primary off & 6 & 76.90 & 49.62 \\
+ToN hidden256 & grid both & 6 & 39.28 & 3.91 \\
+ToN hidden256 & histogram both & 6 & 49.88 & 2.54 \\
+ToN coefficient0 & primary off & 6 & 95.32 & 43.48 \\
+ToN coefficient0 & grid both & 6 & 46.78 & 8.75 \\
+ToN coefficient0 & histogram both & 6 & 54.48 & 7.11 \\
+\bottomrule\end{tabular}\end{center}
+\section{Strict CIC synopsis contract}
+The stricter contract simultaneously changes relative tolerance to 10 percent and absolute floors to 1 count, 1,024 bytes, 1 native quantile unit, and 0.0001 frequency. The retained-only certificate is recomputed; empirical gates are not retuned on evaluation outcomes. The 481.3KiB histogram answers 82.17 percent with no observed serious error on this previously examined workload. This is not exact equality or a deployment guarantee.
 \section{Fresh public-broad stress workload}
 \begin{center}\footnotesize
 \begin{tabular}{lrrrrr}\toprule Configuration & Repeats & Primary cov./risk & Grid+both cov./risk & Hist.+both cov./risk & Hist.+cal. additions\\\midrule
@@ -74,7 +161,7 @@ ToN & histogram & both & 48.42 & 1.87 & 31/96 \\
 ToN & histogram & calibrated & 45.61 & 0.00 & 0/0 \\
 \bottomrule\end{tabular}\end{center}
 \section{Retained representations}
-Original and refined candidate families are separately prespecified. Refined candidates exceed 64/128KiB, while the original histogram fits 64KiB. Selecting a finer grid can displace histograms and reduce coverage; this is not an optimal or monotone allocation curve.
+Original and refined candidate families are separately prespecified. For the earlier UNSW/ToN families, refined candidates exceed 64/128KiB, while the original histogram fits 64KiB. Selecting a finer grid can displace histograms and reduce coverage; this is not an optimal or monotone allocation curve.
 \begin{center}\footnotesize\begin{tabular}{lllrrr}\toprule Dataset & Workload & Representation & Bytes & Cov.(\%) & Errors\\\midrule
 UNSW & aligned & original grid & 19586 & 52.22 & 0 \\
 UNSW & aligned & original histogram & 51775 & 71.11 & 0 \\

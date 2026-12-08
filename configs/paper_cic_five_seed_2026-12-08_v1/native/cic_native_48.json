@@ -1,0 +1,52 @@
+{
+  "name": "cic_native_48",
+  "input": "runs/paper_cpu_extension_2026-12-06_v1/external/selected.csv",
+  "seed": 48,
+  "privacy": "none",
+  "embedding_columns": [
+    "L4_SRC_PORT",
+    "L4_DST_PORT",
+    "PROTOCOL"
+  ],
+  "embedding_size": 10,
+  "transforms": {
+    "default": [
+      {
+        "method": "standard"
+      }
+    ],
+    "custom": [
+      {
+        "method": "GMM_log",
+        "columns": [
+          "IN_BYTES",
+          "OUT_BYTES",
+          "IN_PKTS",
+          "OUT_PKTS",
+          "FLOW_DURATION_MILLISECONDS"
+        ]
+      }
+    ]
+  },
+  "model": {
+    "type": "vae_corr",
+    "model_kwargs": {
+      "hidden_dim": 512,
+      "latent_dim": 32,
+      "use_beta": true,
+      "regularizer_type": "kl",
+      "lr": 0.0005
+    }
+  },
+  "training": {
+    "epochs": 200,
+    "batch_size": 128,
+    "gpu_memory_gib": 0.75
+  },
+  "generation": {
+    "rows": 200,
+    "batch_size": 512
+  },
+  "scope": "Non-private eight-field CIC transfer; not a full PrvTel reproduction.",
+  "dataset": "NF-CSE-CIC-IDS2018-v2"
+}

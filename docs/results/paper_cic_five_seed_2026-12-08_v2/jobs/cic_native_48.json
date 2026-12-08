@@ -1,0 +1,48 @@
+{
+  "status": "completed",
+  "job": {
+    "id": "cic_native_48",
+    "family": "native",
+    "seed": 48,
+    "profile": false,
+    "epochs": 200,
+    "expected_gpu_mib": 1024,
+    "process_limit_mib": 1024
+  },
+  "result": {
+    "bank": "runs/paper_cic_five_seed_2026-12-08_v2/jobs/cic_native_48/bank.npz",
+    "bank_sha256": "e4fc80fca044b053c8801216b6d36b0e12e5c3233b06a08c2c865f546cc30f90",
+    "generated_rows": 100000,
+    "generation_seeds": [
+      202612550,
+      202612551,
+      202612552,
+      202612553,
+      202612554
+    ],
+    "archive": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/external/selected.csv",
+      "sha256": "dfa9b060e9a645e4e63ea4c7c485f3c0d5202f03e8218edd16c0ca43e22660d4",
+      "rows": 100000,
+      "columns": [
+        "L4_SRC_PORT",
+        "L4_DST_PORT",
+        "PROTOCOL",
+        "IN_BYTES",
+        "OUT_BYTES",
+        "IN_PKTS",
+        "OUT_PKTS",
+        "FLOW_DURATION_MILLISECONDS"
+      ]
+    },
+    "model": "runs/paper_cic_five_seed_2026-12-08_v2/jobs/cic_native_48/training",
+    "training_seconds": 5628.075962787494,
+    "torch_peak_mib": 92.43359375
+  },
+  "seconds": 5692.360500517301,
+  "utc": "2026-12-08T07:05:17.314035+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

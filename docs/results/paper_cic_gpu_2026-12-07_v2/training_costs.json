@@ -1,0 +1,97 @@
+{
+  "rows": [
+    {
+      "id": "profile_native",
+      "family": "native",
+      "seed": 20261207,
+      "profile": true,
+      "epochs": 2,
+      "seconds": 120.46220334246755,
+      "torch_peak_allocated_mib": 92.4130859375,
+      "process_peak_gpu_mib": 320,
+      "generated_rows": null
+    },
+    {
+      "id": "profile_tvae",
+      "family": "tvae",
+      "seed": 20261207,
+      "profile": true,
+      "epochs": 2,
+      "seconds": 142.836476162076,
+      "torch_peak_allocated_mib": 39.07763671875,
+      "process_peak_gpu_mib": 252,
+      "generated_rows": 200
+    },
+    {
+      "id": "cic_native_42",
+      "family": "native",
+      "seed": 42,
+      "profile": false,
+      "epochs": 200,
+      "seconds": 4740.924245602451,
+      "torch_peak_allocated_mib": 92.4541015625,
+      "process_peak_gpu_mib": 322,
+      "generated_rows": 100000
+    },
+    {
+      "id": "cic_native_43",
+      "family": "native",
+      "seed": 43,
+      "profile": false,
+      "epochs": 200,
+      "seconds": 4799.729912217706,
+      "torch_peak_allocated_mib": 92.4541015625,
+      "process_peak_gpu_mib": 354,
+      "generated_rows": 100000
+    },
+    {
+      "id": "cic_native_44",
+      "family": "native",
+      "seed": 44,
+      "profile": false,
+      "epochs": 200,
+      "seconds": 4717.091026957147,
+      "torch_peak_allocated_mib": 92.43359375,
+      "process_peak_gpu_mib": 320,
+      "generated_rows": 100000
+    },
+    {
+      "id": "cic_tvae_42",
+      "family": "tvae",
+      "seed": 42,
+      "profile": false,
+      "epochs": 300,
+      "seconds": 1486.0427842391655,
+      "torch_peak_allocated_mib": 39.07763671875,
+      "process_peak_gpu_mib": 252,
+      "generated_rows": 100000
+    },
+    {
+      "id": "cic_tvae_43",
+      "family": "tvae",
+      "seed": 43,
+      "profile": false,
+      "epochs": 300,
+      "seconds": 1482.3631791193038,
+      "torch_peak_allocated_mib": 39.07763671875,
+      "process_peak_gpu_mib": 252,
+      "generated_rows": 100000
+    },
+    {
+      "id": "cic_tvae_44",
+      "family": "tvae",
+      "seed": 44,
+      "profile": false,
+      "epochs": 300,
+      "seconds": 1542.7929899459705,
+      "torch_peak_allocated_mib": 39.07763671875,
+      "process_peak_gpu_mib": 252,
+      "generated_rows": 100000
+    }
+  ],
+  "scope": "Per-job wall times under shared load; do not sum them as exclusive GPU wall time.",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

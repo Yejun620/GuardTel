@@ -69,7 +69,8 @@ def validate(visual_reviewed):
         assert positions==sorted(positions),'Author order differs in '+stem
         for email in ['yejun.lee@stonybrook.edu','sunghyun.choo@stonybrook.edu','bilol.meliboev@stonybrook.edu','jungu.kang@stonybrook.edu']:
             assert email in normalized,(stem,email)
-        assert 'Stony Brook University' in normalized and 'Stony Brook, NY, USA' in normalized
+        affiliation='Department of Computer Science, Stony Brook University, NY, 11794, USA'
+        assert normalized.count(affiliation)==1,'Shared affiliation must appear once in '+stem
         assert 'All authors contributed equally and share first authorship.' in normalized
         assert not re.search(r'Overfull \\[hv]box|Undefined control sequence|Citation .* undefined|Reference .* undefined',log),stem
         assert '@@' not in tex and '??' not in plain
@@ -77,6 +78,16 @@ def validate(visual_reviewed):
         cites={x.strip() for group in re.findall(r'\\cite\{([^}]+)\}',tex) for x in group.split(',')}
         bib=set(re.findall(r'\\bibitem\{([^}]+)\}',tex));assert cites<=bib
         xml=ET.parse(RUN/(stem+'_geometry.html')).getroot();pages=[p for p in xml.iter() if p.tag.endswith('page')];words=0
+        affiliation_lines=[]
+        for line in pages[0].iter():
+            if not line.tag.endswith('line'):continue
+            line_words=[w for w in line.iter() if w.tag.endswith('word')]
+            if ' '.join(w.text or '' for w in line_words)==affiliation:
+                left=min(float(w.attrib['xMin']) for w in line_words)
+                right=max(float(w.attrib['xMax']) for w in line_words)
+                affiliation_lines.append((left+right)/2)
+        assert len(affiliation_lines)==1,'Shared affiliation must occupy one line in '+stem
+        assert abs(affiliation_lines[0]-float(pages[0].attrib['width'])/2)<5,'Affiliation not centered in '+stem
         for page in pages:
             width=float(page.attrib['width']);height=float(page.attrib['height'])
             for word in page.iter():
@@ -112,7 +123,8 @@ def validate(visual_reviewed):
         isolated_main_and_supplement_compile=True,isolated_pdf_text_identical=True,previous_draft_preserved=True,
         all_15_cpu_stages_complete=True,third_source_scope='synopsis only',sampling_overlap_explicitly_disclosed=True,
         authors=['Yejun Lee','Sunghyun Choo','Bilol Meliboev','Jungu Kang'],author_order_and_emails_verified=True,
-        equal_first_authorship=True,affiliation='Stony Brook University, Stony Brook, NY, USA',
+        equal_first_authorship=True,affiliation='Department of Computer Science, Stony Brook University, NY, 11794, USA',
+        affiliation_once_per_document=True,affiliation_centered=True,
         manual_visual_review='All main/supplement pages and four standalone figures inspected; captions, table edges, node labels, legends and whitespace checked.',
         utc=now(),**FLAGS)
     write(PAPER/'results/draft5_validation.json',record)
