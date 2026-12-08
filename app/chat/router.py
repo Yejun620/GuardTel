@@ -142,7 +142,42 @@ class Router:
                                      f'Available engines: {names}. e.g. `/mode witness`'))
         if cmd == 'compare':
             return self.reply(lang, R.pick(R.TEXT['soon'], lang))
+        if cmd == 'time':
+            return self.temporal(arg, lang)
         return self.reply(lang, R.pick(R.TEXT['help'], lang))
+
+    def temporal(self, arg, lang):
+        ko = lang == 'ko'
+        args = arg.split()
+        if len(args) != 4 or args[0] not in ('count', 'peak'):
+            return self.reply(lang, ('사용법 ' if ko else 'Usage ') +
+                              '`/time count tcp 2018-08-05T14:00Z 2018-08-05T17:00Z`')
+        kind, profile, start, end = args
+        response = self.worker.call(dict(op='temporal', kind=kind, profile=profile, start=start, end=end))
+        if not response.get('ok'):
+            return self.reply(lang, '시간 자료를 불러오지 못했어요.' if ko else 'Could not load the time archive.')
+        answer = response['result']
+        decision = answer['decision']
+        if decision == 'ABSTAIN':
+            reason = answer['reason']
+            if reason == 'no_temporal_bundle':
+                text = '시간 자료가 연결되지 않았어요.' if ko else 'No time archive is configured.'
+            else:
+                text = ('답을 보류했어요.' if ko else 'Answer withheld.') + f' (`{reason}`)'
+        else:
+            value = answer['value']
+            label = ('보존 집계로 확인' if ko else 'Supported by retained summaries') if decision == 'ANSWER' else (
+                '모델 추정 · 확인 안 됨' if ko else 'Model estimate · unconfirmed')
+            if value is None:
+                value = '해당 흐름 없음' if ko else 'No matching flows'
+            elif kind == 'count':
+                value = f'{value:,}'
+                if 'interval' in answer:
+                    lower, upper = answer['interval']
+                    if lower != upper:
+                        value += f' [{lower:,}, {upper:,}]'
+            text = f'**{label}** · {value}\n\n{answer["start"]} → {answer["end"]}'
+        return dict(self.reply(lang, text), temporal=answer)
 
     # ------------------------------------------------------------ DSL
     def dsl(self, text, lang):

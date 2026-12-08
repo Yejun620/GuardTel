@@ -150,6 +150,8 @@ def main():
                   boundary='Python audit hooks in a separate worker; not an OS sandbox', privacy_guarantee_claimed=False)
     print(json.dumps(clean(status)), flush=True)
     witness = None
+    temporal = None
+    temporal_path = os.environ.get('GUARDTEL_TEMPORAL_BUNDLE')
     for line in sys.stdin:
         try:
             req = json.loads(line)
@@ -167,6 +169,14 @@ def main():
                     from app.witness_engine import WitnessEngine
                     witness = WitnessEngine()
                 res = dict(ok=True, result=witness.ask_chat(req['query']))
+            elif op == 'temporal':
+                if not temporal_path:
+                    res = dict(ok=True, result=dict(decision='ABSTAIN', reason='no_temporal_bundle', value=None))
+                else:
+                    if temporal is None:
+                        from app.temporal_guard import TemporalArchive
+                        temporal = TemporalArchive.from_file(temporal_path)
+                    res = dict(ok=True, result=temporal.ask(req['kind'], req['profile'], req['start'], req['end']))
             else:
                 raise ValueError('unknown op')
             if attempts:

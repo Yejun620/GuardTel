@@ -133,6 +133,8 @@ class App:
     def log(self, text, out):
         rec = dict(ts=time.strftime('%Y-%m-%dT%H:%M:%S%z'), text=str(text)[:500], route=out.get('route'),
                    decisions=[c.get('decision') for c in out.get('cards', [])])
+        if 'temporal' in out:
+            rec['temporal'] = {key: out['temporal'].get(key) for key in ('archive', 'decision', 'reason', 'source')}
         try:
             with self.log_path.open('a') as f:
                 f.write(json.dumps(rec, ensure_ascii=False) + '\n')
