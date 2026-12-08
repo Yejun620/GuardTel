@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "job": {
+    "id": "cic_tvae_48",
+    "family": "tvae",
+    "seed": 48,
+    "profile": false,
+    "epochs": 300,
+    "expected_gpu_mib": 1024,
+    "process_limit_mib": 1024
+  },
+  "result": {
+    "profile": false,
+    "training_seconds": 1372.083956182003,
+    "torch_peak_mib": 39.07763671875,
+    "archive": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/external/selected.csv",
+      "sha256": "dfa9b060e9a645e4e63ea4c7c485f3c0d5202f03e8218edd16c0ca43e22660d4",
+      "rows": 100000,
+      "columns": [
+        "L4_SRC_PORT",
+        "L4_DST_PORT",
+        "PROTOCOL",
+        "IN_BYTES",
+        "OUT_BYTES",
+        "IN_PKTS",
+        "OUT_PKTS",
+        "FLOW_DURATION_MILLISECONDS"
+      ]
+    },
+    "bank": "runs/paper_cic_five_seed_2026-12-08_v2/jobs/cic_tvae_48/models/seed48/bank.npz",
+    "bank_sha256": "4b6685fb373ad145fa2530a6f7c180e3344e20567599ea68f2ae407e6013a313",
+    "generated_rows": 100000,
+    "model": "runs/paper_cic_five_seed_2026-12-08_v2/jobs/cic_tvae_48/models/seed48"
+  },
+  "seconds": 1377.7134443018585,
+  "utc": "2026-12-08T05:53:38.379067+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

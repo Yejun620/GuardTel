@@ -1,0 +1,69 @@
+{
+  "status": "completed",
+  "files": {
+    "completed.json": "69851a617055ed5084b5d115ffd6f0c4f08640f03434c90106a663a2e10824ca",
+    "gpu_completed.json": "c3199147b2bb81568f7f806e24b0ec8a5e0625f6b8e9b1188285ae04c4d0c98b",
+    "evaluation_summary.json": "82223ea81e9036cd31e5e8558d98bd5abc4dcbf9a37a4dfe2e0f1feadf823c8a",
+    "serving_resources.json": "23af7e695237d275ed2ad0f322e4bb0649b2979fd41e0e73a6db67c0d9f06d0e",
+    "jobs/cic_native_48.json": "dcde600e5adbe0225ffd26cebed0fb523f32be33aabc7ace01849b628b7be4c4",
+    "jobs/cic_native_49.json": "e8440a523ca0bf332a3179dea04d613d8bf2575d80d42b087c0a02a504e260d0",
+    "jobs/cic_tvae_48.json": "46599a357b17815a40cee301c6207c1a3bec974d603141b8bca0c8405bf558d5",
+    "jobs/cic_tvae_49.json": "bb1c754d955d4c1d680fd63af74af302475bb755a885bbb5525c1156857e813d",
+    "training_costs.json": "7717dc69b01ef054b4b416b264975c04d29902a4392219659fef6dfd521e9aed"
+  },
+  "sources": {
+    "completed.json": {
+      "source": "runs/paper_cic_five_seed_2026-12-08_v2/completed.json",
+      "source_sha256": "69851a617055ed5084b5d115ffd6f0c4f08640f03434c90106a663a2e10824ca"
+    },
+    "gpu_completed.json": {
+      "source": "runs/paper_cic_five_seed_2026-12-08_v2/gpu_completed.json",
+      "source_sha256": "c3199147b2bb81568f7f806e24b0ec8a5e0625f6b8e9b1188285ae04c4d0c98b"
+    },
+    "evaluation_summary.json": {
+      "source": "runs/paper_cic_five_seed_2026-12-08_v2/cpu/final5seed/evaluation/summary.json",
+      "source_sha256": "82223ea81e9036cd31e5e8558d98bd5abc4dcbf9a37a4dfe2e0f1feadf823c8a"
+    },
+    "serving_resources.json": {
+      "source": "runs/paper_cic_five_seed_2026-12-08_v2/cpu/final5seed/resources/results.json",
+      "source_sha256": "23af7e695237d275ed2ad0f322e4bb0649b2979fd41e0e73a6db67c0d9f06d0e"
+    },
+    "jobs/cic_native_48.json": {
+      "source": "runs/paper_cic_five_seed_2026-12-08_v2/jobs/cic_native_48/completed.json",
+      "source_sha256": "dcde600e5adbe0225ffd26cebed0fb523f32be33aabc7ace01849b628b7be4c4"
+    },
+    "jobs/cic_native_49.json": {
+      "source": "runs/paper_cic_five_seed_2026-12-08_v2/jobs/cic_native_49/completed.json",
+      "source_sha256": "e8440a523ca0bf332a3179dea04d613d8bf2575d80d42b087c0a02a504e260d0"
+    },
+    "jobs/cic_tvae_48.json": {
+      "source": "runs/paper_cic_five_seed_2026-12-08_v2/jobs/cic_tvae_48/completed.json",
+      "source_sha256": "46599a357b17815a40cee301c6207c1a3bec974d603141b8bca0c8405bf558d5"
+    },
+    "jobs/cic_tvae_49.json": {
+      "source": "runs/paper_cic_five_seed_2026-12-08_v2/jobs/cic_tvae_49/completed.json",
+      "source_sha256": "bb1c754d955d4c1d680fd63af74af302475bb755a885bbb5525c1156857e813d"
+    }
+  },
+  "protocol_sha256": "eb6abfa74ec8d8f8663af9db734292ac7c204369ad288f641cc87984d1c02166",
+  "scope": "Exploratory five-seed extension on already examined CIC data/questions, plus post-hoc strong-synopsis comparison. No unseen-network, independent-query, full-PrvTel-reproduction or formal empirical-risk guarantee.",
+  "native_and_tvae_training_seeds": [
+    42,
+    43,
+    44,
+    48,
+    49
+  ],
+  "copula_fits_per_archive": 1,
+  "resource_children": 45,
+  "numeric_evidence": "paper/results/draft7_evidence.json",
+  "per_question_labels_included": false,
+  "raw_archives_included": false,
+  "generated_banks_included": false,
+  "weights_included": false,
+  "utc": "2026-12-08T07:33:46.720483+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

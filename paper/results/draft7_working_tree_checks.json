@@ -1,0 +1,23 @@
+{
+  "status": "paper_checks_passed_with_legacy_dependencies_unavailable",
+  "tests": {
+    "total": 324,
+    "passed": 316,
+    "skipped": 8
+  },
+  "frozen_contract": "verified",
+  "legacy_release": {
+    "status": "unavailable_local_dependencies",
+    "missing_files": [
+      "runs/oracle/calibration_v1_truth.json",
+      "runs/pools/native_nonprivate_seed42_v1_k20_n20000.json",
+      "runs/pools/native_nonprivate_seed42_v1_k20_n20000.npz"
+    ],
+    "scope": "Historical release replay only; paper calculations/build use the completed aggregate evidence. No historical final suite was executed."
+  },
+  "utc": "2026-12-08T07:37:17.620444+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}
