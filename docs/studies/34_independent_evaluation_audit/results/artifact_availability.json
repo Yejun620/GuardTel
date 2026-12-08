@@ -1,0 +1,188 @@
+{
+  "target_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+  "unresolved_source_hashes": [
+    {
+      "source": "runs/paper_submission_cpu_2026-12-05/synopses/new100k/selection.json",
+      "sha256": "1c3e29ab0a52d067e65d3c9616722e88b42c05096ccf251bc7ad3877be1fb29a",
+      "local_file_exists": false
+    },
+    {
+      "source": "runs/paper_submission_cpu_2026-12-05/synopses/ton100k/selection.json",
+      "sha256": "7c8e37abe06e85be764ec854aa28b2edb1992685294bac86298970fbeec28730",
+      "local_file_exists": false
+    },
+    {
+      "source": "runs/paper_followup_2026-12-03/cohorts/disjoint100k/evaluation/tvae_fidelity.json",
+      "sha256": "ff9b834d63c32e7ba77e3277501aeab31b9d2dd3905650c6ad8680d1dc762e40",
+      "local_file_exists": false
+    },
+    {
+      "source": "runs/paper_ton_remote_ablation_2026-12-05/conditional/evaluation/summary.json",
+      "sha256": "47915b66344ab6fa92d19026c7d15de72236664bf7c7e4df627383e2143f3e1a",
+      "local_file_exists": false
+    },
+    {
+      "source": "runs/paper_cpu_extension_2026-12-06_v1/completed.json",
+      "sha256": "2a64b4a94348afca284bf6a309c7c2bcc10602978c6f509789c50c068c6815e2",
+      "local_file_exists": false
+    },
+    {
+      "source": "runs/paper_cpu_extension_2026-12-06_v1/external/synopses/selection.json",
+      "sha256": "060ca3ae437f8301ad732f2e0f1f73dab890147b2c26858ddf8c88ad7bdb72e8",
+      "local_file_exists": false
+    },
+    {
+      "source": "runs/paper_cpu_extension_2026-12-06_v1/calibration/fresh/cpu_new100k_grid.json",
+      "sha256": "2691a7b6a3854a563ff0be7495d25e19e216b246231582d3ffa9e72debdf64b8",
+      "local_file_exists": false
+    },
+    {
+      "source": "runs/paper_cpu_extension_2026-12-06_v1/calibration/fresh/cpu_new100k_histogram.json",
+      "sha256": "a5c277f63ba2bd730dc64cbe56593da5b28c2f02adf82b8b1283067f21b4d61c",
+      "local_file_exists": false
+    },
+    {
+      "source": "runs/paper_cpu_extension_2026-12-06_v1/calibration/fresh/cpu_ton100k_grid.json",
+      "sha256": "622daeab3e02efc4e01c8479b44908d5714e3e34a79a29ab59d1f014ca9c317a",
+      "local_file_exists": false
+    },
+    {
+      "source": "runs/paper_cpu_extension_2026-12-06_v1/calibration/fresh/cpu_ton100k_histogram.json",
+      "sha256": "4b1ba11a8c59cc2077ba825a4c593cf037bf33316f0940a786bf1149ba314913",
+      "local_file_exists": false
+    }
+  ],
+  "per_query_dependencies": [
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/aligned/cpu_new100k_grid.npz",
+      "purpose": "existing predictions",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/aligned/cpu_new100k_grid.json",
+      "purpose": "prediction seal",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/aligned/cpu_new100k_histogram.npz",
+      "purpose": "existing predictions",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/aligned/cpu_new100k_histogram.json",
+      "purpose": "prediction seal",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/offline_labels/aligned/new100k_calibration.json",
+      "purpose": "existing offline labels",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/offline_labels/aligned/new100k_all.json",
+      "purpose": "existing offline labels",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/aligned/cpu_ton100k_grid.npz",
+      "purpose": "existing predictions",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/aligned/cpu_ton100k_grid.json",
+      "purpose": "prediction seal",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/aligned/cpu_ton100k_histogram.npz",
+      "purpose": "existing predictions",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/aligned/cpu_ton100k_histogram.json",
+      "purpose": "prediction seal",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/offline_labels/aligned/ton100k_calibration.json",
+      "purpose": "existing offline labels",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/offline_labels/aligned/ton100k_all.json",
+      "purpose": "existing offline labels",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/fresh/cpu_new100k_grid.npz",
+      "purpose": "existing predictions",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/fresh/cpu_new100k_grid.json",
+      "purpose": "prediction seal",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/fresh/cpu_new100k_histogram.npz",
+      "purpose": "existing predictions",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/fresh/cpu_new100k_histogram.json",
+      "purpose": "prediction seal",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/offline_labels/fresh/new100k_calibration.json",
+      "purpose": "existing offline labels",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/offline_labels/fresh/new100k_all.json",
+      "purpose": "existing offline labels",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/fresh/cpu_ton100k_grid.npz",
+      "purpose": "existing predictions",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/fresh/cpu_ton100k_grid.json",
+      "purpose": "prediction seal",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/fresh/cpu_ton100k_histogram.npz",
+      "purpose": "existing predictions",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/serving/fresh/cpu_ton100k_histogram.json",
+      "purpose": "prediction seal",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/offline_labels/fresh/ton100k_calibration.json",
+      "purpose": "existing offline labels",
+      "local_file_exists": false
+    },
+    {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/offline_labels/fresh/ton100k_all.json",
+      "purpose": "existing offline labels",
+      "local_file_exists": false
+    }
+  ],
+  "local_existing_prediction_files": 0,
+  "local_existing_seal_files": 0,
+  "local_existing_label_files": 0,
+  "raw_rows_opened": false,
+  "checkpoint_or_bank_opened": false,
+  "scoring_rerun": false,
+  "resolved_renamed_resource_source": {
+    "source": "runs/paper_draft4_2026-12-05/resource_v2/results.json",
+    "public_path": "paper/results/resource_measurement_v2_results.json",
+    "exact_hash_verified": true
+  }
+}

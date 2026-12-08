@@ -1,0 +1,29 @@
+{
+  "branch": "codex/bilol-evaluation-audit",
+  "target_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+  "auditor_and_result_hashes": {
+    "scripts/audit_team_evaluation.py": "a90830b5e7900dbe4f0a593e0bea789012ffab368a221f9291e0721422e95fab",
+    "scripts/audit_published_portfolio.py": "e364d00c62d6a61b7c7ca2874e11218fd646d467d4dda2937eeea043773a26d0",
+    "tests/test_team_evaluation_audit.py": "fa2999746fad267c5b53764f63bd695f4201df2a46fff6b20005d1072b96f2bf",
+    "tests/test_published_portfolio_audit.py": "cec12cd297a92a1fb0a92f69e99e5c187dcb69a9547633f8d056530aa2a9f99f",
+    "docs/studies/34_independent_evaluation_audit/PORTFOLIO_PROTOCOL.md": "5a71d94db7f1a497ac8bf8114d9999946c852b9812f4e9002cbcf2d2cb9b2d40",
+    "docs/studies/34_independent_evaluation_audit/results/portfolio_audit.json": "18006392882db01da930989c0645011717e605cba932d2a42d178181e6295cff",
+    "docs/studies/34_independent_evaluation_audit/results/portfolio_audit_v2.json": "b83442ea44d7f92031f851f09a18e72a5a34d4b73bb836b9f3064e4fc5e927b5"
+  },
+  "existing_working_files_preserved": 642,
+  "prior_study_files_verified": 1323,
+  "phase2_existing_files_modified": [
+    "docs/studies/34_independent_evaluation_audit/FAIRNESS.md",
+    "docs/studies/34_independent_evaluation_audit/README.md"
+  ],
+  "phase2_changes_limited_to_audit_index_and_fairness_addendum": true,
+  "artifact_requirements_paths_checked": true,
+  "local_markdown_links_checked": 19,
+  "unit_tests_passed": 15,
+  "public_portfolio_checks": 225069,
+  "public_portfolio_failures": 0,
+  "no_model_calls": true,
+  "no_new_scoring": true,
+  "committed": false,
+  "pushed": false
+}
