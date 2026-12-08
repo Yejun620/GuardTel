@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "job": {
+    "id": "profile_tvae",
+    "family": "tvae",
+    "seed": 20261207,
+    "epochs": 2,
+    "profile": true,
+    "expected_gpu_mib": 1024,
+    "process_limit_mib": 1024
+  },
+  "result": {
+    "profile": true,
+    "training_seconds": 137.04849664773792,
+    "torch_peak_mib": 39.07763671875,
+    "archive": {
+      "path": "runs/paper_cpu_extension_2026-12-06_v1/external/selected.csv",
+      "sha256": "dfa9b060e9a645e4e63ea4c7c485f3c0d5202f03e8218edd16c0ca43e22660d4",
+      "rows": 100000,
+      "columns": [
+        "L4_SRC_PORT",
+        "L4_DST_PORT",
+        "PROTOCOL",
+        "IN_BYTES",
+        "OUT_BYTES",
+        "IN_PKTS",
+        "OUT_PKTS",
+        "FLOW_DURATION_MILLISECONDS"
+      ]
+    },
+    "bank": "runs/paper_cic_gpu_2026-12-07_v2/jobs/profile_tvae/models/profile/bank.npz",
+    "bank_sha256": "f0d074798a350b85434111fcd575aa5e2702d6ed889f751958b55131cd057bc7",
+    "generated_rows": 200,
+    "model": "runs/paper_cic_gpu_2026-12-07_v2/jobs/profile_tvae/models/profile"
+  },
+  "seconds": 142.836476162076,
+  "utc": "2026-12-07T06:27:40.440737+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}

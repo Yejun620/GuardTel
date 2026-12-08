@@ -41,6 +41,12 @@
 
 ## 3. 현재 상태와 다음 작업 (갱신 대상)
 
+최신 동기화 및 계산 완료(2026-12-08): 사용자 요청으로 origin/main을 fast-forward pull하고 로컬 저자·개인 자료 변경을 복원했다. 원격에는 지난 확인 이후 새 팀원 커밋이 없었다. 저자는 Yejun Lee, Sunghyun Choo, Bilol Meliboev, Jungu Kang 순서·개별 이메일·공동제1저자를 유지하며 공통 소속 "Department of Computer Science, Stony Brook University, NY, 11794, USA"를 중앙에 한 번만 표시한다. Draft5 본문6쪽/보충2쪽/PDF·ZIP·검산을 갱신했으며 과학 본문·그림·근거는 기존 스냅샷 그대로다.
+
+추가 실험은 CIC GPU6본학습+2프로파일 및 CPU closeout8단계·24표본은행이 모두 완료했다. 새120배치RNG seed는 겹치지 않지만12고정체크포인트의 표본반복이며 독립학습/독립자료가 아니다. CIC 비어있지 않은774질의·3seed에서 PrvTel 단독coverage/risk70.54/61.36%, grid+both36.26/0.12%, 작은hist43.80/0%다. Histogram 이후 모델추가7개 중1오류이므로 전체오류율이 낮다고 추가모델이 신뢰할 만하다고 주장하지 않는다. 고정 공개격자 확장hist는481.3KiB에서90.31/0%, 엄격계약에서82.17/0%다. 모두 선언된오차기준의 관측값, 새holdout/배포보장/DP/모델필요성 입증이 아니다. 이추가과학결과는 현재Draft5본문에 아직 반영되지 않았다.
+
+공유는 `scripts/paper_cic_gpu_*.py`, `scripts/paper_closeout_*.py`, 새테스트·등록, `scripts/paper_publish_closeout.py`, `docs/results/paper_cic_gpu_2026-12-07_v2`와 `paper_cpu_closeout_2026-12-08_v1`의집계다. Exporter가질의별정답예시를제외하고원본·가중치·생성은행은Git에서제외한다. 동결실험코드/193보호파일 보존, 구final재실행0, 자동모델승격0, 현재GuardTel CPU/GPU대기0이다. Yejun단독author/committer·공동작성자trailer없음으로 기존통합브랜치에commit/push한다. 개인스터디·발표·복구·포스터·smoke는보존하고공유대상에서제외한다. 아래는이전이력이다.
+
 저자 수정(2026-12-07): 사용자 지정 순서 Yejun Lee, Sunghyun Choo, Bilol Meliboev, Jungu Kang 및 각 stonybrook.edu 이메일을 `paper/authors.tex`에 공통화해 본문/보충자료에 반영했다. 소속은 Stony Brook University, Stony Brook, NY, USA이며 네 명 모두 별표와 "All authors contributed equally and share first authorship." 각주를 쓴다. 본문6쪽/보충2쪽/Overleaf ZIP 재생성, 저자 순서·이메일·공동제1저자·ZIP 동기화 검사와 기존 수치 검산을 수행했다. 과학 근거/주장/그림/CSV 해시는 동일하다. 이전 Git fetch 시도는 자동 승인 검토 서비스의 사용량 한도 오류로 실행되지 않았다. 사용자 재요청 후 정상 승인 경로의 원격 확인을 완료했고, Yejun 단독 신원으로 저자 수정의 commit/push를 진행한다. 실험 CPU15/15와 GPU31본학습+5프로파일은 완료·실패0이며 추가 GuardTel 학습은 예약하지 않았다. 아래는 이전 이력이다.
 
 Draft5 공유 요청(2026-12-06): 사용자가 논문 수정 완료 후 commit/push를 명시 승인했다. 공유 범위는 Draft5 본문6쪽·보충2쪽 PDF, Overleaf ZIP·편집tex·벡터그림·재생성/검산코드, 완료CPU11~15 집계와63은행fidelity, Draft4 보관본이다. Yejun 단독 author/committer이며 공동작성자 trailer는 넣지 않는다. 개인 발표·스터디·복구자료와smoke 산출물은 기존 상태로 보존한다. 원본·가중치·생성은행·질의별정답은 별도 의존성이다. 658수치포인터·2,448집계산술·84그림값·171출처해시·고립ZIP재생성 및 컴파일 검증을 통과했다. 아래는 이전 이력이다.
