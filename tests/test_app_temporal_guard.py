@@ -77,3 +77,15 @@ class TemporalGuardTests(unittest.TestCase):
         self.assertEqual(worker.op, 'temporal')
         self.assertEqual(reply['temporal']['value'], 120)
         self.assertIn('보존 집계로 확인', reply['text'])
+
+    def test_partially_covered_windows_still_reject_estimates_that_contradict_retained_bins(self):
+        mixed = ['prvtel', 'tvae', 'ctgan']
+        # The first bin alone retains at least 200 flows; a model total of 20 is impossible.
+        count = archive([[200, 200], None], mixed, (10, 10))
+        self.assertEqual(count.ask('count', 'tcp', START, END)['reason'], 'conflicts_with_retained_count_bound')
+        # The models' peak bin is retained as empty while the other bin is uncovered.
+        peak = archive([[0, 0], None], mixed, (80, 20))
+        self.assertEqual(peak.ask('peak', 'tcp', START, END)['reason'], 'conflicts_with_retained_peak_bound')
+        # Consistent partial evidence keeps the labelled model estimate.
+        agree = archive([[70, 90], None], mixed, (80, 20))
+        self.assertEqual(agree.ask('count', 'tcp', START, END)['decision'], 'UNCONFIRMED')

@@ -172,20 +172,24 @@ class TemporalArchive:
         if len({family for family, _ in estimates}) < 2:
             return result('ABSTAIN', 'one_family')
         values = [value for _, value in estimates]
+        # Retained bins still bound the estimate when other bins in the window are uncovered.
+        known = [pair for pair in bounds if pair is not None]
+        known_lower = sum(pair[0] for pair in known)
         if kind == 'count':
             point = median(values)
             if point == 0:
                 return result('ABSTAIN', 'zero_without_independent_evidence')
             if any(abs(value - point) > tolerance(point) for value in values):
                 return result('ABSTAIN', 'disagree')
-            if covered and (point + tolerance(lower) < lower or point - tolerance(upper) > upper):
+            if (point + tolerance(known_lower) < known_lower
+                    or covered and point - tolerance(upper) > upper):
                 return result('ABSTAIN', 'conflicts_with_retained_count_bound')
             return result('UNCONFIRMED', 'cross_family_consensus', point, source='witness')
         if any(value != values[0] for value in values[1:]):
             return result('ABSTAIN', 'peak_disagreement')
         peak, bins = values[0]
-        if covered and (bounds[peak][1] == 0 or bounds[peak][1] < max(
-                pair[0] for pair in bounds)):
+        if bounds[peak] is not None and (bounds[peak][1] == 0 or bounds[peak][1] < max(
+                pair[0] for pair in known)):
             return result('ABSTAIN', 'conflicts_with_retained_peak_bound')
         return result('UNCONFIRMED', 'cross_family_peak_hypothesis', self.stamp(lo + peak),
                       time_bins=[self.stamp(lo + i) for i in bins], source='witness')
