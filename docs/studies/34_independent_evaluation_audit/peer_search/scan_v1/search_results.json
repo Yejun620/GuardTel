@@ -1,0 +1,1131 @@
+{
+  "repository": "Yejun620/GuardTel",
+  "branch_count": 11,
+  "target_dataset": "NF-CSE-CIC-IDS2018-v2",
+  "target_archive_sha256": "dfa9b060e9a645e4e63ea4c7c485f3c0d5202f03e8218edd16c0ca43e22660d4",
+  "target_training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "required_other_peers": 3,
+  "total_native_models_needed": 4,
+  "additional_compatible_native_peers_found": 0,
+  "verified_compatible_peer_payloads_imported": 0,
+  "public_metadata_files_imported": 13,
+  "branch_inventory": [
+    {
+      "branch": "codex/bilol-guardtel-calibration",
+      "commit": "86875a44cbb8fceb3fa900aa93d1c799ba412de5",
+      "tree": "59f67bfe10b0eedbe0426e653935f2c9418ef8f2",
+      "target_metadata_matches": [],
+      "cic_job_metadata": [],
+      "potential_artifact_paths": [
+        "artifacts/models/native_nonprivate_seed42_v1.tar.gz",
+        "examples/nonprivate_demo/synthetic_preview.csv"
+      ]
+    },
+    {
+      "branch": "codex/bilol-query-workload",
+      "commit": "ef8f4fbfec48096edc250f5edc163f6aed2afc7e",
+      "tree": "f0d1abf4415e56fbf9b61c939518859767ab03be",
+      "target_metadata_matches": [],
+      "cic_job_metadata": [],
+      "potential_artifact_paths": [
+        "artifacts/models/native_nonprivate_seed42_v1.tar.gz",
+        "examples/nonprivate_demo/synthetic_preview.csv"
+      ]
+    },
+    {
+      "branch": "jungu/chatbot",
+      "commit": "a626cfa17c84d104dc26532f56400797f9966475",
+      "tree": "c4e88f238a68ebf0b8eee3aaacaee695327658c1",
+      "target_metadata_matches": [
+        "docs/chatbot/2026-11-30_chatbot_planning_conversation.md"
+      ],
+      "cic_job_metadata": [],
+      "potential_artifact_paths": [
+        "artifacts/models/native_nonprivate_seed42_v1.tar.gz",
+        "artifacts/research/general_summary_v1.zip",
+        "artifacts/research/general_summary_v1/retained/cells.npz",
+        "artifacts/research/guard_refinement_v1.zip",
+        "artifacts/research/guard_refinement_v1/synopsis/cells.npz",
+        "artifacts/serving/final_demo_v1/generated_pools.npz",
+        "artifacts/serving/final_demo_v1/seed43.csv",
+        "artifacts/serving/final_demo_v1/seed44.csv",
+        "docs/midpoint_2026-11-18/GuardTel_Quick_Review_KO_EN.zip",
+        "examples/nonprivate_demo/synthetic_preview.csv"
+      ]
+    },
+    {
+      "branch": "jungu/readiness",
+      "commit": "0db828ce4822d03239ccf4e68161ce18a2516040",
+      "tree": "2ac911aa76940913a997d056f6b80696785c701f",
+      "target_metadata_matches": [],
+      "cic_job_metadata": [],
+      "potential_artifact_paths": [
+        "artifacts/models/native_nonprivate_seed42_v1.tar.gz",
+        "examples/nonprivate_demo/synthetic_preview.csv"
+      ]
+    },
+    {
+      "branch": "jungu/v2-eval",
+      "commit": "982b183552177523de3c67b6cc70d1c65265a60d",
+      "tree": "8b1404c38785f26ff4322fddb329e5ee197c39b9",
+      "target_metadata_matches": [],
+      "cic_job_metadata": [],
+      "potential_artifact_paths": [
+        "artifacts/models/native_nonprivate_seed42_v1.tar.gz",
+        "examples/nonprivate_demo/synthetic_preview.csv"
+      ]
+    },
+    {
+      "branch": "main",
+      "commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "tree": "6d076d8b609915b6e1ab6b823930467775745dd4",
+      "target_metadata_matches": [
+        "README.md",
+        "configs/paper_cpu_extension_2026-12-06_v1/protocol.json",
+        "docs/chatbot/2026-11-30_chatbot_planning_conversation.md",
+        "docs/results/paper_cpu_extension_2026-12-06_v1/analysis/15_third_dataset.json",
+        "paper/draft5_template.tex",
+        "paper/main.tex",
+        "paper/results/draft5_evidence.json"
+      ],
+      "cic_job_metadata": [],
+      "potential_artifact_paths": [
+        "artifacts/models/native_nonprivate_seed42_v1.tar.gz",
+        "artifacts/research/general_summary_v1.zip",
+        "artifacts/research/general_summary_v1/retained/cells.npz",
+        "artifacts/research/guard_refinement_v1.zip",
+        "artifacts/research/guard_refinement_v1/synopsis/cells.npz",
+        "artifacts/research/paper_conditional_support_2026-12-04.zip",
+        "artifacts/research/paper_conditional_support_2026-12-04_v2.zip",
+        "artifacts/research/paper_cpu_supplement_2026-12-04.zip",
+        "artifacts/research/paper_cpu_supplement_2026-12-04_v2.zip",
+        "artifacts/research/paper_ton_support_2026-12-05.zip",
+        "artifacts/serving/final_demo_v1/generated_pools.npz",
+        "artifacts/serving/final_demo_v1/seed43.csv",
+        "artifacts/serving/final_demo_v1/seed44.csv",
+        "artifacts/witness_v1/old20k_batches.npz",
+        "docs/midpoint_2026-11-18/GuardTel_Quick_Review_KO_EN.zip",
+        "docs/results/paper_submission_2026-12-05/GuardTel_portable_serving_replay.zip",
+        "examples/nonprivate_demo/synthetic_preview.csv",
+        "paper/GuardTel Draft1 Overleaf.zip",
+        "paper/GuardTel Draft2 Overleaf.zip",
+        "paper/GuardTel Draft3 Overleaf.zip",
+        "paper/GuardTel Draft4 Compact Overleaf.zip",
+        "paper/GuardTel Draft4 Overleaf.zip",
+        "paper/GuardTel Draft5 Overleaf.zip",
+        "paper/archive/draft1_2026-12-03/GuardTel Draft1 Overleaf.zip",
+        "paper/archive/draft2_2026-12-04/GuardTel Draft2 Overleaf.zip",
+        "paper/archive/draft3_2026-12-05/GuardTel Draft3 Overleaf.zip",
+        "paper/archive/draft4_2026-12-06/GuardTel Draft4 Compact Overleaf.zip",
+        "paper/archive/draft4_2026-12-06/GuardTel Draft4 Overleaf.zip",
+        "paper/archive/draft4_before_compact_2026-12-05/GuardTel Draft4 Overleaf.zip"
+      ]
+    },
+    {
+      "branch": "sunghyun/dev",
+      "commit": "44872fac37dc21af632bf74fe2dc8b77d585828a",
+      "tree": "37ba318cbeaaa5da54a22660e52eb088cb8b91b4",
+      "target_metadata_matches": [],
+      "cic_job_metadata": [],
+      "potential_artifact_paths": [
+        "artifacts/models/native_nonprivate_seed42_v1.tar.gz",
+        "examples/nonprivate_demo/synthetic_preview.csv"
+      ]
+    },
+    {
+      "branch": "sunghyun/final",
+      "commit": "c011dcbb0b898eb29e8c1e4968e64af86a8b9345",
+      "tree": "4c7cae06bd5b22617ef6b7185954be5f4f6a2e29",
+      "target_metadata_matches": [
+        "docs/chatbot/2026-11-30_chatbot_planning_conversation.md"
+      ],
+      "cic_job_metadata": [],
+      "potential_artifact_paths": [
+        "artifacts/models/native_nonprivate_seed42_v1.tar.gz",
+        "artifacts/research/general_summary_v1.zip",
+        "artifacts/research/general_summary_v1/retained/cells.npz",
+        "artifacts/research/guard_refinement_v1.zip",
+        "artifacts/research/guard_refinement_v1/synopsis/cells.npz",
+        "artifacts/serving/final_demo_v1/generated_pools.npz",
+        "artifacts/serving/final_demo_v1/seed43.csv",
+        "artifacts/serving/final_demo_v1/seed44.csv",
+        "artifacts/witness_v1/old20k_batches.npz",
+        "docs/midpoint_2026-11-18/GuardTel_Quick_Review_KO_EN.zip",
+        "examples/nonprivate_demo/synthetic_preview.csv"
+      ]
+    },
+    {
+      "branch": "sunghyun/test",
+      "commit": "5e360e649dc3e1ce2d9ad10d96dd292f20428e57",
+      "tree": "360198c78b9539b73e3dc7b918e27b6d414c5965",
+      "target_metadata_matches": [],
+      "cic_job_metadata": [],
+      "potential_artifact_paths": [
+        "artifacts/models/native_nonprivate_seed42_v1.tar.gz",
+        "examples/nonprivate_demo/synthetic_preview.csv"
+      ]
+    },
+    {
+      "branch": "yejun/prvtel-pilot",
+      "commit": "3b0d1066bd046596dd5db71ccc31c3326f6ac1c0",
+      "tree": "360198c78b9539b73e3dc7b918e27b6d414c5965",
+      "target_metadata_matches": [],
+      "cic_job_metadata": [],
+      "potential_artifact_paths": [
+        "artifacts/models/native_nonprivate_seed42_v1.tar.gz",
+        "examples/nonprivate_demo/synthetic_preview.csv"
+      ]
+    },
+    {
+      "branch": "yejun/team-integration-2026-11-21",
+      "commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "tree": "a86f65467dee4922fbf9b8fc1ead7d277510b95d",
+      "target_metadata_matches": [
+        "README.md",
+        "configs/paper_cic_gpu_2026-12-07_v1/native/cic_native_42.json",
+        "configs/paper_cic_gpu_2026-12-07_v1/native/cic_native_43.json",
+        "configs/paper_cic_gpu_2026-12-07_v1/native/cic_native_44.json",
+        "configs/paper_cic_gpu_2026-12-07_v1/native/profile_native.json",
+        "configs/paper_cic_gpu_2026-12-07_v1/protocol.json",
+        "configs/paper_cic_gpu_2026-12-07_v1/tvae/profile_tvae/protocol.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/native/cic_native_42.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/native/cic_native_43.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/native/cic_native_44.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/native/profile_native.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/protocol.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/tvae/cic_tvae_42/protocol.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/tvae/cic_tvae_43/protocol.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/tvae/cic_tvae_44/protocol.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/tvae/profile_tvae/protocol.json",
+        "configs/paper_cpu_closeout_2026-12-08_v1/protocol.json",
+        "configs/paper_cpu_extension_2026-12-06_v1/protocol.json",
+        "docs/chatbot/2026-11-30_chatbot_planning_conversation.md",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/evaluation_summary.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/initial_attempt_aborted.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_42.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_43.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_44.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_42.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_43.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_44.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/profile_tvae.json",
+        "docs/results/paper_cpu_extension_2026-12-06_v1/analysis/15_third_dataset.json",
+        "paper/draft5_template.tex",
+        "paper/main.tex",
+        "paper/results/draft5_evidence.json"
+      ],
+      "cic_job_metadata": [
+        "configs/paper_cic_gpu_2026-12-07_v1/native/cic_native_42.json",
+        "configs/paper_cic_gpu_2026-12-07_v1/native/cic_native_43.json",
+        "configs/paper_cic_gpu_2026-12-07_v1/native/cic_native_44.json",
+        "configs/paper_cic_gpu_2026-12-07_v1/native/profile_native.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/native/cic_native_42.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/native/cic_native_43.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/native/cic_native_44.json",
+        "configs/paper_cic_gpu_2026-12-07_v2/native/profile_native.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_42.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_43.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_44.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_42.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_43.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_44.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/profile_native.json",
+        "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/profile_tvae.json"
+      ],
+      "potential_artifact_paths": [
+        "artifacts/models/native_nonprivate_seed42_v1.tar.gz",
+        "artifacts/research/general_summary_v1.zip",
+        "artifacts/research/general_summary_v1/retained/cells.npz",
+        "artifacts/research/guard_refinement_v1.zip",
+        "artifacts/research/guard_refinement_v1/synopsis/cells.npz",
+        "artifacts/research/paper_conditional_support_2026-12-04.zip",
+        "artifacts/research/paper_conditional_support_2026-12-04_v2.zip",
+        "artifacts/research/paper_cpu_supplement_2026-12-04.zip",
+        "artifacts/research/paper_cpu_supplement_2026-12-04_v2.zip",
+        "artifacts/research/paper_ton_support_2026-12-05.zip",
+        "artifacts/serving/final_demo_v1/generated_pools.npz",
+        "artifacts/serving/final_demo_v1/seed43.csv",
+        "artifacts/serving/final_demo_v1/seed44.csv",
+        "artifacts/witness_v1/old20k_batches.npz",
+        "docs/midpoint_2026-11-18/GuardTel_Quick_Review_KO_EN.zip",
+        "docs/results/paper_submission_2026-12-05/GuardTel_portable_serving_replay.zip",
+        "examples/nonprivate_demo/synthetic_preview.csv",
+        "paper/GuardTel Draft1 Overleaf.zip",
+        "paper/GuardTel Draft2 Overleaf.zip",
+        "paper/GuardTel Draft3 Overleaf.zip",
+        "paper/GuardTel Draft4 Compact Overleaf.zip",
+        "paper/GuardTel Draft4 Overleaf.zip",
+        "paper/GuardTel Draft5 Overleaf.zip",
+        "paper/archive/draft1_2026-12-03/GuardTel Draft1 Overleaf.zip",
+        "paper/archive/draft2_2026-12-04/GuardTel Draft2 Overleaf.zip",
+        "paper/archive/draft3_2026-12-05/GuardTel Draft3 Overleaf.zip",
+        "paper/archive/draft4_2026-12-06/GuardTel Draft4 Compact Overleaf.zip",
+        "paper/archive/draft4_2026-12-06/GuardTel Draft4 Overleaf.zip",
+        "paper/archive/draft4_before_compact_2026-12-05/GuardTel Draft4 Overleaf.zip"
+      ]
+    }
+  ],
+  "distinct_artifacts": [
+    {
+      "blob": "d58f1810ce67f03383d46855990c394fc1f70259",
+      "bytes": 33322229,
+      "paths": [
+        "artifacts/models/native_nonprivate_seed42_v1.tar.gz"
+      ],
+      "branches": [
+        "codex/bilol-guardtel-calibration",
+        "codex/bilol-query-workload",
+        "jungu/chatbot",
+        "jungu/readiness",
+        "jungu/v2-eval",
+        "main",
+        "sunghyun/dev",
+        "sunghyun/final",
+        "sunghyun/test",
+        "yejun/prvtel-pilot",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "393d7249cdc1415aa24f06a11c555e5b7266d31b",
+      "bytes": 14511,
+      "paths": [
+        "examples/nonprivate_demo/synthetic_preview.csv"
+      ],
+      "branches": [
+        "codex/bilol-guardtel-calibration",
+        "codex/bilol-query-workload",
+        "jungu/chatbot",
+        "jungu/readiness",
+        "jungu/v2-eval",
+        "main",
+        "sunghyun/dev",
+        "sunghyun/final",
+        "sunghyun/test",
+        "yejun/prvtel-pilot",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "a7b8dbec8d9c31f5c38517c0ee19a9cca1741e89",
+      "bytes": 19053,
+      "paths": [
+        "artifacts/research/general_summary_v1.zip"
+      ],
+      "branches": [
+        "jungu/chatbot",
+        "main",
+        "sunghyun/final",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "34011213afa267e324ae5f599b197258575e7033",
+      "bytes": 36784,
+      "paths": [
+        "artifacts/research/general_summary_v1/retained/cells.npz"
+      ],
+      "branches": [
+        "jungu/chatbot",
+        "main",
+        "sunghyun/final",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "4020047bea4867b7956da30547fc46b5cc807a13",
+      "bytes": 32281,
+      "paths": [
+        "artifacts/research/guard_refinement_v1.zip"
+      ],
+      "branches": [
+        "jungu/chatbot",
+        "main",
+        "sunghyun/final",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "6601b1b44ddbaf3df247e59a2ba74665a805ac27",
+      "bytes": 64308,
+      "paths": [
+        "artifacts/research/guard_refinement_v1/synopsis/cells.npz"
+      ],
+      "branches": [
+        "jungu/chatbot",
+        "main",
+        "sunghyun/final",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "e9a41632ff4832b3987fd4bd85eb4384a3c90907",
+      "bytes": 12802054,
+      "paths": [
+        "artifacts/serving/final_demo_v1/generated_pools.npz"
+      ],
+      "branches": [
+        "jungu/chatbot",
+        "main",
+        "sunghyun/final",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "9775c95b68bbc9fccc88d6f4a48080dcffe77ea7",
+      "bytes": 556536,
+      "paths": [
+        "artifacts/serving/final_demo_v1/seed43.csv"
+      ],
+      "branches": [
+        "jungu/chatbot",
+        "main",
+        "sunghyun/final",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "e6c42f72dae5fbc6ece0c0b3e53e2f7c3403d5f5",
+      "bytes": 538699,
+      "paths": [
+        "artifacts/serving/final_demo_v1/seed44.csv"
+      ],
+      "branches": [
+        "jungu/chatbot",
+        "main",
+        "sunghyun/final",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "5ab7a3ccf8e7199dd65c2bbacd9b5a845becb61b",
+      "bytes": 785802,
+      "paths": [
+        "docs/midpoint_2026-11-18/GuardTel_Quick_Review_KO_EN.zip"
+      ],
+      "branches": [
+        "jungu/chatbot",
+        "main",
+        "sunghyun/final",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "464794ce3e9d587938b29f2bcd21b1cbcbe1ca1a",
+      "bytes": 1002764,
+      "paths": [
+        "artifacts/research/paper_conditional_support_2026-12-04.zip"
+      ],
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "6278550c5a4bfdb1c654a343ffd96ed1f102879d",
+      "bytes": 1002396,
+      "paths": [
+        "artifacts/research/paper_conditional_support_2026-12-04_v2.zip"
+      ],
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "8cc53598770c219f1a28358c85a9da3d0493d03d",
+      "bytes": 809328,
+      "paths": [
+        "artifacts/research/paper_cpu_supplement_2026-12-04.zip"
+      ],
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "0a2b142efedcea077060241ffc8badb4691cd474",
+      "bytes": 816264,
+      "paths": [
+        "artifacts/research/paper_cpu_supplement_2026-12-04_v2.zip"
+      ],
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "90632ab9fa39cdbc0a6afba927171018793ba38f",
+      "bytes": 1305074,
+      "paths": [
+        "artifacts/research/paper_ton_support_2026-12-05.zip"
+      ],
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "092457a318e6882fe378d1cfa2f7c0099ab847a6",
+      "bytes": 321605,
+      "paths": [
+        "artifacts/witness_v1/old20k_batches.npz"
+      ],
+      "branches": [
+        "main",
+        "sunghyun/final",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "79a17af7f1a12822c29a89e778b649b26aaeaa6b",
+      "bytes": 133419,
+      "paths": [
+        "docs/results/paper_submission_2026-12-05/GuardTel_portable_serving_replay.zip"
+      ],
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "a87020224d0ab589345c1b8e54d94b0bf5b59f56",
+      "bytes": 81247,
+      "paths": [
+        "paper/GuardTel Draft1 Overleaf.zip",
+        "paper/archive/draft1_2026-12-03/GuardTel Draft1 Overleaf.zip"
+      ],
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "e857e3219a120a40d330fcff8ae2cbf5ca2ef2ad",
+      "bytes": 32643,
+      "paths": [
+        "paper/GuardTel Draft2 Overleaf.zip",
+        "paper/archive/draft2_2026-12-04/GuardTel Draft2 Overleaf.zip"
+      ],
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "cd8f1ee4758f33e15a6f2f19792c3037340ae208",
+      "bytes": 38386,
+      "paths": [
+        "paper/GuardTel Draft3 Overleaf.zip",
+        "paper/archive/draft3_2026-12-05/GuardTel Draft3 Overleaf.zip"
+      ],
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "369f526fce4870e5f94e72d4e7779464bae08968",
+      "bytes": 110784,
+      "paths": [
+        "paper/GuardTel Draft4 Compact Overleaf.zip",
+        "paper/GuardTel Draft4 Overleaf.zip",
+        "paper/archive/draft4_2026-12-06/GuardTel Draft4 Compact Overleaf.zip",
+        "paper/archive/draft4_2026-12-06/GuardTel Draft4 Overleaf.zip"
+      ],
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "0e998f57bfa5309467fae91d7ede1e45fe67b29a",
+      "bytes": 591003,
+      "paths": [
+        "paper/GuardTel Draft5 Overleaf.zip"
+      ],
+      "branches": [
+        "main"
+      ]
+    },
+    {
+      "blob": "853595e2ed2dd1cc65d86c55e4277532326ae625",
+      "bytes": 110529,
+      "paths": [
+        "paper/archive/draft4_before_compact_2026-12-05/GuardTel Draft4 Overleaf.zip"
+      ],
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ]
+    },
+    {
+      "blob": "893895b1c37880014b834c86979d17b09beb938a",
+      "bytes": 591174,
+      "paths": [
+        "paper/GuardTel Draft5 Overleaf.zip"
+      ],
+      "branches": [
+        "yejun/team-integration-2026-11-21"
+      ]
+    }
+  ],
+  "package_inspections": [
+    {
+      "blob": "d58f1810ce67f03383d46855990c394fc1f70259",
+      "bytes": 33322229,
+      "path": "artifacts/models/native_nonprivate_seed42_v1.tar.gz",
+      "source_commit": "86875a44cbb8fceb3fa900aa93d1c799ba412de5",
+      "branches": [
+        "codex/bilol-guardtel-calibration",
+        "codex/bilol-query-workload",
+        "jungu/chatbot",
+        "jungu/readiness",
+        "jungu/v2-eval",
+        "main",
+        "sunghyun/dev",
+        "sunghyun/final",
+        "sunghyun/test",
+        "yejun/prvtel-pilot",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "3566677624acbd7fd769c4aa6c61061efafc6f6a7d5c27bc2093ed51a41de0ff",
+      "member_count": 9,
+      "model_payload_members": [
+        "model.pth",
+        "model_init_params.pkl",
+        "preprocessors.pkl"
+      ],
+      "cic_named_members": [],
+      "small_manifests": [
+        {
+          "name": "manifest.json",
+          "metadata": {
+            "artifact_version": "native_nonprivate_seed42_v1",
+            "upstream_commit": "87750339670b63a9568036fdc607df623b47bf71",
+            "privacy_guarantee_claimed": false,
+            "training_seed": 42,
+            "epochs": 200,
+            "training_rows": 20000,
+            "dataset": "NF-UNSW-NB15-v2 eight-field adaptation",
+            "files": {
+              "model.pth": {
+                "sha256": "d6316b9846a8a8699cb4ecf6df791e627c96d51e8baea8139ea2b9d6b12c2646",
+                "bytes": 15475088
+              },
+              "model_init_params.pkl": {
+                "sha256": "274b5a4f8d0a564ee9af08d80111ce6213b72c417a197ba99fcc5e4346b9a47c",
+                "bytes": 208
+              },
+              "preprocessors.pkl": {
+                "sha256": "9da79e7a617cf33c066915a48fd294606a23d31f3595ef84acc8440c23411be7",
+                "bytes": 56022
+              },
+              "resolved_config.json": {
+                "sha256": "2e11202b82026a025429007fa3e2f53269230bf249fb810b1ef93a1d399d2f1e",
+                "bytes": 1115
+              },
+              "PORT_dim10_trees100_ann.ann": {
+                "sha256": "6daeae4544e13dc04a4cc959274cd2d27877002a24c1ddad3678c4d64dcaf50e",
+                "bytes": 26880048
+              },
+              "PORT_dim10_trees100_idx_map.json": {
+                "sha256": "1bce1ddfdc6ef5d8662284b6751522f796f90910076ac29cf49736f806d5c7eb",
+                "bytes": 321487
+              },
+              "PROTOCOL_dim10_trees100_ann.ann": {
+                "sha256": "5740e6616a205b2e541e86d496054b940a370b94c5148717b32d0eb85ec248dd",
+                "bytes": 121836
+              },
+              "PROTOCOL_dim10_trees100_idx_map.json": {
+                "sha256": "e95110ea616c7afefae03b43fb7a7c8656b60eb6ddefa0d01b00effe814205e1",
+                "bytes": 955
+              }
+            },
+            "note": "Non-private integration reference, not best-model selection. No raw data or saved synthetic CSV is required for inference."
+          }
+        }
+      ]
+    },
+    {
+      "blob": "a7b8dbec8d9c31f5c38517c0ee19a9cca1741e89",
+      "bytes": 19053,
+      "path": "artifacts/research/general_summary_v1.zip",
+      "source_commit": "a626cfa17c84d104dc26532f56400797f9966475",
+      "branches": [
+        "jungu/chatbot",
+        "main",
+        "sunghyun/final",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "da5c7e5c2c97641125c70219a33ba117617bb3594ee80232f3a97c68814d207c",
+      "member_count": 13,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "4020047bea4867b7956da30547fc46b5cc807a13",
+      "bytes": 32281,
+      "path": "artifacts/research/guard_refinement_v1.zip",
+      "source_commit": "a626cfa17c84d104dc26532f56400797f9966475",
+      "branches": [
+        "jungu/chatbot",
+        "main",
+        "sunghyun/final",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "820e2a49a71c437648d8ccf9b0430aa57306908d31af155cab663057bfb18df1",
+      "member_count": 17,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "5ab7a3ccf8e7199dd65c2bbacd9b5a845becb61b",
+      "bytes": 785802,
+      "path": "docs/midpoint_2026-11-18/GuardTel_Quick_Review_KO_EN.zip",
+      "source_commit": "a626cfa17c84d104dc26532f56400797f9966475",
+      "branches": [
+        "jungu/chatbot",
+        "main",
+        "sunghyun/final",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "713b693c466f3f7b998495ec4c6315c64501a51be849e2f7342ea33be98399df",
+      "member_count": 20,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "464794ce3e9d587938b29f2bcd21b1cbcbe1ca1a",
+      "bytes": 1002764,
+      "path": "artifacts/research/paper_conditional_support_2026-12-04.zip",
+      "source_commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "cf94f2c5294b3ff44dcb5b6d08e0337043f2566e4230bd6770966e8cf30870c0",
+      "member_count": 157,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "6278550c5a4bfdb1c654a343ffd96ed1f102879d",
+      "bytes": 1002396,
+      "path": "artifacts/research/paper_conditional_support_2026-12-04_v2.zip",
+      "source_commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "4c7aec8c9cb21f21529bcb23ab4f7ca18add5d4d3530ebbaa0168c4901bea1e5",
+      "member_count": 157,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "8cc53598770c219f1a28358c85a9da3d0493d03d",
+      "bytes": 809328,
+      "path": "artifacts/research/paper_cpu_supplement_2026-12-04.zip",
+      "source_commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "7cc468891b697264927fa2863e324e5fe7b8a6873b09efb8e097875e336f0322",
+      "member_count": 117,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "0a2b142efedcea077060241ffc8badb4691cd474",
+      "bytes": 816264,
+      "path": "artifacts/research/paper_cpu_supplement_2026-12-04_v2.zip",
+      "source_commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "d3dc6b0cafe8a52d2f9c0547e45c5cd5cc1874a8efc5a99880afe96ef36d946f",
+      "member_count": 123,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "90632ab9fa39cdbc0a6afba927171018793ba38f",
+      "bytes": 1305074,
+      "path": "artifacts/research/paper_ton_support_2026-12-05.zip",
+      "source_commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "65adae0ced73e996a8b5b8223bfbb0c74f48f30211c81c0e6b99e0cc727b03d2",
+      "member_count": 226,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "79a17af7f1a12822c29a89e778b649b26aaeaa6b",
+      "bytes": 133419,
+      "path": "docs/results/paper_submission_2026-12-05/GuardTel_portable_serving_replay.zip",
+      "source_commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "17ac8ab419f19fc8b3bbe88be57612f81333b2cb732d5bdd8f480806788b144b",
+      "member_count": 24,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "a87020224d0ab589345c1b8e54d94b0bf5b59f56",
+      "bytes": 81247,
+      "path": "paper/GuardTel Draft1 Overleaf.zip",
+      "source_commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "branches": [
+        "main",
+        "main",
+        "yejun/team-integration-2026-11-21",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "6476c49de720c4ee3b6e51c732bef45be6c785edb41caecf642140884779e144",
+      "member_count": 5,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "e857e3219a120a40d330fcff8ae2cbf5ca2ef2ad",
+      "bytes": 32643,
+      "path": "paper/GuardTel Draft2 Overleaf.zip",
+      "source_commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "branches": [
+        "main",
+        "main",
+        "yejun/team-integration-2026-11-21",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "52b7ea056911f31fee8b6c2f93b71e28d043ed5398c9b80b503978f93ff51963",
+      "member_count": 4,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "cd8f1ee4758f33e15a6f2f19792c3037340ae208",
+      "bytes": 38386,
+      "path": "paper/GuardTel Draft3 Overleaf.zip",
+      "source_commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "branches": [
+        "main",
+        "main",
+        "yejun/team-integration-2026-11-21",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "7561c82df7c6bd79f4bd80c87b7b02ae99b5b3851326b3edd3e48a14751d1927",
+      "member_count": 5,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "369f526fce4870e5f94e72d4e7779464bae08968",
+      "bytes": 110784,
+      "path": "paper/GuardTel Draft4 Compact Overleaf.zip",
+      "source_commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "branches": [
+        "main",
+        "main",
+        "main",
+        "main",
+        "yejun/team-integration-2026-11-21",
+        "yejun/team-integration-2026-11-21",
+        "yejun/team-integration-2026-11-21",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "e65c89e968b0205e5f99da2e6ceb8b1ae95e1a765df8092afb0bc588c86ab120",
+      "member_count": 15,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "0e998f57bfa5309467fae91d7ede1e45fe67b29a",
+      "bytes": 591003,
+      "path": "paper/GuardTel Draft5 Overleaf.zip",
+      "source_commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "branches": [
+        "main"
+      ],
+      "sha256": "bf893412fb1b2c20b81670771c0b2fa2c765ffdc69b096dedc8eddef2932d1a8",
+      "member_count": 19,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "853595e2ed2dd1cc65d86c55e4277532326ae625",
+      "bytes": 110529,
+      "path": "paper/archive/draft4_before_compact_2026-12-05/GuardTel Draft4 Overleaf.zip",
+      "source_commit": "358a3569d2c94f7c1dfb2106eb0c32686c51d3e3",
+      "branches": [
+        "main",
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "b239ea5c9618e1f7fd562eb92798057a3e4c6ee6e0f8983817c8523881477579",
+      "member_count": 15,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    },
+    {
+      "blob": "893895b1c37880014b834c86979d17b09beb938a",
+      "bytes": 591174,
+      "path": "paper/GuardTel Draft5 Overleaf.zip",
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "branches": [
+        "yejun/team-integration-2026-11-21"
+      ],
+      "sha256": "4a3d9dcdf7fbe386412310a5e5f77454408f79e83edfc7548d0b661992e40e4a",
+      "member_count": 19,
+      "model_payload_members": [],
+      "cic_named_members": [],
+      "small_manifests": []
+    }
+  ],
+  "cic_jobs": [
+    {
+      "id": "cic_native_42",
+      "family": "native",
+      "seed": 42,
+      "epochs": 200,
+      "profile": false,
+      "completed": true,
+      "archive_sha256": "dfa9b060e9a645e4e63ea4c7c485f3c0d5202f03e8218edd16c0ca43e22660d4",
+      "same_archive": true,
+      "bank": "runs/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_42/bank.npz",
+      "bank_sha256": "55c15d1dc0c4bf71ecd2a41fa421fd7ca4611612f04257a4bd79c1dac140ec71",
+      "bank_in_parent_git": false,
+      "local_bank_present": false,
+      "new_native_peer": false
+    },
+    {
+      "id": "cic_native_43",
+      "family": "native",
+      "seed": 43,
+      "epochs": 200,
+      "profile": false,
+      "completed": true,
+      "archive_sha256": "dfa9b060e9a645e4e63ea4c7c485f3c0d5202f03e8218edd16c0ca43e22660d4",
+      "same_archive": true,
+      "bank": "runs/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_43/bank.npz",
+      "bank_sha256": "2c6089a67067a874cb86782235095a53df78d4379e56016dcc978c99b4617722",
+      "bank_in_parent_git": false,
+      "local_bank_present": false,
+      "new_native_peer": false
+    },
+    {
+      "id": "cic_native_44",
+      "family": "native",
+      "seed": 44,
+      "epochs": 200,
+      "profile": false,
+      "completed": true,
+      "archive_sha256": "dfa9b060e9a645e4e63ea4c7c485f3c0d5202f03e8218edd16c0ca43e22660d4",
+      "same_archive": true,
+      "bank": "runs/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_44/bank.npz",
+      "bank_sha256": "f698ee63681addfbe6faa1559c662eead56fed092d9a80ec9e6e1c266c7ac782",
+      "bank_in_parent_git": false,
+      "local_bank_present": false,
+      "new_native_peer": false
+    },
+    {
+      "id": "cic_tvae_42",
+      "family": "tvae",
+      "seed": 42,
+      "epochs": 300,
+      "profile": false,
+      "completed": true,
+      "archive_sha256": "dfa9b060e9a645e4e63ea4c7c485f3c0d5202f03e8218edd16c0ca43e22660d4",
+      "same_archive": true,
+      "bank": "runs/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_42/models/seed42/bank.npz",
+      "bank_sha256": "6a3c75431696eeabb8651c69bd2eacb2e1d91e64fc0d6168fe50d9b3f75ec376",
+      "bank_in_parent_git": false,
+      "local_bank_present": false,
+      "new_native_peer": false
+    },
+    {
+      "id": "cic_tvae_43",
+      "family": "tvae",
+      "seed": 43,
+      "epochs": 300,
+      "profile": false,
+      "completed": true,
+      "archive_sha256": "dfa9b060e9a645e4e63ea4c7c485f3c0d5202f03e8218edd16c0ca43e22660d4",
+      "same_archive": true,
+      "bank": "runs/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_43/models/seed43/bank.npz",
+      "bank_sha256": "85ed5025f45292a0eaa3f61c85de29a0b837083e7c883d8ea2a4e56a6115709e",
+      "bank_in_parent_git": false,
+      "local_bank_present": false,
+      "new_native_peer": false
+    },
+    {
+      "id": "cic_tvae_44",
+      "family": "tvae",
+      "seed": 44,
+      "epochs": 300,
+      "profile": false,
+      "completed": true,
+      "archive_sha256": "dfa9b060e9a645e4e63ea4c7c485f3c0d5202f03e8218edd16c0ca43e22660d4",
+      "same_archive": true,
+      "bank": "runs/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_44/models/seed44/bank.npz",
+      "bank_sha256": "c353a83d618fc49898e2c2d9404b53ad1df48926c396077602c33cc7e4ef2381",
+      "bank_in_parent_git": false,
+      "local_bank_present": false,
+      "new_native_peer": false
+    },
+    {
+      "id": "profile_native",
+      "family": "native",
+      "seed": 20261207,
+      "epochs": 2,
+      "profile": true,
+      "completed": true,
+      "archive_sha256": null,
+      "same_archive": false,
+      "bank": null,
+      "bank_sha256": null,
+      "bank_in_parent_git": false,
+      "local_bank_present": false,
+      "new_native_peer": false
+    },
+    {
+      "id": "profile_tvae",
+      "family": "tvae",
+      "seed": 20261207,
+      "epochs": 2,
+      "profile": true,
+      "completed": true,
+      "archive_sha256": "dfa9b060e9a645e4e63ea4c7c485f3c0d5202f03e8218edd16c0ca43e22660d4",
+      "same_archive": true,
+      "bank": "runs/paper_cic_gpu_2026-12-07_v2/jobs/profile_tvae/models/profile/bank.npz",
+      "bank_sha256": "f0d074798a350b85434111fcd575aa5e2702d6ed889f751958b55131cd057bc7",
+      "bank_in_parent_git": false,
+      "local_bank_present": false,
+      "new_native_peer": false
+    }
+  ],
+  "other_dataset_groups": [
+    {
+      "dataset": "NF-ToN-IoT-v2",
+      "archive_sha256": "497dd98922ce13762ba3d9b6664e313a3edb93bb1a4365b6e9ff355b78c6146e",
+      "seeds": [
+        42,
+        43,
+        44,
+        48,
+        49
+      ],
+      "compatible_with_target": false,
+      "reason": "different dataset and archive; public registrations/completion record are not checkpoint payloads"
+    },
+    {
+      "dataset": "NF-UNSW-NB15-v2",
+      "archive_sha256": "106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "compatible_with_target": false,
+      "reason": "different dataset and archive; copies across branches and same-checkpoint sampling batches are not extra independent models"
+    }
+  ],
+  "evidence": {
+    "configs/paper_cic_gpu_2026-12-07_v2/protocol.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "c385786fae3b153ddd45be7c219d83246c35e8e1994ca0e8488a8296b1170018",
+      "imported_path": "evidence/configs/paper_cic_gpu_2026-12-07_v2/protocol.json"
+    },
+    "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_42.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "96bfea6115ca6aba15bc4c6ffdad0ff7d2de8e384386eee857afb81020118cb0",
+      "imported_path": "evidence/docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_42.json"
+    },
+    "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_43.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "7012d7dd45b19636b7d4e7b6ab289f024af9a9a3a71f0f6c75bbd67d668a5f12",
+      "imported_path": "evidence/docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_43.json"
+    },
+    "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_44.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "f9f6debc7a6022d9ac5df5fba0b3c92b89fdebe7a101a7d4d84f826f57422bcc",
+      "imported_path": "evidence/docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_native_44.json"
+    },
+    "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_42.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "cebdc64ed3cf40bc5ccbcb74f21331a1e2bc5deecf36e9e1fdc716b8ecd4cfac",
+      "imported_path": "evidence/docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_42.json"
+    },
+    "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_43.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "058bcb4b549c7050259df8467b3487b4721b87f7eaa1d4c76eb60b814f231baf",
+      "imported_path": "evidence/docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_43.json"
+    },
+    "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_44.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "801cc2d31a4a6f662c7f2503874c4bc670b8d745d642500c3662526eecfda65d",
+      "imported_path": "evidence/docs/results/paper_cic_gpu_2026-12-07_v2/jobs/cic_tvae_44.json"
+    },
+    "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/profile_native.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "3ba12c5646142e8887a68e534688d98e8dbeeb3b7911ced27081033cafc299c9",
+      "imported_path": "evidence/docs/results/paper_cic_gpu_2026-12-07_v2/jobs/profile_native.json"
+    },
+    "docs/results/paper_cic_gpu_2026-12-07_v2/jobs/profile_tvae.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "213b7be375be8307b84bc4a10d83d3408e197bcff5ddac30cb78d1587a244a62",
+      "imported_path": "evidence/docs/results/paper_cic_gpu_2026-12-07_v2/jobs/profile_tvae.json"
+    },
+    "artifacts/serving/final_demo_v1/serving_index.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "c15dc436bb7e0d3877dbc09f5aaf359d6638ac6275aa31d6d37ee6fc5c20d141",
+      "imported_path": "evidence/artifacts/serving/final_demo_v1/serving_index.json"
+    },
+    "artifacts/witness_v1/retained_manifest.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "7b76373f845d48414097e3f2893a0757c8a1b0bf5c12d9de4501f41b71108e7a",
+      "imported_path": "evidence/artifacts/witness_v1/retained_manifest.json"
+    },
+    "configs/paper_ton_models_2026-12-04/protocol.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "3ce736f0101829d337d14d2ece98e40cb9b66b6ed692001ed72842e8bfcb3b5c",
+      "imported_path": "evidence/configs/paper_ton_models_2026-12-04/protocol.json"
+    },
+    "docs/results/paper_2026-12-05/paper_ton_models_2026-12-04/gpu_completed.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "38dcb4dfcf3763f728342c588f1b2fe3251dc8c29d1fba7c64a932f493beeb25",
+      "imported_path": "evidence/docs/results/paper_2026-12-05/paper_ton_models_2026-12-04/gpu_completed.json"
+    }
+  },
+  "no_model_execution": true,
+  "no_training": true,
+  "no_new_scoring": true,
+  "no_frozen_policy_change": true,
+  "limitation": "Search covers the 11 published branch heads and their tracked packages, not unpublished teammate machines, deleted historical refs, or private training artifacts."
+}

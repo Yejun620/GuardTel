@@ -1,0 +1,5166 @@
+{
+  "status": "passed_scoped_checks",
+  "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+  "checks": 752,
+  "passed": 752,
+  "failed": 0,
+  "comparisons": [
+    {
+      "cohort": "cpu_new100k",
+      "archive_sha256": "ced6577bad8a6a87514b2a2a144d72135b9b137af2d6ab8c132c8645951515c1",
+      "training_seeds": [
+        "42",
+        "43",
+        "44",
+        "48",
+        "49"
+      ],
+      "required_other_peers": 3,
+      "maximum_other_peers": 4,
+      "unique_questions": 684,
+      "query_seed_pairs": 3420,
+      "shown_answers": 2379,
+      "serious_errors": 1143,
+      "coverage": 0.6956140350877194,
+      "shown_answer_risk": 0.48045397225725095,
+      "source": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json",
+      "scope": "CPU-only registered follow-up. Aligned workload is post-hoc on explored questions; fresh public-broad stress workload is frozen before first scoring on explored archives. No independent-network or formal risk-guarantee claim.",
+      "payloads_imported": 0
+    },
+    {
+      "cohort": "cpu_ton100k",
+      "archive_sha256": "497dd98922ce13762ba3d9b6664e313a3edb93bb1a4365b6e9ff355b78c6146e",
+      "training_seeds": [
+        "42",
+        "43",
+        "44",
+        "48",
+        "49"
+      ],
+      "required_other_peers": 3,
+      "maximum_other_peers": 4,
+      "unique_questions": 684,
+      "query_seed_pairs": 3420,
+      "shown_answers": 1398,
+      "serious_errors": 678,
+      "coverage": 0.4087719298245614,
+      "shown_answer_risk": 0.48497854077253216,
+      "source": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json",
+      "scope": "CPU-only registered follow-up. Aligned workload is post-hoc on explored questions; fresh public-broad stress workload is frozen before first scoring on explored archives. No independent-network or formal risk-guarantee claim.",
+      "payloads_imported": 0
+    }
+  ],
+  "evidence": {
+    "configs/paper_cpu_extension_2026-12-06_v1/protocol.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "652f7529dc366d561d5b4ed3d0897a9142d87cf226bf205ff1aa8114e0c9b2ad",
+      "imported_path": "evidence/configs/paper_cpu_extension_2026-12-06_v1/protocol.json"
+    },
+    "docs/results/paper_cpu_extension_2026-12-06_v1/manifest.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "0a04ee65a4af43faacb2a24ce08451111e14fdde5dd22d99ce75f1540d12d2f3",
+      "imported_path": "evidence/docs/results/paper_cpu_extension_2026-12-06_v1/manifest.json"
+    },
+    "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "c782f2de7defe3613183ceb69de9fc335247dcfceaa2281ce776ce562f1339a7",
+      "imported_path": "evidence/docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json"
+    },
+    "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json": {
+      "source_commit": "34e1f7eed5288f85a579a7f32fcf623724812696",
+      "sha256": "3292ab13ca36dc8abe852785dbabb55ff94b8b545e5bbecbc98c0a40c8d62c4d",
+      "imported_path": "evidence/docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json"
+    }
+  },
+  "input_files": {
+    "configs/paper_cpu_extension_2026-12-06_v1/protocol.json": "652f7529dc366d561d5b4ed3d0897a9142d87cf226bf205ff1aa8114e0c9b2ad",
+    "docs/results/paper_cpu_extension_2026-12-06_v1/manifest.json": "0a04ee65a4af43faacb2a24ce08451111e14fdde5dd22d99ce75f1540d12d2f3",
+    "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json": "c782f2de7defe3613183ceb69de9fc335247dcfceaa2281ce776ce562f1339a7",
+    "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json": "3292ab13ca36dc8abe852785dbabb55ff94b8b545e5bbecbc98c0a40c8d62c4d"
+  },
+  "check_details": [
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:manifest_hash",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row0:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row0:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row0:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9222222222222223,
+        "recomputed": 0.9222222222222223
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row0:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.559322033898305,
+        "recomputed": 0.559322033898305
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row0:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9222222222222223,
+        "recomputed": 0.9222222222222223
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row0:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.608433734939759,
+        "recomputed": 0.608433734939759
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row0:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row1:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row1:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row1:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9473684210526315,
+        "recomputed": 0.9473684210526315
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row1:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5648148148148148,
+        "recomputed": 0.5648148148148148
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row1:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9473684210526315,
+        "recomputed": 0.9473684210526315
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row1:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5648148148148148,
+        "recomputed": 0.5648148148148148
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row1:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row1:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row2:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row2:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row2:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9232704402515723,
+        "recomputed": 0.9232704402515723
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row2:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5013850415512465,
+        "recomputed": 0.5013850415512465
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row2:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9232704402515723,
+        "recomputed": 0.9232704402515723
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row2:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5095367847411444,
+        "recomputed": 0.5095367847411444
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row2:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row3:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row3:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row3:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9316129032258065,
+        "recomputed": 0.9316129032258065
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row3:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5013850415512465,
+        "recomputed": 0.5013850415512465
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row3:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9316129032258065,
+        "recomputed": 0.9316129032258065
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row3:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5013850415512465,
+        "recomputed": 0.5013850415512465
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row3:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row3:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row4:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row4:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row4:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.8972222222222223,
+        "recomputed": 0.8972222222222223
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row4:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5372105843439912,
+        "recomputed": 0.5372105843439912
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row4:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.8972222222222223,
+        "recomputed": 0.8972222222222223
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row4:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5668214654282766,
+        "recomputed": 0.5668214654282766
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row4:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row5:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row5:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row5:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9730994152046784,
+        "recomputed": 0.9730994152046784
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row5:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5724158653846154,
+        "recomputed": 0.5724158653846154
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row5:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9730994152046784,
+        "recomputed": 0.9730994152046784
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row5:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5724158653846154,
+        "recomputed": 0.5724158653846154
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row5:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row5:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row6:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row6:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row6:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9576519916142557,
+        "recomputed": 0.9576519916142557
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row6:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5787366548042705,
+        "recomputed": 0.5787366548042705
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row6:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9576519916142557,
+        "recomputed": 0.9576519916142557
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row6:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5853765323992994,
+        "recomputed": 0.5853765323992994
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row6:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row7:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row7:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row7:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9668817204301076,
+        "recomputed": 0.9668817204301076
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row7:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5787366548042705,
+        "recomputed": 0.5787366548042705
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row7:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9668817204301076,
+        "recomputed": 0.9668817204301076
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row7:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5787366548042705,
+        "recomputed": 0.5787366548042705
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row7:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row7:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row8:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row8:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row8:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 1.0,
+        "recomputed": 1.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row8:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5758064516129032,
+        "recomputed": 0.5758064516129032
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row8:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 1.0,
+        "recomputed": 1.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row8:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6347222222222222,
+        "recomputed": 0.6347222222222222
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row8:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row9:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row9:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row9:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 1.0,
+        "recomputed": 1.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row9:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5394736842105263,
+        "recomputed": 0.5394736842105263
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row9:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 1.0,
+        "recomputed": 1.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row9:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5394736842105263,
+        "recomputed": 0.5394736842105263
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row9:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row9:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row10:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row10:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row10:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 1.0,
+        "recomputed": 1.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row10:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5161290322580645,
+        "recomputed": 0.5161290322580645
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row10:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 1.0,
+        "recomputed": 1.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row10:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5283018867924528,
+        "recomputed": 0.5283018867924528
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row10:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row11:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row11:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row11:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 1.0,
+        "recomputed": 1.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row11:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5161290322580645,
+        "recomputed": 0.5161290322580645
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row11:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 1.0,
+        "recomputed": 1.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row11:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5161290322580645,
+        "recomputed": 0.5161290322580645
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row11:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row11:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row12:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row12:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row12:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6409722222222223,
+        "recomputed": 0.6409722222222223
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row12:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5398550724637681,
+        "recomputed": 0.5398550724637681
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row12:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6409722222222223,
+        "recomputed": 0.6409722222222223
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row12:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5872156013001083,
+        "recomputed": 0.5872156013001083
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row12:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row13:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row13:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row13:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6815789473684211,
+        "recomputed": 0.6815789473684211
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row13:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5225225225225225,
+        "recomputed": 0.5225225225225225
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row13:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6815789473684211,
+        "recomputed": 0.6815789473684211
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row13:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5225225225225225,
+        "recomputed": 0.5225225225225225
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row13:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row13:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row14:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row14:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row14:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6792452830188679,
+        "recomputed": 0.6792452830188679
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row14:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4672897196261682,
+        "recomputed": 0.4672897196261682
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row14:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6792452830188679,
+        "recomputed": 0.6792452830188679
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row14:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4722222222222222,
+        "recomputed": 0.4722222222222222
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row14:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row15:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row15:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row15:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6903225806451613,
+        "recomputed": 0.6903225806451613
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row15:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4672897196261682,
+        "recomputed": 0.4672897196261682
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row15:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6903225806451613,
+        "recomputed": 0.6903225806451613
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row15:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4672897196261682,
+        "recomputed": 0.4672897196261682
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row15:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row15:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row16:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row16:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row16:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6402777777777777,
+        "recomputed": 0.6402777777777777
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row16:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.49529411764705883,
+        "recomputed": 0.49529411764705883
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row16:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6402777777777777,
+        "recomputed": 0.6402777777777777
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row16:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.53470715835141,
+        "recomputed": 0.53470715835141
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row16:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row17:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row17:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row17:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6956140350877194,
+        "recomputed": 0.6956140350877194
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row17:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.48045397225725095,
+        "recomputed": 0.48045397225725095
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row17:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6956140350877194,
+        "recomputed": 0.6956140350877194
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row17:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.48045397225725095,
+        "recomputed": 0.48045397225725095
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row17:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row17:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row18:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row18:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row18:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6716981132075471,
+        "recomputed": 0.6716981132075471
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row18:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.41198501872659177,
+        "recomputed": 0.41198501872659177
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row18:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6716981132075471,
+        "recomputed": 0.6716981132075471
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row18:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.41198501872659177,
+        "recomputed": 0.41198501872659177
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row18:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row19:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row19:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row19:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6890322580645162,
+        "recomputed": 0.6890322580645162
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row19:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.41198501872659177,
+        "recomputed": 0.41198501872659177
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row19:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6890322580645162,
+        "recomputed": 0.6890322580645162
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row19:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.41198501872659177,
+        "recomputed": 0.41198501872659177
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row19:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row19:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row20:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row20:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row20:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3229166666666667,
+        "recomputed": 0.3229166666666667
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row20:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row20:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4479166666666667,
+        "recomputed": 0.4479166666666667
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row20:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row20:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row21:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row21:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row21:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3201754385964912,
+        "recomputed": 0.3201754385964912
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row21:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row21:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3201754385964912,
+        "recomputed": 0.3201754385964912
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row21:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row21:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row21:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row22:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row22:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row22:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row22:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row22:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row22:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row22:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row23:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row23:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row23:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row23:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row23:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row23:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row23:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row23:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row24:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row24:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row24:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4513888888888889,
+        "recomputed": 0.4513888888888889
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row24:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0758974358974359,
+        "recomputed": 0.0758974358974359
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row24:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5763888888888888,
+        "recomputed": 0.5763888888888888
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row24:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.05943775100401606,
+        "recomputed": 0.05943775100401606
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row24:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.26666666666666666,
+        "recomputed": 0.26666666666666666
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row25:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row25:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row25:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4824561403508772,
+        "recomputed": 0.4824561403508772
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row25:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.08969696969696969,
+        "recomputed": 0.08969696969696969
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row25:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4824561403508772,
+        "recomputed": 0.4824561403508772
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row25:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.08969696969696969,
+        "recomputed": 0.08969696969696969
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row25:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.26666666666666666,
+        "recomputed": 0.26666666666666666
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row25:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row26:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row26:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row26:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.23270440251572327,
+        "recomputed": 0.23270440251572327
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row26:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.26666666666666666,
+        "recomputed": 0.26666666666666666
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row26:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.23270440251572327,
+        "recomputed": 0.23270440251572327
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row26:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.26666666666666666,
+        "recomputed": 0.26666666666666666
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row26:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.26666666666666666,
+        "recomputed": 0.26666666666666666
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row27:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row27:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row27:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.23870967741935484,
+        "recomputed": 0.23870967741935484
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row27:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.26666666666666666,
+        "recomputed": 0.26666666666666666
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row27:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.23870967741935484,
+        "recomputed": 0.23870967741935484
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row27:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.26666666666666666,
+        "recomputed": 0.26666666666666666
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row27:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.26666666666666666,
+        "recomputed": 0.26666666666666666
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row27:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row28:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row28:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row28:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4847222222222222,
+        "recomputed": 0.4847222222222222
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row28:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0830945558739255,
+        "recomputed": 0.0830945558739255
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row28:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6097222222222223,
+        "recomputed": 0.6097222222222223
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row28:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06605922551252848,
+        "recomputed": 0.06605922551252848
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row28:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.24892703862660945,
+        "recomputed": 0.24892703862660945
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row29:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row29:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row29:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5245614035087719,
+        "recomputed": 0.5245614035087719
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row29:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.09698996655518395,
+        "recomputed": 0.09698996655518395
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row29:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5245614035087719,
+        "recomputed": 0.5245614035087719
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row29:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.09698996655518395,
+        "recomputed": 0.09698996655518395
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row29:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.24892703862660945,
+        "recomputed": 0.24892703862660945
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row29:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row30:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row30:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row30:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.2930817610062893,
+        "recomputed": 0.2930817610062893
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row30:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.24892703862660945,
+        "recomputed": 0.24892703862660945
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row30:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.2930817610062893,
+        "recomputed": 0.2930817610062893
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row30:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.24892703862660945,
+        "recomputed": 0.24892703862660945
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row30:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.24892703862660945,
+        "recomputed": 0.24892703862660945
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row31:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row31:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row31:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3006451612903226,
+        "recomputed": 0.3006451612903226
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row31:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.24892703862660945,
+        "recomputed": 0.24892703862660945
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row31:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3006451612903226,
+        "recomputed": 0.3006451612903226
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row31:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.24892703862660945,
+        "recomputed": 0.24892703862660945
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row31:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.24892703862660945,
+        "recomputed": 0.24892703862660945
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row31:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row32:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row32:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row32:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.41875,
+        "recomputed": 0.41875
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row32:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.03924820342730791,
+        "recomputed": 0.03924820342730791
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row32:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.54375,
+        "recomputed": 0.54375
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row32:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.03022562792677735,
+        "recomputed": 0.03022562792677735
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row32:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17149758454106281,
+        "recomputed": 0.17149758454106281
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row33:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row33:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row33:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4412280701754386,
+        "recomputed": 0.4412280701754386
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row33:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.04705102717031146,
+        "recomputed": 0.04705102717031146
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row33:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4412280701754386,
+        "recomputed": 0.4412280701754386
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row33:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.04705102717031146,
+        "recomputed": 0.04705102717031146
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row33:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17149758454106281,
+        "recomputed": 0.17149758454106281
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row33:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row34:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row34:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row34:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17358490566037735,
+        "recomputed": 0.17358490566037735
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row34:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17149758454106281,
+        "recomputed": 0.17149758454106281
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row34:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17358490566037735,
+        "recomputed": 0.17358490566037735
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row34:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17149758454106281,
+        "recomputed": 0.17149758454106281
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row34:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17149758454106281,
+        "recomputed": 0.17149758454106281
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row35:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row35:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row35:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17806451612903226,
+        "recomputed": 0.17806451612903226
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row35:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17149758454106281,
+        "recomputed": 0.17149758454106281
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row35:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17806451612903226,
+        "recomputed": 0.17806451612903226
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row35:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17149758454106281,
+        "recomputed": 0.17149758454106281
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row35:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17149758454106281,
+        "recomputed": 0.17149758454106281
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row35:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row36:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row36:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row36:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.39537037037037037,
+        "recomputed": 0.39537037037037037
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row36:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.013466042154566744,
+        "recomputed": 0.013466042154566744
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row36:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5203703703703704,
+        "recomputed": 0.5203703703703704
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row36:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.010231316725978648,
+        "recomputed": 0.010231316725978648
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row36:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.07348242811501597,
+        "recomputed": 0.07348242811501597
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row37:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row37:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row37:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.41169590643274856,
+        "recomputed": 0.41169590643274856
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row37:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.016335227272727272,
+        "recomputed": 0.016335227272727272
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row37:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.41169590643274856,
+        "recomputed": 0.41169590643274856
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row37:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.016335227272727272,
+        "recomputed": 0.016335227272727272
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row37:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.07348242811501597,
+        "recomputed": 0.07348242811501597
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row37:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row38:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row38:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row38:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.1312368972746331,
+        "recomputed": 0.1312368972746331
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row38:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.07348242811501597,
+        "recomputed": 0.07348242811501597
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row38:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.1312368972746331,
+        "recomputed": 0.1312368972746331
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row38:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.07348242811501597,
+        "recomputed": 0.07348242811501597
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row38:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.07348242811501597,
+        "recomputed": 0.07348242811501597
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row39:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row39:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row39:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.13462365591397848,
+        "recomputed": 0.13462365591397848
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row39:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.07348242811501597,
+        "recomputed": 0.07348242811501597
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row39:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.13462365591397848,
+        "recomputed": 0.13462365591397848
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row39:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.07348242811501597,
+        "recomputed": 0.07348242811501597
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row39:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.07348242811501597,
+        "recomputed": 0.07348242811501597
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row39:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row40:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row40:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row40:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3229166666666667,
+        "recomputed": 0.3229166666666667
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row40:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row40:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4479166666666667,
+        "recomputed": 0.4479166666666667
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row40:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row40:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row41:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row41:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row41:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3201754385964912,
+        "recomputed": 0.3201754385964912
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row41:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row41:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3201754385964912,
+        "recomputed": 0.3201754385964912
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row41:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row41:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row41:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row42:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row42:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row42:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row42:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row42:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row42:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row42:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row43:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row43:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row43:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row43:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row43:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row43:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row43:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:row43:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:cohort_seeds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:primary_off:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:primary_off:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:primary_off:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:primary_off:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:tvae_off:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:tvae_off:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:tvae_off:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:tvae_off:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:copula_off:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:copula_off:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:copula_off:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:copula_off:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:simple_gate:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:simple_gate:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:simple_gate:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:simple_gate:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:cross_seed_gate:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:cross_seed_gate:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:cross_seed_gate:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:cross_seed_gate:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_summary:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_summary:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_summary:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_summary:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_tvae:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_tvae:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_tvae:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_tvae:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_copula:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_copula:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_copula:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_copula:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_both:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_both:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_both:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_both:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_calibrated:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_calibrated:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_calibrated:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_calibrated:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_model_certificate:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_model_certificate:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_model_certificate:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_new100k_grid.json:grid_model_certificate:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:manifest_hash",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row0:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row0:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row0:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6611111111111111,
+        "recomputed": 0.6611111111111111
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row0:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.47844827586206895,
+        "recomputed": 0.47844827586206895
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row0:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6611111111111111,
+        "recomputed": 0.6611111111111111
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row0:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.49159663865546216,
+        "recomputed": 0.49159663865546216
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row0:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row1:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row1:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row1:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.7263157894736842,
+        "recomputed": 0.7263157894736842
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row1:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5362318840579711,
+        "recomputed": 0.5362318840579711
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row1:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.7263157894736842,
+        "recomputed": 0.7263157894736842
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row1:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5362318840579711,
+        "recomputed": 0.5362318840579711
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row1:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row1:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row2:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row2:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row2:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6612903225806451,
+        "recomputed": 0.6612903225806451
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row2:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.563011456628478,
+        "recomputed": 0.563011456628478
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row2:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.6612903225806451,
+        "recomputed": 0.6612903225806451
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row2:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5658536585365853,
+        "recomputed": 0.5658536585365853
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row2:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row3:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row3:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row3:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.7103030303030303,
+        "recomputed": 0.7103030303030303
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row3:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5870307167235495,
+        "recomputed": 0.5870307167235495
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row3:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.7103030303030303,
+        "recomputed": 0.7103030303030303
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row3:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5870307167235495,
+        "recomputed": 0.5870307167235495
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row3:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row3:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row4:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row4:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row4:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.8444444444444444,
+        "recomputed": 0.8444444444444444
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row4:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.38459302325581396,
+        "recomputed": 0.38459302325581396
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row4:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.8444444444444444,
+        "recomputed": 0.8444444444444444
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row4:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.41968201754385964,
+        "recomputed": 0.41968201754385964
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row4:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row5:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row5:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row5:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9181286549707602,
+        "recomputed": 0.9181286549707602
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row5:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.41114649681528664,
+        "recomputed": 0.41114649681528664
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row5:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9181286549707602,
+        "recomputed": 0.9181286549707602
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row5:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.41114649681528664,
+        "recomputed": 0.41114649681528664
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row5:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row5:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row6:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row6:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row6:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.8917562724014337,
+        "recomputed": 0.8917562724014337
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row6:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4040447504302926,
+        "recomputed": 0.4040447504302926
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row6:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.8917562724014337,
+        "recomputed": 0.8917562724014337
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row6:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4433279742765273,
+        "recomputed": 0.4433279742765273
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row6:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row7:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row7:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row7:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9086868686868687,
+        "recomputed": 0.9086868686868687
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row7:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.40684748777234325,
+        "recomputed": 0.40684748777234325
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row7:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9086868686868687,
+        "recomputed": 0.9086868686868687
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row7:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.40684748777234325,
+        "recomputed": 0.40684748777234325
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row7:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row7:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row8:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row8:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row8:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9166666666666666,
+        "recomputed": 0.9166666666666666
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row8:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.49915254237288137,
+        "recomputed": 0.49915254237288137
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row8:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9166666666666666,
+        "recomputed": 0.9166666666666666
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row8:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5522727272727272,
+        "recomputed": 0.5522727272727272
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row8:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row9:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row9:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row9:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9473684210526315,
+        "recomputed": 0.9473684210526315
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row9:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5,
+        "recomputed": 0.5
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row9:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9473684210526315,
+        "recomputed": 0.9473684210526315
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row9:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5,
+        "recomputed": 0.5
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row9:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row9:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row10:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row10:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row10:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9516129032258065,
+        "recomputed": 0.9516129032258065
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row10:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4509316770186335,
+        "recomputed": 0.4509316770186335
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row10:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9516129032258065,
+        "recomputed": 0.9516129032258065
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row10:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5005649717514125,
+        "recomputed": 0.5005649717514125
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row10:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row11:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row11:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row11:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9454545454545454,
+        "recomputed": 0.9454545454545454
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row11:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4461538461538462,
+        "recomputed": 0.4461538461538462
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row11:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.9454545454545454,
+        "recomputed": 0.9454545454545454
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row11:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4461538461538462,
+        "recomputed": 0.4461538461538462
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row11:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row11:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row12:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row12:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row12:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.39375,
+        "recomputed": 0.39375
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row12:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5249110320284698,
+        "recomputed": 0.5249110320284698
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row12:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.39375,
+        "recomputed": 0.39375
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row12:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5291005291005291,
+        "recomputed": 0.5291005291005291
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row12:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row13:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row13:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row13:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4885964912280702,
+        "recomputed": 0.4885964912280702
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row13:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5296229802513465,
+        "recomputed": 0.5296229802513465
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row13:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4885964912280702,
+        "recomputed": 0.4885964912280702
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row13:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5296229802513465,
+        "recomputed": 0.5296229802513465
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row13:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row13:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row14:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row14:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row14:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4666666666666667,
+        "recomputed": 0.4666666666666667
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row14:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5161290322580645,
+        "recomputed": 0.5161290322580645
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row14:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4666666666666667,
+        "recomputed": 0.4666666666666667
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row14:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5161290322580645,
+        "recomputed": 0.5161290322580645
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row14:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row15:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row15:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row15:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5248484848484849,
+        "recomputed": 0.5248484848484849
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row15:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5173210161662818,
+        "recomputed": 0.5173210161662818
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row15:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5248484848484849,
+        "recomputed": 0.5248484848484849
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row15:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.5173210161662818,
+        "recomputed": 0.5173210161662818
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row15:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row15:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row16:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row16:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row16:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3375,
+        "recomputed": 0.3375
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row16:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.47280334728033474,
+        "recomputed": 0.47280334728033474
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row16:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3375,
+        "recomputed": 0.3375
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row16:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.48148148148148145,
+        "recomputed": 0.48148148148148145
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row16:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row17:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row17:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row17:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4087719298245614,
+        "recomputed": 0.4087719298245614
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row17:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.48497854077253216,
+        "recomputed": 0.48497854077253216
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row17:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4087719298245614,
+        "recomputed": 0.4087719298245614
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row17:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.48497854077253216,
+        "recomputed": 0.48497854077253216
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row17:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row17:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row18:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row18:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row18:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4053763440860215,
+        "recomputed": 0.4053763440860215
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row18:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.48010610079575594,
+        "recomputed": 0.48010610079575594
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row18:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4053763440860215,
+        "recomputed": 0.4053763440860215
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row18:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.48010610079575594,
+        "recomputed": 0.48010610079575594
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row18:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row19:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row19:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row19:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.45454545454545453,
+        "recomputed": 0.45454545454545453
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row19:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4826666666666667,
+        "recomputed": 0.4826666666666667
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row19:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.45454545454545453,
+        "recomputed": 0.45454545454545453
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row19:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4826666666666667,
+        "recomputed": 0.4826666666666667
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row19:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row19:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row20:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row20:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row20:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.2708333333333333,
+        "recomputed": 0.2708333333333333
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row20:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row20:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3541666666666667,
+        "recomputed": 0.3541666666666667
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row20:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row20:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row21:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row21:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row21:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.27631578947368424,
+        "recomputed": 0.27631578947368424
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row21:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row21:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.27631578947368424,
+        "recomputed": 0.27631578947368424
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row21:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row21:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row21:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row22:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row22:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row22:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row22:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row22:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row22:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row22:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row23:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row23:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row23:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row23:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row23:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row23:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row23:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row23:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row24:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row24:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row24:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3736111111111111,
+        "recomputed": 0.3736111111111111
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row24:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.060099132589838906,
+        "recomputed": 0.060099132589838906
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row24:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.45694444444444443,
+        "recomputed": 0.45694444444444443
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row24:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.04913880445795339,
+        "recomputed": 0.04913880445795339
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row24:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21846846846846846,
+        "recomputed": 0.21846846846846846
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row25:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row25:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row25:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.40614035087719297,
+        "recomputed": 0.40614035087719297
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row25:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06983441324694024,
+        "recomputed": 0.06983441324694024
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row25:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.40614035087719297,
+        "recomputed": 0.40614035087719297
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row25:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06983441324694024,
+        "recomputed": 0.06983441324694024
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row25:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21846846846846846,
+        "recomputed": 0.21846846846846846
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row25:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row26:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row26:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row26:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.15913978494623657,
+        "recomputed": 0.15913978494623657
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row26:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21846846846846846,
+        "recomputed": 0.21846846846846846
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row26:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.15913978494623657,
+        "recomputed": 0.15913978494623657
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row26:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21846846846846846,
+        "recomputed": 0.21846846846846846
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row26:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21846846846846846,
+        "recomputed": 0.21846846846846846
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row27:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row27:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row27:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17939393939393938,
+        "recomputed": 0.17939393939393938
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row27:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21846846846846846,
+        "recomputed": 0.21846846846846846
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row27:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.17939393939393938,
+        "recomputed": 0.17939393939393938
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row27:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21846846846846846,
+        "recomputed": 0.21846846846846846
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row27:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21846846846846846,
+        "recomputed": 0.21846846846846846
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row27:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row28:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row28:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row28:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.36319444444444443,
+        "recomputed": 0.36319444444444443
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row28:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.055449330783938815,
+        "recomputed": 0.055449330783938815
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row28:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.4465277777777778,
+        "recomputed": 0.4465277777777778
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row28:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.04510108864696734,
+        "recomputed": 0.04510108864696734
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row28:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21804511278195488,
+        "recomputed": 0.21804511278195488
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row29:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row29:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row29:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3929824561403509,
+        "recomputed": 0.3929824561403509
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row29:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06473214285714286,
+        "recomputed": 0.06473214285714286
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row29:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3929824561403509,
+        "recomputed": 0.3929824561403509
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row29:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06473214285714286,
+        "recomputed": 0.06473214285714286
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row29:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21804511278195488,
+        "recomputed": 0.21804511278195488
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row29:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row30:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row30:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row30:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.14301075268817204,
+        "recomputed": 0.14301075268817204
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row30:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21804511278195488,
+        "recomputed": 0.21804511278195488
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row30:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.14301075268817204,
+        "recomputed": 0.14301075268817204
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row30:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21804511278195488,
+        "recomputed": 0.21804511278195488
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row30:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21804511278195488,
+        "recomputed": 0.21804511278195488
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row31:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row31:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row31:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.16121212121212122,
+        "recomputed": 0.16121212121212122
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row31:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21804511278195488,
+        "recomputed": 0.21804511278195488
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row31:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.16121212121212122,
+        "recomputed": 0.16121212121212122
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row31:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21804511278195488,
+        "recomputed": 0.21804511278195488
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row31:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.21804511278195488,
+        "recomputed": 0.21804511278195488
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row31:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row32:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row32:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row32:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.34837962962962965,
+        "recomputed": 0.34837962962962965
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row32:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.025913621262458473,
+        "recomputed": 0.025913621262458473
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row32:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.43171296296296297,
+        "recomputed": 0.43171296296296297
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row32:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.02091152815013405,
+        "recomputed": 0.02091152815013405
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row32:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.11641791044776119,
+        "recomputed": 0.11641791044776119
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row33:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row33:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row33:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3742690058479532,
+        "recomputed": 0.3742690058479532
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row33:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.03046875,
+        "recomputed": 0.03046875
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row33:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3742690058479532,
+        "recomputed": 0.3742690058479532
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row33:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.03046875,
+        "recomputed": 0.03046875
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row33:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.11641791044776119,
+        "recomputed": 0.11641791044776119
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row33:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row34:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row34:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row34:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.12007168458781362,
+        "recomputed": 0.12007168458781362
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row34:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.11641791044776119,
+        "recomputed": 0.11641791044776119
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row34:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.12007168458781362,
+        "recomputed": 0.12007168458781362
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row34:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.11641791044776119,
+        "recomputed": 0.11641791044776119
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row34:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.11641791044776119,
+        "recomputed": 0.11641791044776119
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row35:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row35:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row35:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.13535353535353536,
+        "recomputed": 0.13535353535353536
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row35:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.11641791044776119,
+        "recomputed": 0.11641791044776119
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row35:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.13535353535353536,
+        "recomputed": 0.13535353535353536
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row35:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.11641791044776119,
+        "recomputed": 0.11641791044776119
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row35:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.11641791044776119,
+        "recomputed": 0.11641791044776119
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row35:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row36:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row36:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row36:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.32592592592592595,
+        "recomputed": 0.32592592592592595
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row36:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.01065340909090909,
+        "recomputed": 0.01065340909090909
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row36:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.40925925925925927,
+        "recomputed": 0.40925925925925927
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row36:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.008484162895927601,
+        "recomputed": 0.008484162895927601
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row36:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06302521008403361,
+        "recomputed": 0.06302521008403361
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row37:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row37:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row37:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.345906432748538,
+        "recomputed": 0.345906432748538
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row37:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.01267962806424345,
+        "recomputed": 0.01267962806424345
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row37:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.345906432748538,
+        "recomputed": 0.345906432748538
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row37:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.01267962806424345,
+        "recomputed": 0.01267962806424345
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row37:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06302521008403361,
+        "recomputed": 0.06302521008403361
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row37:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row38:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row38:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row38:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.08530465949820788,
+        "recomputed": 0.08530465949820788
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row38:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06302521008403361,
+        "recomputed": 0.06302521008403361
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row38:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.08530465949820788,
+        "recomputed": 0.08530465949820788
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row38:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06302521008403361,
+        "recomputed": 0.06302521008403361
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row38:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06302521008403361,
+        "recomputed": 0.06302521008403361
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row39:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row39:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row39:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.09616161616161616,
+        "recomputed": 0.09616161616161616
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row39:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06302521008403361,
+        "recomputed": 0.06302521008403361
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row39:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.09616161616161616,
+        "recomputed": 0.09616161616161616
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row39:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06302521008403361,
+        "recomputed": 0.06302521008403361
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row39:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.06302521008403361,
+        "recomputed": 0.06302521008403361
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row39:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row40:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row40:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row40:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.2708333333333333,
+        "recomputed": 0.2708333333333333
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row40:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row40:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.3541666666666667,
+        "recomputed": 0.3541666666666667
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row40:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row40:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row41:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row41:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row41:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.27631578947368424,
+        "recomputed": 0.27631578947368424
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row41:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row41:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.27631578947368424,
+        "recomputed": 0.27631578947368424
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row41:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row41:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row41:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row42:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row42:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row42:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row42:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row42:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row42:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row42:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row43:count_bounds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row43:service_components",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row43:numeric_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row43:numeric_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row43:service_coverage",
+      "status": "pass",
+      "detail": {
+        "reported": 0.0,
+        "recomputed": 0.0
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row43:service_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row43:model_added_risk",
+      "status": "pass",
+      "detail": {
+        "reported": null,
+        "recomputed": null
+      }
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:row43:defined_numeric_coverage",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:cohort_seeds",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:primary_off:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:primary_off:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:primary_off:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:primary_off:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:tvae_off:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:tvae_off:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:tvae_off:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:tvae_off:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:copula_off:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:copula_off:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:copula_off:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:copula_off:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:simple_gate:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:simple_gate:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:simple_gate:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:simple_gate:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:cross_seed_gate:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:cross_seed_gate:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:cross_seed_gate:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:cross_seed_gate:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_summary:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_summary:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_summary:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_summary:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_tvae:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_tvae:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_tvae:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_tvae:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_copula:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_copula:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_copula:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_copula:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_both:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_both:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_both:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_both:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_calibrated:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_calibrated:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_calibrated:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_calibrated:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_model_certificate:all:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_model_certificate:nonempty:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_model_certificate:residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    },
+    {
+      "name": "docs/results/paper_cpu_extension_2026-12-06_v1/evaluation/fresh/cpu_ton100k_grid.json:grid_model_certificate:nonempty_residual:seed_denominator",
+      "status": "pass",
+      "detail": null
+    }
+  ],
+  "model_payloads_imported": 0,
+  "no_new_scoring": true,
+  "limitation": "Published aggregate consistency only. Existing sealed per-query predictions, labels and generator banks were not imported or independently checked."
+}
