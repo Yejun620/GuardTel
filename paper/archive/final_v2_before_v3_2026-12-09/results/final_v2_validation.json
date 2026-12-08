@@ -1,0 +1,260 @@
+{
+  "status": "passed",
+  "revision": "Final v2",
+  "source_validation": {
+    "status": "passed",
+    "phase": "final5seed",
+    "pdfs": [
+      {
+        "stem": "main",
+        "pages": 6,
+        "sha256": "d2778b15245c9ffeed9ba8b58d591d4723e5696557437fba6c588d6bb9ebfdd5",
+        "fonts_embedded": true,
+        "overfull_boxes": 0,
+        "unresolved_references": 0
+      },
+      {
+        "stem": "supplement",
+        "pages": 4,
+        "sha256": "4969f0d2a8a5b25c7b7f32d63a7323b7bb507d8163b61295a4e534b6bb26d1fb",
+        "fonts_embedded": true,
+        "overfull_boxes": 0,
+        "unresolved_references": 0
+      }
+    ],
+    "source_hashes": 185,
+    "numeric_claim_entries": 1063,
+    "metric_arithmetic_checks": 2588,
+    "plot_value_checks": 138,
+    "figures": 4,
+    "figure_text_overlaps": 0,
+    "figure_arrow_collisions": 0,
+    "figure_clipping": 0,
+    "isolated_source_replay": false,
+    "all_three_corpora_include_trained_models": true,
+    "large_synopsis_comparison": true,
+    "resource_children": 45,
+    "sampling_banks": 24,
+    "distinct_sampling_batch_seeds": 120,
+    "affiliation_once_per_document": true,
+    "affiliation_centered": true,
+    "equal_first_authorship": true,
+    "body_font_points": 10,
+    "figure_minimum_font_points": 8,
+    "body_and_figure_fonts_times_compatible": true,
+    "ieeetran_fonts_margins_and_float_skips_preserved": true,
+    "natural_column_bottoms": true,
+    "hyphenated_column_endings": 0,
+    "fragmentary_column_openings": 0,
+    "column_boundary_checks": 12,
+    "figure_pages": {
+      "1": 2,
+      "2": 4,
+      "3": 5,
+      "4": 6
+    },
+    "result_figures_on_three_separate_pages": true,
+    "visible_performance_cells_checked": 66,
+    "visible_fidelity_values_checked": 18,
+    "numeric_evidence_unchanged": true,
+    "protected_files_unchanged": 193,
+    "utc": "2026-12-08T15:17:36.691240+00:00",
+    "privacy_guarantee_claimed": false,
+    "paper_numerical_reproduction_claimed": false,
+    "legacy_final_queries_executed": 0,
+    "automatic_promotion": false
+  },
+  "all_table_checks": {
+    "tables": [
+      {
+        "label": "tab:design",
+        "rows": 7,
+        "numeric_values": 21,
+        "aggregate_values_match": true,
+        "printed_values_match": true
+      },
+      {
+        "label": "tab:fidelity",
+        "rows": 3,
+        "numeric_values": 18,
+        "aggregate_values_match": true,
+        "printed_values_match": true
+      },
+      {
+        "label": "tab:performance",
+        "rows": 11,
+        "numeric_values": 66,
+        "aggregate_values_match": true,
+        "printed_values_match": true
+      },
+      {
+        "label": "tab:cost",
+        "rows": 9,
+        "numeric_values": 27,
+        "aggregate_values_match": true,
+        "printed_values_match": true
+      }
+    ],
+    "numeric_values": 132,
+    "printed_rows": 30,
+    "public_workload_sha256": "dc738a32961fc88aa732d345002110b2734968b6763de82c44ef21206a6f9699",
+    "public_workload_questions_counted": 2754
+  },
+  "caption_checks": {
+    "figures": {
+      "1": {
+        "page": 2,
+        "caption_below_chart": true
+      },
+      "2": {
+        "page": 4,
+        "caption_below_chart": true
+      },
+      "3": {
+        "page": 5,
+        "caption_below_chart": true
+      },
+      "4": {
+        "page": 6,
+        "caption_below_chart": true
+      }
+    },
+    "tables": {
+      "I": {
+        "page": 3,
+        "caption_above_header": true,
+        "first_reference_page": 3
+      },
+      "II": {
+        "page": 4,
+        "caption_above_header": true,
+        "first_reference_page": 3
+      },
+      "III": {
+        "page": 4,
+        "caption_above_header": true,
+        "first_reference_page": 4
+      },
+      "IV": {
+        "page": 6,
+        "caption_above_header": true,
+        "first_reference_page": 5
+      }
+    },
+    "all_captions_positioned_correctly": true,
+    "all_tables_within_one_page_of_reference": true
+  },
+  "number_checks": {
+    "derived_claims": [
+      {
+        "text": "96.05\\%",
+        "value": 0.9605263157894737,
+        "pointer": "/metrics/fresh/cpu_new100k/large_histogram_summary/nonempty/numeric_coverage"
+      },
+      {
+        "text": "97.37\\%",
+        "value": 0.9736842105263158,
+        "pointer": "/metrics/fresh/cpu_new100k/large_histogram_both/nonempty/numeric_coverage"
+      },
+      {
+        "text": "94.30\\%",
+        "value": 0.9429824561403509,
+        "pointer": "/metrics/fresh/cpu_ton100k/large_histogram_summary/nonempty/numeric_coverage"
+      },
+      {
+        "text": "94.44\\%",
+        "value": 0.9444444444444444,
+        "pointer": "/metrics/fresh/cpu_ton100k/large_histogram_both/nonempty/numeric_coverage"
+      },
+      {
+        "text": "90.31\\%",
+        "value": 0.9031007751937985,
+        "pointer": "/metrics/fresh/cpu_cic100k/large_histogram_summary/nonempty/numeric_coverage"
+      },
+      {
+        "text": "90.31\\%",
+        "value": 0.9031007751937985,
+        "pointer": "/metrics/fresh/cpu_cic100k/large_histogram_both/nonempty/numeric_coverage"
+      },
+      {
+        "text": "with 6 of 45 added answers",
+        "value": [
+          6,
+          45
+        ],
+        "pointer": "/metrics/fresh/cpu_new100k/large_histogram_both/nonempty/model_added_{unsafe,answers}"
+      },
+      {
+        "text": "add 45 answers on UNSW\n(6 unsafe, 13.3\\%)",
+        "value": 0.13333333333333333,
+        "pointer": "large_histogram_both UNSW unsafe/added"
+      },
+      {
+        "text": "5 on ToN (0 unsafe)",
+        "value": [
+          0,
+          5
+        ],
+        "pointer": "large_histogram_both ToN unsafe/added"
+      },
+      {
+        "text": "and none on CIC",
+        "value": 0,
+        "pointer": "/metrics/fresh/cpu_cic100k/large_histogram_both/nonempty/model_added_answers"
+      },
+      {
+        "text": "risk is only 2.98\\%",
+        "value": 0.02983484283431007,
+        "pointer": "/metrics/fresh/cpu_new100k/histogram_both/nonempty/numeric_risk"
+      },
+      {
+        "text": "56 of 122 model-added answers\n(45.9\\%)",
+        "value": 0.45901639344262296,
+        "pointer": "histogram_both UNSW unsafe/added (abstract)"
+      },
+      {
+        "text": "56 unsafe outputs among 122 additions on UNSW (45.9\\%)",
+        "value": 0.45901639344262296,
+        "pointer": "histogram_both UNSW unsafe/added (results)"
+      },
+      {
+        "text": "31 among\n96 on ToN (32.3\\%)",
+        "value": 0.3229166666666667,
+        "pointer": "histogram_both ToN unsafe/added"
+      },
+      {
+        "text": "from\n53.62\\% to 3.05\\% as coverage falls from 72.63\\% to 37.43\\%",
+        "value": [
+          0.5362318840579711,
+          0.03046875
+        ],
+        "pointer": "ToN primary_off -> grid_both"
+      }
+    ],
+    "new_number_tokens": [
+      "13.3",
+      "32.3",
+      "45.9"
+    ],
+    "total_number_tokens": 253,
+    "untraceable": 0,
+    "slots": [
+      "equal-budget",
+      "strict-tolerance",
+      "fresh-split",
+      "reproduce"
+    ]
+  },
+  "figures_and_tables_unchanged": true,
+  "plotted_values_unchanged": true,
+  "main_pages": 6,
+  "new_training_runs": 0,
+  "new_query_executions": 0,
+  "main_pdf_sha256": "d2778b15245c9ffeed9ba8b58d591d4723e5696557437fba6c588d6bb9ebfdd5",
+  "utc": "2026-12-08T15:17:36.970720+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false,
+  "independent_source_rebuild": true
+}
