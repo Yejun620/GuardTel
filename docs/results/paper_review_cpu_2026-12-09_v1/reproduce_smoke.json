@@ -1,0 +1,67 @@
+{
+ "steps": [
+  {
+   "step": "raw_unsw_checksums",
+   "ok": true,
+   "seconds": 2.0,
+   "detail": "zip and csv sha256 match data/raw/nf_unsw_nb15_v2/manifest.json"
+  },
+  {
+   "step": "archive_checksums",
+   "ok": true,
+   "seconds": 0.0,
+   "detail": {
+    "cpu_new100k": "data/processed/nf_unsw_nb15_v2/followup_disjoint_2026-12-03/100000/selected.csv",
+    "cpu_ton100k": "data/processed/nf_ton_iot_v2/paper_100k_2026-12-04/selected.csv",
+    "cpu_cic100k": "runs/paper_cpu_extension_2026-12-06_v1/external/selected.csv"
+   }
+  },
+  {
+   "step": "unsw_archive_from_raw",
+   "ok": true,
+   "seconds": 11.1,
+   "detail": "UNSW 100k archive equals raw rows at source_rows.npy; overlap with overnight_100k = 0"
+  },
+  {
+   "step": "question_workload",
+   "ok": true,
+   "seconds": 0.2,
+   "detail": "fresh_queries() regenerates the registered 2,754-question workload exactly"
+  },
+  {
+   "step": "grid_synopsis_rebuild",
+   "ok": true,
+   "seconds": 0.8,
+   "detail": "public fine grid rebuilt from the UNSW archive is array-identical to the retained one"
+  },
+  {
+   "step": "rescore_and_features",
+   "ok": true,
+   "seconds": 1.4,
+   "detail": "sealed decisions re-scored -> 69/69 paper Table III/Fig.4 rows identical; re-executing all 2,754 questions on every 100k bank reproduces sealed model points"
+  },
+  {
+   "step": "pipeline_unit_tests",
+   "ok": true,
+   "seconds": 1.3,
+   "detail": "OK"
+  },
+  {
+   "step": "paper_figures_on_copy",
+   "ok": true,
+   "seconds": 7.4,
+   "detail": "build_figures_final2.py on a copy of paper/ regenerates identical plot data (final2_plot_data.csv)"
+  },
+  {
+   "step": "prvtel_cpu_smoke",
+   "ok": false,
+   "seconds": 9.9,
+   "detail": "AssertionError('Traceback (most recent call last):\\n  File \"/home/yjlee/CSE310/scripts/run_prvtel_pilot.py\", line 223, in <module>\\n    main()\\n  File \"/home/yjlee/CSE310/scripts/run_prvtel_pilot.py\", line 93, in main\\n    raise RuntimeError(\\'CUDA is unavailable. Activate cse310 and run on the GPU server.\\')\\nRuntimeError: CUDA is unavailable. Activate cse310 and run on the GPU server.\\n')"
+  }
+ ],
+ "utc": "2026-12-08T15:23:26.136481+00:00",
+ "privacy_guarantee_claimed": false,
+ "paper_numerical_reproduction_claimed": false,
+ "legacy_final_queries_executed": 0,
+ "statistical_guarantee_claimed": false
+}

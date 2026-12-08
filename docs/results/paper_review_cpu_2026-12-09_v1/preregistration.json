@@ -1,0 +1,59 @@
+{
+ "title": "Frozen-gate validation on a row-disjoint UNSW archive never used for the gate's development or calibration",
+ "written_utc": "2026-12-08T16:05:00Z (2026-12-09 01:05 KST), before any feature, label or decision computation for this archive and workload",
+ "author": "Claude Code agent (paper_review_cpu_2026-12-09_v1)",
+ "held_out_portion": {
+  "archive": "data/processed/nf_unsw_nb15_v2/overnight_100k/selected.csv (sha256 106f854f9a3630b311f8151322ce20c0a12b9da4665e38d4567c5ac0c7e6611d), 100,000 rows",
+  "row_overlap_with_gate_calibration_archive": "0 rows shared with followup_disjoint_2026-12-03/100000 (the UNSW archive on which the gate was developed, calibrated and evaluated); verified from source_rows.npy before writing this file",
+  "models": "runs/paper_followup_2026-12-03/cohorts/reference100k: PrvTel-adapted native VAE retained banks seeds 42/43/44 (200 epochs), TVAE banks seeds 42/43/44, SDV GaussianCopula one fit with three sample banks; trained 2026-12-03, before the fresh workload (2026-12-06) or the gate rules existed; no retraining",
+  "questions": "configs/paper_cic_five_seed_2026-12-08_v2/queries.json (sha256 dc738a32961fc88aa732d345002110b2734968b6763de82c44ef21206a6f9699), the frozen public-broad workload; primary endpoint uses its evaluation split (864 questions), secondary uses all 2,754",
+  "what_was_seen_before": [
+   "This archive is the 'earlier project archive' (overnight_100k). It contains the 20k-row pilot archive of contract v1 (20,000 shared source rows) and was explored in earlier project phases with other workloads (796 follow-up questions, earlier gate families).",
+   "The public-broad workload, the grid-first calibrated rule, its cutoffs and the histogram synopses were never computed, scored or tuned on this archive.",
+   "No genuinely untouched data portion with trained generators exists: NF-UNSW-NB15-v2/NF-ToN-IoT-v2/CIC v2 have no time-window field in the 8-field schema; untouched raw rows exist but would need new GPU generator training, which is out of scope.",
+   "Therefore this is a row-disjoint archive held out from gate development/calibration, NOT an unseen network, unseen time window or untouched dataset."
+  ]
+ },
+ "frozen_method": {
+  "serving_code": "scripts/paper_cpu_extension_worker.py select_arrays() logic for grid_* rules, reused unchanged through scripts/paper_review_cpu_fresh_split.py",
+  "synopses": "grid = public fine joint grid (scripts/build_grid_synopsis.public_cuts('fine')) built on this archive with the original builder; small histogram = the original 64KiB-cap selection rule of scripts/build_submission_synopses.build_candidates (secondary)",
+  "gate": "grid_calibrated: allow model point if residual after grid, positive (count/sum or grid-certified nonempty), finite primary point with generated support>0, and veto=max(|a-tvae|,|a-copula|)/max(0.5|a|,floor) <= frozen cutoff",
+  "frozen_cutoffs_source": "runs/paper_cic_five_seed_2026-12-08_v2/cpu/final5seed/calibration/fresh/cpu_new100k_grid.json",
+  "frozen_cutoffs": {"42": {"quantile": 0.8875}, "43": {"quantile": 0.3860182370820669}, "44": {"quantile": 0.43124703954527416}, "48": {"quantile": 0.5521672675968019}, "49": {"quantile": 0.742415677407198}, "all_other_families": "no cutoff -> no model answer"},
+  "seed_mapping_primary": "model seed s uses the cutoff fitted for seed s (42,43,44)",
+  "sensitivity": "each of the five frozen cutoff sets applied to each of the three models (15 combinations), range reported",
+  "grid_both": "fixed veto tolerance 1.0 (no calibration), secondary",
+  "error_label": "tau_rel=0.5, floors count 10, sum 49,368.737, quantile 1, frequency 0.001; unsafe = serious numeric error or number on undefined subset; references computed offline on the archive with an independent SQLite-style cross-check",
+  "no_changes": "No threshold, rule, floor, template or synopsis is changed after this file is written."
+ },
+ "endpoints": {
+  "primary": "Added-answer unsafe rate of grid_calibrated = unsafe model-added answers / model-added answers, pooled over seeds 42/43/44, on nonempty evaluation-split questions; two-sided 95% Clopper-Pearson interval and one-sided 95% upper bound; compared with the 5% empirical calibration target",
+  "secondary": [
+   "same on all 2,754 nonempty questions",
+   "grid_both added-answer unsafe rate (same strata)",
+   "numeric coverage and shown-answer risk on nonempty evaluation questions for primary_off, grid_summary, grid_both, grid_calibrated",
+   "small-histogram summary coverage and histogram_both added-answer rate",
+   "range over 15 cutoff-set/model combinations",
+   "seed-42-only rate (one answer per question) as a check on pooling repeated seeds"
+  ],
+  "statistics_caveat": "Pooled answers come from three models and overlapping predicates; they are not independent Bernoulli trials, so Clopper-Pearson intervals are optimistic descriptive intervals, not a guarantee."
+ },
+ "predictions": {
+  "reference_values": "Development archive (new100k) evaluation: 23/313 = 7.35% over five seeds; 6/170 = 3.5% for seeds 42-44; grid_both 71/414 = 17.1%",
+  "primary_point_prediction": "added-answer unsafe rate about 6% (plausible range 2-15%)",
+  "probability_upper_bound_below_5pct": "about 10% (sample size of added answers expected 100-250, too small to place the upper bound below 5% unless the rate is near 1-2%)",
+  "grid_both": "added-answer unsafe rate 10-30%, higher than grid_calibrated",
+  "summary": "grid certificates have zero serious errors (soundness); coverage similar to new100k (25-40% of nonempty questions)"
+ },
+ "outcome_to_paper_statement": {
+  "O1_meets_target_with_upper_below_5": "On a row-disjoint archive held out from gate development, the frozen grid-first rule added k/n answers with serious errors (x%, 95% CP [l,u]); this is an empirical observation, not a guarantee.",
+  "O2_point_below_or_equal_5_upper_above_5": "The frozen rule's held-out added-answer error was x% (k/n), consistent with but not demonstrating the 5% target (95% CP upper u%).",
+  "O3_point_above_5_lower_at_or_below_5": "The frozen rule exceeded the 5% target again on held-out data (x%, k/n; CP [l,u]); the empirical cutoff search does not control risk.",
+  "O4_lower_above_5": "On held-out data the frozen rule clearly missed the 5% target (x%, k/n; CP lower bound l% > 5%); empirical cutoffs should not be described as risk control.",
+  "O5_no_added_answers": "The frozen rule added no model answers on held-out data; its residual risk is undefined there and the model contributes no coverage.",
+  "all_outcomes": "Never claim a statistical/finite-sample guarantee; mention Learn-then-Test style risk control as future work; state the archive's prior exposure."
+ },
+ "privacy_guarantee_claimed": false,
+ "paper_numerical_reproduction_claimed": false,
+ "legacy_final_queries_executed": 0
+}
