@@ -31,8 +31,8 @@ plus three generated tables; above that, models add about one point on UNSW
 only. After a smaller summary, UNSW shown-answer risk is only 2.98\%, yet
 56 of 122 model-added answers (45.9\%) are unsafe. Model-added answers thus
 need separate risk accounting, and on these workloads a summary is the better
-use of a small fixed byte budget. We claim no privacy, universal model necessity,
-or finite-sample risk guarantee.
+use of a small fixed byte budget. We claim no privacy guarantee, universal need
+for generative models, or finite-sample risk guarantee.
 \end{abstract}
 \begin{IEEEkeywords}
 network telemetry, data retention, conditional queries, synopses, selective prediction
@@ -77,8 +77,8 @@ distinct from answers certified by retained bounds.}
 Our contributions are (i) a conditional-query contract separating verifiable
 answers, empirical estimates, and abstention; (ii) a certificate-first serving
 procedure using conservative joint-grid and conditional-histogram bounds; and
-(iii) a controlled assessment across three archives, independent generators,
-equal byte budgets, stricter tolerances, and a pre-registered held-out check
+(iii) a controlled assessment, across three archives, independent generators,
+equal byte budgets, stricter tolerances, and a pre-registered held-out check,
 that scores the answers a model adds beyond a synopsis separately from the
 service total. Certification and abstention are
 established principles; the contribution is their implementation and
@@ -251,8 +251,8 @@ The fresh workload freezes 2,754 public-literal questions
 before scoring: broader port/packet ranges, three off-grid durations, and six
 statistic templates. Parent contexts stay in one split (Table~\ref{tab:design}).
 This stress distribution is not measured user traffic, an unseen-data test,
-or a replacement for the aligned workload. Fresh calibration has 31 positive
-UNSW and 26 positive ToN contexts.\par
+or a replacement for the aligned workload. Fresh calibration has 31 nonempty
+UNSW and 26 nonempty ToN contexts.\par
 \end{samepage}
 
 \subsection{Generators, controls, and benchmark integration}
@@ -346,15 +346,15 @@ Large + calibrated & 96.05/0.00 & 94.30/0.00 & 90.31/0.00 \\
 \bottomrule\end{tabular}\end{table}
 
 \begin{samepage}
-Simple variability and cross-seed gates do not uniformly eliminate errors. Better
-unconditional fidelity also does not ensure reliable conditional answers:
-TVAE's and diagonal VAE's smaller mean KS distances do not certify a particular
-query. The bundled evidence includes all policy and ablation aggregates.\par
+Simple variability and cross-seed gates leave shown-answer risk close to that
+of unprotected models. Better unconditional fidelity also does not ensure
+reliable conditional answers: TVAE has the smallest mean KS distances
+(Table~\ref{tab:fidelity}) yet still a high shown-answer risk. The bundled evidence includes all policy and ablation aggregates.\par
 \end{samepage}
 
 \subsection{Richer summaries provide a strong retention alternative}
 Fig.~\ref{fig:retention} exposes the effect of additional retained information.
-Original histograms use 50.6 and 54.5KiB. Separately
+The original UNSW/ToN histograms use 50.6 and 54.5KiB. Separately
 prespecified refined candidates at a 256KiB cap use 204.2 and
 254.9KiB and cover 58.33\% and
 61.40\% of fresh nonempty queries. At a 1MiB cap, candidates use
@@ -376,7 +376,8 @@ labels only; caps are upper bounds, not exact matches. Model-only tables reach
 8MiB. Summaries alone cover 58.3/61.4/72.9\% of UNSW/ToN/CIC requests at
 256KiB and 96.1/94.3/90.3\% at 1MiB without observed serious errors. Spending
 part of a cap on three generated tables lowers coverage at 256 and 512KiB
-(e.g., UNSW 67.0\% versus 78.5\% at 512KiB); at 1MiB and above, models add
+(e.g., UNSW 67.0\% versus 78.5\% at 512KiB), and the tables do not fit
+below 256KiB; at 1MiB and above, models add
 about one point on UNSW (97.0\% at 1MiB, risk 0.18\%) and at most 0.15 points
 elsewhere.\par
 \end{samepage}
@@ -393,12 +394,12 @@ uses retained intervals; empirical model cutoffs are not retrospectively tuned.\
 \begin{samepage}
 \emph{Stricter tolerances.} Zero observed errors is specific to the primary
 50\% budget. Re-scoring the same sealed answers with primary floors at 25\%,
-10\%, and 5\% preserves the method ordering, but the large histogram's
+10\%, and 5\% keeps every summary policy below every model-only table, but the large histogram's
 shown-answer risk becomes 0.9/1.4/3.0\%, 2.7/2.8/6.0\%, and 4.1/2.8/8.2\%
 (UNSW/ToN/CIC), against 50--72\% for model-only tables. Re-certifying the
-retained intervals keeps zero observed errors at lower coverage, 89.04/89.47/83.33\%
-at 10\%. Model-added risk grows faster: UNSW grid-first calibrated additions
-reach 61 unsafe of 313 (19.5\%) at 10\%.\par
+retained intervals with primary floors keeps zero observed errors at lower coverage, 89.04/89.47/83.33\%
+at 10\%. Model-added risk grows faster: UNSW grid-first calibrated additions,
+23 unsafe of 313 at 50\%, reach 61 unsafe of 313 (19.5\%) at 10\%.\par
 \end{samepage}
 
 \subsection{Model-added answers carry the residual risk}
@@ -496,8 +497,8 @@ In a pre-registered check on a row-disjoint UNSW archive held out from gate
 development (explored earlier with other questions), the frozen grid-first
 calibrated rule added 196 model answers with 2 serious errors (1.02\%;
 Clopper--Pearson 95\% interval 0.12--3.64\%, optimistic because pooled answers
-are treated as independent). Applying the other frozen seed cutoffs to the
-same three models gave 0--16.7\%. This is an observation, not a finite-sample
+are treated as independent). Pairing the same three models with any of
+the five frozen seed cutoffs gave 0--16.7\%. This is an observation, not a finite-sample
 guarantee; risk control such as Learn then Test~\cite{ltt} is future work.\par
 \end{samepage}
 
@@ -513,8 +514,9 @@ Models are evaluated as fixed tables, not every use of a retained generator.\par
 The package includes cohort tables, editable vectors, plot data, claim
 pointers, and SHA256 links. Raw archives, weights, generated banks, and
 per-question labels are separate dependencies. \texttt{docs/REPRODUCE.md}
-lists every command; all CPU stages were re-run to identical outputs, while
-generator training needs a CUDA GPU (about 30 GPU-hours) and was not re-run.\par
+lists every command; a smoke run reproduced the checked CPU steps (archive
+checksums, UNSW archive and grid rebuilds, workload, re-scoring, model points,
+plot data) exactly, while generator training needs a CUDA GPU (about 30 GPU-hours) and was not re-run.\par
 \end{samepage}
 % SLOT: reproduce (filled, Final v3)
 
@@ -539,6 +541,6 @@ alone.\par
 \bibitem{selective} Y. Geifman and R. El-Yaniv, ``Selective Classification for Deep Neural Networks,'' \emph{NeurIPS}, 2017.
 \bibitem{ltt} A. N. Angelopoulos, S. Bates, E. J. Cand\`es, M. I. Jordan, and L. Lei, ``Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control,'' arXiv:2110.01052, 2022.
 \bibitem{netflow} M. Sarhan, S. Layeghy, and M. Portmann, ``Towards a Standard Feature Set for Network Intrusion Detection System Datasets,'' \emph{Mobile Networks and Applications}, 2022, doi:10.1007/s11036-021-01843-0.
-\bibitem{cicdata} M. Sarhan, ``NF-CSE-CIC-IDS2018-v2,'' University of Queensland Research Data Manager, accessed Dec.6, 2026, \url{https://rdm.uq.edu.au/files/ce5161d0-ef9c-11ed-827d-e762de186848}.
+\bibitem{cicdata} M. Sarhan, ``NF-CSE-CIC-IDS2018-v2,'' University of Queensland Research Data Manager, accessed Dec.~6, 2026, \url{https://rdm.uq.edu.au/files/ce5161d0-ef9c-11ed-827d-e762de186848}.
 \end{thebibliography}
 \end{document}

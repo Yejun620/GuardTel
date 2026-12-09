@@ -1,0 +1,137 @@
+{
+  "review_claims": [
+    {
+      "text": "at 25\\%,\n10\\%, and 5\\%",
+      "source": "rescore rho values",
+      "value": [
+        0.25,
+        0.1,
+        0.05
+      ]
+    },
+    {
+      "text": "becomes 0.9/1.4/3.0\\%, 2.7/2.8/6.0\\%, and 4.1/2.8/8.2\\%",
+      "source": "rescore large_histogram_summary primary",
+      "value": [
+        "0.9/1.4/3.0\\%",
+        "2.7/2.8/6.0\\%",
+        "4.1/2.8/8.2\\%"
+      ]
+    },
+    {
+      "text": "against 50--72\\% for model-only tables",
+      "source": "rescore primary/tvae/copula_off rho<=0.25",
+      "value": [
+        0.5019108280254777,
+        0.7238581730769231
+      ]
+    },
+    {
+      "text": "reach 61 unsafe of 313 (19.5\\%) at 10\\%",
+      "source": "rescore new100k grid_calibrated rho=0.1",
+      "value": 0.19488817891373802
+    },
+    {
+      "text": "89.04/89.47/83.33\\%\nat 10\\%",
+      "source": "recertify large_histogram primary rho=0.1",
+      "value": [
+        0.8903508771929824,
+        0.8947368421052632,
+        0.8333333333333334
+      ]
+    },
+    {
+      "text": "at 83.33--89.47\\% coverage",
+      "source": "recertify range (abstract)",
+      "value": [
+        0.8333333333333334,
+        0.8947368421052632
+      ]
+    },
+    {
+      "text": "reach\n64--100\\% coverage but 40--65\\% shown-answer risk at every cap from 32KiB to\n8MiB",
+      "source": "storage caps model_only_*",
+      "value": [
+        0.6385964912280702,
+        1.0,
+        0.4038359083644113,
+        0.6494117647058824
+      ]
+    },
+    {
+      "text": "58.3/61.4/72.9\\%",
+      "source": "storage summary_only 256KiB",
+      "value": [
+        0.5833333333333334,
+        0.6140350877192983,
+        0.7286821705426356
+      ]
+    },
+    {
+      "text": "96.1/94.3/90.3\\%",
+      "source": "storage summary_only 1024KiB",
+      "value": [
+        0.9605263157894737,
+        0.9429824561403509,
+        0.9031007751937985
+      ]
+    },
+    {
+      "text": "UNSW 67.0\\% versus 78.5\\% at 512KiB",
+      "source": "storage new100k 512KiB",
+      "value": [
+        0.6701754385964912,
+        0.7850877192982456
+      ]
+    },
+    {
+      "text": "(97.0\\% at 1MiB, risk 0.18\\%) and at most 0.15 points\nelsewhere",
+      "source": "storage guardtel vs summary >=1MiB",
+      "value": [
+        0.9698830409356726,
+        0.0018088634308109737,
+        0.0014619883040934978
+      ]
+    },
+    {
+      "text": "added 196 model answers with 2 serious errors (1.02\\%;",
+      "source": "fresh_split grid_calibrated evaluation_nonempty added",
+      "value": 0.01020408163265306
+    },
+    {
+      "text": "0.12--3.64\\%",
+      "source": "fresh_split CP95",
+      "value": [
+        0.0012381593673534157,
+        0.03637261750208804
+      ]
+    },
+    {
+      "text": "gave 0--16.7\\%",
+      "source": "fresh_split sensitivity 15 combos",
+      "value": [
+        0.0,
+        0.16666666666666666
+      ]
+    },
+    {
+      "text": "about 30 GPU-hours",
+      "source": "docs/REPRODUCE.md",
+      "value": 30
+    }
+  ],
+  "v2_claims_still_printed": 13,
+  "new_number_tokens": [],
+  "untraceable": 0,
+  "slots_filled": [
+    "equal-budget",
+    "strict-tolerance",
+    "fresh-split",
+    "reproduce"
+  ],
+  "utc": "2026-12-09T01:22:20.514570+00:00",
+  "privacy_guarantee_claimed": false,
+  "paper_numerical_reproduction_claimed": false,
+  "legacy_final_queries_executed": 0,
+  "automatic_promotion": false
+}
